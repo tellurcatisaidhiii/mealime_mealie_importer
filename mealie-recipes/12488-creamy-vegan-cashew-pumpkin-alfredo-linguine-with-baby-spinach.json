@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Vegan Cashew Pumpkin \"Alfredo\" Linguine with Baby Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-vegan-cashew-pumpkin-alfredo-linguine-baby-spinach/12488",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1464/presentation_054d08ce-5801-4338-a987-20b3bf54ef15.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz linguine pasta",
+    "1 cup cashews, roasted unsalted",
+    "4 cloves garlic",
+    "1 (15 oz) can pure pumpkin purée",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "¼ cup nutritional yeast flakes",
+    "4 tsp all-purpose flour",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp nutmeg, ground",
+    "2 (5 oz) pkgs baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place cashews in a small bowl. Using a measuring cup, carefully remove 2 cups of boiling water from the pot and pour over the cashews; let sit for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once cashews are done soaking, drain and return to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, cashews, pumpkin, broth, nutritional yeast, flour, and spices to a blender and purée until smooth. (If necessary, work in batches to best fit your blender.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach. (Skip this step if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta and set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium heat. Add the sauce from the blender and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta, stir to combine, and cook, stirring occasionally, until warmed through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide pasta between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "569.58 kcal",
+    "carbohydrateContent": "82.33 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "18.46 g",
+    "fiberContent": "9.99 g",
+    "proteinContent": "23.96 g",
+    "saturatedFatContent": "3.73 g",
+    "sodiumContent": "103.88 mg",
+    "sugarContent": "7.57 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.35 g"
+  }
+}

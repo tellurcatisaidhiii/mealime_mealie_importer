@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strip Steak & Bell Pepper Fajitas with Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strip-steak-bell-pepper-fajitas-guacamole/1921",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/85/presentation_8f8d0db8-0506-4f35-ac44-1b120ce63c51.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 avocados",
+    "juice of 1 lime",
+    "½ tsp salt",
+    "½ tsp chili powder",
+    "½ tsp cumin",
+    "8 small flour tortillas",
+    "1 lime",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Seed and slice into thin strips. Peel and thinly slice onion into half rings. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the steak has been transferred, reduce the heat to medium and add sliced onion, peppers, and ½ of the garlic (save the rest for the guacamole) to the skillet. Stirring frequently, cook until vegetables are tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro and limes. Shave cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; medium dice the flesh while still in skin and scoop out into a medium bowl. Add ½ of the cilantro (save the rest for garnishing), remaining garlic, lime juice, salt, and pepper. Mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add steak slices and any juices to skillet. Season with chili powder, cumin, salt, and pepper. Stir and cook for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In another skillet or pan, warm tortillas for 20-30 seconds per side if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place tortillas on a plate and fill with fajita filling. Garnish with guacamole, remaining cilantro, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "770.51 kcal",
+    "carbohydrateContent": "51.31 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "45.2 g",
+    "fiberContent": "11.24 g",
+    "proteinContent": "44.76 g",
+    "saturatedFatContent": "15.74 g",
+    "sodiumContent": "481.96 mg",
+    "sugarContent": "10.51 g",
+    "transFatContent": "2.04 g",
+    "unsaturatedFatContent": "3.94 g"
+  }
+}

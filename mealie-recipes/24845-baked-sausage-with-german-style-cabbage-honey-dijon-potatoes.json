@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Sausage with German-Style Cabbage & Honey Dijon Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-sausage-german-style-cabbage-honey-dijon-potatoes/24845",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2790/presentation_65a0eb1b-760b-4c61-97c9-e234c87fa072.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "1 tsp salt",
+    "2 (14 oz) bags shredded cabbage (coleslaw mix)",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "1 tbsp brown sugar",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 pork sausages",
+    "2 tsp extra virgin olive oil",
+    "¼ cup honey mustard dressing",
+    "2 tsp Dijon mustard",
+    "1 small pkg chives"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter potatoes. Place in a large pot, along with salt, and cover with hot water (from the tap). Bring to a boil, reduce heat to low, and simmer until fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, divide cabbage between two large baking dishes. Drizzle with oil and vinegar, then sprinkle with sugar and spices. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Nestle sausages into the cabbage and drizzle with more oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dishes in the oven (it doesn't have to be fully heated) and bake, stirring cabbage and flipping sausages halfway through, until the cabbage is tender and sausages are cooked through, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cabbage and sausages are cooking, place dressing and Dijon in a small bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop chives into small pieces. Add to the bowl with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and return to the pot. Add dressing and chives, then stir to coat. Cover and set aside to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cabbage, potatoes, and sausages between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "A little bit of comfort food that will leave your taste buds singing",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "German",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.58 kcal",
+    "carbohydrateContent": "46.51 g",
+    "cholesterolContent": "80.83 mg",
+    "fatContent": "41.71 g",
+    "fiberContent": "9.51 g",
+    "proteinContent": "23.73 g",
+    "saturatedFatContent": "10.49 g",
+    "sodiumContent": "825.33 mg",
+    "sugarContent": "14.3 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "7.98 g"
+  }
+}

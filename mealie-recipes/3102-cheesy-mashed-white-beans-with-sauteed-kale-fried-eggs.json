@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Mashed White Beans with Sautéed Kale & Fried Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-mashed-white-beans-sauteed-kale-fried-eggs/3102",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/454/presentation_9c0ed538-7702-4b0d-87f0-edc2ae76e9eb.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 bunches kale",
+    "1 lemon",
+    "4 cloves garlic",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 oz Parmesan cheese",
+    "4 tbsp butter, unsalted",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "8 eggs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold each kale leaf lengthwise, slice away and discard the stems, and slice the leaves crosswise into ⅛-inch strips and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the saucepan heats up, drain and rinse the beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the garlic to the saucepan (save the rest for the kale); cook until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans and ½ of the broth to the saucepan; bring to a boil, then mash the beans with a potato masher."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining broth, most of the Parmesan (save a little for garnishing), salt, and pepper to the bean mash; stir to combine. Remove the saucepan from the heat and cover to keep the mash warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack the eggs into the skillet. Cook until the tops of the whites are set but the yolks are still runny, 2 to 3 minutes. Once done, separate the eggs and transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the eggs have been transferred, add more oil to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining garlic and kale to the skillet; season with salt and pepper. Cook, stirring frequently, until the kale is wilted, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and pour over the kale; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the mashed beans into a bowl, top with the kale and fried eggs, and sprinkle with the remaining Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.4 kcal",
+    "carbohydrateContent": "40.21 g",
+    "cholesterolContent": "362.68 mg",
+    "fatContent": "37.59 g",
+    "fiberContent": "9.09 g",
+    "proteinContent": "28.47 g",
+    "saturatedFatContent": "13.5 g",
+    "sodiumContent": "457.84 mg",
+    "sugarContent": "6.72 g",
+    "transFatContent": "0.58 g",
+    "unsaturatedFatContent": "4.19 g"
+  }
+}

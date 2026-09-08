@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Ginger-Lime Chicken Thighs with Sweet Potatoes & Asparagus ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-ginger-lime-chicken-thighs-sweet-potatoes-asparagus/12602",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1474/presentation_5aa15f76-a82b-42b2-b567-31abe3c6864c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "2 small bunches asparagus",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp chili-garlic sauce",
+    "4 tsp honey",
+    "¼ tsp coriander",
+    "coriander, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice sweet potatoes; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus; add to the baking sheet with the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over veggies and season with salt and pepper; toss to combine, then spread out in an even layer. Place in the oven and bake until vegetables are fork-tender, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken thighs dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add chicken to the skillet; cook until golden brown, about 2 minutes per side. Once golden, transfer to a clean plate and loosely cover with aluminum foil (the chicken will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Juice lime into the skillet. Add ginger, half of the cilantro (reserving the rest for garnish), oil, chili-garlic sauce, honey, and coriander. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet, along with any accumulated juices. Cover and simmer until chicken is cooked through, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and vegetables between plates. Sprinkle with reserved cilantro and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.67 kcal",
+    "carbohydrateContent": "60.29 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "29.21 g",
+    "fiberContent": "10.51 g",
+    "proteinContent": "51.58 g",
+    "saturatedFatContent": "5.28 g",
+    "sodiumContent": "354.59 mg",
+    "sugarContent": "18.61 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "4.3 g"
+  }
+}

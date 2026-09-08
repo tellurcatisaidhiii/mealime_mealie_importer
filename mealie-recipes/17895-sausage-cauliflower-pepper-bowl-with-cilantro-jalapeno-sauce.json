@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage, Cauliflower & Pepper Bowl with Cilantro-Jalapeño Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-cauliflower-pepper-bowl-cilantro-jalapeno-sauce/17895",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2097/presentation_2c4e1f8a-c02e-4a07-9f52-c439ac86a706.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow potatoes",
+    "4 red bell peppers",
+    "1 medium head cauliflower",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "1 lime",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork sausages",
+    "2 cloves garlic",
+    "⅓ cup mayonnaise",
+    "¼ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice potatoes; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the baking sheet with the potato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Separate into bite-sized florets and cut stems into smaller pieces; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt and pepper; toss to coat, then spread out in an even layer. Add sausages to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast until veggies are tender and sausages are cooked through, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Place in a blender. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add cilantro to the blender with the jalapeño (reserving a small handful for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, water, salt, and pepper to the blender; purée on high until the sauce is smooth. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into 1-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and sausage between bowls; pour sauce over top and sprinkle with reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "A hearty veggie sausage bowl finished with a zesty jalepeño sauce",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.38 kcal",
+    "carbohydrateContent": "34.54 g",
+    "cholesterolContent": "90.14 mg",
+    "fatContent": "48.38 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "24.38 g",
+    "saturatedFatContent": "11.94 g",
+    "sodiumContent": "804.06 mg",
+    "sugarContent": "10.08 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "13.72 g"
+  }
+}

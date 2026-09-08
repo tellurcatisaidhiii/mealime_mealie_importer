@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini Noodles with Shrimp, Sun-Dried Tomato Alfredo & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-noodles-shrimp-sun-dried-tomato-alfredo-pine-nuts/25514",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2882/presentation_bbdc36f2-8e6c-4846-934d-f3555027dea9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 medium zucchini squash",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (16 oz) jar Alfredo sauce",
+    "½ cup sun-dried tomato pesto",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 tsp extra virgin olive oil",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim zucchini; use a julienne (or regular) peeler to make noodles. Divide between two baking sheet pans, drizzle with oil, and season with spices; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and bake until zucchini noodles start to soften, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place Alfredo sauce and pesto in a medium saucepan. Bring to a simmer over medium heat, stirring occasionally. Once simmering, remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is soft, remove from the oven and toss. Top with shrimp and drizzle with additional oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheets to the oven and continue to bake until zucchini noodles are tender and shrimp are cooked through, 6-7 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini noodles and shrimp between plates or bowls; top with sauce and pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "617.18 kcal",
+    "carbohydrateContent": "19.03 g",
+    "cholesterolContent": "266.53 mg",
+    "fatContent": "47.46 g",
+    "fiberContent": "4.5 g",
+    "proteinContent": "33.85 g",
+    "saturatedFatContent": "15.6 g",
+    "sodiumContent": "1780.23 mg",
+    "sugarContent": "12.13 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.67 g"
+  }
+}

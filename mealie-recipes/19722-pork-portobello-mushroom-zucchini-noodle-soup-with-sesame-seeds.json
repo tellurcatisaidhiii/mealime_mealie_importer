@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork, Portobello Mushroom & Zucchini Noodle Soup with Sesame Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-portobello-mushroom-zucchini-noodle-soup-sesame-seeds/19722",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2252/presentation_220d6cb0-d267-40df-b859-518c201a048f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 caps portobello mushrooms",
+    "2 (1 inch) pieces ginger root",
+    "2 medium zucchini squash",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb lean ground pork",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "2 tbsp soy sauce",
+    "4 tsp toasted sesame oil",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems and scrape out the gills of the mushrooms; small dice, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add pork, salt, and pepper; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic; add both to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add mushrooms, ginger, and garlic to the pot. Cook, stirring occasionally, until veggies are soft and fragrant, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and soy sauce to the pot; stir to combine, cover, and bring the soup to a boil over high heat. Once boiling, reduce heat to medium-low and simmer until flavors blend, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim zucchini and use a julienne (or regular) peeler to make noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add zucchini noodles to the pot, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls, drizzle with oil, and sprinkle with sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.73 kcal",
+    "carbohydrateContent": "15.68 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "39.78 g",
+    "fiberContent": "2.75 g",
+    "proteinContent": "45.15 g",
+    "saturatedFatContent": "10.7 g",
+    "sodiumContent": "283.86 mg",
+    "sugarContent": "5.38 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "8.03 g"
+  }
+}

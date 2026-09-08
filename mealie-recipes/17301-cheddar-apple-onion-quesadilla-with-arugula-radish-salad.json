@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheddar, Apple & Onion Quesadilla with Arugula-Radish Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheddar-apple-onion-quesadilla-arugula-radish-salad/17301",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2056/presentation_2b218366-1ccc-4bff-bb6c-2c1eca05c25e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 Granny Smith apples",
+    "1 bunch radish",
+    "1 avocado",
+    "1 (5 oz) pkg baby arugula",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (8 oz) block cheddar cheese",
+    "4 large flour tortillas",
+    "2 tsp extra virgin olive oil",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and thinly slice onion into half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, salt, and pepper; cook, stirring occasionally, until onions are soft and golden brown, 6-7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter and core apples, then thinly slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide onion, apple, and cheese between them, arranging the filling on one half of each tortilla; fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, add quesadillas and cook until cheese is melted and tortillas are golden, 2½-3 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl, along with arugula, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.16 kcal",
+    "carbohydrateContent": "55.52 g",
+    "cholesterolContent": "57.89 mg",
+    "fatContent": "45.05 g",
+    "fiberContent": "9.08 g",
+    "proteinContent": "21.6 g",
+    "saturatedFatContent": "15.06 g",
+    "sodiumContent": "829.26 mg",
+    "sugarContent": "15.65 g",
+    "transFatContent": "1.45 g",
+    "unsaturatedFatContent": "4.28 g"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hoisin Shrimp, Pineapple & Cabbage Stir-Fry with Rice Noodles",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hoisin-shrimp-pineapple-cabbage-stir-fry-rice-noodles/22469",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2545/presentation_86abcb46-4a01-4917-8421-dfdeb74e3790.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "1 small pineapple",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "½ tsp salt",
+    "⅓ cup hoisin sauce",
+    "⅓ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Remove from heat, uncover, and add rice noodles. Soak for 10 minutes or according to package directions. Drain in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and cut off skin from pineapple; quarter, core, and medium dice the flesh. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry. Add to the bowl with the pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion. Peel and mince garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add pineapple, shrimp, onion, garlic, shredded cabbage, and salt. Stir-fry until the pineapple is tender and shrimp are cooked through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp are done, add noodles, hoisin sauce, and water to the pot. Continue to cook, stirring occasionally, until warmed through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Bubba Gump Shrimp approved.",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "594.63 kcal",
+    "carbohydrateContent": "94.48 g",
+    "cholesterolContent": "215.15 mg",
+    "fatContent": "10.23 g",
+    "fiberContent": "6.5 g",
+    "proteinContent": "30.57 g",
+    "saturatedFatContent": "6.74 g",
+    "sodiumContent": "1555.73 mg",
+    "sugarContent": "23.33 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.27 g"
+  }
+}

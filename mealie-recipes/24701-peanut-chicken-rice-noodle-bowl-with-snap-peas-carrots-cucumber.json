@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Chicken Rice Noodle Bowl with Snap Peas, Carrots & Cucumber",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-chicken-rice-noodle-bowl-snap-peas-carrots-cucumber/24701",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2776/presentation_6b745a77-7211-4081-ae83-bb407d546f84.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "1 small bunch green onions (scallions)",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 English cucumber",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "⅔ cup peanut sauce",
+    "¼ cup water",
+    "2 tbsp soy sauce",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Remove from heat, uncover, and add rice noodles. Soak for 10 minutes or according to package directions. Drain in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve snap peas crosswise. Add to the bowl with the green onions and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and cut into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the chicken and cook, stirring occasionally, until golden and almost cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add green onions and snap peas to the skillet. Cook, stirring occasionally, until the veggies are tender and chicken is cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, trim and halve cucumber lengthwise, then cut crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken and veggies are done, add peanut sauce, water, and soy sauce to the skillet. Continue to cook, stirring occasionally, until sauce is warmed through and thickened slightly, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained noodles to the skillet, toss to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy noodles, chicken, and veggies between bowls; top with cucumber and carrots. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This healthy noodle bowl is packed with colorful veggies that will keep you glowing!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.46 kcal",
+    "carbohydrateContent": "83.39 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "17.49 g",
+    "fiberContent": "7.06 g",
+    "proteinContent": "49.42 g",
+    "saturatedFatContent": "3.18 g",
+    "sodiumContent": "894.44 mg",
+    "sugarContent": "15.64 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.2 g"
+  }
+}

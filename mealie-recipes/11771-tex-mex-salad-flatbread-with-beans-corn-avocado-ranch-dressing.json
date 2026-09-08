@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tex-Mex Salad Flatbread with Beans, Corn & Avocado Ranch Dressing ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tex-mex-salad-flatbread-beans-corn-avocado-ranch-dressing/11771",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1374/presentation_e4198721-4df8-4235-a19b-adc5abcedba2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 avocado",
+    "2 limes",
+    "2 tomatoes",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "½ cup plain Greek yogurt",
+    "1 tsp honey",
+    "½ tsp cumin",
+    "½ tsp chili powder",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "1 medium red onion",
+    "1 cup frozen corn",
+    "2 (15 oz) cans black beans",
+    "4 whole grain pitas",
+    "4 tsp extra virgin olive oil",
+    "½ (8 oz) block cheddar cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in skin, then scoop out into a small bowl and mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one of the limes into the bowl with the avocado; cut remaining lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, honey, and spices to the bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in a colander and run under cold water to thaw. Drain and rinse beans in the colander with the corn; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on a large baking sheet pan and drizzle with oil. Place in the oven and bake until pitas are toasted, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add corn, beans, and mixed greens to the bowl with the tomatoes; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas between plates, then top with salad, cheese, and dressing. Place lime wedges on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.77 kcal",
+    "carbohydrateContent": "92.59 g",
+    "cholesterolContent": "30.47 mg",
+    "fatContent": "24.84 g",
+    "fiberContent": "25.15 g",
+    "proteinContent": "30.96 g",
+    "saturatedFatContent": "7.72 g",
+    "sodiumContent": "1004.71 mg",
+    "sugarContent": "8.44 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.38 g"
+  }
+}

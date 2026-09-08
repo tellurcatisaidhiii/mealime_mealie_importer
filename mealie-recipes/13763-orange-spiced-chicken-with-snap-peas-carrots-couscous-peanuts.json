@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Orange-Spiced Chicken with Snap Peas, Carrots, Couscous & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/orange-spiced-chicken-snap-peas-carrots-couscous-peanuts/13763",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1604/presentation_acc14e37-6bc0-45e4-97ef-1fa954aedce7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "1 orange",
+    "4 medium carrots",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 small bunch green onions (scallions)",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "½ cup water",
+    "3 tbsp brown sugar",
+    "2 tbsp soy sauce",
+    "2 tbsp ketchup",
+    "4 tsp rice vinegar",
+    "¼ tsp cayenne pepper",
+    "¼ tsp cinnamon, ground",
+    "¼ tsp cloves, ground",
+    "¼ cup peanuts, roasted unsalted",
+    "2 tbsp water",
+    "4 tsp cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, bring broth to a boil. Remove from heat, add couscous, and stir; cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken to the skillet; cook, turning once, until golden brown on each side, 6-7 minutes (chicken will not be cooked through all the way)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice orange into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the orange juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, sugar, soy sauce, ketchup, vinegar, and spices to the bowl; whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and thinly slice carrots. Add carrots and snap peas to the skillet with the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to the skillet and bring to a boil over high heat (reserve bowl for later use). Reduce heat and simmer, turning thighs occasionally, until chicken is cooked through and veggies are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In the reserved bowl, make a slurry by whisking water with cornstarch until smooth. Add to the skillet in a steady stream, while stirring constantly; continue to simmer, until sauce thickens, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken-vegetable sauté and couscous between plates or bowls. Top with peanuts and green onion. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Infused with bright citrus, this classic chicken favorite is low stress and delicious",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.52 kcal",
+    "carbohydrateContent": "69.69 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "22.21 g",
+    "fiberContent": "11.28 g",
+    "proteinContent": "58.82 g",
+    "saturatedFatContent": "4.49 g",
+    "sodiumContent": "379.76 mg",
+    "sugarContent": "21.27 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "4.21 g"
+  }
+}

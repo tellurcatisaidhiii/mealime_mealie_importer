@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Shepherd's Pie with Mixed Vegetables & Parmesan Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-shepherds-pie-mixed-vegetables-parmesan-potatoes/8708",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/981/presentation_b56a36d4-1191-43fd-978a-e5274465aa00.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "2 medium carrots",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "1 tsp rosemary, dried",
+    "1 tsp thyme, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "4 tsp Worcestershire sauce",
+    "2 tbsp all-purpose flour",
+    "2 tbsp tomato paste",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "½ cup frozen peas",
+    "½ cup frozen corn",
+    "2 tbsp butter, unsalted",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "½ tsp garlic powder",
+    "¼ tsp salt",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the potatoes to a large pot and cover with hot water (from the tap). Bring to a boil; reduce heat and simmer, 12-13 minutes, until potatoes are fork-tender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the onion. Peel and small dice the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the carrots and onion to the skillet; cook, stirring frequently, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground turkey to the skillet and break it apart with a spatula. Add half of the minced parsley and the spices. Cook, stirring occasionally, until the meat is browned, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the Worcestershire sauce and garlic to the skillet. Cook, stirring occasionally, for 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the flour and tomato paste to the skillet. Stir well, then add the broth, peas, and corn. Bring to a boil over high heat, then reduce heat to low and simmer for 6 minutes, stirring occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the potatoes are done, drain and return to the pot. Add the butter, broth, garlic powder, and salt; mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate the Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the turkey mixture to a medium baking dish and spread evenly. Top with mashed potatoes and Parmesan. Place in the oven and broil for 2-3 minutes, until the cheese begins to brown."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the Shepherd's pie between plates and garnish with remaining parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "British",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.75 kcal",
+    "carbohydrateContent": "55.23 g",
+    "cholesterolContent": "137.66 mg",
+    "fatContent": "29.27 g",
+    "fiberContent": "8.84 g",
+    "proteinContent": "46.22 g",
+    "saturatedFatContent": "9.7 g",
+    "sodiumContent": "292.96 mg",
+    "sugarContent": "8.36 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "5.22 g"
+  }
+}

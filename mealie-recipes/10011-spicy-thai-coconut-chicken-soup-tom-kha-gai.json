@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Thai Coconut Chicken Soup (Tom Kha Gai)",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-thai-coconut-chicken-soup-tom-kha-gai/10011",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1167/presentation_6de6c55b-5c0c-4166-8b85-d6542eeb3d7e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 lb white mushrooms",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "2 tbsp chili-garlic sauce",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 tbsp brown sugar",
+    "2 tsp fish sauce",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion, ginger, garlic, and chili-garlic sauce to the pot. Cook, stirring frequently, until onion begins to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, coconut milk, sugar, fish sauce, and salt to the pot. Bring to a boil over high heat, then reduce heat to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken crosswise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms and chicken to the pot and continue to simmer until chicken is cooked through, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a fresh cutting board, trim green onions; cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, juice lime into the pot and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with green onions and cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "595.83 kcal",
+    "carbohydrateContent": "26.14 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "34.02 g",
+    "fiberContent": "4.3 g",
+    "proteinContent": "52.56 g",
+    "saturatedFatContent": "25.23 g",
+    "sodiumContent": "223.13 mg",
+    "sugarContent": "13.44 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "1.77 g"
+  }
+}

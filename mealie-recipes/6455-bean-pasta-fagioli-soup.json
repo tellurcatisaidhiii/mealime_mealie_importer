@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bean & Pasta Fagioli Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bean-pasta-fagioli-soup/6455",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/712/presentation_519d6bf2-5d1b-4223-9fdb-65e17ac95059.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "8 oz macaroni (elbow) pasta",
+    "1 tsp salt",
+    "2 medium carrots",
+    "1 medium zucchini squash",
+    "2 sticks celery",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp onion powder",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "1 (14.5 oz) can diced tomatoes",
+    "2 (8 oz) cans tomato sauce",
+    "1 tsp basil",
+    "1 tsp oregano",
+    "½ tsp thyme",
+    "½ tsp black pepper",
+    "1 (15 oz) can kidney beans",
+    "1 (15 oz) can cannellini (white kidney) beans",
+    "2 oz Parmesan cheese",
+    "basil, dried",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, about 8-10 minutes (or according to package directions). When done, drain pasta; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the carrot. Small dice the zucchini and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium-low heat. Add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the minced garlic, carrots, zucchini, celery, and onion powder."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cook, stirring well, until veggies begin to soften, about 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in the broth, tomato sauce, diced tomatoes, basil, oregano, thyme, salt, and pepper. Bring to a boil, then reduce and simmer, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the canned beans in a colander. Stir the cooked pasta and beans into the pot with the soup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a vegetable peeler to shave the Parmesan cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide between bowls, garnish with Parmesan cheese and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "596.54 kcal",
+    "carbohydrateContent": "90.02 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "14.79 g",
+    "fiberContent": "14.9 g",
+    "proteinContent": "30.28 g",
+    "saturatedFatContent": "4.16 g",
+    "sodiumContent": "402.32 mg",
+    "sugarContent": "16.52 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "1.96 g"
+  }
+}

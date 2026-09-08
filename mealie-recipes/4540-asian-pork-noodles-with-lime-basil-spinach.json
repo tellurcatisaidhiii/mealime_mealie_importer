@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Pork Noodles with Lime, Basil & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-pork-noodles-lime-basil-spinach/4540",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/672/presentation_6c4b2b97-2fcb-443e-a5b8-8fdbae73b361.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lime",
+    "2 (5 oz) pkgs baby spinach",
+    "1 small pkg fresh basil",
+    "2 (1 inch) pieces ginger root",
+    "10 oz spaghetti pasta",
+    "2 tsp salt",
+    "4 cloves garlic",
+    "2 tsp virgin coconut oil",
+    "6 pork sausages",
+    "2 tbsp fish sauce",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the pot comes to a boil, uncover and season the water with salt, then add the pasta (snap the spaghetti into thirds as you add to the water); stir for a few seconds. Cook until desired firmness, 8-10 minutes. Once cooked, drain the pasta in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press the garlic. Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the pork sausage open at one end. Sliding your fingers from the sealed to the cut end, squeeze the contents of the sausage into the skillet and discard the casing. Add garlic, and ginger to the skillet. Breaking the sausage apart with a spatula, cook until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems and discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn the heat down to low and add the spinach and half the basil, stir until the spinach is wilted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta, lime juice, fish sauce, salt, and pepper. Cook, stirring constantly, until ingredients are well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta between bowls and garnish with the remaining basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "779.82 kcal",
+    "carbohydrateContent": "59.28 g",
+    "cholesterolContent": "114.66 mg",
+    "fatContent": "42.49 g",
+    "fiberContent": "4.25 g",
+    "proteinContent": "38.86 g",
+    "saturatedFatContent": "14.75 g",
+    "sodiumContent": "1086.75 mg",
+    "sugarContent": "2.87 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "5.7 g"
+  }
+}

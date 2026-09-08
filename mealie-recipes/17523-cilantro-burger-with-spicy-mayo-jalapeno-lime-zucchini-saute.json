@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cilantro Burger with Spicy Mayo & Jalapeño-Lime Zucchini Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cilantro-burger-spicy-mayo-jalapeno-lime-zucchini-saute/17523",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2073/presentation_49f3937b-aa9f-491c-bdb1-de56e5540e0c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches cilantro",
+    "4 medium zucchini squash",
+    "2 jalapeño peppers",
+    "1 bunch radish",
+    "1 lime",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "3 tbsp mayonnaise",
+    "2 tsp chili-garlic sauce",
+    "2 tsp extra virgin olive oil",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems. Place half of the leaves in a small bowl and set aside for serving; mince remaining leaves and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, salt, and pepper to the bowl with the minced cilantro; mix with your hands until well combined. Form the beef mixture into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place mayo and chili-garlic sauce in another small bowl; stir to combine the spicy mayo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, undisturbed, for 5 minutes; flip patties, and cook an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve zucchini lengthwise, then cut crosswise into ¼-inch thick half-moons. Place in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Small dice and add to the bowl with the zucchini; set aside. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add onion and garlic; cook, stirring occasionally, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini, jalapeño, water, salt, and pepper to the skillet; continue to cook, stirring occasionally, until veggies are fork-tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice radishes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, juice lime into the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of each bun on a plate; spread with spicy mayo, then layer with burger patties, radish, and reserved cilantro leaves. Close with the top half of each bun and serve with sautéed veggies on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "Juicy, spicy, with a fresh little kick... this burger understood the assignment",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.74 kcal",
+    "carbohydrateContent": "32.71 g",
+    "cholesterolContent": "122.52 mg",
+    "fatContent": "43.27 g",
+    "fiberContent": "7.88 g",
+    "proteinContent": "41.54 g",
+    "saturatedFatContent": "12.56 g",
+    "sodiumContent": "397.33 mg",
+    "sugarContent": "12.74 g",
+    "transFatContent": "1.87 g",
+    "unsaturatedFatContent": "7.46 g"
+  }
+}

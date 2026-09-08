@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Orange-Glazed Chicken Thighs with Roasted Parmesan Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/orange-glazed-chicken-thighs-roasted-parmesan-cauliflower/1375",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/176/presentation_fa4772a6-b078-4db6-b2ae-196719f9b9aa.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "6 cloves garlic",
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp virgin coconut oil",
+    "2 lb chicken thighs, boneless skinless",
+    "2 oranges",
+    "2 tbsp honey",
+    "2 tbsp balsamic vinegar",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and separate cauliflower into bite-sized florets. Transfer to a sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add ½ of the garlic (save the rest for the sauce), lemon juice, oil, salt, and pepper to cauliflower; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the cauliflower in the oven and roast until it is tender and browned on the bottom, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until browned, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and halve oranges. Juice 1 orange into a small bowl and slice the other into wedges. Add honey, vinegar, and remaining garlic to bowl and mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour sauce over top chicken and add orange wedges. Cook until sauce thickens, 4-5 minutes. Flip chicken a few times to evenly coat in sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ¼ cup Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove cauliflower from oven, sprinkle with Parmesan, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken, orange slices, and cauliflower on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "576.09 kcal",
+    "carbohydrateContent": "35.18 g",
+    "cholesterolContent": "218.01 mg",
+    "fatContent": "25.89 g",
+    "fiberContent": "7.64 g",
+    "proteinContent": "53.8 g",
+    "saturatedFatContent": "10.98 g",
+    "sodiumContent": "307.36 mg",
+    "sugarContent": "22.18 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

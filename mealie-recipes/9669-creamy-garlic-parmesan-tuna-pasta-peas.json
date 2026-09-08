@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Garlic-Parmesan Tuna Pasta & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-garlic-parmesan-tuna-pasta-peas/9669",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1134/presentation_58a794ca-73d1-4c08-8ed7-106a6c4518b1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "12 oz rotini pasta",
+    "2 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "1 cup frozen peas",
+    "½ tsp salt",
+    "2 oz Parmesan cheese",
+    "8 fl oz (1 cup) heavy cream",
+    "2 (6 oz) cans chunk light tuna in water",
+    "8 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat another large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic to the pot and stir until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas and salt. Cook, stirring occasionally, until peas are heated through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream to the pot with the peas and bring to a simmer. Once pasta is done, drain and add to the pot along with the Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to the pot, and gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "707.6 kcal",
+    "carbohydrateContent": "70.69 g",
+    "cholesterolContent": "128.23 mg",
+    "fatContent": "33.51 g",
+    "fiberContent": "4.26 g",
+    "proteinContent": "30.95 g",
+    "saturatedFatContent": "20.11 g",
+    "sodiumContent": "214.75 mg",
+    "sugarContent": "5.74 g",
+    "transFatContent": "1.11 g",
+    "unsaturatedFatContent": "1.83 g"
+  }
+}

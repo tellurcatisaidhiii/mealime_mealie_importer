@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"BLT\" Macaroni Salad with Crispy Bacon, Tomato, Lettuce & Bread Crumbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/blt-macaroni-salad-crispy-bacon-tomato-lettuce-bread-crumbs/29876",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3349/presentation_325acf89-9f30-4d64-bea8-fe7e738e41a7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "8 oz macaroni (elbow) pasta",
+    "8 slices bacon",
+    "⅔ cup plain Greek yogurt",
+    "3 tbsp mayonnaise",
+    "1 tbsp red wine vinegar",
+    "1 tbsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 tomatoes",
+    "2 heads butter (Boston) lettuce",
+    "⅔ cup panko bread crumbs",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove crispy bacon to a paper towel-lined plate. (Reserve skillet with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place yogurt, mayo, vinegar, Dijon, honey, and spices in a medium bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, trim, and small dice carrots. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, remove all but 4 teaspoons of drippings from the skillet, then return to medium heat. Add bread crumbs and toast, stirring often, until golden brown, 3-4 minutes. Transfer toasted bread crumbs to a small bowl, then add garlic powder and salt; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool; add to the bowl with the dressing and veggies. Stir to combine the macaroni salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves and arrange on plates. Top with macaroni salad, bread crumbs, and crispy bacon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.03 kcal",
+    "carbohydrateContent": "62.23 g",
+    "cholesterolContent": "45.85 mg",
+    "fatContent": "32.92 g",
+    "fiberContent": "5.36 g",
+    "proteinContent": "22.49 g",
+    "saturatedFatContent": "9.22 g",
+    "sodiumContent": "531.22 mg",
+    "sugarContent": "10 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "9.22 g"
+  }
+}

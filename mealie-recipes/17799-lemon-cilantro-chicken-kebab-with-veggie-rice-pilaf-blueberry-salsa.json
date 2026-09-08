@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Cilantro Chicken Kebab with Veggie Rice Pilaf & Blueberry Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-cilantro-chicken-kebab-veggie-rice-pilaf-blueberry-salsa/17799",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2092/presentation_45cd8a84-5576-4b2a-a739-98c9658d44b7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "1 lemon",
+    "1 jalapeño pepper",
+    "2 (6 oz) pkgs blueberries",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp basil, dried",
+    "1 tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp balsamic vinegar",
+    "2 tsp extra virgin olive oil",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 4-8 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; peel, halve, and small dice onion. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, trim and small dice zucchini; add to the bowl with the carrot and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until starting to soften, 3-4 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, using a strainer or colander, rinse the rice under cold, running water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice and water to the pan, stir to combine, and bring to a boil over high heat. Once the liquid comes to a boil, cover the pan and reduce heat to low. Cook rice pilaf until liquid is mostly absorbed, 15-18 minutes. Once done, remove from heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Shave cilantro leaves off the stems; discard stems and mince the leaves. Place garlic and half of the cilantro in the reserved bowl. (Place remaining cilantro in a small bowl and set aside for the salsa.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the bowl with the garlic and cilantro, then add oil and spices; stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces, add to the bowl with the marinade, and stir to coat. Thread chicken onto skewers and place on a plate; alternatively, you can cook the chicken pieces directly on the grill pan without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add the kebabs and cook, turning occasionally, until chicken is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Finely dice and add to the small bowl with the cilantro. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop blueberries and add to the bowl along with vinegar, oil, honey, salt, and pepper. Stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice pilaf, chicken kebabs, and blueberry salsa between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "679.38 kcal",
+    "carbohydrateContent": "63.78 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "24.26 g",
+    "fiberContent": "6.1 g",
+    "proteinContent": "51.1 g",
+    "saturatedFatContent": "4.63 g",
+    "sodiumContent": "262.02 mg",
+    "sugarContent": "16.92 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.94 g"
+  }
+}

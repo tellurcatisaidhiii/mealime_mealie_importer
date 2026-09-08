@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower \"Fried Rice\" with Chicken, Mushrooms, Carrots & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-fried-rice-chicken-mushrooms-carrots-peanuts/24671",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2772/presentation_84750a0e-1a64-42ba-98b1-a0c4dae8ccbf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp toasted sesame oil",
+    "½ cup peanuts, roasted unsalted",
+    "2 (1 inch) pieces ginger root",
+    "⅔ cup stir-fry sauce",
+    "2 tbsp water",
+    "2 tbsp miso paste, white",
+    "4 tsp rice vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, pat chicken dry with paper towels and cut into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add chicken and peanuts; cook, stirring occasionally, until peanuts are golden brown and chicken is cooked through, 6-7 minutes. Transfer to a plate. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry ginger; using a clean cutting board, peel and mince. Place in a small bowl along with stir-fry sauce, water, miso paste, vinegar, salt, and pepper. Stir to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium-high heat, add more oil, and swirl to coat the bottom. Add riced cauliflower, mushrooms, and carrots; stir-fry until tender and warmed through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the pot along with the sauce. Continue to cook, stirring occasionally, until sauce thickens and chicken is warmed through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken-cauliflower \"fried rice\" between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This cauliflower \"fried rice\" is the perfect way to sneak in some extra veggies to your family's dinner",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "613.42 kcal",
+    "carbohydrateContent": "42.12 g",
+    "cholesterolContent": "159.89 mg",
+    "fatContent": "30.47 g",
+    "fiberContent": "8.68 g",
+    "proteinContent": "46.44 g",
+    "saturatedFatContent": "5.31 g",
+    "sodiumContent": "1031.96 mg",
+    "sugarContent": "23.66 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "8.72 g"
+  }
+}

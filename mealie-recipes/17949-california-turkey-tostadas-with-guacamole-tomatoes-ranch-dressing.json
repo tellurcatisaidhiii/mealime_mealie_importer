@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "California Turkey Tostadas with Guacamole, Tomatoes & Ranch Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/california-turkey-tostadas-guacamole-tomatoes-ranch-dressing/17949",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2100/presentation_5238126b-88b9-4bf5-b711-d9d0ec9edfef.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 hearts romaine hearts",
+    "1 lime",
+    "12 small corn tortillas",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "1 cup guacamole",
+    "16 oz oven roasted turkey breast, sliced",
+    "½ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle both sides of the tortillas with oil and sprinkle with salt; divide between two baking sheet pans. Place in the oven (it doesn't have to be fully heated), and bake, flipping halfway through, until the tortillas are golden brown and crispy, 10-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve tomatoes and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then chop crosswise into thin (shred-like) strips; add to the plate with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lime into wedges and add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the tortillas between plates and spread with guacamole; top with turkey, tomatoes, and lettuce. Drizzle with dressing, juice lime over top, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Tostadas are meant to be messy so our strategy is load them up and don't hold back!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "565.52 kcal",
+    "carbohydrateContent": "47.01 g",
+    "cholesterolContent": "63.44 mg",
+    "fatContent": "33.18 g",
+    "fiberContent": "10.5 g",
+    "proteinContent": "23.83 g",
+    "saturatedFatContent": "5.37 g",
+    "sodiumContent": "1537.89 mg",
+    "sugarContent": "6.24 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "11.68 g"
+  }
+}

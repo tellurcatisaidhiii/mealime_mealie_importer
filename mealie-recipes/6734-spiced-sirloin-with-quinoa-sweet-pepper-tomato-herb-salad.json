@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Sirloin with Quinoa, Sweet Pepper, Tomato, & Herb Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-sirloin-quinoa-sweet-pepper-tomato-herb-salad/6734",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/768/presentation_0ccfe946-df7c-4f16-953a-d71112c42380.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 tsp coriander",
+    "1 tsp salt",
+    "½ tsp cayenne pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 cup quinoa",
+    "2 cup water",
+    "2 yellow bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 lemons",
+    "2 pints grape tomatoes",
+    "2 shallots",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp virgin coconut oil",
+    "coriander, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl combine spices. Pat the steak dry with paper towel, season both sides with spice mixture, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot and garlic. Add both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate zest from half of the lemon; juice the entire lemon. Place zest and juice into the bowl with the garlic and shallot. Add olive oil, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice the bell pepper and add to the bowl with the dressing and tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place seasoned steaks on the pan and cook until preferred degree of doneness, 3-4 minutes per side for medium. Remove steaks from the pan and allow to rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Add to the bowl with the vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the quinoa is finished, fluff with a fork and add to the bowl with the dressing and vegetables. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, slice steak into thin strips and divide between plates along with the salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.58 kcal",
+    "carbohydrateContent": "42.53 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "37.49 g",
+    "fiberContent": "6.57 g",
+    "proteinContent": "44.87 g",
+    "saturatedFatContent": "15.01 g",
+    "sodiumContent": "97.1 mg",
+    "sugarContent": "11.35 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "3.52 g"
+  }
+}

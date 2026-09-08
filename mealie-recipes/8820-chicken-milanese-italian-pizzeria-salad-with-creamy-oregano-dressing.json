@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Milanese & Italian Pizzeria Salad with Creamy Oregano Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-milanese-italian-pizzeria-salad-creamy-oregano-dressing/8820",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1018/presentation_0789db45-43ab-41b3-8b28-0f7f3fa65640.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup all-purpose flour",
+    "1 cup panko bread crumbs",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 eggs",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup mayonnaise",
+    "¼ cup red wine vinegar",
+    "2 tsp oregano",
+    "2 heads romaine lettuce",
+    "2 red bell peppers",
+    "1 English cucumber",
+    "¼ cup Kalamata olives, pitted",
+    "1 oz Parmesan cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flour and bread crumbs onto two separate plates. Season each plate with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dredge chicken fillets in flour, shake off excess, then dip into the bowl with the egg. Let the egg drip off, then dredge the chicken fillets in the bread crumbs, pressing to adhere. Set aside on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the skillet; cook until it is cooked through and golden brown, 3-4 minutes per side (working in batches if necessary). Once chicken is done, remove from skillet and place on a paper-towel lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a large bowl, prepare dressing by whisking together mayonnaise, vinegar, oil, and oregano."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear the lettuce into bite-sized pieces and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the bell peppers and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends of the cucumber; halve lengthwise, then thinly slice into half-moons. Add cucumbers to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives lengthwise and add to the salad bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken and salad between plates. Top with grated Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.9 kcal",
+    "carbohydrateContent": "35.48 g",
+    "cholesterolContent": "219.97 mg",
+    "fatContent": "37.91 g",
+    "fiberContent": "9.94 g",
+    "proteinContent": "51.58 g",
+    "saturatedFatContent": "6.89 g",
+    "sodiumContent": "423.83 mg",
+    "sugarContent": "8.85 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "9.97 g"
+  }
+}

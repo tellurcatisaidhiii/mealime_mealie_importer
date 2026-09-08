@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Burgers with Avocado Spread & Mixed Greens Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-burgers-avocado-spread-mixed-greens-salad/2938",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/378/presentation_b8525f07-756e-4ffa-98d0-44e17390f406.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "½ cup panko bread crumbs",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "4 whole grain buns or rolls",
+    "2 avocados",
+    "2 limes",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain the beans (but don't rinse them) and transfer to a large bowl. Use a potato masher or fork to mash them until they are mostly broken up, but there are still some whole beans left."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the onion and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bread crumbs, chili powder, salt, and pepper to the beans and onion; stir until the mixture is combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Form the bean mixture into four patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the patties in the skillet and cook until they are browned and heated through, 4 to 5 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; medium dice the flesh while it's still in the skin, then scoop out into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add juice of 1 lime to the avocados and season with salt and pepper; mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bun halves on four plates (or two plates and two lunch containers), top with the black bean patties, and add dollops of the avocado spread. Arrange the greens on the side, top with the grape tomatoes, and drizzle with olive oil and the remaining lime. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.83 kcal",
+    "carbohydrateContent": "74.08 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "27.86 g",
+    "fiberContent": "25.91 g",
+    "proteinContent": "20.86 g",
+    "saturatedFatContent": "4.14 g",
+    "sodiumContent": "777.12 mg",
+    "sugarContent": "9.71 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "4.77 g"
+  }
+}

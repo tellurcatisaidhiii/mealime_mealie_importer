@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef & Cheddar Taco Bake with Jalapeños",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-cheddar-taco-bake-jalapenos/9753",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1143/presentation_564b2bac-ea79-4610-b899-5c8c743e2514.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "2 medium yellow onions",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "2 tsp chili powder",
+    "1 ½ tsp salt",
+    "1 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "⅔ (8 oz) block cheddar cheese",
+    "4 eggs",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onions. Seed and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions and bell peppers to the skillet; cook, stirring frequently, until veggies begin to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to the skillet and, breaking apart with a spoon, cook until beef is browned and crumbly, 5-6 minutes. Remove from heat and let cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and thinly slice jalapeños. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk eggs in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef mixture to the bowl with the eggs and stir to combine. Spread mixture into an even layer in the bottom of a medium baking dish. Top with cheese and jalapeño slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven; cook until egg is set and cheese is melted and bubbly, about 22 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide taco bake between plates and top with yogurt and cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.16 kcal",
+    "carbohydrateContent": "13.79 g",
+    "cholesterolContent": "319.47 mg",
+    "fatContent": "47.86 g",
+    "fiberContent": "3.63 g",
+    "proteinContent": "51.52 g",
+    "saturatedFatContent": "19.18 g",
+    "sodiumContent": "446.17 mg",
+    "sugarContent": "6.72 g",
+    "transFatContent": "1.93 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

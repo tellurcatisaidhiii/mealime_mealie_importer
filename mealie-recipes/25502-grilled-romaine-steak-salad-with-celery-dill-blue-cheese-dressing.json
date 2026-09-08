@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Romaine Steak Salad with Celery & Dill-Blue Cheese Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-romaine-steak-salad-celery-dill-blue-cheese-dressing/25502",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2881/presentation_4be8770c-d1ea-40a0-9b34-80878769dc07.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch fresh dill",
+    "2 heads romaine lettuce",
+    "4 sticks celery",
+    "1 shallot",
+    "⅔ cup plain Greek yogurt",
+    "2 tbsp mayonnaise",
+    "4 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp brown sugar",
+    "½ tsp garlic powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "2 tsp extra virgin olive oil",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Place half of the dill in a small bowl. (Reserve remaining dill for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the dill along with yogurt, mayo, vinegar, Dijon, sugar, and spices. Whisk until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add blue cheese to the bowl and whisk to combine the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and quarter romaine heads lengthwise into wedges. Rub cut sides with oil, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place romaine quarters, cut-side down, on the pan. Cook, turning halfway through, until charred and leaves begin to wilt, 3-4 minutes. Transfer to another plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and medium dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide romaine between plates, arranging it grilled-side up. Top with steak, dressing, celery, and reserved dill. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.95 kcal",
+    "carbohydrateContent": "18.53 g",
+    "cholesterolContent": "131.56 mg",
+    "fatContent": "47.06 g",
+    "fiberContent": "7.82 g",
+    "proteinContent": "51 g",
+    "saturatedFatContent": "17.32 g",
+    "sodiumContent": "169.35 mg",
+    "sugarContent": "9.02 g",
+    "transFatContent": "1.6 g",
+    "unsaturatedFatContent": "6.13 g"
+  }
+}

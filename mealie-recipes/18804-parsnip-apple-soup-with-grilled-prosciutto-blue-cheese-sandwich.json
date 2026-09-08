@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Parsnip-Apple Soup with Grilled Prosciutto & Blue Cheese Sandwich",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/parsnip-apple-soup-grilled-prosciutto-blue-cheese-sandwich/18804",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2188/presentation_458c8cbe-4110-4dc0-8753-198d878b6430.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium parsnips",
+    "2 medium carrots",
+    "2 Granny Smith apples",
+    "2 sticks celery",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp butter, unsalted",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "8 slices whole grain bread",
+    "2 (4 oz) pkgs crumbled blue cheese",
+    "8 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice parsnips and carrots; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples; trim and small dice celery. Add both to the bowl with the parsnip and carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom; add veggies and spices. Cook, stirring occasionally, until veggies are fork-tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add broth and bring the soup to a boil over high heat. Once boiling, reduce heat to medium and simmer, stirring occasionally, until veggies are very soft, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place the bread slices on a flat surface. Layer blue cheese and prosciutto over half of the slices, then cover the sandwiches with the remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Place sandwiches in the skillet and cook until the bottoms are golden brown, 2-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the sandwiches to a plate and add more butter to the skillet; return sandwiches to the skillet, browned-side up, and cook until golden brown on the other side and the cheese is melted, 2-4 minutes more. Once done, transfer to a cutting board and slice in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, use a hand blender to purée the soup until smooth. Alternatively, use a potato masher to crush the veggies (the soup will be chunkier)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with sandwiches on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "A hint of sweet balanced with a perfectly salty sandwich, this meal serves up some serious flavor",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.22 kcal",
+    "carbohydrateContent": "62.26 g",
+    "cholesterolContent": "93.2 mg",
+    "fatContent": "36.36 g",
+    "fiberContent": "10.21 g",
+    "proteinContent": "36.33 g",
+    "saturatedFatContent": "20.66 g",
+    "sodiumContent": "970.24 mg",
+    "sugarContent": "19.21 g",
+    "transFatContent": "0.95 g",
+    "unsaturatedFatContent": "2.51 g"
+  }
+}

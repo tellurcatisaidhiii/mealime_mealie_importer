@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Chickpea Salad Flatbread Wrap with Lettuce, Tomato & Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-chickpea-salad-flatbread-wrap-lettuce-tomato-dill/9999",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1165/presentation_9a7564fc-e799-4cf0-80be-50978569a9c9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch fresh dill",
+    "2 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "¼ cup vegan mayonnaise",
+    "1 tsp curry powder",
+    "½ tsp turmeric",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp garlic powder",
+    "4 flatbreads or naan",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Transfer half of the chickpeas to the bowl with the lemon juice, along with mayonnaise and spices. Using a fork or potato masher, mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining chickpeas to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice celery and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the green onions; cut crosswise into ¼-inch pieces and transfer to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the chickpea salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm flatbreads in a skillet, oven, or toaster (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide lettuce and tomato slices between flatbreads and season with salt and pepper. Top with curried chickpea salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make wraps easier to eat, place flatbreads on individual squares of parchment paper. Use the paper to tightly roll and secure each wrap. Otherwise eat as is and get a little messy! Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.07 kcal",
+    "carbohydrateContent": "90.32 g",
+    "cholesterolContent": "45.48 mg",
+    "fatContent": "29.65 g",
+    "fiberContent": "12.57 g",
+    "proteinContent": "21.88 g",
+    "saturatedFatContent": "10.15 g",
+    "sodiumContent": "806.99 mg",
+    "sugarContent": "6.52 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "10.08 g"
+  }
+}

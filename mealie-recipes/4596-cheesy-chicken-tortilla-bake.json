@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Chicken Tortilla Bake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-chicken-tortilla-bake/4596",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/683/presentation_82840a7c-488a-43e7-b0af-83b472dc225f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tsp salt",
+    "8 cup water",
+    "1 tsp extra virgin olive oil",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "1 red bell pepper",
+    "1 jalapeño pepper",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 tbsp mayonnaise",
+    "2 tbsp all-purpose flour",
+    "½ cup plain Greek yogurt",
+    "4 large flour tortillas",
+    "½ (8 oz) block cheddar cheese",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "¼ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and salt to a medium saucepan. Cover with water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn heat down to medium and simmer until chicken is cooked through, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat oil in a second saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic. Add both to second preheated pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell pepper and jalapeno. Seed and remove ribs with a spoon. Be careful, with jalapenos, not to touch your eyes and ensure you wash your hands after handling or wear gloves while preparing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice all peppers and add to the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season with chili powder, cumin, and salt. Cook until vegetables are softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain diced tomatoes; discard juice and add tomatoes to the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, mayo, and flour to the pan, stirring to combine. Bring mixture to a boil and then reduce heat to minimum."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When chicken is done, drain and shred with a fork. Add to vegetable and yogurt mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble, place two tortillas on the bottom of a baking dish. Cover with half of the chicken mixture. Top with more tortillas and remainder of the chicken mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top with cheese. Broil for 3 minutes until cheese on top melts and becomes golden brown."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the tortilla between plates, top with green onions, cilantro, and a drizzle of yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.35 kcal",
+    "carbohydrateContent": "54.9 g",
+    "cholesterolContent": "159.98 mg",
+    "fatContent": "26.27 g",
+    "fiberContent": "8.65 g",
+    "proteinContent": "58.94 g",
+    "saturatedFatContent": "8.73 g",
+    "sodiumContent": "756.68 mg",
+    "sugarContent": "14.23 g",
+    "transFatContent": "1.14 g",
+    "unsaturatedFatContent": "5.71 g"
+  }
+}

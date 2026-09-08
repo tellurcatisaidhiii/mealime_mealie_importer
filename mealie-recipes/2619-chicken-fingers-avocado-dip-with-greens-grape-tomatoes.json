@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Fingers & Avocado Dip with Greens & Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-fingers-avocado-dip-greens-grape-tomatoes/2619",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/299/presentation_e5090113-f6cc-43a9-ae09-b3bb29ea36a7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggs",
+    "1 cup almond meal/flour",
+    "½ cup shredded unsweetened coconut",
+    "1 tsp garlic powder",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "1 tbsp extra virgin olive oil",
+    "2 avocados",
+    "2 cloves garlic",
+    "juice of 2 limes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 pints grape tomatoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F and position rack in the centre. Line a baking sheet with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk the eggs in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, mix together the almond meal, shredded coconut, garlic powder, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dip the chicken strips into the egg, then transfer to the dry mixture and turn to coat. Shake off excess and place on the baking sheet. Drizzle with olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until the crust is golden brown and the chicken is cooked through, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; cut the flesh into cubes while still in the skin and scoop out with a spoon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Add the garlic, lime juice, salt, and pepper to the avocado. Mash with a fork until very smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the mixed greens and tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken strips on a plate and arrange greens and tomatoes on the side. Drizzle the greens with a little olive oil. Serve with avocado dip and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "642.81 kcal",
+    "carbohydrateContent": "25.9 g",
+    "cholesterolContent": "164.62 mg",
+    "fatContent": "46.33 g",
+    "fiberContent": "13.72 g",
+    "proteinContent": "38.34 g",
+    "saturatedFatContent": "11.38 g",
+    "sodiumContent": "117.6 mg",
+    "sugarContent": "7.13 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.67 g"
+  }
+}

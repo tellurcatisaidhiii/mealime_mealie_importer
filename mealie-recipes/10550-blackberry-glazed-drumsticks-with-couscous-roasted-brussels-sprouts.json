@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Blackberry Glazed Drumsticks with Couscous & Roasted Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/blackberry-glazed-drumsticks-couscous-roasted-brussels-sprouts/10550",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1242/presentation_32465f07-f70d-421e-a8d4-0524cfc61b42.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 (6 oz) pkg blackberries",
+    "2 lb Brussels sprouts",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "¼ cup water",
+    "2 tbsp white wine vinegar",
+    "4 tsp brown sugar",
+    "1 ½ lb chicken drumsticks",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "1 tsp Dijon mustard",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine blackberries, water, vinegar, and sugar in a small saucepan. Bring to a simmer over medium heat, mashing berries occasionally with a spoon, until liquid begins to thicken and berries break down, 6-9 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat chicken drumsticks dry with a paper towel and place on a baking sheet pan; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter and mustard to the saucepan; stir to combine until butter has melted. Transfer half the glaze to a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat all sides of the drumsticks with the remaining glaze. Place in the oven and roast, flipping once, until the chicken is cooked through, 30-35 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts, then transfer to a second sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle sprouts with oil, and season with salt and pepper. Toss to combine and spread out in a single layer. Place in the oven and roast until the sprouts are tender, 15-17 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, rinse and wipe out the small saucepan with a clean towel. Return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and bring to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the parsley to the pan with the couscous and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous, Brussels sprouts, and chicken between plates. Pour reserved glaze over the chicken. Garnish with remaining parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.7 kcal",
+    "carbohydrateContent": "65.68 g",
+    "cholesterolContent": "171.96 mg",
+    "fatContent": "30.45 g",
+    "fiberContent": "16.99 g",
+    "proteinContent": "47.62 g",
+    "saturatedFatContent": "9.27 g",
+    "sodiumContent": "290.91 mg",
+    "sugarContent": "11.88 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "5.05 g"
+  }
+}

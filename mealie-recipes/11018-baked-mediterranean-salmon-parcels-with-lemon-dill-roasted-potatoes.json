@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Mediterranean Salmon Parcels with Lemon-Dill Roasted Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-mediterranean-salmon-parcels-lemon-dill-roasted-potatoes/11018",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1282/presentation_b55934a0-ae2a-4351-81ba-adb80fdbc942.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "6 medium red potatoes",
+    "2 lemons",
+    "1 small bunch fresh dill",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 shallot",
+    "½ cup Kalamata olives, pitted",
+    "8 sun-dried tomatoes, oil-packed"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each potato lengthwise into 10-12 thin wedges, then transfer to a large baking sheet pan. Drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one of the lemons over the potatoes. Slice remaining lemon into thin rounds and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the dill leaves off the stems; discard the stems and mince the leaves. Sprinkle half of the dill over the potatoes and toss to coat (set remaining dill aside for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the potatoes on the lower rack of the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until fork-tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place four 12-inch x 12-inch squares of parchment, side by side, on a flat surface with a corner pointing up (in a diamond shape). If counter space is limited, you can overlap parchment corners by 3-4 inches, leaving a space in the center for each fish fillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels, then place one fillet, skin-side down, on top of each parchment square. Drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic, then sprinkle over each fillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallot; lay over each fillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives lengthwise. Thinly slice sun-dried tomatoes. Sprinkle both over each fillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Layer lemon slices over each fillet. Loosely pull the top and bottom corners of each piece of parchment towards the center, then roll and fold towards the center to seal. Loosely tuck the opposite sides of the parchment underneath each fillet; transfer fish parcels to another baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce oven to 400°F. Place fish on the upper rack of the oven and bake until opaque and easily flakes with a fork, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish parcels and potatoes between plates. Open the parcels, garnish with reserved dill, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "630.31 kcal",
+    "carbohydrateContent": "57.5 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "25.48 g",
+    "fiberContent": "6.36 g",
+    "proteinContent": "43.76 g",
+    "saturatedFatContent": "3.65 g",
+    "sodiumContent": "446.67 mg",
+    "sugarContent": "6.43 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.68 g"
+  }
+}

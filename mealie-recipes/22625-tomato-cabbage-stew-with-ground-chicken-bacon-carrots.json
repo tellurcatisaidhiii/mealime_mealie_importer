@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato-Cabbage Stew with Ground Chicken, Bacon & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-cabbage-stew-ground-chicken-bacon-carrots/22625",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2560/presentation_f24d295b-9ed5-44ed-be03-39892af976df.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 lb ground chicken",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (24 oz) jar marinara sauce",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until bacon has released its fat and is starting to brown, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion, garlic, chicken, and spices to the pot with the bacon. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, marinara sauce, cabbage, and carrots to the pot. Stir to combine the stew and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the stew is simmering, reduce heat to medium and cook until veggies are tender, 6-8 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stew between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This hearty chicken stew is the perfect antidote to a cold day",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.57 kcal",
+    "carbohydrateContent": "34.82 g",
+    "cholesterolContent": "158.3 mg",
+    "fatContent": "39.7 g",
+    "fiberContent": "8.19 g",
+    "proteinContent": "45.72 g",
+    "saturatedFatContent": "12.01 g",
+    "sodiumContent": "1348.92 mg",
+    "sugarContent": "8.92 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "7.41 g"
+  }
+}

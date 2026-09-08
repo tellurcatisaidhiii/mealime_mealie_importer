@@ -1,0 +1,186 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Kabobs with Mediterranean Spice Rub & Cauliflower Tabouli Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-kabobs-mediterranean-spice-rub-cauliflower-tabouli-salad/8934",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1028/presentation_a49ab311-c4e7-48fc-927e-96a222a5c650.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 lemons",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "4 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small pkg fresh mint",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¾ tsp salt",
+    "2 tsp cumin",
+    "1 ½ tsp paprika",
+    "½ tsp coriander",
+    "⅛ tsp cayenne pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cauliflower, salt, and pepper; cook, stirring occasionally, until crisp-tender, 5-6 minutes. Transfer cauliflower to a large baking sheet pan and spread out in an even layer to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine spices in a medium bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the steak into 1½-inch cubes; transfer to the bowl with the spices and toss to coat; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread steak onto the skewers and place on a plate. Alternatively, you can cook the steak pieces directly on the grill/skillet without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill or skillet with oil. Cooking in batches if necessary, place kabobs on the grill, rotating every 2½ minutes, until browned and cooked through, about 10 minutes. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate the zest from the lemons and transfer to a large bowl, then juice the lemons into the same bowl. Add the cauliflower and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces. Transfer both to the bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the cucumber. Small dice the tomatoes; add both to the bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; pick mint leaves off the stems. Discard the stems and mince the leaves. Add herbs, oil, salt, and pepper to the bowl with the cauliflower and stir to combine the tabouli salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tabouli between plates or bowls. Place steak kabobs on top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.54 kcal",
+    "carbohydrateContent": "21.88 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "46.98 g",
+    "fiberContent": "7.69 g",
+    "proteinContent": "42.06 g",
+    "saturatedFatContent": "13.18 g",
+    "sodiumContent": "145.91 mg",
+    "sugarContent": "8.89 g",
+    "transFatContent": "1.39 g",
+    "unsaturatedFatContent": "3.91 g"
+  }
+}

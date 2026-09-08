@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mixed Green Salad with Sausage, Sweet Potato, Feta & Italian Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mixed-green-salad-sausage-sweet-potato-feta-italian-dressing/16842",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1987/presentation_0dc71e49-a908-41fd-bc62-a9111e1b3666.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb sweet potato",
+    "1 pint grape tomatoes",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork sausages",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "1 tsp brown sugar",
+    "1 tsp Italian seasoning",
+    "½ tsp parsley flakes",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and cut sweet potato into ½-inch cubes; transfer to a baking sheet pan. Drizzle with oil, season with salt and pepper, and toss to combine; spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until sweet potatoes are golden brown and fork-tender, about 20 minutes. Remove from oven and set aside to cool, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, slice the sausages crosswise into ½-inch thick rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sausage and cook, stirring occasionally, until golden brown and crispy, 5-6 minutes. Use a slotted spoon to transfer the sausage to a paper towel-lined plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausage is cooking, place oil, vinegar, sugar, and spices in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, halve tomatoes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with roasted sweet potato, crispy sausage, and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A sweet and salty salad finished with classic Italian dressing",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.14 kcal",
+    "carbohydrateContent": "31.16 g",
+    "cholesterolContent": "101.58 mg",
+    "fatContent": "50.49 g",
+    "fiberContent": "5.97 g",
+    "proteinContent": "25.38 g",
+    "saturatedFatContent": "15.15 g",
+    "sodiumContent": "1030.13 mg",
+    "sugarContent": "9.58 g",
+    "transFatContent": "0.43 g",
+    "unsaturatedFatContent": "5.65 g"
+  }
+}

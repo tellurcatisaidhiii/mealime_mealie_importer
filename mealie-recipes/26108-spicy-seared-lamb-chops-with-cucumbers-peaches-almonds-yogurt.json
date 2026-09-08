@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Seared Lamb Chops with Cucumbers, Peaches, Almonds & Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-seared-lamb-chops-cucumbers-peaches-almonds-yogurt/26108",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2940/presentation_2746416e-be63-4a64-8cac-4abba4077658.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ cup almonds",
+    "1 tsp salt",
+    "1 tsp paprika",
+    "1 tsp cumin, ground",
+    "1 tsp coriander, ground",
+    "½ tsp cayenne pepper",
+    "8 lamb loin chops",
+    "1 tbsp extra virgin olive oil",
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 English cucumbers",
+    "4 peaches",
+    "1 ½ cups plain Greek yogurt",
+    "½ tsp salt",
+    "¼ tsp salt",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, roughly chop almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the almonds; cook, stirring constantly, until lightly browned, 2-3 minutes. Transfer to a medium bowl and set aside to cool. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a small bowl. Stir to combine the spice rub."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the lamb chops dry with paper towels and place on a plate; season with the spice rub on both sides. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and sear, flipping once, until cooked through, 5-6 minutes. Remove to a clean plate, loosely cover with aluminum foil, and set aside to rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice one lemon into the reserved bowl. Cut remaining lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick parsley leaves off the stems; discard stems. Mince half of the leaves and add to the bowl with the lemon. Roughly chop remaining leaves and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt and salt to the bowl, then whisk to combine the lemony yogurt. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumbers. Add to the bowl with the almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pit. Medium dice the flesh and add to the bowl. Season the salad with salt, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chops and lemony yogurt between plates. Top yogurt with the salad and reserved parsley, then drizzle with honey. Serve with lemon wedges for squeezing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.93 kcal",
+    "carbohydrateContent": "36.34 g",
+    "cholesterolContent": "135.23 mg",
+    "fatContent": "42.08 g",
+    "fiberContent": "7.27 g",
+    "proteinContent": "48.25 g",
+    "saturatedFatContent": "13.39 g",
+    "sodiumContent": "141.47 mg",
+    "sugarContent": "25.61 g",
+    "transFatContent": "1.15 g",
+    "unsaturatedFatContent": "5.16 g"
+  }
+}

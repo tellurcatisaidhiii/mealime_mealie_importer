@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Chickpea Stew (Chana Masala) with Rice & Cilantro-Lime Raita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-chickpea-stew-chana-masala-rice-cilantro-lime-raita/14410",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1686/presentation_8226232e-e591-48a8-a60e-7a2a8b142be0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (1 inch) pieces ginger root",
+    "1 jalapeño pepper",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 tbsp virgin coconut oil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tsp cumin, ground",
+    "2 tsp coriander, ground",
+    "2 tsp curry powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp turmeric, ground",
+    "⅛ tsp chili powder",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 cup plain Greek yogurt",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, peel and mince garlic and ginger; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the garlic and ginger; set aside. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas in a colander. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, ginger, jalapeño, and spices to the pan with the onion. Continue to cook, stirring constantly, until fragrant, 1-2 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas, broth, and diced tomatoes to the pan; stir to combine and bring to a boil over medium-high heat. Once boiling, reduce to a simmer and cook, stirring occasionally, until chickpeas are soft and stew has thickened, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the stew cooks, juice one lime into the reserved bowl. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lime juice along with yogurt, salt, and pepper; whisk to combine the raita."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the stew is done, add spinach to the pan in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rice and chickpea stew between bowls; serve with lime wedges and raita on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Chana masala is one of those dishes that is so easy to come back to. It's warm flavors, subtle spice, and nourishing ingredients make it a perfect weekday staple.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "565.18 kcal",
+    "carbohydrateContent": "88.66 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "13.9 g",
+    "fiberContent": "15.53 g",
+    "proteinContent": "27.76 g",
+    "saturatedFatContent": "7.03 g",
+    "sodiumContent": "432.51 mg",
+    "sugarContent": "10.47 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "2.15 g"
+  }
+}

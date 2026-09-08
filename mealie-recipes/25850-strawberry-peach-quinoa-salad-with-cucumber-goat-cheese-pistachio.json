@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry-Peach Quinoa Salad with Cucumber, Goat Cheese & Pistachio",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-peach-quinoa-salad-cucumber-goat-cheese-pistachio/25850",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2914/presentation_69d86f13-d4cc-41e1-9f6d-fa631e3b0d67.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "2 cup water",
+    "½ tsp salt",
+    "2 lemons",
+    "1 (16 oz) pkg strawberries",
+    "1 English cucumber",
+    "2 peaches",
+    "1 small pkg fresh mint",
+    "2 shallots",
+    "¼ cup extra virgin olive oil",
+    "½ tsp black pepper",
+    "⅔ cup pistachios, unsalted",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa, water, and salt; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots. Add to the bowl with the lemon along with oil, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice strawberries lengthwise into ¼-inch thick pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Medium dice the flesh and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the quinoa is done, transfer to a large baking sheet pan. Spread out in an even layer and let cool for 5 minutes. Once cool, add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.3 kcal",
+    "carbohydrateContent": "56.68 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "32.16 g",
+    "fiberContent": "10.33 g",
+    "proteinContent": "18.15 g",
+    "saturatedFatContent": "7.52 g",
+    "sodiumContent": "114.89 mg",
+    "sugarContent": "19.11 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "6.04 g"
+  }
+}

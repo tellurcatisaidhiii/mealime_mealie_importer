@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ricotta & Spinach Pasta with Toasted Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ricotta-spinach-pasta-toasted-pine-nuts/3906",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/561/presentation_7711eedd-8775-41ba-b2c8-a91934ad1024.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 oz Parmesan cheese",
+    "2 tbsp salt",
+    "10 oz (about 3 cups) penne pasta",
+    "¼ cup pine nuts",
+    "1 tbsp extra virgin olive oil",
+    "2 (5 oz) pkg baby spinach",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ (15 oz) pkg (1 cup) ricotta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 1 cup of Parmesan. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the saucepan comes to a boil, uncover the pan and season the water with salt, then add the pasta and stir for a few seconds. Cook the pasta, uncovered, for 11 to 12 minutes (or according to package directions). Once cooked, drain the pasta in a colander, reserving 1 cup of the cooking water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pine nuts to the pan; cook, stirring constantly, until they are golden brown, 3 to 5 minutes. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pine nuts have been transferred, add olive oil to the pan and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and garlic to the pan; cook, stirring frequently, until the onion is softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the spinach to the pan and season the mixture with salt and pepper; cook, tossing frequently, until the spinach is wilted, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ricotta to the pan and stir until it is thoroughly mixed with the spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta, about ½ of the Parmesan, and reserved cooking water to the pan; cook, stirring constantly, until the pasta is well combined, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta between bowls, garnish with the remaining Parmesan, and sprinkle with the toasted pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "502.3 kcal",
+    "carbohydrateContent": "62.19 g",
+    "cholesterolContent": "31.91 mg",
+    "fatContent": "19.27 g",
+    "fiberContent": "4.75 g",
+    "proteinContent": "21.47 g",
+    "saturatedFatContent": "6.71 g",
+    "sodiumContent": "107.52 mg",
+    "sugarContent": "4.85 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "4.01 g"
+  }
+}

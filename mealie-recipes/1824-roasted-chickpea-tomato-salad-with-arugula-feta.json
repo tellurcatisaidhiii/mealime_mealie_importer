@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Chickpea & Tomato Salad with Arugula & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-chickpea-tomato-salad-arugula-feta/1824",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/94/presentation_8974c5eb-d69d-4009-808c-f0bb8e796ce2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 medium red onion",
+    "1 pint grape tomatoes",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "juice of 1 lemon",
+    "4 tbsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "1 tsp oregano",
+    "¼ tsp salt",
+    "1 (5 oz) pkg baby arugula",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Wash and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chickpeas, onion, and tomatoes on a baking sheet pan. Drizzle with olive oil and season with salt and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until chickpeas are golden and tomatoes begin to collapse, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, Dijon, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas, onion, tomatoes, and feta to bowl with arugula and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "472.94 kcal",
+    "carbohydrateContent": "38.15 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "30.61 g",
+    "fiberContent": "10.04 g",
+    "proteinContent": "15.06 g",
+    "saturatedFatContent": "7.41 g",
+    "sodiumContent": "543.89 mg",
+    "sugarContent": "5.81 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.77 g"
+  }
+}

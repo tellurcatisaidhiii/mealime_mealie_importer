@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea Waldorf Salad with Apples, Celery, Grapes & Walnuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-waldorf-salad-apples-celery-grapes-walnuts/4083",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/602/presentation_2e9f2e5a-3eb9-4438-906a-2917b5c14b8d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "2 Gala apples",
+    "4 sticks celery",
+    "½ lb red grapes",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 cup plain Greek yogurt",
+    "2 tbsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas, then set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, combine and whisk together yogurt, apple cider vinegar, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section; medium dice the apples (cut into ½-inch cubes) and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery; medium dice the celery (cut into ½-inch cubes) and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve or quarter the grapes (depending on the size) and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the walnuts and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas to the salad bowl; toss the salad until thoroughly coated with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the spinach between plates and top with the salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "492.87 kcal",
+    "carbohydrateContent": "62.88 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "20.67 g",
+    "fiberContent": "13.81 g",
+    "proteinContent": "21.09 g",
+    "saturatedFatContent": "1.98 g",
+    "sodiumContent": "355.08 mg",
+    "sugarContent": "25.07 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "13.23 g"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Fettuccine with \"Tikka Masala\" Sauce, Zucchini, Peppers & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-fettuccine-tikka-masala-sauce-zucchini-peppers-peas/19842",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2259/presentation_5ca6ca98-cf94-4159-9551-27fa405209c1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz fettuccine pasta",
+    "2 yellow bell peppers",
+    "4 medium zucchini squash",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 medium yellow onion",
+    "2 tbsp virgin coconut oil",
+    "1 tsp brown sugar",
+    "2 tsp garam masala",
+    "2 tsp chili powder",
+    "1 ½ tsp salt",
+    "1 tsp black pepper",
+    "½ tsp turmeric, ground",
+    "4 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "1 cup frozen peas",
+    "4 fl oz (½ cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Reserve 1 cup of cooking water before draining; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; trim, seed, and medium dice bell peppers. Place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini, then cut crosswise into ¼-inch thick half-moons; add to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and cook, stirring occasionally, until softened, 4-5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place sugar and spices in the reserved bowl; stir to combine the spice mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add both to the bowl with the spice mix, along with the shrimp, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add seasoned shrimp to the skillet; continue to cook, stirring occasionally, until shrimp are just starting to turn opaque, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, peas, and cream to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to low and continue to cook until shrimp are cooked through, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer drained pasta to the skillet and toss to combine; add reserved pasta water, a few tablespoons at a time, if necessary, to reach a saucy consistency. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Warm Tikka Masala flavors make this shrimp fettuccine the ultimate cozy dish to sit down to after a long day",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.36 kcal",
+    "carbohydrateContent": "83.23 g",
+    "cholesterolContent": "255.08 mg",
+    "fatContent": "22.48 g",
+    "fiberContent": "9.29 g",
+    "proteinContent": "40.18 g",
+    "saturatedFatContent": "13.8 g",
+    "sodiumContent": "1047.97 mg",
+    "sugarContent": "18.88 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "1.94 g"
+  }
+}

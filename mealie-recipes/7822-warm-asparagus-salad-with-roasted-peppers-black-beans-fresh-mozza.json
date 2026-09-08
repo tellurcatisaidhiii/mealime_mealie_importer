@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Asparagus Salad with Roasted Peppers, Black Beans & Fresh Mozza",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-asparagus-salad-roasted-peppers-black-beans-fresh-mozza/7822",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/876/presentation_acdfad96-3096-4e46-9627-60f3a3dda50c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (15 oz) cans black beans",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "2 small bunches asparagus",
+    "1 avocado",
+    "2 limes",
+    "1 small pkg fresh basil",
+    "4 tsp extra virgin olive oil",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "½ tsp oregano",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp water",
+    "2 shallots",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut peppers into large pieces and toss in a large bowl with oil, oregano, salt, and pepper. Spread in a single layer on a parchment-lined baking sheet and roast in the oven, until beginning to soften, about 10 minutes. Save bowl for use in the next step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus. Place in the large bowl with additional oil and oregano; toss to coat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice into chunks while still in the skin, then scoop out into a blender. Juice lime into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the blender along with oil, salt, and pepper; purée until smooth, 30-60 seconds. Add water to thin out the dressing if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove peppers from the oven and toss. Lay the asparagus on top of the peppers and return to the oven; roast until vegetables are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallots into rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut mozzarella into bite sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted peppers and asparagus between plates and top with beans, shallots, cheese, and basil; drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.99 kcal",
+    "carbohydrateContent": "56.47 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "35.1 g",
+    "fiberContent": "22.13 g",
+    "proteinContent": "28.85 g",
+    "saturatedFatContent": "10.65 g",
+    "sodiumContent": "865.63 mg",
+    "sugarContent": "10.79 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.57 g"
+  }
+}

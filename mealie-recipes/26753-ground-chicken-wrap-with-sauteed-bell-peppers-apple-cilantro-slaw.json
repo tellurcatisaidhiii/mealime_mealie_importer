@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Chicken Wrap with Sautéed Bell Peppers & Apple-Cilantro Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-chicken-wrap-sauteed-bell-peppers-apple-cilantro-slaw/26753",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3025/presentation_f54c70fd-196b-4b23-a31a-2b11bfdaadf8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 lemon",
+    "4 Granny Smith apples",
+    "1 small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "2 tsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add peppers, chicken, and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into a medium bowl. Add oil, honey, salt, and pepper, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and coarsely grate apples. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl and stir to combine the slaw; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, place tortillas on a flat surface, then divide chicken and peppers between them. Top with apple slaw, roll tightly to close, and cut in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken wraps between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.47 kcal",
+    "carbohydrateContent": "77.6 g",
+    "cholesterolContent": "121.34 mg",
+    "fatContent": "29.03 g",
+    "fiberContent": "9.13 g",
+    "proteinContent": "34.15 g",
+    "saturatedFatContent": "6.26 g",
+    "sodiumContent": "528.91 mg",
+    "sugarContent": "37.23 g",
+    "transFatContent": "0.87 g",
+    "unsaturatedFatContent": "4.72 g"
+  }
+}

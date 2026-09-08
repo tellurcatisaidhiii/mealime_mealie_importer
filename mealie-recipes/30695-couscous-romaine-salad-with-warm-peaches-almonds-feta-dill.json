@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Couscous-Romaine Salad with Warm Peaches, Almonds, Feta & Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/couscous-romaine-salad-warm-peaches-almonds-feta-dill/30695",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3440/presentation_90a98481-cf42-4591-b496-351c17668ffe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 cup water",
+    "¼ tsp salt",
+    "1 cup whole wheat couscous",
+    "2 lemons",
+    "1 English cucumber",
+    "2 heads romaine lettuce",
+    "1 small bunch fresh dill",
+    "4 peaches",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "4 tsp brown sugar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "⅔ cup almonds",
+    "4 tsp extra virgin olive oil",
+    "2 tsp brown sugar",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring water and salt to a boil over high heat. Once boiling, remove from heat, add couscous, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the lemon juice along with oil, Dijon, sugar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add half to the bowl and set the salad aside. (Reserve remaining dill for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the couscous is done, transfer to a baking sheet pan. Spread out in an even layer and let cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Slice each quarter into ½-inch thick wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, roughly chop almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add peaches, almonds, sugar, salt, and pepper; cook, stirring occasionally, until peaches are golden brown and fork-tender, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled couscous to the bowl with the salad and gently toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with warm peaches, almonds, feta, and reserved dill. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.75 kcal",
+    "carbohydrateContent": "77.6 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "31.49 g",
+    "fiberContent": "18.72 g",
+    "proteinContent": "21 g",
+    "saturatedFatContent": "6.98 g",
+    "sodiumContent": "297.53 mg",
+    "sugarContent": "27.51 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "5.17 g"
+  }
+}

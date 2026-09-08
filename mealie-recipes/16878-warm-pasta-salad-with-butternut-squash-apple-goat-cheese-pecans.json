@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Pasta Salad with Butternut Squash, Apple, Goat Cheese & Pecans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-pasta-salad-butternut-squash-apple-goat-cheese-pecans/16878",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1989/presentation_886c1a3f-941f-40b8-bb38-e0197c688c53.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "1 small butternut squash",
+    "1 small pkg fresh thyme",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "2 tsp Dijon mustard",
+    "2 cloves garlic",
+    "1 shallot",
+    "⅔ cup pecans, dry roasted",
+    "1 (4 oz) log goat cheese",
+    "⅔ cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter and core apples, then cut each quarter into ¾-inch cubes; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel squash. Halve lengthwise, scrape out seeds, and cut into ¾-inch cubes; add to the baking sheet with the apple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard the stems. Sprinkle leaves over the apple and squash, drizzle with oil, then season with salt and pepper. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until apple and squash are golden and fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot about halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain and rinse in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pasta is cooking, place oil, vinegar, Dijon, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallot; add both to the bowl with the dressing. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the apple, squash, and pasta are done, add to the bowl with the dressing; gently stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide warm pasta salad between plates or bowls. Crumble goat cheese over top and sprinkle with pecans. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "From the creamy goat cheese to the crunchy pecans, there's a whole lot of love in this bowl",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.39 kcal",
+    "carbohydrateContent": "85.57 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "32.61 g",
+    "fiberContent": "11.38 g",
+    "proteinContent": "18.37 g",
+    "saturatedFatContent": "7.14 g",
+    "sodiumContent": "119.16 mg",
+    "sugarContent": "16.29 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "5.69 g"
+  }
+}

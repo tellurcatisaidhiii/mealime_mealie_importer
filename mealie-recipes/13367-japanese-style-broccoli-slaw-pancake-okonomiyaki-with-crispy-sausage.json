@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Japanese-Style Broccoli Slaw Pancake (Okonomiyaki) with Crispy Sausage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/japanese-style-broccoli-slaw-pancake-okonomiyaki-crispy-sausage/13367",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1577/presentation_56a6096e-20d3-49c4-8026-2e3e8a1d34bd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small pkg chives",
+    "1 lime",
+    "2 cloves garlic",
+    "4 eggs",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 cup all-purpose flour",
+    "2 tsp baking powder",
+    "1 tsp salt",
+    "2 (12 oz) pkg broccoli slaw",
+    "1 tsp toasted sesame oil",
+    "4 pork sausages",
+    "1 tbsp toasted sesame oil",
+    "¼ cup mayonnaise",
+    "1 tbsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs and broth to the bowl with the ginger and garlic; whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flour, baking powder, and salt in a large  bowl; whisk to combine. Gradually add the egg mixture to the bowl with the flour, whisking to create a smooth batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, add broccoli slaw to the bowl with the batter and stir until thoroughly combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add one-quarter of the pancake batter (1¼-cups per pancake) to the skillet and smooth out into a large, ½-inch thick pancake. Cook, flipping once, until golden brown and cooked through, 3-4 minutes per side. Remove to a plate and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pancake is cooking, preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, use the tip of a knife to slice down the length of each sausage. Peel off casings and discard."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausage meat to the pan and cook, breaking apart with a spoon, until crispy and cooked through, about 7 minutes. Remove from heat, cover, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the first pancake is done cooking, add more oil (1 teaspoon per pancake) to the skillet and repeat with remaining batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop chives into small pieces and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a small bowl. Add mayo and chili-garlic sauce; whisk to combine the spicy mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place a pancake on each plate. Top with crispy sausage, drizzle with spicy mayo, and sprinkle with chives. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This savory dish originated in Osaka, Japan before World War II and has evolved to bring us many different and delicious iterations",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Japanese",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.36 kcal",
+    "carbohydrateContent": "38.75 g",
+    "cholesterolContent": "249.26 mg",
+    "fatContent": "47.32 g",
+    "fiberContent": "5.06 g",
+    "proteinContent": "33.54 g",
+    "saturatedFatContent": "12.45 g",
+    "sodiumContent": "1088.52 mg",
+    "sugarContent": "3.68 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "13.12 g"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony Chicken Thighs with Charred Scallion Dressing & Grilled Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-chicken-thighs-charred-scallion-dressing-grilled-veggies/25946",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2923/presentation_d45de12e-40a8-4dba-b552-f2660d3c006b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 lemons",
+    "4 medium zucchini squash",
+    "2 avocados",
+    "2 small bunches green onions (scallions)",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "1 cup plain Greek yogurt",
+    "½ tsp garlic powder",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemons into a small bowl. Add salt and pepper, then stir to combine the lemon seasoning. (Reserve lemons for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and transfer to the baking sheet. Drizzle with oil and sprinkle with lemon seasoning on both sides. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until chicken is golden and cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and slice zucchini lengthwise into ¼-inch thick planks. Place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados. Add to the plate with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, trim green onions and add to the plate. Drizzle veggies with oil, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add the green onions. Grill until tender and charred, 2-3 minutes per side; return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place zucchini on the pan. Grill until tender and charred, 2-3 minutes per side. Return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop ⅓ of the green onions. Place in the reserved bowl. (Set remainder aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one reserved lemon into the bowl with the onions (set remaining lemon aside for the veggies). Add yogurt and spices, then stir to combine. Add water, 1 teaspoon at a time, if needed, to reach a drizzling consistency. Set dressing aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is done, place avocado, cut-side down, on the pan. Grill until charred on the cut-side and warmed through, 1-2 minutes per side; return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the avocados are done, squeeze the reserved lemon over the veggies, then drizzle with additional oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates; drizzle dressing over chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.93 kcal",
+    "carbohydrateContent": "23.06 g",
+    "cholesterolContent": "216.25 mg",
+    "fatContent": "43.39 g",
+    "fiberContent": "10.32 g",
+    "proteinContent": "56.37 g",
+    "saturatedFatContent": "7.42 g",
+    "sodiumContent": "270.71 mg",
+    "sugarContent": "9.33 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "6.12 g"
+  }
+}

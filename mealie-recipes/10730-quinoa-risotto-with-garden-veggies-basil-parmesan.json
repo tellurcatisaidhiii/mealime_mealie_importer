@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa \"Risotto\" with Garden Veggies, Basil & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-risotto-garden-veggies-basil-parmesan/10730",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1259/presentation_283ab786-b6a8-4be1-8215-649b160710cf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 eggplant",
+    "6 tomatoes",
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "1 small pkg fresh basil",
+    "2 (5 oz) pkgs baby spinach",
+    "1 tsp salt",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 cup frozen corn",
+    "3 (8 oz) cans tomato sauce",
+    "4 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth. Bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends and medium dice eggplant. Transfer to a medium bowl, add salt, and toss to coat; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and medium dice bell peppers; add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends and medium dice zucchini; add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic. Stirring frequently, cook until onion begins to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean towel or paper towel, squeeze the eggplant to release excess moisture. Add eggplant to the pot along with the chopped veggies, corn, tomato sauce, and salt. Cook, stirring occasionally, until veggies begin to soften, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Add quinoa and half of the Parmesan; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the risotto between bowls and garnish with remaining Parmesan and basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "614.18 kcal",
+    "carbohydrateContent": "73.79 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "26.59 g",
+    "fiberContent": "17.68 g",
+    "proteinContent": "29.18 g",
+    "saturatedFatContent": "7.43 g",
+    "sodiumContent": "140.71 mg",
+    "sugarContent": "24.41 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "4.03 g"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salisbury Steak & Mushroom Gravy with Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salisbury-steak-mushroom-gravy-asparagus/2929",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/364/presentation_380edc1c-3af8-4b56-8c4e-576e2a9ea54b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "½ lb white mushrooms",
+    "2 small bunches asparagus",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "1 tsp onion powder",
+    "1 tsp Worcestershire sauce",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "4 tbsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the mushrooms and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; add to the bowl of mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan (one that is big enough to fit the asparagus) about halfway with water; cover and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine and mix together the minced garlic, ground beef, onion powder, Worcestershire sauce, salt, and pepper. Shape the beef mixture into four oval patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut (or snap off) and discard the woody ends of the asparagus; leaves the spears on the cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the beef patties in the skillet and cook until they are browned and the meat is nearly cooked through, 2 to 3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add the asparagus. Cook until the asparagus is tender and bright green, 3 to 4 minutes. Drain in a colander and rinse under cold water to stop the cooking process; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the patties have been transferred, add more butter to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and mushrooms and season with salt and pepper. Cook, stirring frequently, until the onions and mushrooms are softened and lightly browned, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour over the mushrooms and onions and stir until fully incorporated. Then pour in the broth, scraping up any browned bits from the bottom of the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the beef patties and any juices to the skillet. Simmer until the patties are cooked through, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the parsley leaves off the stems; discard the stems and mince the leaves. Stir almost everything into the gravy (save some for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the asparagus between four plates (or two plates and two lunch containers) and place the steak and gravy over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "601.39 kcal",
+    "carbohydrateContent": "15.18 g",
+    "cholesterolContent": "161.42 mg",
+    "fatContent": "43.69 g",
+    "fiberContent": "4.36 g",
+    "proteinContent": "38.78 g",
+    "saturatedFatContent": "20.88 g",
+    "sodiumContent": "163.44 mg",
+    "sugarContent": "4.98 g",
+    "transFatContent": "2.17 g",
+    "unsaturatedFatContent": "1.66 g"
+  }
+}

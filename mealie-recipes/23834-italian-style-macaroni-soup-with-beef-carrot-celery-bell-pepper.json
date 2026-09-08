@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian-Style Macaroni Soup with Beef, Carrot, Celery & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-style-macaroni-soup-beef-carrot-celery-bell-pepper/23834",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2680/presentation_70992915-fa6a-46b5-a948-b154e7d4bdfc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 red bell peppers",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "6 oz macaroni (elbow) pasta",
+    "4 tsp Worcestershire sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat. Add the beef and spices; cook, breaking the meat apart with a spoon, until browned and cooked through, about 5 minutes. Using a slotted spoon, transfer beef to a plate and set aside. (Reserve pot with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion. Peel and mince garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pot (with drippings) to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add the veggies and cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return beef to the pot along with broth, tomatoes, pasta, and Worcestershire. Stir to combine the soup, cover, and bring to a boil. Once boiling, reduce heat to medium and simmer until pasta is cooked through, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pasta is done, add half of the parsley to the soup and stir to combine. Remove from heat. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and sprinkle with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.94 kcal",
+    "carbohydrateContent": "56.6 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "31.69 g",
+    "fiberContent": "8.99 g",
+    "proteinContent": "48.3 g",
+    "saturatedFatContent": "10.98 g",
+    "sodiumContent": "354.74 mg",
+    "sugarContent": "13 g",
+    "transFatContent": "1.54 g",
+    "unsaturatedFatContent": "2.03 g"
+  }
+}

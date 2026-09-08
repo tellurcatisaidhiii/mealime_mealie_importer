@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlicky Shrimp Scampi with Bell Pepper & Spaghetti",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlicky-shrimp-scampi-bell-pepper-spaghetti/2229",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/149/presentation_b6dc83a1-35d3-479d-b7e7-9331aa2f0013.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) spaghetti pasta",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 red bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "6 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "¼ tsp crushed red pepper",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "1 oz Parmesan cheese",
+    "juice of 1 lemon",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a large bowl, cover with cold water, and set aside to thaw. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers and parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and cut bell peppers into small strips. Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain shrimp in a colander and rinse under cold water until there are no more ice chunks. Spread out on a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to skillet and let it melt. Add shrimp and cook, stirring frequently, until opaque and pink, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to medium and add more butter to skillet. Then add garlic, bell peppers, and crushed red pepper. Cook, stirring frequently, until peppers are tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to skillet and cook until it reduces, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta, shrimp, parsley, and Parmesan to skillet. Pour in remaining broth and drizzle with lemon juice. Season with salt and pepper and toss until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve pasta on a plate or in a bowl and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.41 kcal",
+    "carbohydrateContent": "76.59 g",
+    "cholesterolContent": "250.08 mg",
+    "fatContent": "17.43 g",
+    "fiberContent": "5.89 g",
+    "proteinContent": "40.11 g",
+    "saturatedFatContent": "9.41 g",
+    "sodiumContent": "1002.71 mg",
+    "sugarContent": "7.9 g",
+    "transFatContent": "0.56 g",
+    "unsaturatedFatContent": "1.66 g"
+  }
+}

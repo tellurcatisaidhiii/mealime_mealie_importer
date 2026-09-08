@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Savory Cornmeal Pancakes with Spicy Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/savory-cornmeal-pancakes-spicy-avocado-salsa/12992",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1512/presentation_4674e0c0-1072-456c-88d2-1ebd60f82f31.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "1 small bunch cilantro",
+    "2 jalapeño peppers",
+    "1 lime",
+    "2 avocados",
+    "½ tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp cumin, ground",
+    "1 cup frozen corn",
+    "1 ½ cups polenta (cornmeal)",
+    "1 cup all-purpose flour",
+    "¼ cup nutritional yeast flakes",
+    "¼ cup almond meal/flour",
+    "1 tbsp baking powder",
+    "⅛ tsp salt",
+    "16 fl oz (2 cups) whole milk",
+    "4 tsp pure maple syrup",
+    "4 tsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out with a spoon and small dice. Add to the bowl along with spices and gently stir to combine the salsa. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in a colander and rinse under hot water (from the tap) to thaw. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn meal, flour, nutritional yeast, almond meal, baking powder, and salt in another medium bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk milk and maple syrup in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, create a well in the center of the flour mixture. Add the milk mixture and corn; whisk until just combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Working in batches, use a ⅓-cup measure to pour the batter into the skillet. Cook for 1-2 minutes on each side, until golden and cooked through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pancakes and salsa between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Breakfast for dinner or dinner for breakfast... we'll leave it to you",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southwestern",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.66 kcal",
+    "carbohydrateContent": "98.47 g",
+    "cholesterolContent": "22.51 mg",
+    "fatContent": "27.9 g",
+    "fiberContent": "15.06 g",
+    "proteinContent": "20.36 g",
+    "saturatedFatContent": "7.36 g",
+    "sodiumContent": "455.23 mg",
+    "sugarContent": "16.71 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "3.74 g"
+  }
+}

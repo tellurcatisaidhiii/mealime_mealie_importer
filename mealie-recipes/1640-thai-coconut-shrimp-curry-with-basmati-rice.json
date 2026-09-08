@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Coconut Shrimp Curry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-coconut-shrimp-curry-basmati-rice/1640",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/107/presentation_4f67a172-6e4a-4cb8-a9dd-a4591dbfeabf.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "½ tsp salt",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 red bell peppers",
+    "4 tomatoes",
+    "about 1 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "2 tsp curry powder",
+    "½ tsp crushed red pepper",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 small bunch cilantro",
+    "juice of 1 lime",
+    "¼ tsp salt",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "2 limes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse rice in a strainer until water runs clear and transfer to a small saucepan. Add water and salt. Bring to a boil. Reduce heat to low, stir, and cover. Cook until liquid is absorbed, 15-18 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a medium bowl, cover with cold water, and set aside to thaw. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and julienne (cut into thin sticks) bell peppers. Wash and small dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add pepper and, stirring frequently, cook until tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, ginger, curry, and red pepper to pan. Cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and coconut milk. Bring to a boil. Reduce heat to medium and simmer until sauce thickens slightly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse shrimp under cold water until there are no more ice chunks. Place on paper towels and pat dry. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp and ½ of the cilantro (save the rest for garnishing) to pan and stir. Cook until shrimp are opaque, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lime juice and season with salt. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice in a bowl, top with curry, and garnish with remaining cilantro and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "573 kcal",
+    "carbohydrateContent": "57.06 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "26.01 g",
+    "fiberContent": "5.38 g",
+    "proteinContent": "30.57 g",
+    "saturatedFatContent": "21.14 g",
+    "sodiumContent": "996.59 mg",
+    "sugarContent": "10.7 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.08 g"
+  }
+}

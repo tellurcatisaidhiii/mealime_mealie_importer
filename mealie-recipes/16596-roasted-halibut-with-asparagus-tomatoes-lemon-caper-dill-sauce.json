@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Halibut with Asparagus, Tomatoes & Lemon-Caper Dill Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-halibut-asparagus-tomatoes-lemon-caper-dill-sauce/16596",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1965/presentation_2a3c1684-9e84-42b6-9622-2584ce1892b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 pint grape tomatoes",
+    "1 lemon",
+    "1 small bunch fresh dill",
+    "⅓ cup butter, unsalted",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb halibut fillet",
+    "1 tsp salt",
+    "½ tsp thyme, dried",
+    "2 cloves garlic",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "2 tbsp capers",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces and place in a small bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus; halve tomatoes. Transfer both to a large baking sheet pan, spreading them out in an even layer. Season with salt and pepper, then sprinkle ⅓ of the butter over veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on lower rack of the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until crisp-tender, 12-15 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat halibut dry with paper towels, cut into portions (if necessary), and transfer to a baking sheet. Season with spices, then sprinkle ½ of the remaining butter over fish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on upper rack of the oven and roast until fish is cooked through, about 12 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the fish is roasting, preheat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, using a clean cutting board, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add remaining butter and swirl to coat the bottom. Add garlic and cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the pan with the garlic; add cream, capers, salt, and pepper. Bring sauce to a simmer and cook, stirring occasionally, until slightly thickened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a knife, shave dill leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the dill (reserving the rest for garnish) to the sauce and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish and veggies between plates; spoon sauce over fish and sprinkle with reserved dill. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Planning valentines day at home? You'll be feeling the love with this tender halibut",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "562.42 kcal",
+    "carbohydrateContent": "11.6 g",
+    "cholesterolContent": "211.28 mg",
+    "fatContent": "42.25 g",
+    "fiberContent": "3.93 g",
+    "proteinContent": "36.8 g",
+    "saturatedFatContent": "25.39 g",
+    "sodiumContent": "152.54 mg",
+    "sugarContent": "6.43 g",
+    "transFatContent": "1.49 g",
+    "unsaturatedFatContent": "2.12 g"
+  }
+}

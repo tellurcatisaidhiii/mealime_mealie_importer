@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon Chicken & Asparagus Stir Fry with Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-chicken-asparagus-stir-fry-cauliflower-rice/2719",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/312/presentation_e6908280-1e5e-4b54-ad65-5b112176c405.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "2 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "1 lemon",
+    "6 tbsp water",
+    "2 tsp cornstarch",
+    "zest and juice from 1 lemon",
+    "2 tbsp soy sauce",
+    "2 tbsp honey",
+    "2 bunches asparagus",
+    "1 lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash the cauliflower and remove the leaves. Using a food processor or box grater, grate to rice-like texture. Transfer to a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a skillet, heat oil over medium-high heat. Add the cauliflower and cook, stirring occasionally, until the rice is slightly browned and tender, 7-10 minutes. Return to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Peel and mince or grate the ginger. Grate zest from the lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, create a slurry by whisking together water with cornstarch until smooth. Add the minced garlic and ginger, lemon zest and juice, soy sauce, and honey and whisk together. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the asparagus and snap (or cut) off the woody ends. Cut on an angle into 2 inch pieces. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cauliflower rice has been removed, add more oil to the skillet. Add the chicken and cook until browned and cooked through, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been removed, add more oil to the skillet. Add asparagus and cook, stirring occasionally, until bright green and tender-crisp, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the chicken to the skillet and pour in the sauce. Stir-fry until heated through and sauce thickens, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cauliflower rice in a bowl and top with the stir fry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "403.02 kcal",
+    "carbohydrateContent": "31.76 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "17.88 g",
+    "fiberContent": "8.67 g",
+    "proteinContent": "34.79 g",
+    "saturatedFatContent": "13.05 g",
+    "sodiumContent": "143.58 mg",
+    "sugarContent": "17.1 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "0.92 g"
+  }
+}

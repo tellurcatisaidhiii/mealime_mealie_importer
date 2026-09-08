@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Caesar Lettuce Wraps with Parmesan & Toasted Bread Crumbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-caesar-lettuce-wraps-parmesan-toasted-bread-crumbs/23708",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2671/presentation_f5f9f256-4bc0-48e8-83fe-62b1f2567fd7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "½ cup mayonnaise",
+    "¼ cup Caesar dressing",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 sticks celery",
+    "2 green bell peppers",
+    "2 heads butter (Boston) lettuce",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "¼ cup Parmesan cheese, shredded",
+    "½ cup panko bread crumbs",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, dressing, and spices in a medium bowl. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones. Chop chicken into small pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan to the bowl and stir to combine the chicken salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bread crumbs and toast, stirring frequently, until golden brown, 3-4 minutes. Transfer toasted bread crumbs to a small bowl, then add additional garlic powder and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad, then top with bread crumbs and additional Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "These chicken caesar lettuce wraps are just as easy to make as they are to eat!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "620.53 kcal",
+    "carbohydrateContent": "12.95 g",
+    "cholesterolContent": "183.24 mg",
+    "fatContent": "44.39 g",
+    "fiberContent": "2.78 g",
+    "proteinContent": "44.47 g",
+    "saturatedFatContent": "9.63 g",
+    "sodiumContent": "1017.02 mg",
+    "sugarContent": "4.01 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "19.48 g"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Asian Chicken Drumsticks with Broccoli & Spiced Walnuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-asian-chicken-drumsticks-broccoli-spiced-walnuts/4574",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe_variant/thumbnail/4574/presentation_1db65a86-3100-40bb-91ff-bdd8b1ae50a6.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "4 cloves garlic",
+    "¼ cup soy sauce",
+    "4 tsp toasted sesame oil",
+    "4 tsp chili-garlic sauce",
+    "2 tsp brown sugar",
+    "2 ½ lb chicken drumsticks",
+    "2 crowns broccoli",
+    "2 tsp toasted sesame oil",
+    "2 tsp soy sauce",
+    "⅔ cup walnuts",
+    "1 tbsp water",
+    "¼ tsp cinnamon, ground",
+    "⅛ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F, position a rack in the center position and another in the bottom position. Line two large baking sheet pans with aluminum foil (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, oil, chili-garlic sauce, and sugar to the bowl and whisk to combine the marinade. Add the chicken and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread chicken out in a single layer on a prepared sheet pan. Place on the bottom rack of the oven and roast until the chicken is cooked through, 30-35 minutes. Reserve marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli and cut into small, bite-sized florets. Thinly slice the thicker stem. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss broccoli with soy sauce and oil. Spread out in a single layer on the other baking sheet and place in the oven for 5-8 minutes while you prepare the nuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove chicken from the oven. Use tongs to flip each drumstick. Spoon on remaining marinade, and return to the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts. In a small bowl, toss walnuts with water to moisten."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In another small bowl, stir together sugar, cinnamon, and cayenne pepper. Toss moistened walnuts in the spice mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the broccoli pan from the oven and sprinkle the walnuts on top. Return the pan to the oven for an additional 5-8 minutes or until broccoli is tender-crisp, and walnuts are toasted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken, broccoli, and walnuts on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.59 kcal",
+    "carbohydrateContent": "17.11 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "44.39 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "58.37 g",
+    "saturatedFatContent": "9.04 g",
+    "sodiumContent": "332.69 mg",
+    "sugarContent": "7.13 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "16.43 g"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Smashed Potatoes with Bacon, Mushrooms, Tomato & Green Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-smashed-potatoes-bacon-mushrooms-tomato-green-onion/9510",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1089/presentation_d63cef0c-d4d0-47d0-afc9-7542734ade70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 lb new potatoes",
+    "2 tsp salt",
+    "8 slices bacon",
+    "½ (8 oz) block cheddar cheese",
+    "1 lb white mushrooms",
+    "1 small bunch green onions (scallions)",
+    "2 tomatoes",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ tsp salt",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash potatoes; transfer to a large pot, add salt, cover with hot water (from the tap), and bring to a boil. Reduce heat to medium and cook until potatoes can be easily pierced with a fork, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bacon to the skillet and cook until crispy, 3-5 minutes per side. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the remaining fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, remove and set aside on a paper towel-lined plate. Transfer the bacon fat to a small bowl and set aside, leaving about 2 tsp in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Add mushrooms and season with salt and pepper. Cook, stirring often, until tender, 3-4 minutes; remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble or chop bacon into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and transfer to a large baking sheet pan. Using a fork or potato masher, gently crush each potato, flattening them to a 1-inch thickness. Drizzle with 3 tbsp reserved bacon fat and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle cheese, mushrooms, and bacon over the potatoes. Place in the oven and bake until cheese is melted, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard ends of green onions, then cut crosswise into ¼-inch pieces at an angle. Small dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide smashed potatoes between plates or bowls. Top with green onion, tomato, and yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "646.27 kcal",
+    "carbohydrateContent": "63.75 g",
+    "cholesterolContent": "67.43 mg",
+    "fatContent": "32.85 g",
+    "fiberContent": "10.76 g",
+    "proteinContent": "27.26 g",
+    "saturatedFatContent": "13.15 g",
+    "sodiumContent": "633.33 mg",
+    "sugarContent": "10.15 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "4.42 g"
+  }
+}

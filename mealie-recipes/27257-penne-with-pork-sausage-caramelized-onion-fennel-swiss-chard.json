@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Penne with Pork Sausage, Caramelized Onion, Fennel & Swiss Chard",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/penne-pork-sausage-caramelized-onion-fennel-swiss-chard/27257",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3061/presentation_04ef49de-7cd9-4885-9891-92af7b5c2d64.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "2 fennel bulbs",
+    "1 bunch Swiss chard",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "1 lb ground pork sausage",
+    "½ tsp crushed red pepper",
+    "2 tsp red wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve 1 cup of pasta cooking water before draining.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and stalks of the fennel, leaving only the white bulbs. Cut fennel in half lengthwise, then slice crosswise into thin half-moons. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the fennel."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add fennel, onion, and salt; cook, stirring occasionally, until soft and starting to brown, 6-8 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold chard leaves in half lengthwise and slice off the stems. Cut leaves crosswise into thin (shred-like) strips and thinly slice the stems, keeping them separate. Place leaves in the reserved medium bowl and stems in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and roughly chop the leaves. Add half to the bowl with the chard leaves and set aside. (Set remaining parsley aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic. Add to the bowl with the chard stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the fennel and onion are soft, add the sausage. Cook, breaking it apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard stems, garlic, and crushed red pepper to the skillet. Cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta, reserved pasta water, and vinegar to the skillet. Continue to cook, stirring frequently, until heated through, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard leaves and parsley to the skillet in handfuls, waiting for the greens to wilt slightly before adding the next handful. Cook, stirring occasionally, until the chard is tender, 30-60 seconds. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and top with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.27 kcal",
+    "carbohydrateContent": "73.11 g",
+    "cholesterolContent": "71.44 mg",
+    "fatContent": "33.55 g",
+    "fiberContent": "8.33 g",
+    "proteinContent": "28.56 g",
+    "saturatedFatContent": "10.59 g",
+    "sodiumContent": "1150.95 mg",
+    "sugarContent": "8.78 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "5.94 g"
+  }
+}

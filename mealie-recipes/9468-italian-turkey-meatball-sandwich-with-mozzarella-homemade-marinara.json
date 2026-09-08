@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Turkey Meatball Sandwich with Mozzarella & Homemade Marinara",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-turkey-meatball-sandwich-mozzarella-homemade-marinara/9468",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1085/presentation_6b97f12f-bc2f-4ac9-acf2-2a085352e317.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "½ medium red onion",
+    "2 cloves garlic",
+    "1 ½ lb ground turkey",
+    "2 eggs",
+    "⅓ cup panko bread crumbs",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 tsp brown sugar",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 (8 oz) block mozzarella cheese",
+    "1 oz Parmesan cheese",
+    "4 whole grain buns or rolls",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Place half in a large bowl, reserving the rest for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic. Transfer both to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add turkey, eggs, bread crumbs, and spices to the bowl with the parsley and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat a large baking dish with a thin layer of oil. Using a tablespoon measure, form the meat mixture into rounded meatballs and place in the dish. Place the dish in the oven and bake until cooked through, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel additional garlic and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tomatoes and add to the blender along with sugar and spices. Blend on high until almost smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine tomato purée and oil in a large pot over medium-low heat; cook, stirring often, until sauce is thick and garlic is cooked through, 5-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate mozzarella; finely grate Parmesan. Transfer both to a medium bowl and toss to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the meatballs are done, carefully transfer them to the pot with the tomato sauce; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set oven temperature to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split the rolls in half and place on a large baking sheet pan, cut-side facing up. Place in the oven and cook until lightly toasted, 1-2 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set the tops of the rolls aside, leaving the bottoms on the baking sheet pan. Sprinkle bottom of rolls with half of the cheese. Divide meatballs and sauce between the rolls and top with remaining cheese. Place in the oven and broil to melt the cheese, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, sprinkle reserved parsley and crushed red pepper over each sandwich. Close sandwiches and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.4 kcal",
+    "carbohydrateContent": "36.71 g",
+    "cholesterolContent": "248.86 mg",
+    "fatContent": "35.53 g",
+    "fiberContent": "8.17 g",
+    "proteinContent": "60.18 g",
+    "saturatedFatContent": "13.74 g",
+    "sodiumContent": "761.61 mg",
+    "sugarContent": "13.67 g",
+    "transFatContent": "0.9 g",
+    "unsaturatedFatContent": "6.31 g"
+  }
+}

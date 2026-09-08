@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini & Beef Skillet",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-beef-skillet/4377",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/648/presentation_4046f642-9b62-4164-aa41-a8139e8de5a7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "½ small bunch cilantro",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the zucchini; halve the zucchini lengthwise, then cut the halves crosswise into ¼-inch-thick half-rounds at an angle. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion into ¼-inch pieces. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the zucchini and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to a nonstick skillet and preheat over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes. Once done, transfer to a bowl, leaving some of the juices in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beef has been transferred, add the zucchini, onion, and garlic to the skillet. Cook, stirring frequently, until the vegetables are tender and lightly browned, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chili powder, cumin, salt, and pepper to the skillet; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the ground beef to the skillet and add in about ¾ of the cilantro (save the rest for garnishing); stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the meal between plates and garnish with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "454.83 kcal",
+    "carbohydrateContent": "11.46 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "30.01 g",
+    "fiberContent": "3.64 g",
+    "proteinContent": "35.21 g",
+    "saturatedFatContent": "12.89 g",
+    "sodiumContent": "140.25 mg",
+    "sugarContent": "6.38 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.12 g"
+  }
+}

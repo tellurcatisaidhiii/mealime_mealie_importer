@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Coriander-Ginger Tomato Soup with Crispy Chickpeas, Cilantro & Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/coriander-ginger-tomato-soup-crispy-chickpeas-cilantro-yogurt/23858",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2681/presentation_492aaa8a-2b26-4bb4-bcd2-c97d61833fb5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium yellow onions",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp coriander, ground",
+    "1 tsp salt",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "6 cloves garlic",
+    "½ tsp salt",
+    "4 (1 inch) pieces ginger root",
+    "4 (14.5 oz) cans diced tomatoes",
+    "2 cup water",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 small bunch cilantro",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion, coriander, and salt; cook, stirring occasionally, until golden, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas. Transfer to a large baking sheet pan and pat dry with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add whole (unpeeled) garlic cloves to the baking sheet with the chickpeas. Drizzle with oil, then season with additional coriander and salt. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring chickpeas halfway through, until crispy and golden, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chickpeas are roasting, wash, dry, peel, and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onions are golden, add ginger, tomatoes, water, and coconut milk; bring to a simmer over medium-high heat. Once simmering, reduce heat to medium and continue to cook, stirring occasionally, until slightly thickened, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave cilantro leaves off the stems; discard stems and roughly chop the leaves. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chickpeas and garlic are done, remove from oven. Carefully transfer roasted garlic to the cutting board. Using the back of a spoon, press on the cloves to remove the skins. Set aside the crispy chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add roasted garlic and half of the cilantro to the soup, stir to combine, and remove from heat. Use a hand blender to purée the soup until smooth. Alternatively, use a potato masher to crush the veggies (the soup will be chunkier)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls; top with yogurt, crispy chickpeas, and remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.58 kcal",
+    "carbohydrateContent": "60.34 g",
+    "cholesterolContent": "1.53 mg",
+    "fatContent": "38.85 g",
+    "fiberContent": "19.45 g",
+    "proteinContent": "18.72 g",
+    "saturatedFatContent": "19.94 g",
+    "sodiumContent": "348.66 mg",
+    "sugarContent": "19.31 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.41 g"
+  }
+}

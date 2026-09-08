@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Japanese-Style Breaded Tofu (Katsu) with Sesame Veggie Slaw & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/japanese-style-breaded-tofu-katsu-sesame-veggie-slaw-rice/21464",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2435/presentation_4c7328b5-cc0e-4edd-9eac-624dfdda474c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "¼ cup mayonnaise",
+    "1 ½ tsp curry powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup panko bread crumbs",
+    "4 tsp toasted sesame oil",
+    "¼ cup ketchup",
+    "2 tbsp soy sauce",
+    "1 tbsp pure maple syrup",
+    "2 tsp chili-garlic sauce",
+    "½ tsp garlic powder",
+    "2 tbsp mayonnaise",
+    "4 tsp rice vinegar",
+    "4 tsp soy sauce",
+    "1 tbsp toasted sesame oil",
+    "1 English cucumber",
+    "1 bunch radish",
+    "1 (12 oz) pkg broccoli slaw"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo and spices in a small bowl. Whisk to combine the curried mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, cut the tofu planks in half crosswise and return to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread half of the curried mayo over the top side of the tofu, sprinkle with half of the bread crumbs (pressing gently to adhere), and drizzle with half of the oil. Carefully flip tofu and repeat with remaining mayo, bread crumbs, and oil. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tofu in the oven and bake, turning halfway through, until the breading is crispy and golden brown, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place ketchup, soy sauce, maple syrup, chili-garlic sauce, and garlic powder in the reserved bowl. Whisk to combine the \"tonkatsu\" sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place additional mayo, vinegar, soy sauce, oil, and chili-garlic sauce in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and thinly slice radishes. Add to the bowl, along with the broccoli slaw, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, tofu, and slaw between plates or bowls; drizzle sauce over tofu and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This Japanese-inspired dish is  our new favorite. From the perfectly crispy tofu to the fresh and tangy slaw, this meal is an easy crowd pleaser!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Japanese",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.23 kcal",
+    "carbohydrateContent": "70.98 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "36.73 g",
+    "fiberContent": "6.31 g",
+    "proteinContent": "27.49 g",
+    "saturatedFatContent": "5.18 g",
+    "sodiumContent": "358.93 mg",
+    "sugarContent": "12.53 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "14.59 g"
+  }
+}

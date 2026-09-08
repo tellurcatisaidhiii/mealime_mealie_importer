@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet & Sour Meatballs with Pineapple & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-sour-meatballs-pineapple-bell-pepper/1932",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/139/presentation_93b33068-1c69-401e-aae8-5e9a91d5ef29.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb lean ground beef",
+    "¼ cup panko bread crumbs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium red onion",
+    "2 green bell peppers",
+    "2 red bell peppers",
+    "1 small pineapple",
+    "2 tbsp virgin coconut oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tbsp white wine vinegar",
+    "2 tbsp honey",
+    "1 tbsp soy sauce",
+    "1 tbsp cornstarch",
+    "1 tbsp virgin coconut oil",
+    "¼ tsp salt",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine beef, bread crumbs, salt, and pepper. Mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice onion. Wash, seed, and medium dice bell peppers. Cut off skin from pineapple, core, and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Form beef mixture into small meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add meatballs and, turning often, cook until browned on all sides, 3-4 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare sauce by whisking together broth, vinegar, honey, soy sauce, and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add onion and bell peppers. Stirring frequently, cook until tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in pineapple and cook for about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in sauce and return meatballs to skillet. Season with salt and pepper. Stir to combine and cook until sauce is thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.03 kcal",
+    "carbohydrateContent": "38.65 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "36.79 g",
+    "fiberContent": "4.65 g",
+    "proteinContent": "35.83 g",
+    "saturatedFatContent": "18.8 g",
+    "sodiumContent": "167.35 mg",
+    "sugarContent": "25.66 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "1.22 g"
+  }
+}

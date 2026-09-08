@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti \"Carbonara\" with Tempeh, Parsley & Lemony Kale Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-carbonara-tempeh-parsley-lemony-kale-salad/30491",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3427/presentation_1d84adc9-57b3-4a3a-8985-484751d0e80c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "2 (8 oz) packages tempeh",
+    "4 tsp soy sauce",
+    "½ tsp smoked paprika",
+    "⅛ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 bunch kale",
+    "2 eggs",
+    "½ tsp black pepper",
+    "¼ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp crushed red pepper",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap). Add salt, cover, and bring to a boil over high heat. Once boiling, uncover, add pasta, and stir for a few seconds; cook until desired firmness, 8-10 minutes. Drain pasta and set aside. (Reserve 1 cup pasta water before draining.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice tempeh. Place in a medium bowl, drizzle with soy sauce, then season with smoked paprika and salt. Stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tempeh and cook, stirring occasionally, until golden, 4-5 minutes. Transfer tempeh to a plate and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan. Divide between two additional medium bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add half to one of the bowls with the Parmesan. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs, pepper, and salt to the bowl with the Parmesan and parsley. Whisk to combine the egg mixture and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the remaining bowl with the Parmesan. Add oil, crushed red pepper, and salt. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Add to the bowl with the dressing and, using your hands, massage kale until wilted, 1-2 minutes. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, return skillet to medium-high heat. Add drained pasta and cook, tossing frequently, until warmed through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully transfer warmed pasta to the bowl with the egg mixture. Tossing continuously, combine pasta with the egg mixture until pasta is glossy and evenly coated, 1-2 minutes. (The heat of the pasta will cook the egg.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tempeh to the bowl with the pasta and toss once more to combine. Add reserved pasta water, 1 tablespoon at a time, if necessary, to loosen the pasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and kale salad between plates or bowls. Top pasta with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.29 kcal",
+    "carbohydrateContent": "68.76 g",
+    "cholesterolContent": "91.48 mg",
+    "fatContent": "31.04 g",
+    "fiberContent": "3.88 g",
+    "proteinContent": "42.5 g",
+    "saturatedFatContent": "7.75 g",
+    "sodiumContent": "73.52 mg",
+    "sugarContent": "3.02 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "7.2 g"
+  }
+}

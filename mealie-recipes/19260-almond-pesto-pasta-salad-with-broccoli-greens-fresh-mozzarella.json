@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Almond Pesto Pasta Salad with Broccoli, Greens & Fresh Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/almond-pesto-pasta-salad-broccoli-greens-fresh-mozzarella/19260",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2221/presentation_3900f462-29b2-47ed-a4e3-973d39980948.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "2 crowns broccoli",
+    "2 lemons",
+    "1 small pkg fresh basil",
+    "2 pints grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 cloves garlic",
+    "½ cup nutritional yeast flakes",
+    "¼ cup almonds",
+    "¼ cup water",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until almost done, about 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice mozzarella, place in a large bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is almost done, add broccoli to the pot; continue to cook, stirring occasionally, until pasta reaches desired firmness and broccoli is tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel garlic and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into the blender with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems; add to the blender along with nutritional yeast, almonds, water, oil, salt, and pepper. Blend on high until very smooth, 1-2 minutes. Add to the bowl with the mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta and broccoli are done, drain and rinse under cold water to cool; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes; add to the bowl, along with mixed greens, and stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Summer is coming and you know what that means? We need to replenish our pasta salad repertoire",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.25 kcal",
+    "carbohydrateContent": "76.45 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "26.47 g",
+    "fiberContent": "11.98 g",
+    "proteinContent": "36.18 g",
+    "saturatedFatContent": "9.05 g",
+    "sodiumContent": "412.6 mg",
+    "sugarContent": "9 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "2.88 g"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Chicken with Cauliflower Rice Pilaf and Fresh Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-chicken-cauliflower-rice-pilaf-fresh-greens/4703",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/699/presentation_20c0ed1d-a5d6-44e9-908c-4c55bd9c662e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 lemon",
+    "2 ½ lb chicken drumsticks",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "¼ cup butter, unsalted",
+    "½ tsp onion powder",
+    "½ tsp garlic powder",
+    "½ tsp paprika",
+    "½ tsp turmeric",
+    "⅛ tsp cayenne pepper",
+    "½ tsp salt",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "2 tsp extra virgin olive oil",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a cast iron or oven-proof skillet (if available) over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the chicken dry with paper towel and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the chicken to the skillet and cook until skin is golden and crispy, about 4 minutes; flip and repeat on other side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and continue cooking for 15 minutes, or until cooked through. If your skillet is not oven proof, transfer to a baking dish with a wire rack."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the leaves from the cauliflower. Using a food processor or box grater, grate to rice-like texture. Transfer to a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place a large pot over medium heat. Add butter, onion powder, garlic powder, paprika, turmeric, cayenne pepper, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the butter is fully melted, add the cauliflower and cook for 2 minutes, stirring occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the cauliflower and cook for another 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Stir into the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lemon into wedges. Toss the mixed greens with oil and a squeeze of lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange chicken, cauliflower-rice, and greens on plates. Serve with lemon wedges, if desired, enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.58 kcal",
+    "carbohydrateContent": "12.09 g",
+    "cholesterolContent": "307.23 mg",
+    "fatContent": "46.78 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "56.13 g",
+    "saturatedFatContent": "18.68 g",
+    "sodiumContent": "377.04 mg",
+    "sugarContent": "3.7 g",
+    "transFatContent": "0.85 g",
+    "unsaturatedFatContent": "6.65 g"
+  }
+}

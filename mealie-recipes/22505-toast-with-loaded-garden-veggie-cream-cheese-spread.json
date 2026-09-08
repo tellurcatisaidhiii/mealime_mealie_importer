@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Toast with Loaded Garden Veggie Cream Cheese Spread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/toast-loaded-garden-veggie-cream-cheese-spread/22505",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2549/presentation_62a80863-1622-46fd-bbe5-b4f38c3f20ae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "⅔ (8 oz) block cream cheese",
+    "1 medium carrot",
+    "½ red bell pepper",
+    "½ small pkg chives",
+    "⅛ tsp black pepper",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces. Place in a medium bowl and set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrot. Add to the bowl with the cream cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and mince bell pepper. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces. Add to the bowl along with the pepper. Using the back of a spoon, mash and combine the veggie cream cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates and spread with veggie cream cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "The Philadelphia Cream Cheese angel is smiling at this one",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "225.15 kcal",
+    "carbohydrateContent": "18.31 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "14.26 g",
+    "fiberContent": "2.77 g",
+    "proteinContent": "6.72 g",
+    "saturatedFatContent": "7.89 g",
+    "sodiumContent": "275.63 mg",
+    "sugarContent": "4.22 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "1.11 g"
+  }
+}

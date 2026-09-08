@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Turkey & Chickpea Curry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-turkey-chickpea-curry-basmati-rice/1255",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/181/presentation_9ae76120-d1b0-4033-890f-32710634302d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "16 fl oz (2 cups) water",
+    "1 medium yellow onion",
+    "4 tomatoes",
+    "1 small bunch cilantro",
+    "about 2 tbsp virgin coconut oil",
+    "1 ½ lb ground turkey",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp curry powder",
+    "1 cup plain Greek yogurt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Wash and small dice tomatoes. Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add ground turkey and, breaking apart with a spoon, cook until browned and crumbly, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pan to stove and add onion. Stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add curry powder to the onion and stir for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return turkey to pan. Add tomatoes, chickpeas, and ½ of the cilantro (save the rest for garnishing); stir to combine. Reduce heat to medium and cook until liquid thickens, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to low. Add yogurt, salt, and pepper. Stir to combine and cook for another 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice on a plate, top with curry, and garnish with remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "741.29 kcal",
+    "carbohydrateContent": "77.83 g",
+    "cholesterolContent": "120.43 mg",
+    "fatContent": "24.83 g",
+    "fiberContent": "12.06 g",
+    "proteinContent": "54.16 g",
+    "saturatedFatContent": "9.96 g",
+    "sodiumContent": "410.99 mg",
+    "sugarContent": "7.26 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "5.39 g"
+  }
+}

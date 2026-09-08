@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Mango Lassi Protein Shake with Cardamom",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-mango-lassi-protein-shake-cardamom/30356",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3382/presentation_68fd5302-ac70-4ee2-b9b4-0a7480259a31.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "1 lime",
+    "2 mangoes",
+    "16 fl oz (2 cups) whole milk",
+    "1 cup plain Greek yogurt",
+    "4 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "4 tsp pure maple syrup",
+    "½ tsp vanilla extract",
+    "⅛ tsp salt",
+    "⅛ tsp cardamom, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Not all protein powders are created equal. If desired, adjust shake consistency by adding more or less liquid per package instructions. This recipe will make about 8 cups of shake. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, zest, and juice lime into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and slice mango flesh away from the pits, starting with the flat sides; roughly chop the flesh. Add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, yogurt, protein powder, maple syrup, vanilla, salt, and cardamom to the blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shake between glasses, adding ice if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "324.8 kcal",
+    "carbohydrateContent": "40.37 g",
+    "cholesterolContent": "19.42 mg",
+    "fatContent": "5.27 g",
+    "fiberContent": "3.56 g",
+    "proteinContent": "31.83 g",
+    "saturatedFatContent": "2.71 g",
+    "sodiumContent": "117.91 mg",
+    "sugarContent": "35.37 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "0.45 g"
+  }
+}

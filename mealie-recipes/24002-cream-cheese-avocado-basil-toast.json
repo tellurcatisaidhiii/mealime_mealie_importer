@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cream Cheese, Avocado & Basil Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cream-cheese-avocado-basil-toast/24002",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2690/presentation_437683a6-512d-4616-983a-7ed5c184efad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "4 slices whole grain bread",
+    "1 avocado",
+    "½ small pkg fresh basil",
+    "⅔ (8 oz) block cream cheese",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and slice lengthwise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cream cheese between toast slices and spread out in an even layer. Top with avocado, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates, sprinkle with basil, and drizzle with oil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "The kind of avocado toast you would serve to your mother in law",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "314.62 kcal",
+    "carbohydrateContent": "20.18 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "23.82 g",
+    "fiberContent": "5.36 g",
+    "proteinContent": "7.43 g",
+    "saturatedFatContent": "9.26 g",
+    "sodiumContent": "268.19 mg",
+    "sugarContent": "3.15 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "2.24 g"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caprese Frittata with Fresh Mozzarella & Basil Ribbons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caprese-frittata-fresh-mozzarella-basil-ribbons/2579",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/293/presentation_75f4f058-b706-4f9e-96c3-e9d3cddd7805.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg fresh basil",
+    "6 tomatoes",
+    "4 cloves garlic",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 tbsp extra virgin olive oil",
+    "12 eggs",
+    "4 tbsp water",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash the fresh produce. Pick the basil leaves off the stems; discard the stems and slice the leaves crosswise into ribbons. Slice the tomatoes into rounds. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the mozzarella into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the broiler and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat bottom. Add garlic and cook until fragrant, 15-30 seconds. Reserve 5 or 6 tomato slices for later while adding the rest to the skillet. Cook until tomatoes begin to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a large bowl, whisk together the eggs, water, ½ of the basil ribbons (save the rest for garnishing), salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to medium-low and pour in the egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm by the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top frittata with mozzarella and remaining tomato slices. Place skillet in the oven until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and garnish with remaining basil ribbons and freshly ground pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "459.56 kcal",
+    "carbohydrateContent": "10.73 g",
+    "cholesterolContent": "535.87 mg",
+    "fatContent": "32.52 g",
+    "fiberContent": "2.46 g",
+    "proteinContent": "31.23 g",
+    "saturatedFatContent": "12.6 g",
+    "sodiumContent": "553.77 mg",
+    "sugarContent": "5.98 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "3.87 g"
+  }
+}

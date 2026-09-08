@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan \"BLT\" Salad with Tofu Bacon, Avocado & Garlic Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-blt-salad-tofu-bacon-avocado-garlic-croutons/16740",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1979/presentation_f0d0e743-06b4-451e-aaab-2458da635731.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "⅓ cup soy sauce",
+    "¼ cup pure maple syrup",
+    "1 tbsp extra virgin olive oil",
+    "2 tsp paprika",
+    "2 tsp onion powder",
+    "1 tsp black pepper",
+    "¼ tsp cardamom, ground",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp basil, dried",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "6 slices whole grain bread",
+    "2 pints grape tomatoes",
+    "1 avocado",
+    "2 heads romaine lettuce",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp vegan mayonnaise",
+    "4 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place soy sauce, maple syrup, oil, and spices in a large baking dish; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu into ¼-inch thick planks along the short side; sandwich the slices between clean towels or paper towels and gently press to remove excess water. Add to the marinade in a single layer, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tofu bacon marinates, peel and mince garlic. Place in a large bowl along with oil and spices; whisk to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut bread into cubes and add to the bowl with the garlic oil. Toss to combine the croutons, transfer to a large baking sheet pan, and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and bake, tossing halfway through, until the croutons are golden and crispy, about 8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the baking dish to the oven and bake until tofu bacon is firm and marinade has been absorbed, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, mayo, vinegar, Dijon, salt, and pepper in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear the romaine into bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Right before serving, add croutons to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls, top with tofu bacon, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A vegan salad rendition of the classic BLT sandwich",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.6 kcal",
+    "carbohydrateContent": "61.86 g",
+    "cholesterolContent": "4.13 mg",
+    "fatContent": "41.11 g",
+    "fiberContent": "16.42 g",
+    "proteinContent": "31.83 g",
+    "saturatedFatContent": "5.23 g",
+    "sodiumContent": "314.51 mg",
+    "sugarContent": "23.17 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "8.84 g"
+  }
+}

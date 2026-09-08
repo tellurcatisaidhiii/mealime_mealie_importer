@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lebanese-Style Beef Kabobs with Cucumber-Tomato Salad & Paprika Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lebanese-style-beef-kabobs-cucumber-tomato-salad-paprika-yogurt/8976",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1032/presentation_e7b94ac5-e0ac-492a-82cb-ac8fac7f8433.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "1 medium red onion",
+    "¼ cup red wine vinegar",
+    "½ tsp salt",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 English cucumber",
+    "4 tomatoes",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "1 tsp cumin",
+    "½ tsp cinnamon",
+    "¼ tsp cayenne pepper",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 cup plain Greek yogurt",
+    "1 tsp paprika",
+    "¼ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "cinnamon, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the onion. Thinly slice half of the onion and add to the bowl with the garlic. Mince remaining onion and place in a separate, large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar and salt to the bowl with the thinly sliced onion and garlic; stir to combine, then set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Add half of the parsley to the bowl with the marinating onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining parsley, ground beef, and spices to the bowl with the minced onion; mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼ cup measure, form the beef mixture into 16 short, sausage-like shapes, approximately 3-inches long; thread 2 onto each skewer. (Alternatively, you can cook directly on the grill/skillet without using skewers.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place kabobs closely together on a baking sheet pan. Drizzle oil over the kabobs, then rotate the kabobs to coat in a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine yogurt, paprika, and salt in a small bowl and whisk to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill or skillet with oil. Cooking in batches if necessary, place kabobs on the grill, rotating every 2½-3 minutes, until browned and cooked through, 10-12 minutes. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the cucumber; medium dice the tomatoes. Add both to the bowl with the marinated onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the bowl with the tomato and cucumber; stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and kabobs between plates. Enjoy with paprika yogurt on the side!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "563.48 kcal",
+    "carbohydrateContent": "14.92 g",
+    "cholesterolContent": "118.73 mg",
+    "fatContent": "37.87 g",
+    "fiberContent": "3.9 g",
+    "proteinContent": "40.53 g",
+    "saturatedFatContent": "11.49 g",
+    "sodiumContent": "155.89 mg",
+    "sugarContent": "7.88 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "2.17 g"
+  }
+}

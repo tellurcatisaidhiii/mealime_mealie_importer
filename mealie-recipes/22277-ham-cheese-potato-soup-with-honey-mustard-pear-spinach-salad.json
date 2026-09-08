@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ham, Cheese & Potato Soup with Honey Mustard Pear-Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ham-cheese-potato-soup-honey-mustard-pear-spinach-salad/22277",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2525/presentation_a772ffbe-8027-4e65-b00d-14bccf43edb2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "2 pears",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yellow onion",
+    "4 tsp butter, unsalted",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "16 oz ham steak, boneless",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "⅔ cup shredded cheese, Italian blend",
+    "¼ cup honey mustard dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut potatoes into quarters, then slice into ⅛-inch thick pieces. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom. Add onion, Italian seasoning, and salt; cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potatoes and broth to the pot. Stir to combine and bring to a simmer. (Reserve bowl for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is heating, small dice ham."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is simmering, add ham, stir to combine, and simmer until potatoes are fork-tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, quarter, core, and thinly slice pears. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are tender, add cream and cheese; stir to combine. Continue to cook, stirring occasionally, until the cheese is melted and soup is heated through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and dressing to the bowl with the pear. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This creamy potato soup is what comfort food dreams are made of. We recommend making enough for seconds!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.27 kcal",
+    "carbohydrateContent": "45.8 g",
+    "cholesterolContent": "159.3 mg",
+    "fatContent": "42.86 g",
+    "fiberContent": "6.89 g",
+    "proteinContent": "37.75 g",
+    "saturatedFatContent": "21.33 g",
+    "sodiumContent": "1808.09 mg",
+    "sugarContent": "16.19 g",
+    "transFatContent": "1.14 g",
+    "unsaturatedFatContent": "5.71 g"
+  }
+}

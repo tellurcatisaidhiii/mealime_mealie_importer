@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Egg Salad & Spinach Sandwich with Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/egg-salad-spinach-sandwich-grape-tomatoes/2060",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/231/presentation_06d8a6b0-8f7b-4c3c-b6c1-6dc08dce3389.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 eggs",
+    "2 cloves garlic",
+    "6 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "½ tsp dill",
+    "¼ tsp paprika",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "1 (5 oz) pkg baby spinach",
+    "2 pints grape tomatoes",
+    "8 slices whole grain bread",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepared dressing by mixing together garlic, mayo, Dijon, dill, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash celery and green onions. Small dice celery and add to bowl with dressing. Trim and discard green onion roots ends, chop, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, medium dice, and add eggs to bowl with other ingredients. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread in pairs on a flat surface. Arrange spinach leaves over one slice of bread in each pair, then top with egg salad and a second slice of bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve sandwiches with tomatoes on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "494.26 kcal",
+    "carbohydrateContent": "39.22 g",
+    "cholesterolContent": "341.06 mg",
+    "fatContent": "28.31 g",
+    "fiberContent": "7.85 g",
+    "proteinContent": "22.53 g",
+    "saturatedFatContent": "6.04 g",
+    "sodiumContent": "534.23 mg",
+    "sugarContent": "8.58 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "12.62 g"
+  }
+}

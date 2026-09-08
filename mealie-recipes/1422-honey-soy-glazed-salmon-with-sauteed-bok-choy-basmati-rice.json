@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey-Soy Glazed Salmon with Sautéed Bok Choy & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-soy-glazed-salmon-sauteed-bok-choy-basmati-rice/1422",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/154/presentation_596f92a4-1cac-4aaf-91fb-edad6df44c01.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "1 lemon",
+    "8 tbsp soy sauce",
+    "2 tbsp honey",
+    "1 ½ lb salmon fillet",
+    "12 baby bok choy",
+    "about 2 tbsp virgin coconut oil",
+    "¼ tsp crushed red pepper",
+    "1 tbsp soy sauce",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. In a medium bowl, whisk together ½ of the garlic and ginger (save the rest for the bok choy), lemon juice, soy sauce, and honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place salmon in a baking dish and spoon ½ of the sauce over top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake, spooning remaining sauce over top halfway through, until salmon is opaque, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bok choy, trim ends, and separate into leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add remaining garlic and ginger and pepper; cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bok choy and soy sauce. Tossing occasionally, cook until greens are just wilted and stalks are tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salmon, rice, and bok choy on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "585.1 kcal",
+    "carbohydrateContent": "57.66 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "18.3 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "48.83 g",
+    "saturatedFatContent": "8.34 g",
+    "sodiumContent": "304.44 mg",
+    "sugarContent": "13.44 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "4.05 g"
+  }
+}

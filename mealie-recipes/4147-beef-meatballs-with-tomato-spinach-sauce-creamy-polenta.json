@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Meatballs with Tomato-Spinach Sauce & Creamy Polenta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-meatballs-tomato-spinach-sauce-creamy-polenta/4147",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/500/presentation_382594be-cb97-4d72-b6fb-6df700043f0c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "1 small pkg fresh basil",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "1 oz Parmesan cheese",
+    "4 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "2 eggs",
+    "½ cup panko bread crumbs",
+    "½ tsp oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 cup polenta (cornmeal)",
+    "1 tbsp virgin coconut oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to a medium saucepan; cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 1 cup of Parmesan and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, combine the ground beef, eggs, breadcrumbs, ¾ of the Parmesan, ½ of the garlic, oregano, salt, and pepper; mix to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid is boiling, slowly add the polenta in a thin steady stream while whisking constantly until all the polenta is incorporated into the liquid. Turn the heat down to low and continue whisking until the polenta has thickened. Cover the polenta and cook for 20 to 25 minutes, stirring every 10 minutes or so."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, form the beef mixture into 20 to 24 equal-sized meatballs and transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the meatballs to the pan; cook, turning occasionally, until they are browned but not cooked through, 4 to 6 minutes. Transfer the meatballs to a bowl, leaving the drippings in the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the meatballs cook, pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the meatballs have been transferred, add the remaining garlic and the diced tomatoes to the pan; bring to a boil. Reduce the heat to a simmer and crush some of the tomatoes with a potato masher; season the sauce with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the meatballs to the pan and stir in about ¾ of the basil ribbons (save the rest for garnishing); cook until the meatballs are cooked through and the sauce is slightly thickened, 8 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the spinach leaves and stir into the meatball and sauce mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the polenta and season with salt and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the polenta between bowls, top with the meatballs and tomato sauce, and garnish with the remaining basil and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "745.93 kcal",
+    "carbohydrateContent": "43.73 g",
+    "cholesterolContent": "217.58 mg",
+    "fatContent": "42.13 g",
+    "fiberContent": "6.58 g",
+    "proteinContent": "49.48 g",
+    "saturatedFatContent": "18.98 g",
+    "sodiumContent": "344.67 mg",
+    "sugarContent": "6.95 g",
+    "transFatContent": "1.82 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

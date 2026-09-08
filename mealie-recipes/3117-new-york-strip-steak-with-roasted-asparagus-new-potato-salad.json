@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "New York Strip Steak with Roasted Asparagus & New Potato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/new-york-strip-steak-roasted-asparagus-new-potato-salad/3117",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/386/presentation_ad44a7f5-dc1d-4476-b9db-a06a86122067.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 lb new potatoes",
+    "1 small pkg chives",
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "½ tsp black pepper",
+    "1 tsp Dijon mustard",
+    "2 tbsp virgin coconut oil",
+    "1 ½ lb striploin (New York strip) steak"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 425°F and position rack in the center. Place a baking sheet in the oven to warm up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the potatoes into ¼-inch-thick slices. Remove the baking sheet from the oven and add the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 2-inch pieces. Add to the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the potatoes and asparagus with olive oil and season with salt and pepper; toss to coat, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sheet in the oven and roast until the vegetables are tender, 12 to 15 minutes. Once done, remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak on a plate and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a large bowl, then add olive oil, Dijon, salt, and pepper; whisk together. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill pan or skillet with coconut oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak in the grill pan or skillet; cook until desired doneness, 2 to 5 minutes per side. Once done, transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the chives into ¼-inch pieces; transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the roasted vegetables to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the steak and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "636.52 kcal",
+    "carbohydrateContent": "24.05 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "43.47 g",
+    "fiberContent": "5.64 g",
+    "proteinContent": "40.87 g",
+    "saturatedFatContent": "17.53 g",
+    "sodiumContent": "96.99 mg",
+    "sugarContent": "4.01 g",
+    "transFatContent": "1.38 g",
+    "unsaturatedFatContent": "2.84 g"
+  }
+}

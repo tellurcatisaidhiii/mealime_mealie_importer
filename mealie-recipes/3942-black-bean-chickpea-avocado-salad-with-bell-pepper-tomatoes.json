@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean, Chickpea & Avocado Salad with Bell Pepper & Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-chickpea-avocado-salad-bell-pepper-tomatoes/3942",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/568/presentation_fd229bd4-4642-42b0-b8cb-e6083330470e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 yellow bell peppers",
+    "2 avocados",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 (15 oz) cans black beans",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the limes, then juice the limes; transfer both to a large bowl (that will hold the salad)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, cumin, salt, and pepper to the bowl; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes crosswise; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Medium dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans to the salad, then toss until the salad is thoroughly coated with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.35 kcal",
+    "carbohydrateContent": "83.36 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.34 g",
+    "fiberContent": "30.8 g",
+    "proteinContent": "23.83 g",
+    "saturatedFatContent": "3.53 g",
+    "sodiumContent": "790.26 mg",
+    "sugarContent": "8.41 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.5 g"
+  }
+}

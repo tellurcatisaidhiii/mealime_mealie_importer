@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Yogurt with Honey-Raspberry Swirl & Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-yogurt-honey-raspberry-swirl-pistachios/22439",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2542/presentation_e358ca9b-8f22-40c0-911d-8cdbbb1a8585.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT8M",
+  "recipeIngredient": [
+    "2 (6 oz) pkgs raspberries",
+    "2 tbsp honey",
+    "¼ tsp cinnamon, ground",
+    "½ cup pistachios, unsalted",
+    "3 cups plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry raspberries. Place in a medium bowl along with honey and cinnamon. Using a fork or potato masher, gently crush the raspberries until they reach a chunky, jam-like consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide yogurt between bowls. Top with crushed raspberries, then swirl with the yogurt using a spoon. Sprinkle with pistachios and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Sweet and creamy with the perfect finishing crunch!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "272.87 kcal",
+    "carbohydrateContent": "30.27 g",
+    "cholesterolContent": "9.19 mg",
+    "fatContent": "8.16 g",
+    "fiberContent": "7.16 g",
+    "proteinContent": "23 g",
+    "saturatedFatContent": "1.07 g",
+    "sodiumContent": "68.37 mg",
+    "sugarContent": "19.73 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

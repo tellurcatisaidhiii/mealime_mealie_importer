@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bangers & Cauliflower Mash with Onion Gravy",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bangers-cauliflower-mash-onion-gravy/2343",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/264/presentation_1b318157-4376-4194-8126-a91af0cb13c7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "8 pork sausages",
+    "⅛ cup water",
+    "2 medium yellow onions",
+    "2 tbsp butter, unsalted",
+    "4 cloves garlic",
+    "¼ cup water",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp cornstarch",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves. Separate into small florets and cut the thick stems into smaller pieces. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausages to skillet and cook until browned on all sides, 2-3 minutes. Reduce heat to medium, add water, and continue cooking until cooked (or heated) through, 6-8 minutes. Alternatively, cook according to package directions. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower to boiling water and cook until very tender, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice onions into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once sausages have been transferred, add butter and onions to skillet. Cook, stirring frequently, until onions are softened and caramelized, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain cauliflower in a colander, then return to saucepan. Add water, garlic, butter, salt, and pepper. Blend using a hand/immersion blender or a potato masher. Cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle onions with cornstarch and mix until cornstarch is evenly incorporated with the onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in broth and cook until mixture is thickened, 4-5 minutes. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return sausages to skillet on top of the onion gravy and turn until heated through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place cauliflower purée in a shallow bowl. Add sausages and top with onion gravy. Garnish with parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "British",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "841.57 kcal",
+    "carbohydrateContent": "23.91 g",
+    "cholesterolContent": "183.82 mg",
+    "fatContent": "64.69 g",
+    "fiberContent": "7.48 g",
+    "proteinContent": "43.66 g",
+    "saturatedFatContent": "24.59 g",
+    "sodiumContent": "1483.6 mg",
+    "sugarContent": "8.2 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "7.44 g"
+  }
+}

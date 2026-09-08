@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Chop over Strawberry-Kiwi Spinach Salad with Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-chop-over-strawberry-kiwi-spinach-salad-pistachios/30104",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3363/presentation_8ca784b6-fac5-4d32-aa8e-27f155ea861f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 (16 oz) pkg strawberries",
+    "4 kiwifruit",
+    "2 (5 oz) pkgs baby spinach",
+    "1 shallot",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp white wine vinegar",
+    "2 tbsp sesame seeds",
+    "4 tsp Worcestershire sauce",
+    "4 tsp brown sugar",
+    "¼ tsp black pepper",
+    "¼ tsp paprika",
+    "⅔ cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add pork chops and grill until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Place in a large bowl along with oil, vinegar, sesame seeds, Worcestershire, sugar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice strawberries. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter kiwis lengthwise, then slice crosswise into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios. Add to the bowl, along with the spinach, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice pork chops."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Top with sliced pork and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.28 kcal",
+    "carbohydrateContent": "35.23 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "46.74 g",
+    "fiberContent": "8.87 g",
+    "proteinContent": "39.75 g",
+    "saturatedFatContent": "10.09 g",
+    "sodiumContent": "242.23 mg",
+    "sugarContent": "19.32 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "9.01 g"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Asian Pork, Bok Choy & Snap Pea Stir-Fry over Jasmine Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-asian-pork-bok-choy-snap-pea-stir-fry-over-jasmine-rice/19482",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2236/presentation_ac9778eb-50df-4394-9828-7eba82f9c1ef.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "6 baby bok choy",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 (1 inch) pieces ginger root",
+    "2 small bunches green onions (scallions)",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tbsp chili-garlic sauce",
+    "2 tbsp soy sauce",
+    "4 tsp rice vinegar",
+    "2 tsp brown sugar",
+    "2 tsp cornstarch",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb lean ground pork",
+    "4 cloves garlic",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice cooks, place broth, chili-garlic sauce, soy sauce, vinegar, sugar, and cornstarch in a small bowl; whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut bok choy crosswise into 1-inch strips; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve snap peas crosswise and add to the bowl with the bok choy; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork and cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Add both to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add half to the bowl. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add veggies, ginger, garlic, salt, and pepper to the skillet; stir-fry until veggies soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to the skillet and continue to cook, stirring occasionally, until sauce thickens, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates; sprinkle with reserved green onion and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Indulge in the bold and fiery flavors of our Spicy Asian Pork Stir-Fry! Tender pork, crispy snap peas, and bok choy are tossed in a heat-packed stir fry sauce, then served over a bed of fluffy jasmine rice",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.86 kcal",
+    "carbohydrateContent": "62.03 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "31 g",
+    "fiberContent": "7.29 g",
+    "proteinContent": "43.03 g",
+    "saturatedFatContent": "9.04 g",
+    "sodiumContent": "262.45 mg",
+    "sugarContent": "11.03 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "4.96 g"
+  }
+}

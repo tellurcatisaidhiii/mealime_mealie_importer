@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Celery-Apple Quinoa Salad with Peanuts, Dates, Parmesan & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/celery-apple-quinoa-salad-peanuts-dates-parmesan-parsley/22073",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2507/presentation_d25ae3a4-24e3-403f-9110-68ec2eee3fdf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "8 sticks celery",
+    "4 Granny Smith apples",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp white wine vinegar",
+    "1 tbsp pure maple syrup",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "2 shallots",
+    "½ cup peanuts, roasted unsalted",
+    "½ cup medjool dates, pitted",
+    "4 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, maple syrup, and spices in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice shallots crosswise into thin rounds. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery crosswise. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts and dates. Add both to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked quinoa to a large baking sheet pan. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl, along with the cooled quinoa, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This salad serves up some beautiful crunch, a hint of sweetness, and is finished with just the right amount of parmesan cheese",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.15 kcal",
+    "carbohydrateContent": "86.84 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "30.63 g",
+    "fiberContent": "12.89 g",
+    "proteinContent": "25.4 g",
+    "saturatedFatContent": "8.12 g",
+    "sodiumContent": "119.1 mg",
+    "sugarContent": "44.84 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "4.77 g"
+  }
+}

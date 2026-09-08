@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Tofu with Creamy Bell Pepper Rice & Orange-Olive Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-tofu-creamy-bell-pepper-rice-orange-olive-arugula-salad/14722",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1717/presentation_b48ecb1c-8c7f-4a7e-8836-cdf943f05ffb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 red bell peppers",
+    "2 oranges",
+    "1 (5 oz) pkg baby arugula",
+    "1 cup basmati rice",
+    "20 fl oz (2 ½ cups) chicken or vegetable broth",
+    "½ tsp salt",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp white wine vinegar",
+    "½ tsp paprika",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 shallot",
+    "¼ cup Kalamata olives, pitted",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and salt to the pan; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the broth is heating up, trim, seed, and mince bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth comes to a boil, add bell pepper and stir to combine; cover the saucepan and reduce heat to low. Cook bell pepper-rice until liquid is mostly absorbed, 18-20 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil and spices in a large bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu, add to the bowl with the spice paste, and gently stir to coat. Transfer tofu to a large baking sheet and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until tofu is golden brown, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tofu is cooking, peel and mince garlic. Place in the reserved bowl along with oil, vinegar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallot into rings. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from the oranges; slice between the membranes to release segments. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise. Add to the bowl along with the arugula and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. When the bell pepper-rice is done, add Parmesan to the pan and stir until creamy and combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tofu, creamy bell pepper-rice, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.52 kcal",
+    "carbohydrateContent": "59.32 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "34.94 g",
+    "fiberContent": "5.48 g",
+    "proteinContent": "31.02 g",
+    "saturatedFatContent": "6.06 g",
+    "sodiumContent": "223.32 mg",
+    "sugarContent": "11.24 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "3.3 g"
+  }
+}

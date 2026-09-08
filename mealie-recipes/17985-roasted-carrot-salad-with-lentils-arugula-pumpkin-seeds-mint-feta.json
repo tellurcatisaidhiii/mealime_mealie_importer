@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Carrot Salad with Lentils, Arugula, Pumpkin Seeds, Mint & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-carrot-salad-lentils-arugula-pumpkin-seeds-mint-feta/17985",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2101/presentation_e1d5fa46-9efc-48f3-b5b5-7a06aa0e6a9e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup green lentils, dried",
+    "4 cup water",
+    "1 tsp salt",
+    "6 medium carrots",
+    "2 sticks celery",
+    "1 small pkg fresh mint",
+    "1 avocado",
+    "1 (5 oz) pkg baby arugula",
+    "4 tsp extra virgin olive oil",
+    "½ tsp coriander, ground",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp cinnamon, ground",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "1 shallot",
+    "2 cloves garlic",
+    "½ cup pumpkin seeds",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer, rinse lentils under cold water; drain and transfer to a medium saucepan. Add water and salt, cover, then bring to a boil over high heat. Once boiling, remove lid, reduce heat to a simmer, and cook until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into ½-inch thick pieces. Transfer to the baking sheet, drizzle with oil, and sprinkle with spices. Toss to coat, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast carrots, stirring halfway through, until golden brown and fork-tender, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the carrots are roasting, place oil, vinegar, and spices in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallot into half-moons; peel and mince garlic. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery crosswise into thin pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are done, drain in a colander, rinse with cold water, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add roasted carrots, arugula, and pumpkin seeds to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This fall salad is packed with hearty, good-for-you ingredients that will keep you full and energized",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.61 kcal",
+    "carbohydrateContent": "51.78 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "36.71 g",
+    "fiberContent": "14.04 g",
+    "proteinContent": "23.83 g",
+    "saturatedFatContent": "8.78 g",
+    "sodiumContent": "362.95 mg",
+    "sugarContent": "8.76 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "6.12 g"
+  }
+}

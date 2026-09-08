@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp and Sausage Boil with Corn, Baby Potatoes, and Fresh Thyme",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-sausage-boil-corn-baby-potatoes-fresh-thyme/4524",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/668/presentation_5dc5f164-b254-4b17-98a7-77d140c537b0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 tsp paprika",
+    "½ tsp cinnamon",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tsp cayenne pepper",
+    "1 lb green beans",
+    "1 ½ lb new potatoes",
+    "4 pork sausages",
+    "2 ears corn",
+    "1 lb raw peeled shrimp, fresh or frozen",
+    "¼ cup butter, unsalted",
+    "1 small pkg fresh thyme",
+    "1 tsp black pepper",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); and place over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add seasoning to the pot, cover with a lid, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the potatoes and add to the pot. Prick the sausages with a fork and add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once water is boiling reduce the heat to medium-high. Make sure the water continues to bubble, but not over boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends off of the beans, halve them, and set them aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the husks and silks from the corn. Cut the corn into 1 inch long rounds - use a large knife to cut right through the cob. Add the corn to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain shrimp in a colander and rinse under cold water until there are no more ice chunks. Spread out on a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shrimp and beans cook for a very short time, be sure the potatoes are almost tender and the sausage is cooked through before adding them (8-10 minutes). Add the beans to the pot, followed by the shrimp and cook for another 2-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a large colander strain out the water. Using tongs, remove the sausage and slice diagonally into ¼ inch rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return all ingredients to the pot and toss with butter, thyme, salt, and pepper (save some thyme for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange on a plate, sprinkle with thyme, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.7 kcal",
+    "carbohydrateContent": "48.3 g",
+    "cholesterolContent": "250.26 mg",
+    "fatContent": "40.04 g",
+    "fiberContent": "9.86 g",
+    "proteinContent": "40.47 g",
+    "saturatedFatContent": "16.35 g",
+    "sodiumContent": "1369.21 mg",
+    "sugarContent": "9.02 g",
+    "transFatContent": "0.6 g",
+    "unsaturatedFatContent": "4.74 g"
+  }
+}

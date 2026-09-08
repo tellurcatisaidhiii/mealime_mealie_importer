@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkish Eggs with Garlicky Yogurt, Chili Butter, Chives & Pita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkish-eggs-garlicky-yogurt-chili-butter-chives-pita/8844",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1020/presentation_b9274165-c7ed-4b31-b507-71a65953275a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "½ small pkg chives",
+    "2 cloves garlic",
+    "3 cups plain Greek yogurt",
+    "2 tbsp butter, unsalted",
+    "⅛ tsp crushed red pepper",
+    "½ tsp paprika",
+    "4 whole grain pitas",
+    "4 tsp butter, unsalted",
+    "4 eggs",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and chop chives into small pieces; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt to the bowl with the garlic and whisk to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine butter, crushed red pepper, and paprika in a small saucepan over medium heat. Cook for 1-2 minutes until butter is melted and frothy; watch the butter carefully as it can burn easily. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the pita bread if desired, then slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Gently crack eggs into the skillet and season with salt. Cook until the tops of the whites are set but the yolks are still runny, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If necessary, return chili butter to the stove over low heat until melted and bubbly, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide garlicky yogurt between bowls or plates. Place eggs on top of the yogurt, top with chives, and drizzle with warm chili butter just before serving. Enjoy with toasted pita bread for dipping!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "431.84 kcal",
+    "carbohydrateContent": "42.97 g",
+    "cholesterolContent": "198.65 mg",
+    "fatContent": "16.37 g",
+    "fiberContent": "4.97 g",
+    "proteinContent": "30.88 g",
+    "saturatedFatContent": "8.03 g",
+    "sodiumContent": "414.75 mg",
+    "sugarContent": "6.76 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "1.94 g"
+  }
+}

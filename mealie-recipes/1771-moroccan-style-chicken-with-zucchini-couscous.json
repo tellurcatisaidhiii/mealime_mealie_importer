@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Moroccan Style Chicken with Zucchini & Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/moroccan-style-chicken-zucchini-couscous/1771",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/89/presentation_de6c7ae9-2306-4b5a-b9f4-bf9656d842f7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "4 tomatoes",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ⅓ cups whole wheat couscous",
+    "2 tbsp virgin coconut oil",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tsp honey",
+    "½ tsp cinnamon",
+    "½ tsp cumin",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 small bunch cilantro",
+    "cinnamon, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash zucchini and tomatoes. Halve zucchini lengthwise, then slice crosswise into half rounds. Medium dice tomatoes. Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, bring broth to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add chicken and cook until lightly browned but not cooked through, 1-2 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pan to stove and add more oil. Add onion, garlic, and zucchini. Stirring frequently, cook until vegetables begin to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to pan. Add tomatoes, honey, cinnamon, cumin, salt, and pepper. Stir to combine and bring to a boil. Reduce heat, cover, and cook until chicken is cooked through and zucchini is tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add ½ to pan (save the rest for garnishing) while the ingredients cook."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover couscous and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place couscous on a plate, top with chicken and sauce, and garnish with remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.72 kcal",
+    "carbohydrateContent": "61.72 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "25.05 g",
+    "fiberContent": "11.14 g",
+    "proteinContent": "57.63 g",
+    "saturatedFatContent": "14.88 g",
+    "sodiumContent": "283.55 mg",
+    "sugarContent": "10.16 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "2.9 g"
+  }
+}

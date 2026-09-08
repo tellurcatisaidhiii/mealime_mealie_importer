@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon, Cream Cheese & Cucumber Roll-Ups with Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-cream-cheese-cucumber-roll-ups-side-salad/20531",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2337/presentation_94faea49-1235-4ca0-8af9-b38ec1e577ec.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "2 English cucumbers",
+    "2 yellow bell peppers",
+    "2 heads butter (Boston) lettuce",
+    "1 (8 oz) block cream cheese",
+    "4 cloves garlic",
+    "½ cup plain Greek yogurt",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 large flour tortillas",
+    "2 (4 oz) pkgs smoked salmon",
+    "4 tsp extra virgin olive oil",
+    "2 tsp white wine vinegar",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces and place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the cream cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl. Use the back of a spoon to soften and combine the cream cheese mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl. Add yogurt, salt, and pepper; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumbers lengthwise, then cut crosswise into (thin) half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay tortillas on a flat surface. Using a spatula, spread cream cheese mixture evenly over each tortilla."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top tortillas with half of the cucumbers (reserve remaining cucumbers for the salad) and the salmon; roll tightly to close and cut crosswise into pieces. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add reserved cucumbers to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and thinly slice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce leaves into bite-sized pieces; add to the bowl, along with the pine nuts, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roll-ups and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "In addition to being absolutely scrumptious, these smoked salmon roll-ups are just plain fun",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.72 kcal",
+    "carbohydrateContent": "51.69 g",
+    "cholesterolContent": "71.84 mg",
+    "fatContent": "42.96 g",
+    "fiberContent": "5.5 g",
+    "proteinContent": "27.38 g",
+    "saturatedFatContent": "14.61 g",
+    "sodiumContent": "1758.83 mg",
+    "sugarContent": "13.48 g",
+    "transFatContent": "1.43 g",
+    "unsaturatedFatContent": "8.69 g"
+  }
+}

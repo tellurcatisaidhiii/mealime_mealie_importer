@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Egg Salad Pita Wrap with Avocado & Alfalfa Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-egg-salad-pita-wrap-avocado-alfalfa-sprouts/30881",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3460/presentation_8e8ba42b-11f6-4888-9cb8-1446c8b2da22.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "1 avocado",
+    "1 (3 oz) pkg alfalfa sprouts",
+    "3 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "1 tsp dill, dried",
+    "½ tsp curry powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "6 hard-cooked eggs, peeled",
+    "2 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Place in a medium bowl along with mayo, Dijon, and spices. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and small dice. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop eggs. Add to the bowl and stir to combine the egg salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pita in half and carefully open the pockets. Divide egg salad and sprouts between pockets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pita pockets between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "353.55 kcal",
+    "carbohydrateContent": "24.47 g",
+    "cholesterolContent": "244.64 mg",
+    "fatContent": "23.84 g",
+    "fiberContent": "6.72 g",
+    "proteinContent": "13.49 g",
+    "saturatedFatContent": "4.69 g",
+    "sodiumContent": "265.96 mg",
+    "sugarContent": "1.94 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "7.12 g"
+  }
+}

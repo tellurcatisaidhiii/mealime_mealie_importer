@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Oven-Baked BBQ Chicken with Lime & Cilantro Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/oven-baked-bbq-chicken-lime-cilantro-slaw/7298",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/839/presentation_c011c7db-0858-466d-a3d9-73ac2be8f06a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "2 limes",
+    "1 small head red cabbage",
+    "4 cloves garlic",
+    "½ cup ketchup",
+    "4 tsp brown sugar",
+    "2 tsp soy sauce",
+    "1 tsp apple cider vinegar",
+    "1 tsp chili-garlic sauce",
+    "2 ½ lb chicken drumsticks",
+    "2 tsp extra virgin olive oil",
+    "2 tsp honey",
+    "½ tsp salt",
+    "1 tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F and position a rack in the center. Line a sheet pan with aluminum foil (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ketchup, sugar, soy sauce, vinegar, and chili-garlic sauce to the bowl with the garlic and whisk together; add the chicken drumsticks and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the ​chicken out in a single layer on the prepared sheet pan, setting aside any marinade remaining in the bowl. Place in the oven and roast for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice the limes into a large bowl; add oil, honey, cilantro, green onion, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise into shreds. Add cabbage to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the chicken from the oven, flip each drumstick, then spoon on the remaining marinade. Return chicken to the oven and bake until cooked through, about 15 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide slaw and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.99 kcal",
+    "carbohydrateContent": "32.79 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "28.84 g",
+    "fiberContent": "4.68 g",
+    "proteinContent": "55.12 g",
+    "saturatedFatContent": "7.35 g",
+    "sodiumContent": "631.08 mg",
+    "sugarContent": "20.66 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "5.99 g"
+  }
+}

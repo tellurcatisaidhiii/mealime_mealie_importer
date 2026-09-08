@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open Face Turmeric Tofu Scramble Buns with Tomato & Curry Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-face-turmeric-tofu-scramble-buns-tomato-curry-mayo/27344",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3098/presentation_363ca1ce-f07b-4020-a4ad-3b628fe115a0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "⅓ cup mayonnaise",
+    "1 tsp curry powder",
+    "¼ tsp garlic powder",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 green bell peppers",
+    "1 small bunch green onions (scallions)",
+    "2 tomatoes",
+    "4 tsp extra virgin olive oil",
+    "½ tsp turmeric, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo and spices in a small bowl. Stir to combine the curry mayo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and cut green onions crosswise into thin pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper and green onion; cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble the tofu with your fingers into the skillet, then season with spices. Continue to cook, stirring occasionally, until tofu is warmed through and golden, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide buns between plates and spread with curry mayo; top with tomato slices and tofu scramble. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "489.06 kcal",
+    "carbohydrateContent": "29.54 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "33.26 g",
+    "fiberContent": "6.33 g",
+    "proteinContent": "24.3 g",
+    "saturatedFatContent": "4.68 g",
+    "sodiumContent": "272.46 mg",
+    "sugarContent": "9.23 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "12.1 g"
+  }
+}

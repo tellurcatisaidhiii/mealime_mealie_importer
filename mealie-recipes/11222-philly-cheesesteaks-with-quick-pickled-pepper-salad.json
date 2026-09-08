@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Philly Cheesesteaks with Quick-Pickled Pepper Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/philly-cheesesteaks-quick-pickled-pepper-salad/11222",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1299/presentation_6c3d550f-4dd5-4ee9-99e5-b72c82b3f330.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 yellow bell pepper",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 tsp extra virgin olive oil",
+    "½ (8 oz) block cheddar cheese",
+    "¼ cup red wine vinegar",
+    "4 tsp honey",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "4 tsp all-purpose flour",
+    "¼ tsp onion powder",
+    "¼ tsp garlic powder",
+    "8 fl oz (1 cup) whole milk",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler. Line a large baking sheet pan with aluminum foil. Turn on overhead exhaust fan or open a window (this may get a little smoky)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell peppers into thin strips, transfer to the baking sheet, and drizzle with oil. Place in the oven and broil, until peppers are soft and lightly charred around the edges, 4-5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine vinegar, honey, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked peppers to the bowl with the dressing and stir to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steaks dry with paper towels and place on the baking sheet used for the peppers. Drizzle with oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place steaks in the oven and broil, flipping halfway through, until desired doneness, 8-10 minutes for medium. Remove from oven and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, whisk together flour, spices, and half of the milk in a small saucepan. Heat over medium, whisking frequently, until thick, about 2 minutes. Pour in remaining milk and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the milk is steaming, remove from heat, and add the cheese. Continue whisking until the cheese has melted, creating a thick sauce, about 3 minutes; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl with the peppers and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split and toast the buns, if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain. Fill buns with steak and drizzle with cheese sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cheesesteaks and mixed greens between plates. Top greens with roasted peppers and dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.08 kcal",
+    "carbohydrateContent": "36.17 g",
+    "cholesterolContent": "138.8 mg",
+    "fatContent": "38.43 g",
+    "fiberContent": "5.39 g",
+    "proteinContent": "52.26 g",
+    "saturatedFatContent": "16.99 g",
+    "sodiumContent": "502.68 mg",
+    "sugarContent": "17.8 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "2.96 g"
+  }
+}

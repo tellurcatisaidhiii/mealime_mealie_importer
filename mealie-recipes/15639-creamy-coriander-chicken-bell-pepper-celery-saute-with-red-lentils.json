@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Coriander Chicken, Bell Pepper & Celery Sauté with Red Lentils",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-coriander-chicken-bell-pepper-celery-saute-red-lentils/15639",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1825/presentation_20c7623a-a796-42fe-be04-26b11aa44ba9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup red lentils, dried",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "4 green bell peppers",
+    "4 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp coriander, ground",
+    "⅛ tsp cayenne pepper",
+    "1 (14.5 oz) can diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 fl oz (½ cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse lentils under cold water; drain and transfer to a medium saucepan. Add broth, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook until tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add chicken and sauté until cooked through, 3-4 minutes. Using a slotted spoon, transfer chicken to a plate, cover with aluminum foil, and set aside. (Reserve skillet with cooking juices for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim, seed, and small dice bell peppers. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl (reserving a small handful for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add veggies and spices to the skillet; cook, stirring often, until veggies begin to soften, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and broth to the skillet. Reduce heat to low and simmer, stirring occasionally, until sauce thickens, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet, stir to combine, and simmer until heated through, 2-3 minutes. Remove from heat and stir in cream."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lentils and chicken sauté between bowls. Garnish with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This creamy chicken dish is so comforting and tasty it will easily be a family favorite",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.71 kcal",
+    "carbohydrateContent": "47.31 g",
+    "cholesterolContent": "164.93 mg",
+    "fatContent": "29.84 g",
+    "fiberContent": "11.01 g",
+    "proteinContent": "56.71 g",
+    "saturatedFatContent": "10.06 g",
+    "sodiumContent": "204.11 mg",
+    "sugarContent": "8.51 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "3.35 g"
+  }
+}

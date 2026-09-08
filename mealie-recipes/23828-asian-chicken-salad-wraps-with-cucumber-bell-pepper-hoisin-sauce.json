@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Chicken Salad Wraps with Cucumber, Bell Pepper & Hoisin Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-chicken-salad-wraps-cucumber-bell-pepper-hoisin-sauce/23828",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2679/presentation_9f37c312-f6d2-4b87-bfb4-79914345b65d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "1 orange bell pepper",
+    "2 hearts romaine hearts",
+    "½ cup hoisin sauce",
+    "⅛ tsp black pepper",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "12 small flour tortillas",
+    "2 tsp sesame seeds",
+    "¼ cup hoisin sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into a large bowl. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the lime juice along with hoisin sauce and black pepper. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell pepper crosswise, then slice into thin strips. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, add to the bowl, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates, fill with chicken salad, and sprinkle with sesame seeds. Serve with lime wedges for squeezing and additional hoisin sauce for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These delicious wraps are loaded with veggies to keep things light and fresh",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.51 kcal",
+    "carbohydrateContent": "77.61 g",
+    "cholesterolContent": "150.7 mg",
+    "fatContent": "17.3 g",
+    "fiberContent": "6.73 g",
+    "proteinContent": "46.55 g",
+    "saturatedFatContent": "4 g",
+    "sodiumContent": "1933.84 mg",
+    "sugarContent": "23.1 g",
+    "transFatContent": "1.02 g",
+    "unsaturatedFatContent": "3.92 g"
+  }
+}

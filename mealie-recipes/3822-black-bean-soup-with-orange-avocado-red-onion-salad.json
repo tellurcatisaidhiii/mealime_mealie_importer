@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Soup with Orange, Avocado & Red Onion Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-soup-orange-avocado-red-onion-salad/3822",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/530/presentation_bcbfe13d-0c01-42ea-ba01-8ab1c5b39611.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "2 oranges",
+    "2 avocados",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "1 tbsp extra virgin olive oil",
+    "2 clove garlic",
+    "1 tsp cumin",
+    "½ tsp crushed red pepper",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 (15 oz) cans black beans",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Small dice the peppers and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice ½ of the onion (cut into ¼-inch pieces) and add to the bowl with the peppers, then thinly slice the other ½ into quarter-rings and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and bell peppers to the saucepan; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, cumin, and crushed red pepper to the saucepan; cook, stirring constantly, until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the broth and beans (with their liquid) to the saucepan; season with salt and pepper. Increase the heat to high and bring to a boil. Once boiling, reduce to a simmer, cover, and cook for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup cooks, using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut a small piece off both orange ends to reveal the flesh; place the oranges on one end and, from top to bottom, slice off the skin and pith. Halve the oranges lengthwise, then slice crosswise into ¼-inch-thick half-rounds and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; thinly slice the flesh crosswise (without piercing the skin) and scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a small bowl (that will be used to make the dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lime juice, add olive oil, honey, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using an immersion (hand) blender, purée the soup until the desired consistently is reached."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls, top with spoonfuls of Greek yogurt, and garnish with some of the cilantro. Arrange the orange slices, avocado, and remaining onion on plates. Drizzle the salad with the dressing and garnish with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "551.16 kcal",
+    "carbohydrateContent": "62.78 g",
+    "cholesterolContent": "1.53 mg",
+    "fatContent": "27.39 g",
+    "fiberContent": "24.19 g",
+    "proteinContent": "21.65 g",
+    "saturatedFatContent": "4.12 g",
+    "sodiumContent": "585.43 mg",
+    "sugarContent": "12.96 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.87 g"
+  }
+}

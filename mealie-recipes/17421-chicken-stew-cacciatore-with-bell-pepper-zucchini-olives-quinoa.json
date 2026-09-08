@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Stew (Cacciatore) with Bell Pepper, Zucchini, Olives & Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-stew-cacciatore-bell-pepper-zucchini-olives-quinoa/17421",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2067/presentation_79a911c0-1d7d-4eb0-a7f3-e3e2fbbe0694.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp cornstarch",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "3 tbsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "⅓ cup Kalamata olives, pitted",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion; peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; trim and quarter zucchini lengthwise, then cut crosswise into ¼-inch thick pieces. Add both to the bowl with the onion and garlic; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into bite-sized pieces. Sprinkle with cornstarch and season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add chicken and cook, stirring occasionally, until golden, 3-4 minutes. (The chicken will not be cooked all the way through.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies and spices to the pot with the chicken; continue to cook, stirring occasionally, until veggies soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, roughly chop olives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add tomatoes, broth, and olives to the pot; stir to combine and bring to a boil. Once boiling, reduce heat to low and simmer, stirring occasionally, until stew has thickened and chicken is cooked through, 6-8 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the stew is simmering, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the stew is done, add half of the basil to the pot; stir to combine and remove from heat. (Reserve remaining basil for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa and chicken stew between bowls; top with reserved basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Made with tender chicken thighs, this classic Italian dish has all the flavor and depth of a slow-cooked recipe",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.76 kcal",
+    "carbohydrateContent": "52.82 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "27.76 g",
+    "fiberContent": "10.47 g",
+    "proteinContent": "58.69 g",
+    "saturatedFatContent": "4.77 g",
+    "sodiumContent": "501.16 mg",
+    "sugarContent": "14.31 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "5.27 g"
+  }
+}

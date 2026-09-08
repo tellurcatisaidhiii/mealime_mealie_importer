@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Classic Lentil Soup with Zucchini, Carrot, Celery & Breadsticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/classic-lentil-soup-zucchini-carrot-celery-breadsticks/14228",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1671/presentation_3b64bf35-73e6-4d4b-bd7f-e4cae9be48b3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "4 medium carrots",
+    "2 sticks celery",
+    "2 medium zucchini squash",
+    "1 ⅓ cups green lentils, dried",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 tsp Italian seasoning",
+    "1 ½ tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp rosemary, dried",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 flatbreads or naan",
+    "1 tsp red wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse lentils under cold water; drain and transfer to the pot with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, diced tomatoes, and spices to the pot; stir to combine, cover, and bring soup to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is heating, peel, trim, and slice carrots crosswise into ¼-inch pieces. Trim and slice celery crosswise into ¼-inch pieces. Add both to the soup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice zucchini; add to the soup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add half the garlic to the soup (reserving the rest for the bread sticks) and stir to combine. Once the soup comes to a boil, reduce heat to a simmer, cover, and cook until veggies and lentils are tender, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place reserved garlic in a small bowl along with oil and spices; stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle garlic oil over the flatbreads; cut into 1½-inch wide strips and transfer to a baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake until crispy, 8-10 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add vinegar and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with breadsticks on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Lentil soup is one the most nourishing dishes there is, which is why we love it so much. And breadsticks just make any day a little better...",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.42 kcal",
+    "carbohydrateContent": "94.03 g",
+    "cholesterolContent": "18.61 mg",
+    "fatContent": "23.46 g",
+    "fiberContent": "15.65 g",
+    "proteinContent": "35.16 g",
+    "saturatedFatContent": "7.09 g",
+    "sodiumContent": "456.9 mg",
+    "sugarContent": "15.21 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "3.07 g"
+  }
+}

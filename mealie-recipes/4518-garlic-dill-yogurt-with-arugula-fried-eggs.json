@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic Dill Yogurt with Arugula & Fried Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-dill-yogurt-arugula-fried-eggs/4518",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/665/presentation_919dc31c-2d30-4ea1-a8dc-b4b8253a2621.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 small bunches fresh dill",
+    "2 (5 oz) pkgs baby arugula",
+    "½ cup walnuts",
+    "1 tbsp butter, unsalted",
+    "⅛ tsp crushed red pepper",
+    "1 tbsp virgin coconut oil",
+    "8 eggs",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp salt",
+    "2 flatbreads or naan"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely chop walnuts. Toast walnuts until fragrant (2-4 minutes). Stir in red pepper flakes and butter until melted. Set walnuts aside in a bowl and return skillet to the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack the eggs into the skillet. Cook until the tops of the whites are set but the yolks are still runny, 3 to 4 minutes. Once done, separate the eggs. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends of the garlic; peel and mince or press the garlic. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the dill leaves off the stems; discard the stems and mince the leaves. Add to the medium bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add plain yogurt, olive oil, salt and pepper to the medium bowl and stir until smooth and well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, toss arugula with remaining olive oil and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast flatbread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide yogurt, flat bread, arugula, and eggs between plates. Top with walnuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "641.66 kcal",
+    "carbohydrateContent": "35.55 g",
+    "cholesterolContent": "356.77 mg",
+    "fatContent": "44.74 g",
+    "fiberContent": "3.4 g",
+    "proteinContent": "27 g",
+    "saturatedFatContent": "14.69 g",
+    "sodiumContent": "390.32 mg",
+    "sugarContent": "5.92 g",
+    "transFatContent": "0.43 g",
+    "unsaturatedFatContent": "9.94 g"
+  }
+}

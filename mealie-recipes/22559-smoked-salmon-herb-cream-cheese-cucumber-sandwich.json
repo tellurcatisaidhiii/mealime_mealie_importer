@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon, Herb Cream Cheese & Cucumber Sandwich",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-herb-cream-cheese-cucumber-sandwich/22559",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2555/presentation_5df2b5b1-5b5e-4f1b-9602-e386f1b15568.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "⅔ (8 oz) block cream cheese",
+    "½ small pkg chives",
+    "¼ tsp dill, dried",
+    "⅛ tsp black pepper",
+    "1 English cucumber",
+    "8 slices whole grain bread",
+    "1 (4 oz) pkg smoked salmon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop chives into small pieces. Add to the bowl with the cream cheese along with dill and pepper. Using the back of a spoon, mash and combine the herb cream cheese. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and peel cucumber; slice crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread on a flat surface. Divide the herb cream cheese between the slices and spread out in an even layer. Layer half of the slices with cucumber and salmon, then close sandwiches with remaining slices of bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, slice sandwiches in half and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This tastes like it should be more complicated... but it really is that easy and delicious",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "339.44 kcal",
+    "carbohydrateContent": "32.39 g",
+    "cholesterolContent": "44.71 mg",
+    "fatContent": "16.6 g",
+    "fiberContent": "4.81 g",
+    "proteinContent": "16.08 g",
+    "saturatedFatContent": "8.41 g",
+    "sodiumContent": "976.76 mg",
+    "sugarContent": "5.55 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "1.9 g"
+  }
+}

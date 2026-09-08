@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Turkey Burger\" Salad with Avocado, Tomato, Cheddar & Thousand Island",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-burger-salad-avocado-tomato-cheddar-thousand-island/15585",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1820/presentation_1125a8c2-15d3-4535-bad0-94491c5f8317.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "1 avocado",
+    "2 heads romaine lettuce",
+    "2 cloves garlic",
+    "2 tbsp capers",
+    "½ cup plain Greek yogurt",
+    "⅓ cup ketchup",
+    "¼ cup mayonnaise",
+    "2 tbsp red wine vinegar",
+    "2 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "1 ½ tsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "1 tsp chili powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; mince capers. Place both in a small bowl along with yogurt, ketchup, mayo, vinegar, water, salt, and pepper; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the plate with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado; slice crosswise while still in the skin and scoop out with a spoon. Add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese and add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince additional garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add ground turkey, garlic, and spices to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear romaine leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the romaine between plates or bowls; top with tomato, avocado, cheese, and turkey crumble. Sprinkle with green onions and serve with dressing on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "If you're a fan of the classic taco salad, this is a must try! It's like a deconstructed turkey burger without the bun and dressed with a classic creamy dressing.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.86 kcal",
+    "carbohydrateContent": "31.76 g",
+    "cholesterolContent": "156.98 mg",
+    "fatContent": "44.59 g",
+    "fiberContent": "12.88 g",
+    "proteinContent": "50.76 g",
+    "saturatedFatContent": "12.3 g",
+    "sodiumContent": "571.59 mg",
+    "sugarContent": "14.64 g",
+    "transFatContent": "0.57 g",
+    "unsaturatedFatContent": "12.4 g"
+  }
+}

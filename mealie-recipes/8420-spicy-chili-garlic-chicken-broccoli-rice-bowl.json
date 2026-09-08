@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Chili-Garlic Chicken & Broccoli Rice Bowl",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-chili-garlic-chicken-broccoli-rice-bowl/8420",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/950/presentation_1ee0e9cb-9d08-4840-9af0-ccbf54de453b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cups basmati rice",
+    "4 cup water",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ cup cornstarch",
+    "2 cloves garlic",
+    "2 crowns broccoli",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp honey",
+    "2 tbsp chili-garlic sauce",
+    "1 tsp rice vinegar",
+    "1 tsp toasted sesame oil",
+    "1 small bunch green onions (scallions)",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F and position rack in the center."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid for the rice comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Add to a medium bowl and sprinkle with cornstarch and salt; toss to coat. Add chicken to one half of a large baking sheet, then place in the oven and bake for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli. Separate into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the chicken from the oven and toss; add broccoli to the other half of the baking sheet. Drizzle broccoli with sesame oil and season with salt and pepper. Return tray to the oven until chicken and broccoli are cooked, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add honey, chili-garlic sauce, vinegar, and sesame oil to the bowl with the garlic; whisk until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green onions, trim off and discard the ends; cut the onions crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done add to the bowl with the sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, chicken, and broccoli between bowls. Top with green onions and sesame seeds and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "713.77 kcal",
+    "carbohydrateContent": "99.98 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "12.2 g",
+    "fiberContent": "4.88 g",
+    "proteinContent": "48.4 g",
+    "saturatedFatContent": "2.14 g",
+    "sodiumContent": "117 mg",
+    "sugarContent": "11.74 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.76 g"
+  }
+}

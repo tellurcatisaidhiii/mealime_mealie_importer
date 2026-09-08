@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Short-Cut Spanakopita with Greek Tomato-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/short-cut-spanakopita-greek-tomato-cucumber-salad/9162",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1055/presentation_a995046c-299b-4dc7-8f51-e88c78bf2857.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 (5 oz) pkgs baby spinach",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small bunch fresh dill",
+    "2 tomatoes",
+    "1 English cucumber",
+    "1 medium red onion",
+    "2 tbsp red wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "½ (8 oz) block cheddar cheese",
+    "2 (4 oz) pkgs crumbled feta cheese",
+    "4 tsp extra virgin olive oil",
+    "½ tsp oregano",
+    "¼ tsp black pepper",
+    "⅛ tsp salt",
+    "4 large flour tortillas",
+    "½ cup Kalamata olives, pitted",
+    "½ tsp salt",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice ⅓ of the onion; transfer to a medium bowl. Add vinegar and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince remaining onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the minced onion and cook, stirring often, until softened, 4-5 minutes. Transfer to a large bowl. Save skillet for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the pot comes to a boil, remove lid, add the spinach and stir for a few seconds. Cook the spinach, uncovered, until wilted, 30-60 seconds. Once done, drain the spinach in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley and dill leaves off the stems; discard the stems and mince the leaves. Add both to the bowl with the cooked onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the cheddar and add to the bowl with the cooked onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using your hands, squeeze as much water from the spinach as you can, then transfer to a cutting board. Roughly chop spinach and add to the bowl with the cooked onion. Add feta, oil, and spices to the bowl and mix with your hands to thoroughly combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the pies, lay the tortillas on a flat surface and divide the spinach mixture between them; press the mixture firmly onto one half of each tortilla; fold in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean and return to medium heat. Add oil and swirl to coat. Cooking in batches if necessary, lay the assembled pies in the pan. Cook until golden, 2-3 minutes per side. Remove from the heat and slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut the tomatoes into wedges. Peel and trim the ends of the cucumber, then thinly slice into rounds. Add to the bowl with the sliced onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olives, oil, and spices to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach pie and cucumber-tomato salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Wraps",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.3 kcal",
+    "carbohydrateContent": "50.31 g",
+    "cholesterolContent": "79.23 mg",
+    "fatContent": "43 g",
+    "fiberContent": "7.44 g",
+    "proteinContent": "25.95 g",
+    "saturatedFatContent": "16.7 g",
+    "sodiumContent": "1546.65 mg",
+    "sugarContent": "10.19 g",
+    "transFatContent": "1.71 g",
+    "unsaturatedFatContent": "3.17 g"
+  }
+}

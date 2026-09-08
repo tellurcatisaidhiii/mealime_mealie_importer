@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Zucchini & Veggie Wraps with Garlic Hummus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-zucchini-veggie-wraps-garlic-hummus/11318",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1305/presentation_fceede34-96d0-4aa6-ae96-8eb163a013f1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 lemon",
+    "2 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "1 medium red onion",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "4 cloves garlic",
+    "⅓ cup water",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp tahini",
+    "½ tsp paprika",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends and slice zucchini lengthwise into ¼-inch thick planks. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into rings; add to the bowl with the zucchini. Add oil and salt; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add the veggies (working in batches if necessary) and cook until tender, 3-4 minutes per side. Return veggies to the bowl and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans; transfer to a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the blender. Add water, oil, tahini, paprika, and salt. Blend on high for several minutes until smooth. Add more water, one tbsp at a time, if needed, to reach desired consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and spread evenly with hummus. Divide zucchini, onion, tomato, and lettuce between them; roll tightly to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill pan to medium-high heat. Once the grill pan is hot, coat the bottom with oil. Place wraps on the grill and cook, rotating every 1-2 minutes, until tortillas are crispy and golden. Cut each wrap in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wraps between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.58 kcal",
+    "carbohydrateContent": "72.86 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.64 g",
+    "fiberContent": "12.82 g",
+    "proteinContent": "18.05 g",
+    "saturatedFatContent": "4.51 g",
+    "sodiumContent": "719.1 mg",
+    "sugarContent": "9.3 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "6.05 g"
+  }
+}

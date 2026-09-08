@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Carrot Salad Lettuce Wraps with Hard-Boiled Eggs, Mayo & Capers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/carrot-salad-lettuce-wraps-hard-boiled-eggs-mayo-capers/30458",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3394/presentation_53acaa5f-1f80-4af0-9551-7d02ee81413f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "12 eggs",
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "6 medium carrots",
+    "1 head butter (Boston) lettuce",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp honey",
+    "1 ½ tsp Dijon mustard",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp salt",
+    "½ cup mayonnaise",
+    "4 tsp water",
+    "⅛ tsp salt",
+    "2 tbsp capers",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a medium bowl. Add oil, honey, Dijon, and spices, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots. Add to the bowl, stir to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve the eggs. Season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, water, and additional salt in a small bowl. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with carrot salad and eggs. Spoon mayo sauce over eggs, top with capers, and season with pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "558.54 kcal",
+    "carbohydrateContent": "19.1 g",
+    "cholesterolContent": "509.31 mg",
+    "fatContent": "46.17 g",
+    "fiberContent": "3.96 g",
+    "proteinContent": "19.13 g",
+    "saturatedFatContent": "9.28 g",
+    "sodiumContent": "324.1 mg",
+    "sugarContent": "10.91 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "16.69 g"
+  }
+}

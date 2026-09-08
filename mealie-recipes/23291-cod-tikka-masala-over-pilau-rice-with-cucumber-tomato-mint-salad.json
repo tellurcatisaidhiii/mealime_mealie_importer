@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cod Tikka Masala over Pilau Rice with Cucumber, Tomato & Mint Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cod-tikka-masala-over-pilau-rice-cucumber-tomato-mint-salad/23291",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2605/presentation_90868fcc-bf40-4350-960a-60de346b05a2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "1 tsp turmeric, ground",
+    "½ tsp salt",
+    "2 (1 inch) pieces ginger root",
+    "1 lemon",
+    "1 small pkg fresh mint",
+    "1 English cucumber",
+    "2 pints grape tomatoes",
+    "4 cloves garlic",
+    "3 tbsp virgin coconut oil",
+    "1 tbsp garam masala",
+    "1 tbsp cumin, ground",
+    "1 tsp salt",
+    "⅛ tsp cayenne pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "2 tsp brown sugar",
+    "1 ½ lb cod fillet",
+    "1 shallot",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water, turmeric, and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add ginger, garlic, and spices; cook, stirring often, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, cream, and sugar to the pot. Stir to combine the tikka masala sauce and bring to a simmer. Once simmering, continue to cook, stirring occasionally, until slightly thickened, 4-5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is cooking, pat cod dry with paper towels and cut into 2-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sauce is done, use a hand blender to purée until smooth. Alternatively, use a potato masher to crush the veggies (the sauce will be chunkier)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the sauce to medium-low heat. Add the cod and cook, stirring occasionally, until opaque and flesh flakes with a fork, 6-8 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince shallot. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add to the bowl along with salt and pepper, then stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rice between plates and top with cod tikka masala. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This colorful all-in-one Indian delight packs a punch of flavor",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.26 kcal",
+    "carbohydrateContent": "63.1 g",
+    "cholesterolContent": "161.46 mg",
+    "fatContent": "35.16 g",
+    "fiberContent": "8.38 g",
+    "proteinContent": "35.35 g",
+    "saturatedFatContent": "23.11 g",
+    "sodiumContent": "578.37 mg",
+    "sugarContent": "15.36 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "1.83 g"
+  }
+}

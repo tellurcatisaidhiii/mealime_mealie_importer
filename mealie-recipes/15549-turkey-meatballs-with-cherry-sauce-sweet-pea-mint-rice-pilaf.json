@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Meatballs with Cherry Sauce & Sweet Pea-Mint Rice Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-meatballs-cherry-sauce-sweet-pea-mint-rice-pilaf/15549",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1816/presentation_08fe0a03-3274-49b9-88b4-9e2d4f7c0010.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "½ tsp salt",
+    "1 small pkg fresh mint",
+    "2 cloves garlic",
+    "1 ½ lb ground turkey",
+    "2 eggs",
+    "⅔ cup panko bread crumbs",
+    "2 tsp parsley flakes",
+    "1 tsp sage, dried",
+    "1 tsp cinnamon, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "3 cup frozen cherries",
+    "½ cup water",
+    "1 tbsp honey",
+    "½ tsp rosemary, dried",
+    "2 cups frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick mint leaves off the stems; discard stems and mince the leaves. Place half in a medium bowl. (Reserve remaining mint for the rice.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the mint along with turkey, eggs, bread crumbs, and spices. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the turkey mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add meatballs and cook, turning occasionally, until browned on all sides and cooked through, 6-8 minutes. Once done, transfer to a clean plate (leaving cooking juices in the skillet) and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place cherries in a colander and rinse under hot water (from the tap) to thaw; transfer to a cutting board and roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium-high heat; add cherries, water, honey, and spices. Stir to combine and bring to a simmer; reduce heat to medium-low and cook, stirring occasionally, until the sauce has thickened slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return meatballs to the skillet and continue to cook, turning occasionally, until warmed through, about 3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place peas in the colander and rinse under hot water (from the tap) to thaw; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the rice is done, add peas and reserved mint; gently stir to combine the rice pilaf."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice pilaf, meatballs, and cherry sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Tart cherry sauce with a hint of rosemary and honey makes this dish an irresistible yes",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.81 kcal",
+    "carbohydrateContent": "73.3 g",
+    "cholesterolContent": "199.21 mg",
+    "fatContent": "23.74 g",
+    "fiberContent": "7.18 g",
+    "proteinContent": "45.95 g",
+    "saturatedFatContent": "5.49 g",
+    "sodiumContent": "284.33 mg",
+    "sugarContent": "19.4 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "5.51 g"
+  }
+}

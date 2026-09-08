@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken with Mustard Cream Sauce & Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-mustard-cream-sauce-spinach-salad/2478",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/280/presentation_a662d97d-3b53-4c10-8417-6c04283cfe1e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp butter, unsalted",
+    "2 shallots",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tbsp white wine vinegar",
+    "2 tbsp Dijon mustard",
+    "4 tbsp butter, unsalted",
+    "¼ tsp salt",
+    "2 (5 oz) pkg baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to skillet and swirl to coat bottom. Add chicken and cook until browned and cooked through, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once chicken has been transferred, reduce heat to medium. Add more butter and shallots; cook, stirring frequently, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and vinegar; scrape skillet to loosen any browned bits. Cook, stirring occasionally, until the liquid is reduced by about half, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Dijon and butter; stir until well combined and continue cooking for 1-2 minutes. Remove from heat and season with salt and freshly ground pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange spinach and chicken on a plate; drizzle with mustard sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "407 kcal",
+    "carbohydrateContent": "6.41 g",
+    "cholesterolContent": "170.59 mg",
+    "fatContent": "23.11 g",
+    "fiberContent": "2.33 g",
+    "proteinContent": "42.46 g",
+    "saturatedFatContent": "12.25 g",
+    "sodiumContent": "157.23 mg",
+    "sugarContent": "1.58 g",
+    "transFatContent": "0.73 g",
+    "unsaturatedFatContent": "1.69 g"
+  }
+}

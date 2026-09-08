@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Chicken with Crunchy Carrot, Asparagus, Avocado & Sesame Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-chicken-crunchy-carrot-asparagus-avocado-sesame-salad/25265",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2832/presentation_1b01b9d5-5e23-4aa8-9999-c3c721e593de.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 small bunches asparagus",
+    "4 medium carrots",
+    "1 avocado",
+    "4 cloves garlic",
+    "¼ cup soy sauce",
+    "4 tsp toasted sesame oil",
+    "4 tsp chili-garlic sauce",
+    "2 tsp pure maple syrup",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ cup mayonnaise",
+    "2 tbsp rice vinegar",
+    "2 tbsp sesame seeds",
+    "4 tsp soy sauce",
+    "1 tbsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Place both in a medium bowl along with soy sauce, oil, chili-garlic sauce, and maple syrup. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the bowl with the sauce and turn to coat. Transfer to a large baking dish and arrange in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and roast, flipping halfway though, until chicken is cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, vinegar, sesame seeds, oil, soy sauce, and chili-garlic sauce in a clean medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap (or cut) off woody ends of the asparagus; cut spears crosswise into thin coins. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into thin rounds. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and medium dice. Add to the bowl and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.6 kcal",
+    "carbohydrateContent": "22.93 g",
+    "cholesterolContent": "222.32 mg",
+    "fatContent": "40.67 g",
+    "fiberContent": "9.04 g",
+    "proteinContent": "52.44 g",
+    "saturatedFatContent": "7.22 g",
+    "sodiumContent": "299.54 mg",
+    "sugarContent": "8.89 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "14.75 g"
+  }
+}

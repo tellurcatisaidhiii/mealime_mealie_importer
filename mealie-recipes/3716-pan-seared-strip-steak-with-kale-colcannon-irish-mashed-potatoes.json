@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Strip Steak with Kale Colcannon (Irish Mashed Potatoes)",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-strip-steak-kale-colcannon-irish-mashed-potatoes/3716",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/496/presentation_357d497c-742d-4552-918e-7f45883ab584.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "2 bunches kale",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tbsp butter, unsalted",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter the potatoes; transfer to a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cover the potatoes with hot water (from the tap); bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the center stems from the kale leaves; slice the leaves crosswise into ⅛-inch strips and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat dry the steak with paper towels and place on a plate. Season the steak generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, reduce the heat to medium and cook until the potatoes are tender when pierced with a knife, 15 to 20 minutes. Once done, drain the potatoes and return to the saucepan; cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak cooks, trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the steak has been transferred, reduce the heat to medium. Add the garlic and kale; season with salt and pepper. Cook, stirring frequently, until the kale is wilted, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter, broth, salt, and pepper to the potatoes; mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale to the saucepan and mash with the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the colcannon and steak between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Irish",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.63 kcal",
+    "carbohydrateContent": "43.59 g",
+    "cholesterolContent": "134.26 mg",
+    "fatContent": "38.82 g",
+    "fiberContent": "6.92 g",
+    "proteinContent": "43.78 g",
+    "saturatedFatContent": "20.15 g",
+    "sodiumContent": "165.34 mg",
+    "sugarContent": "3.43 g",
+    "transFatContent": "1.83 g",
+    "unsaturatedFatContent": "2.09 g"
+  }
+}

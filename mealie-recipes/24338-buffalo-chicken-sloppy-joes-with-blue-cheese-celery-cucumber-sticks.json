@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Buffalo Chicken Sloppy Joes with Blue Cheese, Celery & Cucumber Sticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/buffalo-chicken-sloppy-joes-blue-cheese-celery-cucumber-sticks/24338",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2716/presentation_ff58b742-ffdf-4ec2-b9e3-c46cb8070c86.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "1 (10 oz) bag shredded carrots",
+    "½ tsp salt",
+    "4 sticks celery",
+    "1 English cucumber",
+    "2 (8 oz) cans tomato sauce",
+    "¼ cup hot sauce",
+    "4 whole grain buns or rolls",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "⅓ cup blue cheese dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, chicken, carrots, and salt; cook, breaking the meat apart with a spoon, until the carrots are softened and chicken is browned and crumbly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and halve celery lengthwise; cut crosswise into 3-inch long pieces. Place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and quarter cucumber lengthwise; cut crosswise into 3-inch long pieces. Add to the plate with the celery and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, add tomato sauce and hot sauce to the skillet. Stir to combine and continue to cook until heated through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of each bun on a plate. Top with saucy chicken and blue cheese, then close with the top half of each bun. Serve with veggies and dressing on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "Get ready to add a new favorite to your dinner rotation with these buffalo chicken sloppy joes! The tender chicken is coated in tangy buffalo sauce and piled high on a soft bun, then topped with crumbly blue cheese and served alongside refreshing celery and cucumber sticks",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656 kcal",
+    "carbohydrateContent": "38.89 g",
+    "cholesterolContent": "149.57 mg",
+    "fatContent": "38.85 g",
+    "fiberContent": "8.62 g",
+    "proteinContent": "41.45 g",
+    "saturatedFatContent": "11.77 g",
+    "sodiumContent": "930.54 mg",
+    "sugarContent": "15.7 g",
+    "transFatContent": "0.96 g",
+    "unsaturatedFatContent": "10.55 g"
+  }
+}

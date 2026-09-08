@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Macaroni Salad with Bell Pepper, Carrot & Celery",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-macaroni-salad-bell-pepper-carrot-celery/23618",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2663/presentation_7eed2e81-acc8-42a1-94da-fad7f445c36d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "½ tsp salt",
+    "6 oz macaroni (elbow) pasta",
+    "½ cup plain Greek yogurt",
+    "¼ cup mayonnaise",
+    "1 tbsp red wine vinegar",
+    "1 tbsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp black pepper",
+    "2 sticks celery",
+    "2 medium carrots",
+    "1 red bell pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place yogurt, mayo, vinegar, Dijon, honey, and spices in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool; add to the bowl. Stir to combine the macaroni salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide macaroni salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This macaroni salad is sure to be your new best (snack) friend!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "321.55 kcal",
+    "carbohydrateContent": "42.45 g",
+    "cholesterolContent": "10.67 mg",
+    "fatContent": "12.52 g",
+    "fiberContent": "3.46 g",
+    "proteinContent": "9.86 g",
+    "saturatedFatContent": "2.02 g",
+    "sodiumContent": "84.08 mg",
+    "sugarContent": "8.36 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.8 g"
+  }
+}

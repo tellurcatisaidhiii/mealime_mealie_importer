@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Upside-Down Beef \"Cottage Pie\" with Spinach, Peas & Sweet Potato Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/upside-down-beef-cottage-pie-spinach-peas-sweet-potato-mash/23297",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2606/presentation_fcbecdd4-27fd-4014-bfe3-6447543f2399.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 (5 oz) pkg baby spinach",
+    "2 medium yellow onions",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "2 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp nutmeg, ground",
+    "½ tsp salt",
+    "½ tsp nutmeg, ground",
+    "1 cup frozen peas",
+    "4 tsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice sweet potatoes. Place in a medium saucepan, cover with hot water (from the tap), and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the saucepan is boiling, reduce heat to medium, cover, and simmer until sweet potatoes are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the onion and salt; cook, stirring occasionally until softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, peel, trim, and small dice carrots. Trim and small dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the onion is soft, add the carrot and celery. Cook, stirring occasionally, until tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, beef, and spices to the skillet. Cook, breaking the meat apart with a spoon, until the beef is browned and crumbly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sweet potatoes are done, drain and return to the pan. Add oil and spices; using a potato masher, mash until smooth. Cover to keep warm and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add peas and vinegar to the skillet. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine, and continue to cook until peas are warmed through, 1 minute more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sweet potato mash between plates or bowls; top with beef-veggie filling. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "We're flipping the script (and the dish!) with this homey, cozy take on a cottage pie",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.14 kcal",
+    "carbohydrateContent": "50.73 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "35.35 g",
+    "fiberContent": "9.77 g",
+    "proteinContent": "38.29 g",
+    "saturatedFatContent": "11.22 g",
+    "sodiumContent": "312.11 mg",
+    "sugarContent": "13.82 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "1.91 g"
+  }
+}

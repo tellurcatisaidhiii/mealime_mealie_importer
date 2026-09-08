@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Mushroom & Green Pea Skillet with Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-mushroom-green-pea-skillet-quinoa/2908",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/361/presentation_9d39ba61-0a6e-46cc-8c41-e46748c3a8b4.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) water",
+    "½ tsp salt",
+    "1 lb white mushrooms",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 shallots",
+    "2 cups frozen peas",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tbsp white wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine the quinoa, water, and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to a simmer and cover; cook for 15 minutes. Once cooked, remove from heat and let it stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the parsley leaves off the stems; discard the stems and mince the leaves. Transfer to a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the mushrooms and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallots; add to the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the green peas and transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat dry the chicken; holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the chicken with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the skillet and cook until browned, 1 to 2 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add the shallot and mushrooms to the skillet. Season with salt and black pepper. Cook, stirring frequently, until the mushrooms have softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the broth and vinegar to the skillet; let the liquid simmer for 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken back in the skillet and cook until it is cooked through, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peas and half of the parsley (save the rest for garnishing) to the skillet; stir until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the quinoa and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the quinoa between four plates (or two plates and two lunch containers) and top each with the chicken and vegetables. Sprinkle with the remaining parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "456.04 kcal",
+    "carbohydrateContent": "44.53 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "13.54 g",
+    "fiberContent": "8.21 g",
+    "proteinContent": "40.62 g",
+    "saturatedFatContent": "7.07 g",
+    "sodiumContent": "161.52 mg",
+    "sugarContent": "9.51 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

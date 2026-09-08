@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Buffalo Chicken Wraps with Kale, Carrot, Celery & Blue Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/buffalo-chicken-wraps-kale-carrot-celery-blue-cheese-salad/11915",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1385/presentation_256f5aab-da9a-41b1-8997-421ff7b5c8f0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp chili-garlic sauce",
+    "4 tsp apple cider vinegar",
+    "4 tsp honey",
+    "2 tsp Worcestershire sauce",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp butter, unsalted",
+    "1 bunch kale",
+    "4 medium carrots",
+    "4 sticks celery",
+    "1 cup plain Greek yogurt",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "2 tbsp water",
+    "2 tsp apple cider vinegar",
+    "½ tsp black pepper",
+    "⅛ tsp salt",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place chili-garlic sauce, vinegar, honey, Worcestershire, and spices in a medium bowl; whisk to combine the Buffalo sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets; cut each fillet crosswise into 1-inch thick strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and buffalo sauce to the skillet, tossing to coat. Cook, turning strips occasionally, until cooked through; 5-6 minutes. Remove skillet from the heat and set aside. (Reserve sauce bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and grate carrots; add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim celery and cut crosswise into ¼-inch pieces. Add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, blue cheese, water, Worcestershire, vinegar, and spices in the reserved bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and spread with half of the blue cheese dressing. Divide chicken and half of the salad between them; roll tightly to close and cut in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide wraps between plates. Serve with remaining salad and dressing on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.1 kcal",
+    "carbohydrateContent": "56.13 g",
+    "cholesterolContent": "163.89 mg",
+    "fatContent": "23.35 g",
+    "fiberContent": "5.46 g",
+    "proteinContent": "58.26 g",
+    "saturatedFatContent": "11.1 g",
+    "sodiumContent": "675.35 mg",
+    "sugarContent": "16.39 g",
+    "transFatContent": "1.2 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

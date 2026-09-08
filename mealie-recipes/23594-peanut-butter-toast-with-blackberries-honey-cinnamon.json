@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Butter Toast with Blackberries, Honey & Cinnamon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-butter-toast-blackberries-honey-cinnamon/23594",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2662/presentation_7c874500-56c0-4575-a0c7-8a8cc416ff54.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "4 slices whole grain bread",
+    "2 (6 oz) pkgs blackberries",
+    "½ cup natural peanut butter",
+    "4 tsp honey",
+    "⅛ tsp cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry blackberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread 2 tablespoons peanut butter over each slice of toast. Top with blackberries, drizzle with honey, and sprinkle with cinnamon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Who said that toast has to be boring!? This gourmet creation is the perfect between-meal pick-me-up",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "330.56 kcal",
+    "carbohydrateContent": "34.84 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "17.78 g",
+    "fiberContent": "9.1 g",
+    "proteinContent": "12.94 g",
+    "saturatedFatContent": "2.5 g",
+    "sodiumContent": "148.71 mg",
+    "sugarContent": "12.79 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "5.88 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Fried Rice with Carrots, Peas & Scallions",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-fried-rice-carrots-peas-scallions/4363",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/647/presentation_d44e7604-316a-463b-91bb-7ebe16d77267.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "4 medium carrots",
+    "1 small bunch green onions",
+    "2 (1 inch) pieces ginger root",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb ground turkey",
+    "2 eggs",
+    "1 cup frozen peas",
+    "4 tbsp soy sauce",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Small dice the carrots into ¼-inch cubes. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion into ¼-inch pieces. Add to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground turkey to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes. Once done, transfer to a bowl, leaving some of the juices in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the turkey has been transferred, add the carrots, onion, ginger, garlic, and peas to the skillet. Cook, stirring frequently, until the carrots are tender, 2 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Move the vegetables to one side of the skillet and pour the eggs on the other side. Scramble the eggs until cooked and mix with the vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the rice, turkey, ½ of the green onions (save the rest for garnishing), and soy sauce to the vegetables. Stir until well combined and heated through, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the fried rice between bowls and garnish with the remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "568.16 kcal",
+    "carbohydrateContent": "54.48 g",
+    "cholesterolContent": "199.21 mg",
+    "fatContent": "19.35 g",
+    "fiberContent": "5.24 g",
+    "proteinContent": "44.26 g",
+    "saturatedFatContent": "7.25 g",
+    "sodiumContent": "217.58 mg",
+    "sugarContent": "6.65 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "4.53 g"
+  }
+}

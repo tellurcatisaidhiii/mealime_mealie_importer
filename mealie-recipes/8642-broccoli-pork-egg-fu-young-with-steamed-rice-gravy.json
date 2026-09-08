@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broccoli Pork Egg Fu Young with Steamed Rice & Gravy",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broccoli-pork-egg-fu-young-steamed-rice-gravy/8642",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/975/presentation_55252066-9b11-42df-b85a-39e473e4acc9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 tbsp soy sauce",
+    "1 tsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "2 tbsp cornstarch",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ tsp salt",
+    "2 pork sausages",
+    "1 crown broccoli",
+    "½ lb white mushrooms",
+    "1 small bunch green onions (scallions)",
+    "1 medium yellow onion",
+    "2 tbsp toasted sesame oil",
+    "8 eggs",
+    "2 tsp rice vinegar",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Combine broth, soy sauce, vinegar, and oil in a medium saucepan. Cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine additional broth and corn starch in a small bowl; whisk to combine a smooth slurry. When broth in the saucepan comes to a boil, add slurry in a steady stream while whisking quickly. Let boil for 1 minute, then cover and reduce heat to low; simmer the gravy for 30 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove casings from sausages and roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the skillet is hot, add oil and swirl to coat the bottom. Add sausage to the skillet and cook, stirring often, until browned and cooked through, about 5 minutes. Once done, transfer sausage to a small bowl, leaving sausage drippings in the skillet. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mushrooms. Peel and thinly slice yellow onion into half rings; add both to the bowl with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high; position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove over high heat and add more oil. Add the vegetables and salt; cook, stirring often, until tender-crisp, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into a medium bowl; add vinegar, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir sausage back into the skillet with the veggies. Reduce heat to medium-high and pour egg mixture evenly over the top. Let cook, undisturbed, until the bottom and sides are firm but the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and cook until top is set and golden brown, 4-6 minutes. Remove from the oven and slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and egg fu young between dishes. Pour gravy over the egg fu young and top with green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Skillets & Sautés",
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "643.25 kcal",
+    "carbohydrateContent": "52.89 g",
+    "cholesterolContent": "365.58 mg",
+    "fatContent": "34.52 g",
+    "fiberContent": "3.58 g",
+    "proteinContent": "30.8 g",
+    "saturatedFatContent": "8.99 g",
+    "sodiumContent": "538.55 mg",
+    "sugarContent": "4.22 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "8.62 g"
+  }
+}

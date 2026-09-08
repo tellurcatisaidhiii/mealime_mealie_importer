@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Lemon Cod with Bean, Corn, Cucumber, Cilantro & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-lemon-cod-bean-corn-cucumber-cilantro-feta-salad/19896",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2263/presentation_e068cd5f-8b6b-4e18-a49d-8cad146531af.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 red bell peppers",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp honey",
+    "1 tsp garlic powder",
+    "1 tsp coriander, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb cod fillet",
+    "2 (15 oz) cans black beans",
+    "1 cup frozen corn",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler. Line a baking sheet pan with aluminum foil to make clean-up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into a medium bowl; add oil, honey, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat fish dry with paper towels and transfer to the baking sheet; drizzle with half of the dressing and turn to coat. (Set remaining dressing aside for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place fish in the oven and broil until the fish flakes easily with a fork, 8-10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in the colander, run under hot water (from the tap) to defrost, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then slice crosswise into thin half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with the feta, salt, and pepper; stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Flaky broiled cod served with a fresh and crunchy veggie salad",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.09 kcal",
+    "carbohydrateContent": "57.62 g",
+    "cholesterolContent": "105.09 mg",
+    "fatContent": "18.57 g",
+    "fiberContent": "17.41 g",
+    "proteinContent": "43.49 g",
+    "saturatedFatContent": "6.03 g",
+    "sodiumContent": "1287.57 mg",
+    "sugarContent": "12.97 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "2.38 g"
+  }
+}

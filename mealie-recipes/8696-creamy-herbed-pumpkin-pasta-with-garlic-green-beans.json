@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Herbed Pumpkin Pasta with Garlic Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-herbed-pumpkin-pasta-garlic-green-beans/8696",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/980/presentation_19457e33-3da5-4edf-a8d3-172d60fe695c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "8 cloves garlic",
+    "2 lb green beans",
+    "½ cup water",
+    "2 tsp extra virgin olive oil",
+    "4 tsp butter, unsalted",
+    "½ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp tomato paste",
+    "1 (15 oz) can pure pumpkin purée",
+    "16 fl oz (2 cups) whole milk",
+    "1 ½ tsp onion powder",
+    "1 tsp garlic powder",
+    "1 ½ tsp basil",
+    "2 oz Parmesan cheese",
+    "½ tsp crushed red pepper",
+    "basil, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green beans and trim ends."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water to a large skillet and bring to a boil, covered, over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, uncover and stir in the beans, oil, butter, and half the garlic. Simmer until beans are tender and water has evaporated, 4-5 minutes. Season with salt, then remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining garlic to the saucepan and cook for 1 minute, then add the tomato paste and cook for an additional 30 seconds, stirring frequently."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pumpkin, milk, and spices to the saucepan. Whisk to combine and let simmer for 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the parmesan cheese (reserving a small amount for garnish) and red pepper flakes to the saucepan; stir to combine. Remove from the heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pasta is done, drain and return to the large pot. Pour the sauce into the pot with the pasta and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta and green beans between plates. Top pasta with remaining Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "637.2 kcal",
+    "carbohydrateContent": "88.73 g",
+    "cholesterolContent": "32.15 mg",
+    "fatContent": "22.65 g",
+    "fiberContent": "12.31 g",
+    "proteinContent": "24.57 g",
+    "saturatedFatContent": "8.82 g",
+    "sodiumContent": "85.53 mg",
+    "sugarContent": "20.24 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "2.15 g"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Avocado-Dill Potato Salad with Asparagus, Edamame & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-avocado-dill-potato-salad-asparagus-edamame-pine-nuts/9144",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1052/presentation_05d9bc60-e845-4b45-aa5d-d5cc740254a2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium yellow potatoes",
+    "2 cups edamame",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 avocados",
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "2 small bunches asparagus",
+    "¼ cup water",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and chop the potatoes into ½-inch pieces. Place on a large baking sheet pan along with the edamame; drizzle with oil, season with salt and pepper, and spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the potatoes and edamame in the oven (it doesn't have to be fully heated) and bake until potatoes are fork-tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Slice thinly while still in skin, then scoop out into a large bowl. Mash well with a fork or potato masher."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the dill leaves off the stems; discard the stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into the bowl. Add water, salt, and pepper, and whisk to combine the dressing; add more water, 1 Tbsp at a time, if needed to reach a creamy, dressing-like consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut asparagus into 2-inch pieces. Spread in an even layer on a second, large baking sheet pan; drizzle with oil, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove potatoes and edamame from the oven and toss; return them to the oven, along with the sheet of asparagus. Cook until vegetables are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove potatoes, edamame, and asparagus from the oven and carefully add to the bowl with the dressing; toss well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide potato salad between dishes, top with pine nuts, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.58 kcal",
+    "carbohydrateContent": "74.27 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "40.02 g",
+    "fiberContent": "21.92 g",
+    "proteinContent": "21.91 g",
+    "saturatedFatContent": "4.85 g",
+    "sodiumContent": "71.71 mg",
+    "sugarContent": "9.49 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "10.42 g"
+  }
+}

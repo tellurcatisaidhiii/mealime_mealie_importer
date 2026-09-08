@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Pork Chop with Cranberry-Pear Pan Sauce, Parsnips & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-pork-chop-cranberry-pear-pan-sauce-parsnips-carrots/20271",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2319/presentation_6d4e4d03-6d78-42f4-853b-e400f9ce57b9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium parsnips",
+    "4 medium carrots",
+    "2 pears",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 tsp thyme, dried",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "½ cup dried cranberries",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice parsnips and carrots; transfer both to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with spices; stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are golden and tender, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove to a clean plate, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter, core, and small dice pears; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the pear."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chops are done, add more oil to the skillet and swirl to coat the bottom; add pear, onion, garlic, and spices. Cook, stirring occasionally, until pear and onion start to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, cranberries, and honey to the skillet; continue to cook, stirring often, until fruit is tender and sauce is thickened, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and roasted veggies between plates; spoon pan sauce over chops. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Indulge in a comforting and satisfying meal with this sweet and tangy seared pork chop served with hearty root vegetables",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "654.67 kcal",
+    "carbohydrateContent": "59.53 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "33.72 g",
+    "fiberContent": "10.88 g",
+    "proteinContent": "34.48 g",
+    "saturatedFatContent": "8.54 g",
+    "sodiumContent": "194.06 mg",
+    "sugarContent": "33.18 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "4.81 g"
+  }
+}

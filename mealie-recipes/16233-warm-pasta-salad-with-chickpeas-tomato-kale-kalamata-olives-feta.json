@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Pasta Salad with Chickpeas, Tomato, Kale, Kalamata Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-pasta-salad-chickpeas-tomato-kale-kalamata-olives-feta/16233",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1909/presentation_8b715303-38f3-4c87-9656-fd60360c3538.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "6 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 bunch kale",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "¼ cup Kalamata olives, pitted",
+    "3 tbsp balsamic vinegar",
+    "2 tbsp capers",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp basil, dried",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice olives crosswise and add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, capers, salt, and pepper to the bowl; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic and cook, stirring frequently, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas to the skillet, season with spices, and stir to combine. Cook, stirring occasionally, until the chickpeas are warmed through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chickpeas are warm, add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Stir to combine, then transfer to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and add to the bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls and top with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This quick and easy pasta salad is full of good stuff and will hold up perfect for a leftover next-day lunch",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.55 kcal",
+    "carbohydrateContent": "99.15 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "24.12 g",
+    "fiberContent": "14.05 g",
+    "proteinContent": "26.05 g",
+    "saturatedFatContent": "6.24 g",
+    "sodiumContent": "716.7 mg",
+    "sugarContent": "10.88 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "3.21 g"
+  }
+}

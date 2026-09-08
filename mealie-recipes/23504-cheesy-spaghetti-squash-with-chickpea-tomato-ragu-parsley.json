@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Spaghetti Squash with Chickpea-Tomato Ragù & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-spaghetti-squash-chickpea-tomato-ragu-parsley/23504",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2654/presentation_72d14203-cb4a-48b1-b6fc-5bbf12e1bd96.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 medium yellow onions",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp crushed red pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 oz Parmesan cheese",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim each squash, then halve lengthwise, and scrape out the seeds. Rub the inside of the squash with oil and season with salt and pepper. Arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash is roasting, peel, halve, and medium dice onions. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice garlic. Add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, crushed red pepper, and salt; cook, stirring occasionally, until starting to brown, 6-8 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the onion is starting to brown, add chickpeas, tomatoes, and more salt to the skillet; stir to combine the ragù. Reduce heat to medium-low and continue to cook, stirring occasionally, until the squash is done."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan. Place in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove squash from the oven and allow to cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash is cooling, wash, dry, and shave parsley leaves off the stems; discard stems and roughly chop the leaves. Add half of the parsley to skillet, stir to combine, and remove from heat. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the squash has cooled slightly, scrape the inside with a fork to separate into spaghetti-like strands (use an oven mitt or towel to hold it with your other hand). Add squash to the bowl with the Parmesan and gently toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash and veggie ragù between plates or bowls. Top with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "The perfect cold-weather plant based meal",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.99 kcal",
+    "carbohydrateContent": "87.98 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "20.21 g",
+    "fiberContent": "22.91 g",
+    "proteinContent": "26.36 g",
+    "saturatedFatContent": "6.4 g",
+    "sodiumContent": "424.73 mg",
+    "sugarContent": "25.74 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "3.26 g"
+  }
+}

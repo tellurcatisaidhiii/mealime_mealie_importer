@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ribeye Steak with Asparagus, Almond & Goat Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ribeye-steak-asparagus-almond-goat-cheese-salad/3877",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/555/presentation_cadf1f3c-98a6-4114-8454-0aa4fa459729.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 lemon",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup almonds, sliced",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp salt",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 2-inch pieces at an angle. Transfer to a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the almonds. Cook, stirring frequently to avoid burning, until fragrant and lightly toasted, 3 to 4 minutes. Once done, transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the almonds have been transferred, increase the heat to medium-high. Add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, uncover and season with salt. Add the asparagus and cook until bright green, 2 to 4 minutes (depending on the thickness of the spears). Drain in a colander and run under cold water to stop the cooking process. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the lemon, then juice it. Add the zest and juice to the bowl that held the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lemon zest and juice, add olive oil, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the asparagus to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the steak and asparagus between plates, then top the asparagus with the crumbled goat cheese and toasted almonds."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.1 kcal",
+    "carbohydrateContent": "8.28 g",
+    "cholesterolContent": "128.66 mg",
+    "fatContent": "52.64 g",
+    "fiberContent": "4.12 g",
+    "proteinContent": "41.7 g",
+    "saturatedFatContent": "22.9 g",
+    "sodiumContent": "192.68 mg",
+    "sugarContent": "3.07 g",
+    "transFatContent": "2.32 g",
+    "unsaturatedFatContent": "3.64 g"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Burrito Bowls with Fresh Strawberry Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-burrito-bowls-fresh-strawberry-salsa/8588",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/968/presentation_90398349-ea34-42cc-9c37-3687af8ac163.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cups quinoa",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 (15 oz) cans pinto beans",
+    "1 (16 oz) pkg strawberries",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 cup frozen corn",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp cumin",
+    "½ tsp oregano",
+    "½ tsp paprika",
+    "¼ tsp crushed red pepper",
+    "1 shallot",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook 15 minutes. Remove from heat and let stand, covered, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the onion and garlic to the skillet and cook, stirring occasionally, until soft, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems and roughly chop strawberries; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained beans, frozen corn, broth, and spices to the skillet. Cook, stirring occasionally, until heated through, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño pepper lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely dice and add to the bowl with the strawberries. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add to the bowl with the strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the strawberries; cut the other lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallot; add to the bowl. Stir to combine the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa between bowls, top with bean mixture, salsa, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.85 kcal",
+    "carbohydrateContent": "96.11 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "12.11 g",
+    "fiberContent": "16.92 g",
+    "proteinContent": "26.41 g",
+    "saturatedFatContent": "1.86 g",
+    "sodiumContent": "367.94 mg",
+    "sugarContent": "15.01 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.67 g"
+  }
+}

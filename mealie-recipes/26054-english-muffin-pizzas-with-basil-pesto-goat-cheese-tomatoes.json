@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "English Muffin Pizzas with Basil Pesto, Goat Cheese & Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/english-muffin-pizzas-basil-pesto-goat-cheese-tomatoes/26054",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2933/presentation_db25a2be-155c-4eee-89bf-bb467ffeb174.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "4 English muffins",
+    "1 (4 oz) log goat cheese",
+    "1 pint grape tomatoes",
+    "⅓ cup basil pesto",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split muffins and arrange cut-side down on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, crumble goat cheese into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread toasted muffins with pesto, then top with cheese, tomatoes, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and broil until pizzas are warmed through, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizzas between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "326.8 kcal",
+    "carbohydrateContent": "32.58 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "16.01 g",
+    "fiberContent": "3.46 g",
+    "proteinContent": "13.68 g",
+    "saturatedFatContent": "6.26 g",
+    "sodiumContent": "513.27 mg",
+    "sugarContent": "5.54 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "2.05 g"
+  }
+}

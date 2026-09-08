@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brussels Sprout Salad with Warm Chickpeas, Beet, Pear & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brussels-sprout-salad-warm-chickpeas-beet-pear-goat-cheese/22169",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2517/presentation_f6e2a283-7c23-41df-9e8e-61027f8a868c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium beets",
+    "2 pears",
+    "1 lb Brussels sprouts",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp apple cider vinegar",
+    "2 tsp pure maple syrup",
+    "½ tsp thyme, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup pumpkin seeds",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice beets. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Add to the baking sheet with the beets, drizzle with oil, and season with spices. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until chickpeas are golden and beets are fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, maple syrup, and spices in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice Brussels sprouts. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice pears. Add to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add pumpkin seeds to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with warm chickpeas and beets. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This hearty salad will leave you feeling full, energized, and ready to take on whatever comes your way",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.88 kcal",
+    "carbohydrateContent": "65.13 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "31.05 g",
+    "fiberContent": "18.42 g",
+    "proteinContent": "24.14 g",
+    "saturatedFatContent": "7.66 g",
+    "sodiumContent": "471.26 mg",
+    "sugarContent": "19.52 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "6.06 g"
+  }
+}

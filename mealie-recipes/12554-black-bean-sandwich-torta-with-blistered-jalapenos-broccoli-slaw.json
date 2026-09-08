@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Sandwich (Torta) with Blistered Jalapeños & Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-sandwich-torta-blistered-jalapenos-broccoli-slaw/12554",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1471/presentation_563b9016-3bd8-416f-83ac-11119ed3a84d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 jalapeño peppers",
+    "1 lime",
+    "2 medium carrots",
+    "1 small bunch cilantro",
+    "2 tomatoes",
+    "1 avocado",
+    "1 medium yellow onion",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ cup plain Greek yogurt",
+    "¼ cup mayonnaise",
+    "2 tsp pure maple syrup",
+    "¼ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 (15 oz) cans black beans",
+    "½ tsp chili powder",
+    "½ tsp cumin",
+    "½ tsp coriander",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "4 whole grain buns or rolls",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Add to the baking sheet with the onions. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle onions and jalapeños with oil and season with salt; toss to coat. Place in the oven and broil, tossing once, until veggies are soft and blistered, about 10 minutes. Remove from oven and set aside. (Keep the broiler on.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into a medium bowl. Add yogurt, mayo, maple syrup, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate carrots. Add carrots and broccoli slaw to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and toss to combine the slaw; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; transfer to another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spices to the bowl with the beans. Crush with a fork or potato masher until almost smooth, with some texture remaining; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove broiled veggies to a plate. Split rolls in half and place, cut-side up, on the baking sheet. Spread bean mash over the bottom halves of the rolls and top with cheese. Place in the oven and broil until buns are lightly toasted, and cheese is melted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice tomatoes. Halve and pit the avocado; slice thinly while still in the skin, then scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bottom of each roll on a plate. Top with tomato, avocado, onions, and jalapeños; close sandwich with top half of the roll. Serve with broccoli slaw on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This delicious Mexican-style sandwich is packed with veggies and a little kick for the jalapeño loving soul",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.94 kcal",
+    "carbohydrateContent": "74.86 g",
+    "cholesterolContent": "38.84 mg",
+    "fatContent": "33.7 g",
+    "fiberContent": "24.92 g",
+    "proteinContent": "30.2 g",
+    "saturatedFatContent": "9.28 g",
+    "sodiumContent": "981.83 mg",
+    "sugarContent": "14.36 g",
+    "transFatContent": "0.75 g",
+    "unsaturatedFatContent": "9.85 g"
+  }
+}

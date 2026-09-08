@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Salmon & Asparagus with Balsamic-Butter Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-salmon-asparagus-balsamic-butter-sauce/2666",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/307/presentation_0ed152c0-47ef-4536-81b4-02dc6f31f876.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "2 bunches asparagus",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "4 tbsp butter, unsalted",
+    "2 tbsp balsamic vinegar",
+    "2 tsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F and position rack in the centre. Line a baking sheet with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the asparagus and snap (or cut) off the woody ends. Transfer to the baking sheet. Drizzle with olive oil and season with the minced garlic and salt and pepper; toss to coat. Spread out in a single layer, leaving room for the salmon in the middle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon fillets, skin-side down, in the middle of the baking sheet. Rub with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until the salmon is opaque and the asparagus is tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, melt the butter over medium heat. Let it brown slightly, then remove from heat. Stir in the balsamic vinegar and soy sauce. Cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange asparagus on a plate and place the salmon on top. Spoon the balsamic-butter sauce over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "470.9 kcal",
+    "carbohydrateContent": "7.56 g",
+    "cholesterolContent": "107.49 mg",
+    "fatContent": "31.09 g",
+    "fiberContent": "2.75 g",
+    "proteinContent": "40.08 g",
+    "saturatedFatContent": "10.86 g",
+    "sodiumContent": "85.63 mg",
+    "sugarContent": "3.52 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "4.87 g"
+  }
+}

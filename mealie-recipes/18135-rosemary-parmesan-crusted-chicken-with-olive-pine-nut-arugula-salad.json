@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rosemary-Parmesan Crusted Chicken with Olive, Pine Nut & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rosemary-parmesan-crusted-chicken-olive-pine-nut-arugula-salad/18135",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2111/presentation_97bb9521-0355-4142-9089-83d4a9c1a661.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "1 cup panko bread crumbs",
+    "2 tsp rosemary, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 eggs",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp all-purpose flour",
+    "2 lemons",
+    "1 English cucumber",
+    "2 medium carrots",
+    "1 (5 oz) pkg baby arugula",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp pure maple syrup",
+    "⅛ tsp black pepper",
+    "½ cup Kalamata olives, pitted",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional). Coat with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread crumbs and spices to the bowl with the Parmesan; stir to combine the coating."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into another medium bowl and beat with a whisk or fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Sprinkle flour over both sides to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dip chicken cutlets, one at a time, into the egg; shake off excess, then dredge in the bread crumb coating, pressing to adhere. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until the chicken is golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, slice one lemon into wedges and set aside for serving. Juice remaining lemon into a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, Dijon, maple syrup, salt, and pepper to the bowl with the lemon juice; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, and thinly slice cucumber crosswise into half-moons; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, halve, and thinly slice carrots crosswise into half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives; add to the bowl along with the arugula and pine nuts. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Squeeze lemon over the chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "The delicate nutty flavors in this dish will have you savoring every bite",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "577.67 kcal",
+    "carbohydrateContent": "27.13 g",
+    "cholesterolContent": "215.65 mg",
+    "fatContent": "29.17 g",
+    "fiberContent": "3.84 g",
+    "proteinContent": "51.61 g",
+    "saturatedFatContent": "5.65 g",
+    "sodiumContent": "540.28 mg",
+    "sugarContent": "6.51 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "5.37 g"
+  }
+}

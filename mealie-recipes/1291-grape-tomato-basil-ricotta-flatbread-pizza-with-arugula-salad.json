@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grape Tomato, Basil & Ricotta Flatbread Pizza with Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grape-tomato-basil-ricotta-flatbread-pizza-arugula-salad/1291",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/121/presentation_66b04870-e886-4247-9580-01757a38d496.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 pint grape tomatoes",
+    "1 (15 oz) pkg ricotta cheese",
+    "4 flatbreads or naan",
+    "1 (5 oz) pkg baby arugula",
+    "1 small pkg fresh basil",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "¼ tsp Dijon mustard",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, mix together garlic, oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out 2 cups of ricotta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flatbreads on a flat surface. Spoon oil and garlic mixture over top, add tomatoes, and finish off with spoonfuls of ricotta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven, directly on the rack, and bake until cheese melts, 8-10 minutes. Then broil for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula and basil. Pick basil leaves off the stems; discard the stems and thinly slice the leaves into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare salad dressing by whisking together oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove pizzas from oven and garnish with basil; slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pizza on a plate and have salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "759.14 kcal",
+    "carbohydrateContent": "63.17 g",
+    "cholesterolContent": "91.41 mg",
+    "fatContent": "45.9 g",
+    "fiberContent": "3.7 g",
+    "proteinContent": "24.7 g",
+    "saturatedFatContent": "19.84 g",
+    "sodiumContent": "532.76 mg",
+    "sugarContent": "7.89 g",
+    "transFatContent": "0.95 g",
+    "unsaturatedFatContent": "3.41 g"
+  }
+}

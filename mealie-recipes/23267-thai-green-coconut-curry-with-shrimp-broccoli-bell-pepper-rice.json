@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Green Coconut Curry with Shrimp, Broccoli, Bell Pepper & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-green-coconut-curry-shrimp-broccoli-bell-pepper-rice/23267",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2603/presentation_5a117e8f-ebbc-4823-ba21-598109e02718.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 red bell peppers",
+    "1 lime",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 tsp virgin coconut oil",
+    "¼ cup Thai curry paste, green",
+    "½ tsp salt",
+    "1 (18 oz) bag broccoli florets",
+    "1 (13.5 fl oz) can coconut milk",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and seed bell peppers; slice lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add curry paste and salt; cook, stirring constantly, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bell pepper, broccoli, coconut milk, and broth to the skillet. Stir to combine and bring to a simmer over medium-high heat. Once the curry is simmering, reduce heat to medium and cook until veggies start to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges. Set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are softened, add shrimp to the skillet. Continue to cook until veggies are tender and shrimp are cooked through, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rice and curry between plates or bowls; serve with lime wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Sweet coconut milk and spicy green curry paste come together with shrimp and hearty veggies to create a comforting Thai curry dish in just 25 minutes",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.32 kcal",
+    "carbohydrateContent": "61.38 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "28.49 g",
+    "fiberContent": "6.5 g",
+    "proteinContent": "33.88 g",
+    "saturatedFatContent": "22.53 g",
+    "sodiumContent": "1772.11 mg",
+    "sugarContent": "9.64 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "1.15 g"
+  }
+}

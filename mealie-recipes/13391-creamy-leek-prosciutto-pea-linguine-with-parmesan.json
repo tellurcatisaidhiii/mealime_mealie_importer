@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Leek, Prosciutto & Pea Linguine with Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-leek-prosciutto-pea-linguine-parmesan/13391",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1578/presentation_baa55659-27dc-4788-a241-3e62578f738e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz linguine pasta",
+    "4 leeks",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 (8 oz) block cream cheese",
+    "8 slices prosciutto",
+    "1 cup frozen peas",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve 1½ cups of pasta cooking water before draining.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off the root end and dark green top of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ½-inch half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add leeks and garlic; cook, stirring occasionally, until leeks are soft, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut the cream cheese into small pieces and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop prosciutto into bite-sized pieces. Once the leeks have softened, add prosciutto to the skillet, and cook, stirring often, until slightly crispy, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese, peas, and ¾-cup of the pasta cooking water to the skillet. Reduce heat to low, and continue to cook, stirring often, until cream cheese is melted, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and add to the skillet (reserving a small handful for garnish); stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta to the skillet and toss to combine; add additional pasta water, a few tablespoons at a time, if necessary, to reach a saucy consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between bowls and garnish with remaining Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Sneaking a few vegetables into a creamy, delicious pasta has never felt so right",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.18 kcal",
+    "carbohydrateContent": "75.43 g",
+    "cholesterolContent": "82.02 mg",
+    "fatContent": "30.93 g",
+    "fiberContent": "5.44 g",
+    "proteinContent": "25.54 g",
+    "saturatedFatContent": "15.02 g",
+    "sodiumContent": "758.23 mg",
+    "sugarContent": "10.26 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "1.98 g"
+  }
+}

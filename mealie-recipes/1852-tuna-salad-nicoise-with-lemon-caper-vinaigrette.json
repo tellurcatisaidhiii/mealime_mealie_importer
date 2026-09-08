@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Salad Nicoise with Lemon-Caper Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-salad-nicoise-lemon-caper-vinaigrette/1852",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/135/presentation_ff5f06d5-3b27-4de5-b634-8707484e1da7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium red potatoes",
+    "4 eggs",
+    "½ lb green beans",
+    "juice of 1 lemon",
+    "6 tbsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "½ tsp parsley flakes",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp capers",
+    "1 head romaine lettuce",
+    "1 pint grape tomatoes",
+    "1 cup Kalamata olives, pitted",
+    "2 (6 oz) cans chunk light tuna in water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and large dice potatoes. Place potatoes and eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans and trim ends. Once water is boiling, uncover saucepan and add beans. Cook until bright green, 2-3 minutes. Drain and rinse under cold water. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together lemon juice, olive oil, Dijon, parsley flakes, salt, and pepper. Stir in capers and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips. Wash and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out olives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and flake tuna."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange lettuce, potato, tomatoes, eggs, tuna, and olives in long sections on a plate and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "532.16 kcal",
+    "carbohydrateContent": "32.92 g",
+    "cholesterolContent": "185.28 mg",
+    "fatContent": "36.12 g",
+    "fiberContent": "7.83 g",
+    "proteinContent": "23.14 g",
+    "saturatedFatContent": "4.52 g",
+    "sodiumContent": "827.76 mg",
+    "sugarContent": "7.48 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.68 g"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame-Ginger Orzo Pasta Salad with Shrimp, Carrot & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-ginger-orzo-pasta-salad-shrimp-carrot-bell-pepper/30122",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3365/presentation_ab925272-967c-46e4-a2b4-56c9239d6943.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz orzo pasta",
+    "2 (1 inch) pieces ginger root",
+    "2 medium carrots",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "½ cup soy sauce",
+    "¼ cup rice vinegar",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp sesame seeds",
+    "4 tsp honey",
+    "1 tsp garlic powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 tbsp toasted sesame oil",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and orzo, and stir for a few seconds. Cook until desired firmness, about 8 minutes. Drain and rinse under cold water to cool. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Place in a large bowl along with soy sauce, vinegar, oil, sesame seeds, honey, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, if using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shrimp, salt, and pepper; cook, stirring occasionally, until just opaque, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add cooled orzo to the bowl with the veggies and dressing. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide orzo pasta salad between plates or bowls. Top with shrimp and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "615.89 kcal",
+    "carbohydrateContent": "76.95 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "16.94 g",
+    "fiberContent": "7.3 g",
+    "proteinContent": "38.24 g",
+    "saturatedFatContent": "2.46 g",
+    "sodiumContent": "998.75 mg",
+    "sugarContent": "14.55 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.27 g"
+  }
+}

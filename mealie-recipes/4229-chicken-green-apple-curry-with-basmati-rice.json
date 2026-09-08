@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Green Apple Curry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-green-apple-curry-basmati-rice/4229",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/627/presentation_123f197c-19a2-4b6d-9ab7-7c4c79cd90f8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "2 cups water",
+    "4 Granny Smith apples",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp curry powder",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauté pan heats up, pat the chicken thighs dry with paper towels and place on a cutting board. Cut into 1-inch pieces and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the pan; cook, tossing occasionally, until the pieces are browned but not fully cooked through, 3 to 4 minutes total. Once done, transfer the chicken to a bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, wash and dry the cutting board. Trim off and discard the ends of the onion and remove the outer layer; small dice the onion into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add more coconut oil to the skillet followed by the onion. Cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section; large dice the apples into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and curry powder to the pan; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the apples to the pan; cook, stirring occasionally, until they begin to soften, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the chicken to the pan and pour in the broth; season with salt and pepper. Bring the mixture to a boil, then reduce the heat and simmer until the chicken is cooked through and the apples are tender, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice between bowls and top with the curry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.48 kcal",
+    "carbohydrateContent": "68.12 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "17.63 g",
+    "fiberContent": "6.66 g",
+    "proteinContent": "50.46 g",
+    "saturatedFatContent": "8.72 g",
+    "sodiumContent": "242.53 mg",
+    "sugarContent": "20.32 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.6 g"
+  }
+}

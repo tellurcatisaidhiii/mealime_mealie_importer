@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Deli Roast Beef Stew with Sauerkraut, Potatoes, Carrots & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/deli-roast-beef-stew-sauerkraut-potatoes-carrots-peas/29900",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3350/presentation_2cd547c4-b506-40fa-b215-ad2083b867c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "3 tbsp extra virgin olive oil",
+    "1 (10 oz) bag shredded carrots",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "3 cups sauerkraut",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "4 cups frozen shredded hash brown potatoes",
+    "16 oz deli roast beef",
+    "1 cup frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, wash, dry, trim, and cut green onions crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add half of the green onions (reserving the rest for serving), shredded carrots, and spices; cook, stirring occasionally, until veggies soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain sauerkraut in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the carrots have softened, add sauerkraut, broth, and shredded potatoes to the pot; stir to combine the stew and bring to a boil over high heat. Once boiling, reduce to a simmer and cook, stirring occasionally, until potatoes are tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, stack roast beef slices one on top of another, then medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are tender, add roast beef and peas to the stew. Stir to combine and continue to cook until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stew between bowls. Top with reserved green onions and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.94 kcal",
+    "carbohydrateContent": "62.08 g",
+    "cholesterolContent": "57.83 mg",
+    "fatContent": "19.28 g",
+    "fiberContent": "10.33 g",
+    "proteinContent": "39.27 g",
+    "saturatedFatContent": "4.25 g",
+    "sodiumContent": "1956.71 mg",
+    "sugarContent": "8.49 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "2.81 g"
+  }
+}

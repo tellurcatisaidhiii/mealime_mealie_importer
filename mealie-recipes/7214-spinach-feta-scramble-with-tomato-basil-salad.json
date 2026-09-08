@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach Feta Scramble with Tomato Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-feta-scramble-tomato-basil-salad/7214",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/829/presentation_c643f31d-d56f-4f26-a2ec-6264cc13de59.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT17M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 small pkg fresh basil",
+    "8 eggs",
+    "1 (5 oz) pkg baby spinach",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes; slice into wedges and place in a medium bowl with oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the basil; pick the leaves off the stems and slice into ribbons. Add to the bowl with the tomatoes and toss gently to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and feta to eggs and stir gently to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide eggs and tomato salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "314.51 kcal",
+    "carbohydrateContent": "8.42 g",
+    "cholesterolContent": "352.5 mg",
+    "fatContent": "23.96 g",
+    "fiberContent": "2.52 g",
+    "proteinContent": "17.45 g",
+    "saturatedFatContent": "8.3 g",
+    "sodiumContent": "419.37 mg",
+    "sugarContent": "4.89 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "3 g"
+  }
+}

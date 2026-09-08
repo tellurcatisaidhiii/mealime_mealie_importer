@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey-Feta Meatballs with Lemony Tahini Sauce, Roasted Carrots & Mint",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-feta-meatballs-lemony-tahini-sauce-roasted-carrots-mint/26609",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3014/presentation_dbbe131a-db9c-489b-90d1-c1413603a637.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "12 medium carrots",
+    "2 small pkgs fresh mint",
+    "1 small bunch green onions (scallions)",
+    "2 lemons",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp cumin, ground",
+    "2 tsp coriander, ground",
+    "½ tsp crushed red pepper",
+    "½ tsp salt",
+    "1 ½ lb ground turkey",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "⅔ cup panko bread crumbs",
+    "2 eggs",
+    "1 tbsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "¼ cup tahini",
+    "¼ cup water",
+    "½ tsp garlic powder",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter carrots lengthwise, then cut crosswise into 3-inch long sticks. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle carrots with oil and season with spices. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until carrots are tender and golden brown, 18-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut green onions crosswise into thin pieces. Divide between a medium and a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems. Mince half of the leaves and add to the medium bowl. Roughly chop (or tear) remaining leaves and add to the small bowl; set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add turkey, feta, bread crumbs, eggs, and spices to the medium bowl; use your hands to combine the turkey mixture. Using a tablespoon measure, form the mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add meatballs and cook, turning often, until browned on all sides, 3-4 minutes (the meatballs will not be cooked all the way through). Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the carrots are golden, remove from the oven and toss. Add meatballs to the baking sheet, nestling them into the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until the carrots are deep brown and meatballs are cooked through, about 5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice one lemon into another small bowl. Cut remaining lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tahini, water, and spices to the bowl with the lemon juice. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide carrots and meatballs between plates; drizzle meatballs with tahini sauce and top veggies with reserved green onion and mint. Serve with lemon wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.93 kcal",
+    "carbohydrateContent": "36.78 g",
+    "cholesterolContent": "224.35 mg",
+    "fatContent": "42.8 g",
+    "fiberContent": "9.88 g",
+    "proteinContent": "47.65 g",
+    "saturatedFatContent": "11.37 g",
+    "sodiumContent": "620.78 mg",
+    "sugarContent": "12.3 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "9.75 g"
+  }
+}

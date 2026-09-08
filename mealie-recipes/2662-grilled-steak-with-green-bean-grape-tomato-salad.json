@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak with Green Bean & Grape Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-green-bean-grape-tomato-salad/2662",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/306/presentation_638a01aa-2500-4c20-9967-77f0d9a44eb2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 shallots",
+    "zest and juice of 1 lemon",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb green beans",
+    "1 ½ lb ribeye steak",
+    "2 tbsp virgin coconut oil",
+    "1 pint grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and finely dice the shallots. Grate zest from the lemon. In a large bowl, prepare the dressing by whisking together the shallot, lemon zest and juice, olive oil, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green beans, trim ends, and halve."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the green beans to the boiling water and cook until bright green and tender-crisp, 3-4 minutes. Drain in a colander and rinse with cold water to prevent further cooking. Set aside to drain and cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the steak with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill or skillet with oil. Add the steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes and parsley. Halve the tomatoes and add to the dressing. Shave the parsley leaves off the stems; discard the stems, mince the leaves, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the green beans to the bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the steak and salad on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.86 kcal",
+    "carbohydrateContent": "19.15 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "55.18 g",
+    "fiberContent": "6.59 g",
+    "proteinContent": "35.94 g",
+    "saturatedFatContent": "22.8 g",
+    "sodiumContent": "109.98 mg",
+    "sugarContent": "8.95 g",
+    "transFatContent": "2.14 g",
+    "unsaturatedFatContent": "3.44 g"
+  }
+}

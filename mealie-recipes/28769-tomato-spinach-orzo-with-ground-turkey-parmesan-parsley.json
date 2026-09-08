@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato-Spinach Orzo with Ground Turkey, Parmesan & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-spinach-orzo-ground-turkey-parmesan-parsley/28769",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3233/presentation_bcf419f5-1600-4709-992f-837b4acc4456.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 shallots",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "10 oz orzo pasta",
+    "2 oz Parmesan cheese",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (5 oz) pkgs baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shallot, turkey, and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomato sauce, and orzo to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to medium-low, cover, and cook, stirring occasionally, until liquid is mostly absorbed and orzo is desired firmness, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the Parmesan, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the orzo is done, add spinach to the skillet in handfuls, waiting for it to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the Parmesan-parsley mixture to the skillet and stir to combine. Remove from heat. (Reserve remaining Parmesan mixture for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide orzo between plates or bowls; top with reserved Parmesan mixture. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.12 kcal",
+    "carbohydrateContent": "69.02 g",
+    "cholesterolContent": "127.01 mg",
+    "fatContent": "24.12 g",
+    "fiberContent": "7.12 g",
+    "proteinContent": "54.43 g",
+    "saturatedFatContent": "6.76 g",
+    "sodiumContent": "215.99 mg",
+    "sugarContent": "8.37 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "4.78 g"
+  }
+}

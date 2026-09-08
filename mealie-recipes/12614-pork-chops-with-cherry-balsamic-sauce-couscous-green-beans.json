@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops with Cherry Balsamic Sauce, Couscous & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-cherry-balsamic-sauce-couscous-green-beans/12614",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1476/presentation_4cabf33d-28da-4f8c-9e25-bb5897d0d0e8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup whole wheat couscous",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "½ medium red onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 cup frozen cherries",
+    "¼ cup balsamic vinegar",
+    "1 tsp salt",
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 lb green beans",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place couscous in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth in a medium saucepan, cover, and bring to a boil over high heat. Remove from heat, pour broth into the bowl with the couscous, and stir. Cover tightly with aluminum foil and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return saucepan to medium heat. Once the saucepan is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions and garlic to the saucepan and cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cherries, vinegar, and salt to the saucepan. Cook, stirring occasionally, until cherries have softened and balsamic is slightly reduced, 8-10 minutes. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chops in the skillet and cook, flipping once, until browned and cooked through, 6-7 minutes. Remove to a clean plate and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green beans and season with salt and pepper. Cook, tossing frequently, until bright green and tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice pork chops against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous, green beans, and pork chops between plates. Top chops with cherry sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.12 kcal",
+    "carbohydrateContent": "56.66 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "34.14 g",
+    "fiberContent": "10.17 g",
+    "proteinContent": "41.82 g",
+    "saturatedFatContent": "8.71 g",
+    "sodiumContent": "173.81 mg",
+    "sugarContent": "14.02 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "4.92 g"
+  }
+}

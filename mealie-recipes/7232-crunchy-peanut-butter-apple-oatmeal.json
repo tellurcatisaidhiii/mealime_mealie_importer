@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crunchy Peanut Butter & Apple Oatmeal",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crunchy-peanut-butter-apple-oatmeal/7232",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/831/presentation_f0dd97fe-41e3-4ff5-b532-0a97a5a45727.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "2 cup oats, quick cooking",
+    "4 tsp pure maple syrup",
+    "2 Gala apples",
+    "½ cup peanuts, roasted unsalted",
+    "¼ cup natural peanut butter"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and water to the saucepan, cover, and bring to a boil over high heat. Once boiling, stir in oats and maple syrup. Cover and let simmer, on low, 3-5 minutes, or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry apples, then core and medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When oats are done, stir in peanut butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oats between bowls and top with chopped apples and peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "422.08 kcal",
+    "carbohydrateContent": "52.05 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20 g",
+    "fiberContent": "9.15 g",
+    "proteinContent": "13.92 g",
+    "saturatedFatContent": "3.02 g",
+    "sodiumContent": "6.31 mg",
+    "sugarContent": "15.46 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "5.34 g"
+  }
+}

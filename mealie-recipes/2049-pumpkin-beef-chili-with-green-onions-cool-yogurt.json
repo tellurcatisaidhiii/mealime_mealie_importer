@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pumpkin & Beef Chili with Green Onions & Cool Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pumpkin-beef-chili-green-onions-cool-yogurt/2049",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/227/presentation_3226671a-a605-409a-bb62-035a69ac2803.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "1 (15 oz) can black beans",
+    "1 tbsp chili powder",
+    "2 tsp cumin",
+    "½ tsp cinnamon",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 (15 oz) can pure pumpkin purée",
+    "1 small bunch green onions (scallions)",
+    "½ cup plain Greek yogurt",
+    "cinnamon, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add ground beef. Breaking apart with a spoon, cook until browned, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to saucepan. Reduce heat to medium. Stirring frequently, cook until onion softens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together chili powder, cumin, cinnamon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spice mixture, beans, tomatoes, and pumpkin purée to saucepan. Stir to combine and simmer for 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green onions, trim and discard root ends, and chop. Stir ½ into the chili and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.93 kcal",
+    "carbohydrateContent": "40.63 g",
+    "cholesterolContent": "117.2 mg",
+    "fatContent": "30.92 g",
+    "fiberContent": "16.04 g",
+    "proteinContent": "44.23 g",
+    "saturatedFatContent": "13.13 g",
+    "sodiumContent": "405.3 mg",
+    "sugarContent": "11.92 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.57 g"
+  }
+}

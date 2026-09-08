@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato-Basil Soup with Cheddar Grilled Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-basil-soup-cheddar-grilled-cheese/2169",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/246/presentation_456118a8-f4eb-4663-8ec9-8be11da12c59.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 tbsp butter, unsalted",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 medium carrots",
+    "2 sticks celery",
+    "4 tomatoes",
+    "1 small pkg fresh basil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Remove butter from fridge and allow to soften in the microwave or on the counter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add onion and garlic; begin cooking while you chop the carrot and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and thinly slice carrots and celery; add to saucepan. Stirring occasionally, cook until carrots and celery have softened, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash basil. Pick leaves off the stems; discard the stems and thinly slice the leaves into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add fresh and canned tomatoes, broth, salt, and pepper to saucepan. Stir and bring to a boil. Reduce heat, cover, and simmer for about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 1 cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread butter onto 1 side of each bread slice and place buttered-side down on a flat surface."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cheddar between 4 of the bread slices and top with the other slices. Place in the skillet and gently press down with a spatula. Cook until cheese is melted and bread is golden brown, 2-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add basil to the soup and stir. Purée soup until smooth using a hand or regular blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour soup into a bowl and service with grilled cheese on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "548.3 kcal",
+    "carbohydrateContent": "48.48 g",
+    "cholesterolContent": "59.89 mg",
+    "fatContent": "32.06 g",
+    "fiberContent": "11.07 g",
+    "proteinContent": "21.26 g",
+    "saturatedFatContent": "14.66 g",
+    "sodiumContent": "579.26 mg",
+    "sugarContent": "14.43 g",
+    "transFatContent": "0.85 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

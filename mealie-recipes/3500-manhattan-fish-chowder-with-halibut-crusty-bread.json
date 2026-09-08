@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Manhattan Fish Chowder with Halibut & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/manhattan-fish-chowder-halibut-crusty-bread/3500",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/482/presentation_2badba8d-2487-4657-b5a7-593a64b3ccd8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium yellow potatoes",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 lemon",
+    "1 small pkg fresh thyme",
+    "1 medium yellow onion",
+    "2 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "2 (14.5 oz) cans diced tomatoes",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 ½ lb halibut fillet",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Halve the carrots lengthwise, then thinly slice crosswise into ⅛-inch-thick half-rounds and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery; slice it crosswise into ⅛-inch-thick pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the bowl with the carrots and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the carrots, celery, and onion to the saucepan; season with salt and pepper. Cook, stirring occasionally, until the vegetables are softened, 5 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all the zest from the lemon into a small bowl, then juice the lemon into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the diced potatoes, diced tomatoes, broth, lemon zest and juice to the saucepan. Bring the mixture to a boil, then reduce the heat to low and simmer, stirring occasionally, until the potatoes are tender, 10 to 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One by one, holding a sprig of thyme at its top, run your fingers down it to remove the leaves. Discard the sprigs and chop the leaves; add to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the fish into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the fish to the soup and season with additional salt and pepper. Cook until the fish is opaque and cooked through, another 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the buns in half and toast if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls and serve with the bun on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "507.1 kcal",
+    "carbohydrateContent": "54.4 g",
+    "cholesterolContent": "83.35 mg",
+    "fatContent": "12.94 g",
+    "fiberContent": "12.14 g",
+    "proteinContent": "46.91 g",
+    "saturatedFatContent": "7.33 g",
+    "sodiumContent": "470.96 mg",
+    "sugarContent": "14.38 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "2.22 g"
+  }
+}

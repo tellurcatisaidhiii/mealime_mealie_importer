@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Minestrone with Kale & Crispy Italian-Spiced Chickpeas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-minestrone-kale-crispy-italian-spiced-chickpeas/8850",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1021/presentation_ebbd40f3-6c3b-46a0-bdc2-5a99bf61f9b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 leeks",
+    "4 medium carrots",
+    "4 sticks celery",
+    "1 bunch kale",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp crushed red pepper",
+    "4 cloves garlic",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "1 (14.5 oz) can diced tomatoes",
+    "1 cup quinoa",
+    "1 oz Parmesan cheese",
+    "1 tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry; transfer to a medium bowl. Add oil and spices to the bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chickpeas to a large baking sheet and spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until crispy, about 20 minutes. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and the dark green top of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ½-inch half-moons; transfer to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots into ¼-inch rounds. Trim celery and slice crosswise into ¼-inch pieces. Transfer both to the bowl with the leeks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add leeks, carrots, celery, and spices to the pot; cook, stirring occasionally, until vegetables begin to soften slightly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, broth, tomatoes, and quinoa to the pot and stir to combine; increase the heat to high and bring the liquid to a simmer. Once simmering, reduce the heat to medium-low, cover the pot with a lid, and cook for 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces. Add kale to the pot and cook until kale is soft and quinoa is cooked through, about 7 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls. Top each bowl with a pile of crispy chickpeas; garnish with parsley, Parmesan, and crushed red pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "668.16 kcal",
+    "carbohydrateContent": "85.38 g",
+    "cholesterolContent": "4.82 mg",
+    "fatContent": "25.74 g",
+    "fiberContent": "17.56 g",
+    "proteinContent": "31.7 g",
+    "saturatedFatContent": "4.7 g",
+    "sodiumContent": "537.32 mg",
+    "sugarContent": "12.26 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "5.24 g"
+  }
+}

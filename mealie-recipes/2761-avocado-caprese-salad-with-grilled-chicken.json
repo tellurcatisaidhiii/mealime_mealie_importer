@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Avocado Caprese Salad with Grilled Chicken",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/avocado-caprese-salad-grilled-chicken/2761",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/315/presentation_abad0627-e721-4753-809f-5dad75a65194.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp Dijon mustard",
+    "2 avocados",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "1 (8 oz) ball fresh mozzarella cheese",
+    "2 (5 oz) pkg spring mix (mixed greens)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill or skillet with oil. Add the chicken and cook until golden brown and cooked through, 3-4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. In a small bowl, prepare the dressing by whisking together the minced garlic, olive oil, vinegar, Dijon, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice the flesh crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes and basil. Halve the tomatoes. Pick the basil leaves off the stems; discard the stems and thinly slice the leaves crosswise into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mixed greens."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise on a angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange a bed of the mixed greens on a plate, top with the tomatoes, avocado slices, mozzarella, and chicken. Sprinkle with basil and drizzle with balsamic vinaigrette. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "785.07 kcal",
+    "carbohydrateContent": "17.33 g",
+    "cholesterolContent": "169 mg",
+    "fatContent": "56.26 g",
+    "fiberContent": "9.3 g",
+    "proteinContent": "55.01 g",
+    "saturatedFatContent": "13.93 g",
+    "sodiumContent": "467.4 mg",
+    "sugarContent": "5.02 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "5.68 g"
+  }
+}

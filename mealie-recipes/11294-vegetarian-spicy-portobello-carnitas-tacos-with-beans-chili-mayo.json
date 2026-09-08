@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetarian Spicy Portobello \"Carnitas\" Tacos with Beans & Chili Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetarian-spicy-portobello-carnitas-tacos-beans-chili-mayo/11294",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1304/presentation_b661f75f-2f4c-46af-bab8-b08eca576f4b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 orange",
+    "2 limes",
+    "4 caps portobello mushrooms",
+    "2 jalapeño peppers",
+    "1 avocado",
+    "1 small bunch cilantro",
+    "2 cloves garlic",
+    "2 tbsp soy sauce",
+    "4 tsp pure maple syrup",
+    "2 tsp coriander",
+    "1 tsp cumin",
+    "1 tsp oregano",
+    "1 tsp chili powder",
+    "¼ tsp cayenne pepper",
+    "1 medium yellow onion",
+    "2 tsp extra virgin olive oil",
+    "⅓ cup mayonnaise",
+    "¼ tsp chili powder",
+    "2 (15 oz) cans black beans",
+    "12 small corn tortillas",
+    "coriander, ground",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice orange into a medium bowl. Juice one of the limes into the same bowl; cut remaining lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the citrus juice, along with soy sauce, maple syrup, and spices. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove mushroom stems and discard; cut mushrooms in half and then crosswise into thin strips. Add to the bowl with the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion into half moons. Add to the bowl with the mushrooms and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the mushrooms, onions, and any leftover marinade. Cook, stirring often, until veggies become soft and golden, and the marinade has reduced, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, whisk together mayo and chili powder in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice jalapeños into rounds and set aside. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in the skin, then scoop out with a spoon and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans. Add to the skillet with the mushrooms and continue to cook, stirring often, until beans are warmed through, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves. Stir half the cilantro into the skillet and remove from the heat. (Reserve remaining cilantro for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional), 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates and fill with the portobello \"carnitas\" mixture. Top with avocado, chili mayo, jalapeños, and reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.43 kcal",
+    "carbohydrateContent": "90.03 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "30.46 g",
+    "fiberContent": "25.61 g",
+    "proteinContent": "20.12 g",
+    "saturatedFatContent": "4.69 g",
+    "sodiumContent": "599.85 mg",
+    "sugarContent": "13.25 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "12.72 g"
+  }
+}

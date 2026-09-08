@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Ribeye Steak Salad with Pear, Blue Cheese & Cranberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-ribeye-steak-salad-pear-blue-cheese-cranberries/9603",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1128/presentation_84c9b2dd-61a2-4e48-a7bd-2404e6dcb37e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "½ tsp salt",
+    "2 pears",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "¼ cup dried cranberries"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the grill pan is hot, coat with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine oil, vinegar, salt, and pepper in a large salad bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, quarter, core, and thinly slice pears; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the spring mix (skip if it came pre-washed), and add to the bowl with the dressing and pears. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates; top with steak, blue cheese, and cranberries. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.26 kcal",
+    "carbohydrateContent": "24.03 g",
+    "cholesterolContent": "136.85 mg",
+    "fatContent": "51.6 g",
+    "fiberContent": "4.74 g",
+    "proteinContent": "38.82 g",
+    "saturatedFatContent": "21.47 g",
+    "sodiumContent": "109.74 mg",
+    "sugarContent": "15.21 g",
+    "transFatContent": "2.33 g",
+    "unsaturatedFatContent": "2.99 g"
+  }
+}

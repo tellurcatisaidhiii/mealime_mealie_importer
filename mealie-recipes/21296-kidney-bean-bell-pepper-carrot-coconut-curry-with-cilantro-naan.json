@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kidney Bean, Bell Pepper & Carrot Coconut Curry with Cilantro Naan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kidney-bean-bell-pepper-carrot-coconut-curry-cilantro-naan/21296",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2422/presentation_68c3133c-27e3-4f85-8bdb-4009e2e40501.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 green bell peppers",
+    "2 (1 inch) pieces ginger root",
+    "4 tomatoes",
+    "1 small bunch cilantro",
+    "2 (15 oz) cans kidney beans",
+    "1 medium yellow onion",
+    "4 tsp virgin coconut oil",
+    "½ tsp salt",
+    "4 cloves garlic",
+    "1 tbsp garam masala",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp turmeric, ground",
+    "1 (13.5 fl oz) can coconut milk",
+    "¼ cup water",
+    "2 flatbreads or naan",
+    "2 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Peel, trim, and small dice carrots. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, trim, seed, and small dice bell peppers. Add to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and salt; cook, stirring occasionally, until softened, 4-5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Small dice tomatoes. Add both to the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, add ginger, garlic, tomato, and spices to the pot. Cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, coconut milk, and water to the pot; bring to a simmer. Once simmering, reduce heat to low and cook, stirring occasionally, until beans are tender and curry has thickened, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange naan on a baking sheet pan and place in the oven; broil, flipping once, until golden brown and toasted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove naan from the oven, spread with oil, and sprinkle with half of the cilantro; cut into wedges. (Reserve remaining cilantro for the curry.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the curry is done, remove from heat. Add reserved cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide curry between bowls and serve with naan on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Full of vibrant colors and bold flavors, this cozy coconut curry is packed with all things good for you and sure to be a family hit!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.5 kcal",
+    "carbohydrateContent": "77.84 g",
+    "cholesterolContent": "18.61 mg",
+    "fatContent": "36.42 g",
+    "fiberContent": "14.08 g",
+    "proteinContent": "20.87 g",
+    "saturatedFatContent": "28.18 g",
+    "sodiumContent": "543.57 mg",
+    "sugarContent": "18.14 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "1.35 g"
+  }
+}

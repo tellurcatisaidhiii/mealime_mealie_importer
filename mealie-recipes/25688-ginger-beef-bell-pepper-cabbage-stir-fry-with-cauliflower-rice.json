@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ginger Beef, Bell Pepper & Cabbage Stir-Fry with Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ginger-beef-bell-pepper-cabbage-stir-fry-cauliflower-rice/25688",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2902/presentation_ca00fcce-ed73-483f-88e0-3d99a0aa0315.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "4 tsp toasted sesame oil",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "2 red bell peppers",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb lean ground beef",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "⅔ cup stir-fry sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, peel, and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, ginger, and riced cauliflower. Cook, stirring occasionally, until cauliflower is tender, 5-6 minutes. Transfer cauliflower rice to a plate and cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; small dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add more oil, and swirl to coat the bottom. Add bell pepper and beef; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add shredded cabbage and stir-fry sauce to the skillet. Continue to cook, stirring occasionally, until the cabbage has softened, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice between plates or bowls. Top with beef stir-fry and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.15 kcal",
+    "carbohydrateContent": "38.01 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "34.6 g",
+    "fiberContent": "7.76 g",
+    "proteinContent": "37.26 g",
+    "saturatedFatContent": "11 g",
+    "sodiumContent": "665.71 mg",
+    "sugarContent": "23.55 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "3.75 g"
+  }
+}

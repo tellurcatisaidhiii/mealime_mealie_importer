@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan Tofu Tacos with Bell Pepper, Lettuce, Avocado & Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-tofu-tacos-bell-pepper-lettuce-avocado-salsa/27692",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3123/presentation_1bad4e0b-2b21-4b99-8603-dee8db1f9d9b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "2 red bell peppers",
+    "2 hearts romaine hearts",
+    "2 avocados",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "3 tbsp taco seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "12 hard taco shells",
+    "½ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tofu in half along the long side. Sandwich between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Transfer to a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, onion, and garlic. Cook, stirring often, until softened, 4-5 minutes. (Reserve plate for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Transfer to the reserved plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and small dice. Add to the plate with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble tofu into small pieces with your fingers and add to the skillet along with spices. Cook, stirring occasionally, until tofu is golden brown, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm taco shells in the microwave if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide taco shells between plates. Fill with tofu mixture, salsa, lettuce, and avocado. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.77 kcal",
+    "carbohydrateContent": "52.72 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "40.8 g",
+    "fiberContent": "15.25 g",
+    "proteinContent": "24.46 g",
+    "saturatedFatContent": "5.32 g",
+    "sodiumContent": "901.47 mg",
+    "sugarContent": "6.61 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6.92 g"
+  }
+}

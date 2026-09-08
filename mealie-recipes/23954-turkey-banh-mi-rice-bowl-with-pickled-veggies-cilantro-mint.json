@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey \"Banh Mi\" Rice Bowl with Pickled Veggies, Cilantro & Mint",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-banh-mi-rice-bowl-pickled-veggies-cilantro-mint/23954",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2687/presentation_4a476d69-27a3-4c7a-9835-3c4f3ea8a8b6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "⅓ cup rice vinegar",
+    "4 tsp brown sugar",
+    "½ tsp salt",
+    "4 medium carrots",
+    "1 English cucumber",
+    "1 bunch radish",
+    "1 lime",
+    "1 small pkg fresh mint",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "¼ cup fish sauce",
+    "3 tbsp mayonnaise",
+    "4 tsp chili-garlic sauce",
+    "4 cloves garlic",
+    "4 tsp toasted sesame oil",
+    "1 ½ lb ground turkey",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, sugar, and salt in a medium bowl. Stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots. Add to the bowl with the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve radishes lengthwise, then cut crosswise into thin half-moons. Add to the bowl, stir to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; pick mint leaves off the stems. Discard stems and mince the leaves. Add half of the herbs to the bowl with the lime juice. (Reserve remaining herbs for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add fish sauce, mayo, and chili-garlic sauce to the bowl. Stir to combine the lime-herb sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green onion and garlic; cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add turkey, salt, and pepper to the skillet. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. Once the turkey is done, add the lime-herb sauce and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the turkey, rice, and pickled veggies between bowls. Top with reserved herbs and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Inspired by one of our favorite sandwiches, this banh mi rice bowl recipe is a fun twist on the Vietnamese sandwich we love so much",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.93 kcal",
+    "carbohydrateContent": "59.19 g",
+    "cholesterolContent": "124.22 mg",
+    "fatContent": "26.97 g",
+    "fiberContent": "6.23 g",
+    "proteinContent": "40.73 g",
+    "saturatedFatContent": "5.64 g",
+    "sodiumContent": "209.43 mg",
+    "sugarContent": "12.23 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "10.77 g"
+  }
+}

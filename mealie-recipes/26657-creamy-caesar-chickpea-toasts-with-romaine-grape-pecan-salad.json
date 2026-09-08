@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy \"Caesar\" Chickpea Toasts with Romaine, Grape & Pecan Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-caesar-chickpea-toasts-romaine-grape-pecan-salad/26657",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3017/presentation_81adff16-d020-40cd-bf65-8b3a5e831f1b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "⅔ cup Caesar dressing",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb red grapes",
+    "2 hearts romaine hearts",
+    "¼ cup pecan halves",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Divide dressing between one medium and one large bowl. (Set large bowl aside for the romaine salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Add to the medium bowl with the dressing along with salt and pepper. Using a fork or potato masher, roughly mash chickpeas until semi-smooth. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve grapes. Add to the large bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop (or tear) lettuce into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans and add to the bowl. Toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a large baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide toast between plates and top with chickpea salad. Serve with romaine salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.83 kcal",
+    "carbohydrateContent": "80.69 g",
+    "cholesterolContent": "15.76 mg",
+    "fatContent": "34.59 g",
+    "fiberContent": "14.8 g",
+    "proteinContent": "19.98 g",
+    "saturatedFatContent": "4.8 g",
+    "sodiumContent": "1056.07 mg",
+    "sugarContent": "22.98 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "17.09 g"
+  }
+}

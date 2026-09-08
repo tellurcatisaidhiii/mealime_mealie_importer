@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Lamb Chops with Greek Salad & Avocado Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-lamb-chops-greek-salad-avocado-dressing/3105",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/453/presentation_e09677a0-d328-4822-b379-5b438b2a7504.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 avocado",
+    "1 lemon",
+    "1 head romaine lettuce",
+    "½ cup Kalamata olives, pitted",
+    "4 cloves garlic",
+    "2 tsp dried oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "12 lamb rib chops",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the lettuce and remove any blemished leaves; quarter the lettuce lengthwise, then chop crosswise into 1-inch pieces and transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; slice the cucumber crosswise into ⅛-inch-thick rounds and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives lengthwise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the lemon, then juice the lemon into a small bowl (that will be used for the salad dressing) and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and mix together ½ of the garlic (save the rest for the salad dressing), lemon zest, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat dry the lamb chops with paper towels and place on a plate; rub both sides of the chops with the spice mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the lamb chops in the skillet; cook until they are nicely seared and cooked to your desired doneness, 3 to 4 minutes per side. Once done, transfer the chops to a plate and let them rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the lamb chops cook, halve the avocado lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out the flesh into the bowl with the lemon juice and mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the dressing, add the remaining garlic, olive oil, salt, and pepper to the avocado and lemon mixture; mix together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the salad on a plate, spoon the avocado dressing overtop, and place the lamb chops on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "725.67 kcal",
+    "carbohydrateContent": "18.56 g",
+    "cholesterolContent": "130.41 mg",
+    "fatContent": "55.03 g",
+    "fiberContent": "8.78 g",
+    "proteinContent": "44.55 g",
+    "saturatedFatContent": "20.44 g",
+    "sodiumContent": "441.97 mg",
+    "sugarContent": "5.67 g",
+    "transFatContent": "2.17 g",
+    "unsaturatedFatContent": "3.99 g"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Brown Sugar-Chili Steak with Cucumber, Pepper & Snap Pea Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-brown-sugar-chili-steak-cucumber-pepper-snap-pea-salad/18684",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2180/presentation_e23bf5a7-22d7-4d1f-ac44-4b7ce7a970f5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "2 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp brown sugar",
+    "4 tsp chili-garlic sauce",
+    "1 ½ lb ribeye steak",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "2 (8 oz) pkg sugar snap peas",
+    "4 tsp toasted sesame oil",
+    "2 tsp soy sauce",
+    "2 tsp rice vinegar",
+    "2 tsp chili-garlic sauce",
+    "2 shallots",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a baking dish along with soy sauce, vinegar, sugar, and chili-garlic sauce. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and add to the baking dish with the marinade; turn to coat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; place in a large bowl along with oil, soy sauce, vinegar, and chili-garlic sauce. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallots into thin half-moons; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut snap peas crosswise into ½-inch pieces and add to the bowl; stir to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; add steak and cook until desired doneness, 2-5 minutes per side. Transfer steak to a plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Covered in a chili-garlic brown sugar marinade and grilled to perfection, this is the perfect excuse to get out of the kitchen and fire up the barbecue",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.6 kcal",
+    "carbohydrateContent": "27.09 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "41.45 g",
+    "fiberContent": "6.09 g",
+    "proteinContent": "37.26 g",
+    "saturatedFatContent": "15.96 g",
+    "sodiumContent": "98.5 mg",
+    "sugarContent": "17 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "4.69 g"
+  }
+}

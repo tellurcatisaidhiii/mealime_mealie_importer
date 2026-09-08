@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Turkey Meatballs with Peanut-Broccoli Slaw & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-turkey-meatballs-peanut-broccoli-slaw-rice/9102",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1048/presentation_4f54ad1c-2776-4b02-a52e-42231190dc3a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "1 ½ lb ground turkey",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "2 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp toasted sesame oil",
+    "4 tsp chili-garlic sauce",
+    "4 tsp honey",
+    "2 cloves garlic",
+    "¼ cup water",
+    "2 tbsp natural peanut butter",
+    "2 tsp rice vinegar",
+    "2 tsp soy sauce",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, combine the ground turkey, bread crumbs, eggs, and spices; mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the bottom of a large baking dish with oil. Using a tablespoon measure, form the turkey mixture into rounded meatballs and place in the dish. Place in the oven and bake until golden and cooked through 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic; wash, peel, and mince or grate the ginger. Place in a small saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, vinegar, oil, chili-garlic sauce, and honey to the saucepan with the ginger and garlic; whisk to combine the sauce for the meatballs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring the sauce to boil over medium-high heat, stirring frequently; reduce heat to low and continue to cook, stirring occasionally, 2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to a large bowl along with water, peanut butter, vinegar, and soy sauce. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to bowl with dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove meatballs from oven, drizzle with sauce, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and peanut slaw between plates. Top rice with meatballs and sauce. Sprinkle with sesame seeds and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "714.56 kcal",
+    "carbohydrateContent": "60.11 g",
+    "cholesterolContent": "199.21 mg",
+    "fatContent": "32.46 g",
+    "fiberContent": "4.66 g",
+    "proteinContent": "47.61 g",
+    "saturatedFatContent": "6.67 g",
+    "sodiumContent": "216.4 mg",
+    "sugarContent": "8.73 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "10.23 g"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Ranch Pita Pizza with Corn, Spicy Honey & Romaine Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-ranch-pita-pizza-corn-spicy-honey-romaine-salad/20109",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2305/presentation_49cdb7f3-9837-4bfc-aa1f-029868f64129.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "1 cup frozen corn",
+    "4 whole grain pitas",
+    "¼ cup ranch dressing",
+    "½ cup shredded cheese, Italian blend",
+    "4 tsp honey",
+    "4 tsp hot sauce",
+    "1 green bell pepper",
+    "2 hearts romaine hearts",
+    "1 small bunch cilantro",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in a colander and run under hot water (from the tap) to defrost."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on a large baking sheet pan; spread evenly with dressing, then sprinkle with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top pitas with chicken, corn, and more cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until pita pizzas are golden and cheese is melted 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place honey and hot sauce in a clean small bowl; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell pepper lengthwise into thin strips; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine into bite-sized pieces; add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with additional dressing and salt; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pizzas are done, remove from oven and drizzle with spicy honey; cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizzas and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Lip smackin' finger lickin' good",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.73 kcal",
+    "carbohydrateContent": "56.24 g",
+    "cholesterolContent": "175 mg",
+    "fatContent": "29.71 g",
+    "fiberContent": "7.74 g",
+    "proteinContent": "51.35 g",
+    "saturatedFatContent": "7.75 g",
+    "sodiumContent": "1355.36 mg",
+    "sugarContent": "10.93 g",
+    "transFatContent": "0.25 g",
+    "unsaturatedFatContent": "10.23 g"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu, Bell Pepper & Spinach in Peanut Sauce with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-bell-pepper-spinach-in-peanut-sauce-basmati-rice/2181",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/248/presentation_b9d292dd-a3db-4605-83c8-46df70858301.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "½ cup water",
+    "1 (5 oz) pkg baby spinach",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 red bell peppers",
+    "2 tbsp virgin coconut oil",
+    "2 clove garlic",
+    "2 1-inch piece ginger",
+    "¼ cup natural peanut butter",
+    "¼ cup soy sauce",
+    "2 tsp chili garlic sauce",
+    "2 tbsp maple syrup",
+    "2 (1 inch) pieces ginger root",
+    "chili-garlic sauce",
+    "pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add broth and water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and pat dry tofu. Cut into ½ inch sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and slice pepper into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add tofu and pepper. Gently stir fry until pepper is tender and tofu is lightly browned, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Wash, peel, and mince the ginger. Place both in a bowl with peanut butter, soy sauce, chili-garlic sauce, water, and maple syrup. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in sauce and add spinach to skillet. Remove from heat and stir until spinach is just wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place rice in a bowl and top with tofu and veggies. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "568.06 kcal",
+    "carbohydrateContent": "59.36 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.46 g",
+    "fiberContent": "5 g",
+    "proteinContent": "29.78 g",
+    "saturatedFatContent": "8.39 g",
+    "sodiumContent": "87.45 mg",
+    "sugarContent": "10.83 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.01 g"
+  }
+}

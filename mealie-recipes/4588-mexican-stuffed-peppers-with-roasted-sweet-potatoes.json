@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican Stuffed Peppers with Roasted Sweet Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-stuffed-peppers-roasted-sweet-potatoes/4588",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe_variant/thumbnail/4588/presentation_1ff07375-2fc0-4abc-9961-1e5235ad7d50.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lime",
+    "1 lb sweet potato",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "2 small bunches cilantro",
+    "6 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp cumin, ground",
+    "2 tsp paprika",
+    "1 tsp crushed red pepper",
+    "1 tsp salt",
+    "2 tsp extra virgin olive oil",
+    "1 lb lean ground beef",
+    "1 (8 oz) can tomato sauce",
+    "4 tsp chili powder",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "½ (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place half in a medium bowl. (Set remaining garlic aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the garlic, then add oil and spices; stir to combine the spice oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter sweet potatoes lengthwise, then cut crosswise into ¼-inch thick pieces; add to the bowl with the spice oil and toss to combine. Transfer to a large baking sheet pan and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on lower rack of the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until fork-tender, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, seed, and halve bell peppers lengthwise. Transfer to another large baking sheet, cut-side up, and drizzle with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Place half in the reserved bowl along with the remaining garlic. (Set the rest of the cilantro aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground beef, tomato sauce, and spices to the bowl with the cilantro and garlic; stir to combine the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide filling between pepper halves. Place baking sheet on upper rack of the oven; bake until the peppers are tender and beef is almost cooked through, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the peppers are cooking, coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are tender, remove from the oven and sprinkle with cheese. Return to the oven and continue to bake until the beef is cooked through and cheese is melted, 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed peppers and sweet potato between plates. Sprinkle with reserved cilantro and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Stuffed Vegetables",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "654.05 kcal",
+    "carbohydrateContent": "40.52 g",
+    "cholesterolContent": "106.05 mg",
+    "fatContent": "40.99 g",
+    "fiberContent": "8.97 g",
+    "proteinContent": "33.66 g",
+    "saturatedFatContent": "13.94 g",
+    "sodiumContent": "354.49 mg",
+    "sugarContent": "13.38 g",
+    "transFatContent": "1.33 g",
+    "unsaturatedFatContent": "2.78 g"
+  }
+}

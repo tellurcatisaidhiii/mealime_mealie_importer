@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lettuce Wrap Burgers with Fresh Greens & Paprika Aioli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lettuce-wrap-burgers-fresh-greens-paprika-aioli/9699",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1137/presentation_8b02f532-6bd3-4325-9804-51d929d0e389.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 green bell peppers",
+    "1 pint grape tomatoes",
+    "2 heads butter (Boston) lettuce",
+    "¼ cup mayonnaise",
+    "1 tsp garlic powder",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup extra virgin olive oil",
+    "¼ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice half of the lemon into the bowl with the zest. Add mayo and spices; whisk to combine the aioli and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lemon into a large salad bowl. Add oil, salt, and pepper; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Form the ground beef into 4 equal-sized patties, place on a plate, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan or skillet is hot, coat with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the burger patties in the grill pan and cook, undisturbed, 3-4 minutes; flip patties and cook an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, seed and slice the bell peppers into thin strips; add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves. Set aside two large leaves per burger; chop or tear remaining leaves into bite-sized pieces and add to the bowl with the dressing. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pile leaves, in stacks of two per wrap, onto plates. Top with a burger patty and a spoonful of aioli. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.28 kcal",
+    "carbohydrateContent": "9.61 g",
+    "cholesterolContent": "124.8 mg",
+    "fatContent": "57.91 g",
+    "fiberContent": "3.16 g",
+    "proteinContent": "34.31 g",
+    "saturatedFatContent": "14.47 g",
+    "sodiumContent": "154.65 mg",
+    "sugarContent": "4.7 g",
+    "transFatContent": "1.55 g",
+    "unsaturatedFatContent": "9.57 g"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Beef Patties with Minty Pineapple-Cucumber Salad & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-beef-patties-minty-pineapple-cucumber-salad-peanuts/29051",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3252/presentation_db798c24-6340-4051-90a0-aa476296bb50.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "1 small pineapple",
+    "2 English cucumbers",
+    "1 small pkg fresh mint",
+    "2 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "2 tbsp fish sauce",
+    "4 tsp chili-garlic sauce",
+    "1 tsp turmeric, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp neutral vegetable oil",
+    "3 tbsp fish sauce",
+    "2 tbsp rice vinegar",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Divide between two medium bowls, then set one bowl aside for the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the remaining bowl with the green onions along with beef, bread crumbs, eggs, fish sauce, chili-garlic sauce, and spices. Use your hands to combine the beef mixture. Using a ¼-cup measure, form the mixture into ½-inch thick patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add patties and cook, flipping once, until golden and cooked through, 3-4 minutes per side. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add fish sauce, vinegar, salt, and pepper to the remaining bowl with the green onions. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and cut the flesh into bite-sized pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumbers lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide patties and salad between plates or bowls. Top salad with peanuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.97 kcal",
+    "carbohydrateContent": "35.6 g",
+    "cholesterolContent": "197.51 mg",
+    "fatContent": "42.13 g",
+    "fiberContent": "6.94 g",
+    "proteinContent": "43.61 g",
+    "saturatedFatContent": "12.65 g",
+    "sodiumContent": "212.56 mg",
+    "sugarContent": "17.43 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "5.11 g"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean, Sweet Potato, Bell Pepper & Onion Bake with Cheese Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-sweet-potato-bell-pepper-onion-bake-cheese-sauce/16548",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1960/presentation_cd7137bc-5212-4f08-90e1-c58aacfd9e26.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 green bell peppers",
+    "1 ½ lb sweet potatoes",
+    "1 small bunch green onions (scallions)",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp all-purpose flour",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp coriander, ground",
+    "½ cup plain Greek yogurt",
+    "2 (15 oz) cans black beans"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and cut sweet potatoes into ½-inch cubes; add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and large dice onion. Add to the bowl along with oil, salt, and pepper; toss to combine, transfer to a large baking sheet pan, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are golden brown and fork-tender, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate mozzarella and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat. Once the pan is hot, add oil and flour; whisk until combined, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and spices to the pan; cook, whisking frequently, until thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mozzarella and yogurt to the pan; whisk until cheese is melted and combined. Cover sauce and set over low heat, stirring occasionally, to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven, add beans, and stir to combine. Return baking sheet to the oven and bake until beans are warmed through, 2-3 minutes more; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted veggies and beans between bowls; top with cheese sauce and green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Baked with heaps of goodness",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "667.75 kcal",
+    "carbohydrateContent": "85.93 g",
+    "cholesterolContent": "23.95 mg",
+    "fatContent": "25.63 g",
+    "fiberContent": "22.22 g",
+    "proteinContent": "27.67 g",
+    "saturatedFatContent": "6.62 g",
+    "sodiumContent": "827 mg",
+    "sugarContent": "13.7 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

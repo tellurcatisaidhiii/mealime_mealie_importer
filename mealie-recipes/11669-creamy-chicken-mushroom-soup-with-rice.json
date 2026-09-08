@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Chicken & Mushroom Soup with Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-chicken-mushroom-soup-rice/11669",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1364/presentation_a93ddac5-d029-4cc9-bb47-59e88e67e2dc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "4 medium carrots",
+    "2 sticks celery",
+    "1 small pkg fresh thyme",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "¼ cup butter, unsalted",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup all-purpose flour",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "16 fl oz (2 cups) whole milk",
+    "1 cup basmati rice",
+    "1 ½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and small dice onion. Transfer both to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mushrooms and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice carrots into thin rounds. Trim and small dice celery. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the pot and cook, stirring occasionally, until tender, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice chicken and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and thyme to the pot and cook, stirring occasionally, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour to the pot and stir to coat the vegetables and chicken. Cook, stirring frequently, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, milk, rice, and salt to the pot. Bring to a boil over high heat, then reduce heat to low and simmer, stirring occasionally, until rice is soft and chicken is cooked through, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.02 kcal",
+    "carbohydrateContent": "68.81 g",
+    "cholesterolContent": "167.31 mg",
+    "fatContent": "22.8 g",
+    "fiberContent": "5.07 g",
+    "proteinContent": "56.92 g",
+    "saturatedFatContent": "11.37 g",
+    "sodiumContent": "294.37 mg",
+    "sugarContent": "12.99 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "2.09 g"
+  }
+}

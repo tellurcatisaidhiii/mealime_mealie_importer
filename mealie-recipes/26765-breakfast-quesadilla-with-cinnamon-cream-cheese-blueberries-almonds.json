@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Breakfast Quesadilla with Cinnamon Cream Cheese, Blueberries & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/breakfast-quesadilla-cinnamon-cream-cheese-blueberries-almonds/26765",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3026/presentation_fcafa3c6-ec3d-4dd8-b507-c28b85df9957.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "⅔ (8 oz) block cream cheese",
+    "½ tsp cinnamon, ground",
+    "2 (6 oz) pkgs blueberries",
+    "4 large flour tortillas",
+    "½ cup almonds, sliced",
+    "4 tsp honey",
+    "4 tsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces and place in a small bowl along with cinnamon. Using the back of a spoon, mash and combine the cream cheese, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and roughly chop blueberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, lay tortillas on a flat surface and spread one half of each tortilla with the cream cheese mixture. Top with chopped blueberries and almonds; drizzle with honey and fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut each quesadilla into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Sweet breakfast quesadillas are officially in. Fruity, creamy, and with a hint of spice - delicious!",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "491.06 kcal",
+    "carbohydrateContent": "54.81 g",
+    "cholesterolContent": "48.53 mg",
+    "fatContent": "27.1 g",
+    "fiberContent": "5.09 g",
+    "proteinContent": "10.42 g",
+    "saturatedFatContent": "11.58 g",
+    "sodiumContent": "545.93 mg",
+    "sugarContent": "19 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

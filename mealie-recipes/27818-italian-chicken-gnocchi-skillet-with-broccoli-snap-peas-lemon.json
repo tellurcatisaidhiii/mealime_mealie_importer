@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Chicken-Gnocchi Skillet with Broccoli, Snap Peas & Lemon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-chicken-gnocchi-skillet-broccoli-snap-peas-lemon/27818",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3132/presentation_05107205-67d2-4be2-9036-86c6f868121b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 lemon",
+    "2 (16 oz) pkgs potato gnocchi",
+    "1 tsp salt",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add gnocchi and salt. Cook, stirring occasionally, until gnocchi begins to float to the surface, about 3 minutes. Drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the gnocchi are cooking, peel, halve, and small dice onion. Peel and mince garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, chicken, and spices. Cook, stirring frequently, until chicken is golden and cooked through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets and cut stems into smaller pieces. Add broccoli and snap peas to the skillet. Cook, stirring frequently, until tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the skillet, then add cooked gnocchi and stir to combine. Continue to cook, stirring occasionally, until gnocchi is warmed through, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi, veggies, and chicken between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.66 kcal",
+    "carbohydrateContent": "53.3 g",
+    "cholesterolContent": "161.47 mg",
+    "fatContent": "26 g",
+    "fiberContent": "6.91 g",
+    "proteinContent": "48.21 g",
+    "saturatedFatContent": "10.78 g",
+    "sodiumContent": "788.87 mg",
+    "sugarContent": "7.42 g",
+    "transFatContent": "0.59 g",
+    "unsaturatedFatContent": "2.24 g"
+  }
+}

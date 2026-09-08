@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Deviled Eggs with Fresh Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-deviled-eggs-fresh-dill/22643",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2562/presentation_97a2e81b-9025-4805-9fcf-70ae161a0df4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "6 eggs",
+    "¼ small bunch fresh dill",
+    "¼ cup mayonnaise",
+    "1 tsp Dijon mustard",
+    "½ tsp curry powder",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry and shave dill leaves off the stems; discard stems and mince the leaves. Place in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the eggs are cool enough to handle, peel and halve lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Scoop the yolks out into another small bowl (reserve egg whites for the next step). Add mayo, Dijon, and spices. Using a fork, mash to combine, creating a smooth paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon the yolk mixture back into the eggs, then sprinkle with dill."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide eggs between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A perfect little snack or holiday appetizer that packs a flavorful punch!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "199.57 kcal",
+    "carbohydrateContent": "1.24 g",
+    "cholesterolContent": "254.66 mg",
+    "fatContent": "17.73 g",
+    "fiberContent": "0.2 g",
+    "proteinContent": "8.61 g",
+    "saturatedFatContent": "3.89 g",
+    "sodiumContent": "125.68 mg",
+    "sugarContent": "0.6 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "7.72 g"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Tomato-Rice Coconut Cream Soup with Zucchini, Beans & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-tomato-rice-coconut-cream-soup-zucchini-beans-cilantro/13403",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1579/presentation_8c6d49c9-cd7e-406f-9f7a-1166281a8e14.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 tbsp virgin coconut oil",
+    "2 tsp chili-garlic sauce",
+    "1 tsp salt",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 (13.5 fl oz) can coconut milk",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 cup basmati rice"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add garlic, ginger, onion, chili-garlic sauce, and salt; cook, stirring occasionally, until onion begins to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomatoes, and coconut milk to the pot. Bring to a boil over high heat, then reduce heat to low and simmer, stirring occasionally, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve zucchini lengthwise, then slice crosswise into half rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Purée the soup with an immersion (hand) blender or regular blender. Return puréed soup to the pot and stir in zucchini, beans, and rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring soup to a boil over high heat, then reduce heat to low. Cover and simmer, stirring occasionally, until rice is tender, about 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and top with cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Leave it to this hearty tomato soup to warm you up from the inside out",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.33 kcal",
+    "carbohydrateContent": "89.95 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.9 g",
+    "fiberContent": "15.03 g",
+    "proteinContent": "24.33 g",
+    "saturatedFatContent": "24.46 g",
+    "sodiumContent": "405.71 mg",
+    "sugarContent": "19.08 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "1.32 g"
+  }
+}

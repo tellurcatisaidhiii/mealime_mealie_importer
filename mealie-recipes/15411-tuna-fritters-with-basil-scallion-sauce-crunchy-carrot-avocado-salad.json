@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Fritters with Basil-Scallion Sauce & Crunchy Carrot Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-fritters-basil-scallion-sauce-crunchy-carrot-avocado-salad/15411",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1803/presentation_f78d1f51-fc90-406b-8bf0-eac8a6813ddc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "4 medium carrots",
+    "2 pints grape tomatoes",
+    "2 red chili peppers",
+    "2 avocados",
+    "1 small pkg fresh basil",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup pumpkin seeds",
+    "4 (6 oz) cans chunk light tuna in water",
+    "2 cloves garlic",
+    "2 eggs",
+    "⅔ cup panko bread crumbs",
+    "½ cup plain Greek yogurt",
+    "1 tsp oregano, dried",
+    "1 cup plain Greek yogurt",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and mince green onions; add half to the bowl with the dressing. (Place remaining green onions in a small bowl and set aside for the sauce.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and julienne or coarsely grate the carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve chili peppers lengthwise; seed and remove ribs with a spoon. Thinly slice crosswise and add to the bowl. (Be careful with chili peppers; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon. Add to the bowl along with the pumpkin seeds. Gently stir to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, place in a medium bowl, and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the tuna."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs, bread crumbs, yogurt, and spices to the bowl; stir well to combine the tuna mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ⅓-cup measure, form the tuna mixture into ½-inch thick fritters; place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add fritters and cook until golden and warmed through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the fritters are cooking, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add basil, yogurt, salt, and pepper to the bowl with the remaining green onions. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fritters, salad, and sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Pan fried until perfectly golden and crisp, these tuna fritters pair perfectly with fresh basil-scallion sauce",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "630.21 kcal",
+    "carbohydrateContent": "37.49 g",
+    "cholesterolContent": "129.63 mg",
+    "fatContent": "36.83 g",
+    "fiberContent": "12.4 g",
+    "proteinContent": "44.09 g",
+    "saturatedFatContent": "5.92 g",
+    "sodiumContent": "500.31 mg",
+    "sugarContent": "13.68 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "6 g"
+  }
+}

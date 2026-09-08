@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Peach-Zucchini Flatbread with Cream Cheese & Balsamic Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-peach-zucchini-flatbread-cream-cheese-balsamic-greens/26909",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3035/presentation_ff1207f6-66ea-4390-813f-0c6607fec3ae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "4 peaches",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 whole grain pitas",
+    "4 oz Parmesan cheese",
+    "1 (8 oz) block cream cheese",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "2 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise. Season the cut-sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add zucchini to the pan and grill, flipping once, until charred and just tender, about 10 minutes. Remove to a plate. (Reserve pan for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, arrange pitas on a large baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until pitas are slightly crispy, about 5 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pitas are baking, finely grate Parmesan and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist halves to separate, then remove and discard pits. Season the cut-sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is done, return the pan to medium-high heat and coat with more oil. Add the peaches and grill, flipping once, until charred and warmed through, about 3 minutes. Remove to the plate with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Divide between one small bowl and one medium bowl. (Set medium bowl aside for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese, salt, and pepper to the small bowl with the basil. Using the back of a spoon, mash and combine the cream cheese, then spread evenly over each toasted pita."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut grilled zucchini crosswise into ¼-inch thick half-moons. Slice grilled peaches lengthwise into ½-inch thick wedges. Divide zucchini and peaches between pitas, arranging in an even layer, then top with Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and bake until flatbreads are warmed through and cheese is melted, about 3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add oil, vinegar, honey, salt, and pepper to the medium bowl with the basil. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide flatbreads between plates and top each with a small handful of greens. Serve with remaining greens on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Grilled peaches & zucchini on top of a cream cheese flatbread? What's not to love!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.49 kcal",
+    "carbohydrateContent": "62.13 g",
+    "cholesterolContent": "76.6 mg",
+    "fatContent": "38.5 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "23.3 g",
+    "saturatedFatContent": "17.78 g",
+    "sodiumContent": "483.38 mg",
+    "sugarContent": "22.02 g",
+    "transFatContent": "0.86 g",
+    "unsaturatedFatContent": "2.93 g"
+  }
+}

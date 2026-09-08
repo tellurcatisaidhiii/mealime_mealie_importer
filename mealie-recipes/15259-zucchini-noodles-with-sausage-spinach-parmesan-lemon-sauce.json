@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini Noodles with Sausage, Spinach & Parmesan-Lemon Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-noodles-sausage-spinach-parmesan-lemon-sauce/15259",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1790/presentation_b1ad33be-4462-42c3-86ee-7d4054f8a5c0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp extra virgin olive oil",
+    "4 pork sausages",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "4 medium zucchini squash",
+    "1 (5 oz) pkg baby spinach",
+    "4 oz Parmesan cheese",
+    "2 cloves garlic",
+    "¼ cup pine nuts",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tsp extra virgin olive oil",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange sausages on the baking sheet and place in the oven (it doesn't have to be fully heated); roast, flipping once, until sausages are golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and add to the plate with the parsley (keeping them separate); set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and use a julienne (or regular) peeler to make noodles; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the skillet with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince pine nuts and add to the skillet along with broth, oil, and spices; set over medium-high heat and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the skillet comes to a simmer, add zucchini noodles and cook, stirring often, until just tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add parsley and half of the Parmesan (reserve remaining cheese for serving) to the skillet; stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy zucchini noodles and sausage between bowls; top with remaining Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "589.93 kcal",
+    "carbohydrateContent": "12.75 g",
+    "cholesterolContent": "95.72 mg",
+    "fatContent": "45.93 g",
+    "fiberContent": "3.77 g",
+    "proteinContent": "34.24 g",
+    "saturatedFatContent": "14.51 g",
+    "sodiumContent": "754.1 mg",
+    "sugarContent": "6.11 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "7.38 g"
+  }
+}

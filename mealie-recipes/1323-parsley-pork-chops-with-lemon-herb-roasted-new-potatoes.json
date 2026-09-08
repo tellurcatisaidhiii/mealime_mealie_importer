@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Parsley Pork Chops with Lemon & Herb Roasted New Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/parsley-pork-chops-lemon-herb-roasted-new-potatoes/1323",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/194/presentation_3dc7eaf5-1265-42a7-bcb7-268ae5b449bc.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "3 lb new potatoes",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "about 2 tbsp virgin coconut oil",
+    "½ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry potatoes, lemon, and parsley. Halve or quarter (depending on their size) the potatoes. Thinly slice the lemon into rounds. Shave parsley leaves off the stems; discard the stems and mince the leaves. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer potatoes, lemon slices, and ½ of the parsley and garlic (save the rest for garnishing) to a sheet pan. Drizzle with oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast, tossing once halfway through, until golden and tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season pork with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add pork and cook until browned, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water to pan and bring to a boil. Reduce heat to medium-low, cover, and cook until pork is cooked through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining parsley and garlic to pan juices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange pork chops and potatoes on a plate and drizzle with pan juices. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.58 kcal",
+    "carbohydrateContent": "56.85 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "33.07 g",
+    "fiberContent": "8.85 g",
+    "proteinContent": "37.16 g",
+    "saturatedFatContent": "13.44 g",
+    "sodiumContent": "183.16 mg",
+    "sugarContent": "4.39 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "4 g"
+  }
+}

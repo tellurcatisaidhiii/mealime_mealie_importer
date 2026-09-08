@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Meatballs with Melted Mozzarella, Basil & Spinach-Mushroom Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-meatballs-melted-mozzarella-basil-spinach-mushroom-saute/18558",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2171/presentation_923d437d-c97e-495a-9668-c667e7cce9e2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg fresh basil",
+    "1 lb cremini mushrooms",
+    "2 (5 oz) pkgs baby spinach",
+    "1 ½ lb lean ground beef",
+    "2 eggs",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "½ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; place in a medium bowl (setting a small handful aside for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, eggs, and spices to the bowl with the basil; mix with your hands until well combined. Using a tablespoon measure, form beef mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce and spices to the baking dish with the garlic; stir to combine the sauce and set the baking dish aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add meatballs and cook, turning often, until browned on all sides, 3-4 minutes (the meatballs will not be cooked all the way through). Transfer to the baking dish and turn to coat in sauce. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top the saucy meatballs with cheese slices. Place baking dish in the oven and bake until cheese is melted and meatballs are cooked through, 7-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the meatballs bake, thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add mushrooms and cook, stirring often, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Season with salt and pepper, stir to combine, then remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sauce, meatballs, and veggie sauté between plates or bowls. Top meatballs with reserved basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "An easy family favorite you don't want to miss",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "637.42 kcal",
+    "carbohydrateContent": "15.45 g",
+    "cholesterolContent": "219.92 mg",
+    "fatContent": "43.91 g",
+    "fiberContent": "4.39 g",
+    "proteinContent": "47.3 g",
+    "saturatedFatContent": "15.53 g",
+    "sodiumContent": "398.69 mg",
+    "sugarContent": "6.6 g",
+    "transFatContent": "1.64 g",
+    "unsaturatedFatContent": "2.68 g"
+  }
+}

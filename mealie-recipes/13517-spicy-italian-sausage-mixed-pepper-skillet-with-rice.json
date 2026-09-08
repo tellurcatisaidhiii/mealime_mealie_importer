@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Italian Sausage & Mixed Pepper Skillet with Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-italian-sausage-mixed-pepper-skillet-rice/13517",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1588/presentation_88600514-17cc-492c-8fb2-976c5704ae3d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "2 orange bell peppers",
+    "2 jalapeño peppers",
+    "4 pork sausages",
+    "2 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the sausages into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sausage and pan-fry, stirring occasionally, until browned and cooked through, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, seed and slice bell peppers into thin strips. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Thinly slice and add to the bowl with the bell peppers. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel, halve, and thinly slice onion into half moons; add both to the bowl with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat, add additional oil, and swirl to coat the bottom. Add the veggies and spices; cook, stirring occasionally, until soft and browned, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir sausages into the skillet and continue to cook until heated through, about 3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and sausage-pepper skillet between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This meal is weeknight quick so you can spend more time enjoying your dinner and less time cooking it",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "641.95 kcal",
+    "carbohydrateContent": "51.09 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "38.04 g",
+    "fiberContent": "4.36 g",
+    "proteinContent": "23.23 g",
+    "saturatedFatContent": "10.09 g",
+    "sodiumContent": "691.94 mg",
+    "sugarContent": "8.58 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "4.78 g"
+  }
+}

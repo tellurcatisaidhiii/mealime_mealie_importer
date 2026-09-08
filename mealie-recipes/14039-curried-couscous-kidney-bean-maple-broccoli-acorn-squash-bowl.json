@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Couscous, Kidney Bean & Maple Broccoli-Acorn Squash Bowl",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-couscous-kidney-bean-maple-broccoli-acorn-squash-bowl/14039",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1627/presentation_ba1f6309-18ef-4a9d-b958-79a794606c99.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "1 acorn squash",
+    "1 red bell pepper",
+    "1 lime",
+    "3 tbsp pure maple syrup",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "2 (15 oz) cans kidney beans",
+    "2 tbsp extra virgin olive oil",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 tsp curry powder",
+    "2 tsp parsley flakes",
+    "1 tsp salt",
+    "½ tsp garlic powder",
+    "1 cup whole wheat couscous"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil for easier cleanup (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place maple syrup, oil, salt, and pepper in a large bowl; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli heads into bite-sized florets and cut stems into smaller pieces; add to the bowl with the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve acorn squash lengthwise, trim off the ends, then scoop out the seeds. Cut crosswise into ¼-inch-thick slices and add to the bowl; toss vegetables to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer broccoli-squash mixture to the baking sheet and spread out in an even layer. Place in the oven and bake, tossing halfway through, until veggies are fork-tender, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are roasting, peel and small dice onion. Trim, seed, and small dice bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and bell pepper; cook, stirring occasionally, until soft, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, broth, and spices to the pot; stir to combine and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid is boiling, remove from heat; add couscous, and stir. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide curried couscous, roasted veggies, and lime wedges between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "592.63 kcal",
+    "carbohydrateContent": "101.81 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "14.61 g",
+    "fiberContent": "21.44 g",
+    "proteinContent": "23.18 g",
+    "saturatedFatContent": "2.21 g",
+    "sodiumContent": "357.78 mg",
+    "sugarContent": "19.76 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "1.89 g"
+  }
+}

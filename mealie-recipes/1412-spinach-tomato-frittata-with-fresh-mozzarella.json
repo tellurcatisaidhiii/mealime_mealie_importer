@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach & Tomato Frittata with Fresh Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-tomato-frittata-fresh-mozzarella/1412",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/198/presentation_e25b38a2-b802-49d2-bad2-4a98e3e34936.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "2 tomatoes",
+    "4 cloves garlic",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "12 eggs",
+    "4 tbsp water",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach and tomatoes. Slice tomatoes into rounds. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, whisk together eggs, water, Italian seasoning, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and spinach. Cook until spinach begins to wilt, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and place on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "443.95 kcal",
+    "carbohydrateContent": "7.03 g",
+    "cholesterolContent": "535.87 mg",
+    "fatContent": "32.37 g",
+    "fiberContent": "1.67 g",
+    "proteinContent": "30.94 g",
+    "saturatedFatContent": "12.58 g",
+    "sodiumContent": "575.41 mg",
+    "sugarContent": "2.87 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "3.8 g"
+  }
+}

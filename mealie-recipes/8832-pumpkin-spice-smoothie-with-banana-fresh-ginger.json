@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pumpkin Spice Smoothie with Banana & Fresh Ginger",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pumpkin-spice-smoothie-banana-fresh-ginger/8832",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1019/presentation_e8b90b94-932f-4f01-9e51-8a906090ec36.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT6M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 bananas",
+    "2 (15 oz) cans pure pumpkin purée",
+    "24 fl oz (3 cups) whole milk",
+    "¼ cup pure maple syrup",
+    "2 tsp cinnamon, ground",
+    "1 tsp nutmeg, ground",
+    "½ tsp cardamom, ground",
+    "½ tsp cloves, ground",
+    "⅛ tsp cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and mince ginger; place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the bananas, break into chunks, and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pumpkin purée, milk, maple syrup, spices, and 8 ice cubes to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses. Top with a sprinkle of cinnamon and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "302.53 kcal",
+    "carbohydrateContent": "55.89 g",
+    "cholesterolContent": "18.3 mg",
+    "fatContent": "7.13 g",
+    "fiberContent": "8.91 g",
+    "proteinContent": "8.38 g",
+    "saturatedFatContent": "3.94 g",
+    "sodiumContent": "93.58 mg",
+    "sugarContent": "35.71 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "0.46 g"
+  }
+}

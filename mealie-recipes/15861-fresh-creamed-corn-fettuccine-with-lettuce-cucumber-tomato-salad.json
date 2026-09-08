@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fresh Creamed Corn Fettuccine with Lettuce, Cucumber & Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fresh-creamed-corn-fettuccine-lettuce-cucumber-tomato-salad/15861",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1876/presentation_41e41816-7840-473b-9563-a5fb63b145b9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz fettuccine pasta",
+    "4 ears corn",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "4 cloves garlic",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp salt",
+    "4 tsp white wine vinegar",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cream cheese",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Reserve 1 cup cooking water before draining; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from the corn. Using a knife, carefully slice corn kernels off the cobs and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; peel and small dice half the onion (reserving the rest for later use). Add both to the bowl with the corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add corn, garlic, onion, broth, and salt; cook, stirring occasionally, until corn starts to soften and break down, 8-10 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, and spices in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice remaining onion. Trim and halve cucumber lengthwise; slice crosswise into thin half-moons. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces. Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the corn is ready, add cream cheese and Parmesan to the skillet. Bring to a simmer and cook, stirring often, until cheese melts and the sauce thickens slightly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer pasta to the skillet and toss to combine; add reserved pasta water, a few tablespoons at a time, if necessary, to reach a saucy consistency. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the veggies and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This rich and creamy pasta will give you a whole new appreciation for corn season",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.82 kcal",
+    "carbohydrateContent": "85.13 g",
+    "cholesterolContent": "38.3 mg",
+    "fatContent": "30.31 g",
+    "fiberContent": "7.33 g",
+    "proteinContent": "22.81 g",
+    "saturatedFatContent": "10.67 g",
+    "sodiumContent": "147.38 mg",
+    "sugarContent": "14.18 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "3.06 g"
+  }
+}

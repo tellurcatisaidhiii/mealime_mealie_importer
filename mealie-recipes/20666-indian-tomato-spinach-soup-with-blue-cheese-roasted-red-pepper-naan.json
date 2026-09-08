@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian Tomato-Spinach Soup with Blue Cheese & Roasted Red Pepper Naan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-tomato-spinach-soup-blue-cheese-roasted-red-pepper-naan/20666",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2378/presentation_6f9b11da-4524-4ed2-9aec-93111d54a327.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 sticks celery",
+    "4 tsp butter, unsalted",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (24 oz) jar marinara sauce",
+    "4 tsp garam masala",
+    "½ tsp salt",
+    "4 flatbreads or naan",
+    "1 (12 oz) jar roasted red bell peppers",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "1 (5 oz) pkg baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, wash, dry, trim, and thinly slice celery crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom; add celery and cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, marinara, garam masala, and salt to the pot; stir to combine the soup and bring to a boil over medium-high heat. Once boiling, reduce heat to low and continue to cook, stirring occasionally, until flavors blend, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange naan on a large baking sheet pan; place in the oven and broil, flipping once, until golden brown and toasted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the naan is toasting, slice peppers into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove naan from oven and top with sliced peppers and blue cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is almost done, return naan to the oven and broil until cheese is melted and warmed through, 1-2 minutes. Remove from oven and cut into quarters."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, wash and dry the spinach (skip this step if it came pre-washed). Add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with naan on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "If you love tomato soup, you're going to love this veggie-full rendition",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.59 kcal",
+    "carbohydrateContent": "77.04 g",
+    "cholesterolContent": "68.73 mg",
+    "fatContent": "31.24 g",
+    "fiberContent": "6.51 g",
+    "proteinContent": "25.88 g",
+    "saturatedFatContent": "17.11 g",
+    "sodiumContent": "1516.51 mg",
+    "sugarContent": "6.4 g",
+    "transFatContent": "0.92 g",
+    "unsaturatedFatContent": "2.62 g"
+  }
+}

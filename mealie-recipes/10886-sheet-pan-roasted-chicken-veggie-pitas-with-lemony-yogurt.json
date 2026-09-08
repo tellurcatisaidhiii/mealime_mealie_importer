@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Roasted Chicken & Veggie Pitas with Lemony Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-roasted-chicken-veggie-pitas-lemony-yogurt/10886",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1272/presentation_ee6479f0-e37a-4623-8270-b1048eb1fa13.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "1 lb sweet potato",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "1 cup plain Greek yogurt",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "1 tsp thyme",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "1 medium red onion",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 whole grain pitas",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemons into a small bowl, add yogurt, and whisk to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into the bowl with the garlic. Add oil, honey, and spices; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into small bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice the sweet potatoes into half rounds; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and cut the onion into thick wedges; add to the bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chicken and veggies to a large baking sheet pan and arrange in a single layer. Place in the oven and bake, tossing once, until the chicken is cooked through and veggies are fork-tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice the cucumber; place in a medium bowl along with the salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add half to the bowl with the cucumber and toss to combine; reserve the other half for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast pitas if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas between plates and spread with lemon yogurt. Top with chicken, veggies, cucumbers, and remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.66 kcal",
+    "carbohydrateContent": "72.42 g",
+    "cholesterolContent": "216.25 mg",
+    "fatContent": "18.48 g",
+    "fiberContent": "10.42 g",
+    "proteinContent": "60.47 g",
+    "saturatedFatContent": "3.86 g",
+    "sodiumContent": "597.86 mg",
+    "sugarContent": "13.43 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.61 g"
+  }
+}

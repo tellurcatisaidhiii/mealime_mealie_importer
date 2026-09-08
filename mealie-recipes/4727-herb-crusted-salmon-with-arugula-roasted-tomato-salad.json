@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Herb Crusted Salmon with Arugula & Roasted Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/herb-crusted-salmon-arugula-roasted-tomato-salad/4727",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/705/presentation_80b4a69a-8903-4cdf-b426-b325545f7a5f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 (5 oz) pkgs baby arugula",
+    "1 pint grape tomatoes",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 ½ lb salmon fillet",
+    "2 tsp Dijon mustard",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup almond meal/flour",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup extra virgin olive oil",
+    "¼ cup pure maple syrup",
+    "2 tbsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line a baking sheet with parchment paper. Using the back of a spoon, rub salmon filets with Dijon mustard and place in the middle of the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place grape tomatoes on either side of the salmon filets. Drizzle tomatoes with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the lemons into a small bowl. Shave the parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add parsley almond meal, salt, and pepper to the lemon zest and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top salmon with herb mixture and press so that the crumb adheres to the salmon. Place in the oven to bake for 8-10 minutes or until the salmon is nearly opaque."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While salmon cooks, make the dressing. Juice the lemons into a medium bowl; add olive oil, maple syrup, Dijon, salt and pepper, whisk to combine. Add arugula to the bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, put salad on plates and top with roasted tomatoes and salmon filet. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "528.06 kcal",
+    "carbohydrateContent": "23.07 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "30.62 g",
+    "fiberContent": "3.4 g",
+    "proteinContent": "41.36 g",
+    "saturatedFatContent": "4.75 g",
+    "sodiumContent": "110.26 mg",
+    "sugarContent": "16.45 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.26 g"
+  }
+}

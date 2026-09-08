@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chunky Vegetable and Bean Chili with Cool Greek Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chunky-vegetable-bean-chili-cool-greek-yogurt/2046",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/228/presentation_91265d26-0d36-4630-b2a5-1915d95006ce.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "4 sticks celery",
+    "2 red bell peppers",
+    "4 (15 oz) cans kidney beans",
+    "2 tbsp chili powder",
+    "2 tsp cumin",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp cayenne pepper (optional)",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 small bunch green onions (scallions)",
+    "½ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash celery and bell peppers. Medium dice and add celery to a saucepan. Seed, medium dice, and add peppers to saucepan. Stirring frequently, cook until vegetables have softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together chili powder, cumin, salt, black pepper, and cayenne pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spice mixture, beans, tomatoes, and broth to saucepan. Stir to combine and bring to a boil. Then reduce heat to medium, cover, and simmer until vegetables are tender and chili has thickened, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green onions, trim and discard root ends, and chop. Stir ½ into the chili and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "484.85 kcal",
+    "carbohydrateContent": "78.94 g",
+    "cholesterolContent": "1.53 mg",
+    "fatContent": "8.42 g",
+    "fiberContent": "23.19 g",
+    "proteinContent": "29.79 g",
+    "saturatedFatContent": "3.86 g",
+    "sodiumContent": "645.93 mg",
+    "sugarContent": "21.56 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.33 g"
+  }
+}

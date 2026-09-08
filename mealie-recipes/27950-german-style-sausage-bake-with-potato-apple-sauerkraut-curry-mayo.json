@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "German-Style Sausage Bake with Potato, Apple, Sauerkraut & Curry Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/german-style-sausage-bake-potato-apple-sauerkraut-curry-mayo/27950",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3143/presentation_9fbc3bc0-8ce9-47af-955a-0d556fc8a91e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ½ lb new potatoes",
+    "2 Gala apples",
+    "1 medium yellow onion",
+    "4 pork sausages",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup mayonnaise",
+    "4 tsp water",
+    "1 tsp curry powder",
+    "⅛ tsp salt",
+    "2 cups sauerkraut"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Place in a small bowl and set aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and large dice apples. Add to the bowl with the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ¼-inch thick strips. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice sausages into 1-inch thick rounds. Add to the bowl along with oil and spices, then stir to combine. Transfer mixture to a large baking sheet pan and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until the potatoes are tender and sausage is cooked through, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, water, curry powder, and salt in another small bowl. Stir to combine the curry mayo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausage bake has about 5 minutes left, place sauerkraut in a small saucepan. Set over high heat and bring to a simmer, stirring occasionally. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add parsley to the baking sheet with the veggies and sausage, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausage bake between plates or bowls. Drizzle with curry mayo and top with warm sauerkraut. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "German",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.81 kcal",
+    "carbohydrateContent": "47.29 g",
+    "cholesterolContent": "85.58 mg",
+    "fatContent": "44.63 g",
+    "fiberContent": "9.63 g",
+    "proteinContent": "22.57 g",
+    "saturatedFatContent": "11.23 g",
+    "sodiumContent": "1220.34 mg",
+    "sugarContent": "14.26 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "10.75 g"
+  }
+}

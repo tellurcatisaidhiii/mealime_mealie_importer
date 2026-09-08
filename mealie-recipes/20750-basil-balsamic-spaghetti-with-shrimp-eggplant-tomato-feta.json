@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Basil-Balsamic Spaghetti with Shrimp, Eggplant, Tomato & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/basil-balsamic-spaghetti-shrimp-eggplant-tomato-feta/20750",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2384/presentation_b2c99470-a050-4908-bfd9-7ae64a7dcb96.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "2 eggplants",
+    "1 small pkg fresh basil",
+    "2 pints grape tomatoes",
+    "1 (5 oz) pkg baby spinach",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes; drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice eggplants."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add eggplant and cook, stirring occasionally, until golden brown, 8-10 minutes. Transfer eggplant to a plate. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add half to the bowl with the garlic. (Reserve remaining basil for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom; add shrimp, garlic, basil, tomatoes, vinegar, salt, and crushed red pepper. Cook, stirring occasionally, until shrimp are opaque, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta and eggplant to the skillet; toss to combine. Continue to cook until pasta and eggplant are warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls; top with feta and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This mouthwatering pasta tastes like a vacation to the Mediterranean sea",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "654.82 kcal",
+    "carbohydrateContent": "81.34 g",
+    "cholesterolContent": "239.46 mg",
+    "fatContent": "18.94 g",
+    "fiberContent": "14.68 g",
+    "proteinContent": "41.93 g",
+    "saturatedFatContent": "6.29 g",
+    "sodiumContent": "1270.64 mg",
+    "sugarContent": "14.91 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "2.47 g"
+  }
+}

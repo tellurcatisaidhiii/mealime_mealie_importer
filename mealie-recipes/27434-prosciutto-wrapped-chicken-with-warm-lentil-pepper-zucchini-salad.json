@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Prosciutto-Wrapped Chicken with Warm Lentil, Pepper & Zucchini Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/prosciutto-wrapped-chicken-warm-lentil-pepper-zucchini-salad/27434",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3104/presentation_7d7b0cef-9b0b-47dd-a8f1-6f924c52b9f5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup brown lentils, dried",
+    "4 cup water",
+    "½ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp oregano, dried",
+    "½ tsp black pepper",
+    "8 slices prosciutto",
+    "4 tsp extra virgin olive oil",
+    "2 orange bell peppers",
+    "2 medium zucchini squash",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium red onion",
+    "1 tsp garlic powder",
+    "¼ tsp black pepper",
+    "2 tbsp red wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer, rinse lentils under cold water, then drain and transfer to a medium saucepan; add water and salt. Cover and bring to a boil over high heat. Once boiling, remove lid, reduce heat to a simmer, and cook until tender, 15-20 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season both sides with spices, then wrap each cutlet with two slices of prosciutto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cutlets and pan-fry until prosciutto is crisp and chicken is cooked through, 3-4 minutes per side. Transfer to a plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat. Once the skillet is hot, add more oil and swirl to coat the bottom. Add veggies, parsley, and spices; cook, stirring occasionally, until veggies have softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained lentils and vinegar to the skillet with the veggies, then stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide warm lentil salad between plates or bowls and top with chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "568.75 kcal",
+    "carbohydrateContent": "42.81 g",
+    "cholesterolContent": "144.05 mg",
+    "fatContent": "18.21 g",
+    "fiberContent": "7.91 g",
+    "proteinContent": "59.83 g",
+    "saturatedFatContent": "3.94 g",
+    "sodiumContent": "620.22 mg",
+    "sugarContent": "8.86 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.06 g"
+  }
+}

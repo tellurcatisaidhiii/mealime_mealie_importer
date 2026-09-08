@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Chicken, Chickpea & Cauliflower Bake with Cilantro Raita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-chicken-chickpea-cauliflower-bake-cilantro-raita/23984",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2688/presentation_37cc3ef7-f486-43f6-8440-068b9add33ab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "⅓ cup rice vinegar",
+    "1 ½ tsp honey",
+    "1 tsp salt",
+    "1 medium red onion",
+    "1 medium head cauliflower",
+    "1 English cucumber",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 ½ lb chicken thighs, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp curry powder",
+    "2 cups plain Greek yogurt",
+    "4 tsp honey",
+    "½ tsp crushed red pepper",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, honey, and salt in a small bowl; stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Transfer to a large baking sheet pan and pat dry with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate cauliflower into bite-sized florets and cut stems into smaller pieces. Add to the baking sheet with the chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken thighs dry with paper towels and cut into bite-sized pieces. Add to the baking sheet, drizzle with oil, then season with curry powder and salt. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, stirring halfway through, until chickpeas are crisp, cauliflower is fork-tender, and chicken is cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel, trim, and grate cucumber. Use paper towels or a clean cloth to squeeze excess moisture out of the grated cucumber. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the cucumber. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with yogurt, additional honey, crushed red pepper, and salt; stir to combine the raita."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chicken bake between plates or bowls; top with pickled onion. Serve with raita on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.43 kcal",
+    "carbohydrateContent": "58.33 g",
+    "cholesterolContent": "166.02 mg",
+    "fatContent": "18.97 g",
+    "fiberContent": "13.92 g",
+    "proteinContent": "59.47 g",
+    "saturatedFatContent": "3.54 g",
+    "sodiumContent": "535.46 mg",
+    "sugarContent": "18.51 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.75 g"
+  }
+}

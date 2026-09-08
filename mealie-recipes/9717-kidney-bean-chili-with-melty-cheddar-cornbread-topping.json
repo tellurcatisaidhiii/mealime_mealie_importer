@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kidney Bean Chili with Melty Cheddar & Cornbread Topping",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kidney-bean-chili-melty-cheddar-cornbread-topping/9717",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1139/presentation_bac2e828-80b0-4732-8c5e-f30842263c4e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "2 jalapeño peppers",
+    "2 tsp butter, unsalted",
+    "2 (15 oz) cans kidney beans",
+    "2 (14.5 oz) cans diced tomatoes",
+    "⅔ cup water",
+    "2 tbsp tomato paste",
+    "2 tsp chili powder",
+    "2 tsp oregano",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ cup butter, unsalted",
+    "4 fl oz (½ cup) whole milk",
+    "2 eggs",
+    "½ cup polenta (cornmeal)",
+    "½ cup all-purpose flour",
+    "¼ cup brown sugar",
+    "½ tsp baking powder",
+    "½ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and small dice bell peppers. Peel and mince garlic. Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and quarter the jalapeños lengthwise; seed and remove ribs with a spoon. Finely mince. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bell peppers, garlic, onion, and jalapeños to the skillet; cook, stirring frequently, until softened, 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, tomatoes, water, tomato paste, and spices to the skillet. Reduce heat to low and cook, stirring occasionally, while you prepare the cornbread batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in a microwave or saucepan. Once melted, add to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk and eggs to the bowl with the butter and whisk to combine. In a separate medium bowl, stir together cornmeal, flour, sugar, baking powder, and salt. Gradually add wet ingredients to the bowl with the dry ingredients and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle cheese over the bean mixture. Pour cornbread batter on top and smooth into a thin layer with a spatula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and bake until cornbread is golden and cooked through, 20-22 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chili and cornbread between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.17 kcal",
+    "carbohydrateContent": "85.88 g",
+    "cholesterolContent": "149.93 mg",
+    "fatContent": "29.25 g",
+    "fiberContent": "15.39 g",
+    "proteinContent": "27.42 g",
+    "saturatedFatContent": "15.84 g",
+    "sodiumContent": "603.78 mg",
+    "sugarContent": "30.93 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "2.26 g"
+  }
+}

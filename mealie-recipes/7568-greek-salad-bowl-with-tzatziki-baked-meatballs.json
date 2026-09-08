@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Salad Bowl with Tzatziki & Baked Meatballs ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-salad-bowl-tzatziki-baked-meatballs/7568",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/866/presentation_15882b71-5649-4974-95db-d895f357a9fb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 small bunch fresh dill",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "2 green bell peppers",
+    "2 shallots",
+    "4 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "2 eggs",
+    "¼ cup almond meal/flour",
+    "2 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "⅔ cup plain Greek yogurt",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup Kalamata olives, pitted",
+    "1 tsp oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Add to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and finely dice the shallot. Peel and mince garlic; add both to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground beef, eggs, almond flour, and spices to the bowl and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat a large baking dish with a thin layer of olive oil. Using a tablespoon measure, form the meat mixture into rounded meatballs and place in the dish. Place the dish in the oven and bake until cooked through, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, make the tzatziki. Mince half of the cucumber and transfer to a medium bowl along with the yogurt and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice and grate the zest from the lemon into the tzatziki bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the dill leaves off the stems; discard the stems and mince the leaves. Peel and mince garlic. Add both to the tzatziki and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the remaining cucumber lengthwise, then slice crosswise into half rounds. Halve the tomatoes. Transfer both to a medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed the peppers and slice crosswise to form rings. Peel and slice the remaining shallots into rings. Add both to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies, feta, olives, oil, and oregano to a salad bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and top with meatballs and Tzatziki sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Bowls",
+    "Baked",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.57 kcal",
+    "carbohydrateContent": "22.53 g",
+    "cholesterolContent": "224.69 mg",
+    "fatContent": "46.97 g",
+    "fiberContent": "5.38 g",
+    "proteinContent": "47.29 g",
+    "saturatedFatContent": "15.68 g",
+    "sodiumContent": "732 mg",
+    "sugarContent": "10.39 g",
+    "transFatContent": "1.78 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

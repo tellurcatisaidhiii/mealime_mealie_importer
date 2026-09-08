@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Chop with Raw Brussels Sprout, Orange & Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-chop-raw-brussels-sprout-orange-avocado-salad/28559",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3220/presentation_00c6e3fc-5346-49f7-a0e5-9fe966eb3e4e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "4 oranges",
+    "1 lb Brussels sprouts",
+    "1 small bunch green onions (scallions)",
+    "2 avocados",
+    "2 tbsp fish sauce",
+    "2 tsp extra virgin olive oil",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the pork chops dry with paper towels and place on a plate. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add pork chops and grill until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one orange into a medium bowl. Add fish sauce and oil, then stir to combine the dressing. (Reserve remaining oranges for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve remaining oranges, then slice crosswise into thin half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim Brussels sprouts, then using a mandoline slicer (optional), shave or very thinly slice the sprouts. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl, along with pumpkin seeds, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice pork chops."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "709.62 kcal",
+    "carbohydrateContent": "38.64 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "47.02 g",
+    "fiberContent": "15.87 g",
+    "proteinContent": "43.08 g",
+    "saturatedFatContent": "10.69 g",
+    "sodiumContent": "162.04 mg",
+    "sugarContent": "16.51 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "8.55 g"
+  }
+}

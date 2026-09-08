@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Zucchini Noodle Lasagna Skillet ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-zucchini-noodle-lasagna-skillet/4600",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/685/presentation_3cb2d4c1-805a-4fca-aa5f-24051a5386d7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 small pkg fresh basil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "2 tbsp tomato paste",
+    "1 (14.5 oz) can diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "4 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add ground beef and garlic. Break apart the beef with a spoon until crumbly. Stirring occasionally, cook until beef is browned, 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tomato paste and cook until fragrant, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tomatoes and broth. Increase the heat to high and bring to a rapid simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave leaves off the parsley stems; discard the stems and mince the leaves. Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Put some of the fresh herbs aside to use as garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the parsley, basil, spinach, salt, and pepper to the skillet. Continue to cook for another 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends of the zucchini. Using a vegetable peeler, peel zucchini into thick noodle-like strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the tomato sauce from the skillet, and set aside in a bowl. Arrange the half of the zucchini in a flat layer that covers the bottom of the skillet. Pour half of the tomato mixture over top of the zucchini noodles. Then arrange a second layer of zucchini noodles, followed by a second layer of sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the mozzarella cheese. Finely grate the Parmesan cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cover the top layer of sauce with mozzarella slices and sprinkle with Parmesan, place in the oven for 10-12 minutes. Put the oven to broil for the last few minutes to brown the top if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide between plates, garnish with remaining fresh herbs, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Low-Carb \"Pastas\"",
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.59 kcal",
+    "carbohydrateContent": "13.96 g",
+    "cholesterolContent": "157.36 mg",
+    "fatContent": "43.94 g",
+    "fiberContent": "4.76 g",
+    "proteinContent": "53.53 g",
+    "saturatedFatContent": "21.38 g",
+    "sodiumContent": "369.67 mg",
+    "sugarContent": "7 g",
+    "transFatContent": "1.8 g",
+    "unsaturatedFatContent": "1.58 g"
+  }
+}

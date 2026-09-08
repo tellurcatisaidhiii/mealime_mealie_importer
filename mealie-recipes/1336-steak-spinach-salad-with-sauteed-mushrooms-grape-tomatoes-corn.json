@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak & Spinach Salad with Sauteed Mushrooms, Grape Tomatoes & Corn",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-spinach-salad-sauteed-mushrooms-grape-tomatoes-corn/1336",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/162/presentation_09133b60-929c-49c6-8a1f-281edbeb264e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ lb white mushrooms",
+    "2 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb ribeye steak",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "½ tsp honey",
+    "2 ears corn",
+    "1 (5 oz) pkg baby spinach",
+    "1 small pkg grape tomatoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter mushrooms. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Season steak generously with salt and pepper. Place in skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and reduce heat to medium. Add more oil, garlic, and mushrooms. Season with salt and pepper. Stirring occasionally, cook until mushrooms are golden, 3-4 minutes. Remove from heat and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together oil, vinegar, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from corn. Hold vertically in the middle of a large bowl and slice kernels off the cob."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach and tomatoes. Halve the tomatoes. Add both to bowl with corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate, top with steak slices, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "758.76 kcal",
+    "carbohydrateContent": "17.08 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "62.72 g",
+    "fiberContent": "3.43 g",
+    "proteinContent": "36.59 g",
+    "saturatedFatContent": "23.94 g",
+    "sodiumContent": "128.92 mg",
+    "sugarContent": "7.11 g",
+    "transFatContent": "2.15 g",
+    "unsaturatedFatContent": "4.37 g"
+  }
+}

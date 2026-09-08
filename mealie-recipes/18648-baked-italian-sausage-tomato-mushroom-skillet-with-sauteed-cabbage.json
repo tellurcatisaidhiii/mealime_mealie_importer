@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Italian Sausage, Tomato & Mushroom Skillet with Sautéed Cabbage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-italian-sausage-tomato-mushroom-skillet-sauteed-cabbage/18648",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2179/presentation_c8235781-3bc5-4cc7-8d23-afc6e4d2cf51.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 medium head napa cabbage",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "4 pork sausages",
+    "2 tbsp butter, unsalted",
+    "½ tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion into thin half-moons; peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter mushrooms; add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add veggies and cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour to the skillet and continue to cook, stirring frequently, until fragrant, 1 minute more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, broth, and spices to the skillet; stir to combine, then bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, nestle sausages into the veggies and place skillet in the oven (it doesn't have to be fully heated). Bake, flipping sausages once, until golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard root end of the cabbage; halve lengthwise, then slice crosswise into thin (shred-like) strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more butter and swirl to coat the bottom. Add cabbage and spices; cook, stirring occasionally, until tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cabbage is done, add pine nuts and parsley to the skillet; stir to combine. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggie skillet and sautéed cabbage between plates or bowls; top with sausages and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Hearty and homey, the kind of meal that leaves a smile on your face",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "590.92 kcal",
+    "carbohydrateContent": "28.87 g",
+    "cholesterolContent": "102.23 mg",
+    "fatContent": "42.99 g",
+    "fiberContent": "8.94 g",
+    "proteinContent": "28.64 g",
+    "saturatedFatContent": "15.25 g",
+    "sodiumContent": "759.24 mg",
+    "sugarContent": "11.9 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "7.19 g"
+  }
+}

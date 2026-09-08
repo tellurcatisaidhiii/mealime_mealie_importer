@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Parmesan Tilapia with Sautéed Broccoli, Zucchini & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-parmesan-tilapia-sauteed-broccoli-zucchini-pine-nuts/26735",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3024/presentation_5a702583-84d6-47be-a2d6-b96e1193866c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp extra virgin olive oil",
+    "2 crowns broccoli",
+    "2 medium zucchini squash",
+    "2 lemons",
+    "2 oz Parmesan cheese",
+    "½ cup mayonnaise",
+    "½ tsp basil, dried",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb tilapia fillet",
+    "2 tsp extra virgin olive oil",
+    "4 tsp extra virgin olive oil",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position the rack in the upper third of the oven. Line a baking sheet pan with aluminum foil (for easier cleanup), coat with thin layer of oil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into ¼-inch thick half-moons. Add to the bowl with the broccoli and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl with the lemon juice along with mayo and spices; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat tilapia dry with paper towels, place on the baking sheet, and drizzle with oil. Place fish in the oven and broil until almost cooked through, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add broccoli, zucchini, pine nuts, salt, and pepper; cook, stirring often, until veggies are tender-crisp, 6-7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the fish is almost cooked through, remove from the oven. Spread the mayo mixture over the fillets. Return to the oven and continue to broil until topping is browned and fish is cooked through, 1-2 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.9 kcal",
+    "carbohydrateContent": "14.18 g",
+    "cholesterolContent": "112.96 mg",
+    "fatContent": "49.42 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "45.61 g",
+    "saturatedFatContent": "9.01 g",
+    "sodiumContent": "187.42 mg",
+    "sugarContent": "5.76 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "20.27 g"
+  }
+}

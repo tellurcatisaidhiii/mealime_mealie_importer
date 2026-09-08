@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak & Kale Caesar Salad with Creamy Parmesan Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-kale-caesar-salad-creamy-parmesan-dressing/3110",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/437/presentation_c4ec7b2e-1852-4afd-9aa4-37e2e8fce6af.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 bunches kale",
+    "1 lemon",
+    "1 oz Parmesan cheese",
+    "2 cloves garlic",
+    "½ cup plain Greek yogurt",
+    "1 tsp Dijon mustard",
+    "2 tsp Worcestershire sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 whole grain buns or rolls",
+    "2 tbsp virgin coconut oil",
+    "1 tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp black pepper",
+    "1 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the kale leaves and lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One kale leaf at a time, cut along the sides of the tough center ribs, then pull out and discard the ribs. When all the leaves are trimmed, chop them into 1-inch pieces and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the lemon in half; juice one half into a small bowl (that is big enough for making the dressing) and cut the other half into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the grated Parmesan (save the rest for garnishing), the minced garlic, yogurt, Dijon, Worcestershire, salt, and pepper to the bowl with the lemon juice; whisk together until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the kale and toss to combine. If the kale is tough, massage it with your hands to soften it."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the buns or rolls into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bread cubes to the skillet; sprinkle with salt and toss to coat in the oil, then arrange in a single layer. Toast the bread, tossing occasionally, until the bread cubes are golden brown, 4 to 5 minutes. Once done, transfer the croutons to a bowl and return the skillet to the stove."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe out the skillet with a paper towel and heat over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat dry the steak with paper towels and season it generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak for 4 to 6 minutes for medium-rare, or until desired doneness. (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the steak against the grain into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of the kale on a plate and top with the croutons, remaining Parmesan, and steak slices. Garnish with lemon wedges for squeezing over the top."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "586.13 kcal",
+    "carbohydrateContent": "20.73 g",
+    "cholesterolContent": "110.11 mg",
+    "fatContent": "36.32 g",
+    "fiberContent": "3.37 g",
+    "proteinContent": "47.3 g",
+    "saturatedFatContent": "19.97 g",
+    "sodiumContent": "251.91 mg",
+    "sugarContent": "4.7 g",
+    "transFatContent": "1.58 g",
+    "unsaturatedFatContent": "2.14 g"
+  }
+}

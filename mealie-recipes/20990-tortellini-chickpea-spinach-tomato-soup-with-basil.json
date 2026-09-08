@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tortellini, Chickpea, Spinach & Tomato Soup with Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tortellini-chickpea-spinach-tomato-soup-basil/20990",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2400/presentation_f1cc9e1b-0da1-4d4a-8678-ba5d4044842d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp butter, unsalted",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "18 oz cheese tortellini, fresh or frozen",
+    "1 (5 oz) pkg baby spinach",
+    "1 small pkg fresh basil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom; add onion, garlic, and spices. Cook, stirring frequently, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas, broth, and tomatoes to the pot; stir to combine, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is boiling, uncover, add tortellini, and stir for a few seconds; return soup to a simmer. Once simmering, reduce heat to medium and cook until tortellini is just tender, about 5 minutes (or cook according to package instructions)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry spinach (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry basil, then pick leaves off the stems; roll up crosswise and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the tortellini is tender, add spinach and basil to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Sometimes the best meals come together in only 20 minutes and yes, this is one of them",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.6 kcal",
+    "carbohydrateContent": "91.75 g",
+    "cholesterolContent": "51.14 mg",
+    "fatContent": "17.54 g",
+    "fiberContent": "15.33 g",
+    "proteinContent": "33.14 g",
+    "saturatedFatContent": "7.06 g",
+    "sodiumContent": "631.89 mg",
+    "sugarContent": "8.61 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "2.63 g"
+  }
+}

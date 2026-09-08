@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Sage Pork Chop with Crunchy Apple, Celery & Pumpkin Seed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-sage-pork-chop-crunchy-apple-celery-pumpkin-seed-salad/16950",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1996/presentation_f1e606ae-2813-43a7-8e13-1897580dc9b4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small bunch fresh dill",
+    "4 sticks celery",
+    "2 Gala apples",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "4 pork chops, bone-in",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp sage, dried",
+    "4 tsp extra virgin olive oil",
+    "¼ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a medium bowl; add oil, Dijon, maple syrup, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallot into half-moons; add to the bowl, toss to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and slice celery crosswise into ½-inch pieces; add to the bowl with the dressing and shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and medium dice apples; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops and salad between plates; top salad with pumpkin seeds and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.02 kcal",
+    "carbohydrateContent": "21.37 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "37.98 g",
+    "fiberContent": "4.73 g",
+    "proteinContent": "44.76 g",
+    "saturatedFatContent": "7.06 g",
+    "sodiumContent": "164.17 mg",
+    "sugarContent": "13.64 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "4.81 g"
+  }
+}

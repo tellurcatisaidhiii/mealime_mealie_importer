@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony White Bean Spinach Salad Topped with Feta & Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-white-bean-spinach-salad-topped-feta-pistachios/10532",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1240/presentation_f5021d3a-855b-4b3d-9d14-c831c07553ba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "2 lemons",
+    "2 avocados",
+    "2 (5 oz) pkgs baby spinach",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 shallot",
+    "½ cup pistachios, unsalted",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the carrots at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, add the carrots and cook until fork-tender, about 5 minutes. Drain and rinse under cold water and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest one of the lemons into a large bowl, then juice both lemons into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil and spices to the bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallot; add to the bowl, stirring to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; cut the flesh into cubes while still in the skin and scoop out into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the pistachios and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in the colander with the carrots, then add both to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach between plates, layer with vegetable-bean salad and top with feta cheese and pistachios. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "663.84 kcal",
+    "carbohydrateContent": "54.94 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "43.24 g",
+    "fiberContent": "19.35 g",
+    "proteinContent": "22.86 g",
+    "saturatedFatContent": "9.42 g",
+    "sodiumContent": "643.85 mg",
+    "sugarContent": "12.44 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "5.96 g"
+  }
+}

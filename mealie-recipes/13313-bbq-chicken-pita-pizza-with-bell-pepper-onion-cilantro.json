@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Chicken Pita Pizza with Bell Pepper, Onion & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-chicken-pita-pizza-bell-pepper-onion-cilantro/13313",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1570/presentation_4fa9effa-fee1-43b2-997a-dc2e53282b9e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "2 yellow bell peppers",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tsp extra virgin olive oil",
+    "1 (8 oz) can tomato sauce",
+    "2 tbsp ketchup",
+    "2 tbsp Dijon mustard",
+    "4 tsp brown sugar",
+    "4 tsp apple cider vinegar",
+    "4 tsp Worcestershire sauce",
+    "1 tsp salt",
+    "1 tsp onion powder",
+    "½ tsp chili powder",
+    "1 (8 oz) block mozzarella cheese",
+    "1 small bunch cilantro",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and thinly slice onion; transfer to a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, seed, and medium dice bell peppers; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt and pepper; toss to combine and spread out in an even layer. Place veggies in the oven and bake until tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and small dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic and chicken to the skillet and sauté until golden brown and cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, place tomato sauce, ketchup, Dijon, sugar, vinegar, Worcestershire, and spices in a medium bowl. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour sauce into the skillet with the chicken. (Reserve bowl for later use). Stir and bring to a simmer over high heat. Reduce heat to medium-low and cook, stirring occasionally, until thickened, 5-6 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and, using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, carefully transfer them to the bowl used for the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on the baking sheet. Return to oven and toast for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top toasted pitas with saucy chicken, cheese, and veggies. Return pitas to the oven and bake until the cheese melts, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas between plates, top with cilantro, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love pita pizza for its simplicity while still giving you that little spark of joy only pizza can give",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.87 kcal",
+    "carbohydrateContent": "56.47 g",
+    "cholesterolContent": "169 mg",
+    "fatContent": "26.62 g",
+    "fiberContent": "7.71 g",
+    "proteinContent": "59.85 g",
+    "saturatedFatContent": "9.74 g",
+    "sodiumContent": "863.74 mg",
+    "sugarContent": "14.43 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "2.78 g"
+  }
+}

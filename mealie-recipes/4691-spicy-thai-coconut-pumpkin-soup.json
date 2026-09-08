@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Thai Coconut Pumpkin Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-thai-coconut-pumpkin-soup/4691",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/696/presentation_8ae998e4-9ca3-44ca-948f-f8e5bd4c75c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "2 medium carrots",
+    "1 small bunch cilantro",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (1 inch) pieces ginger root",
+    "1 (15 oz) can pure pumpkin purée",
+    "2 tbsp honey",
+    "½ tsp cayenne pepper",
+    "1 (13.5 fl oz) can coconut milk",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 tbsp butter, unsalted",
+    "2 shallots",
+    "⅛ tsp salt",
+    "1 lime"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Trim off and discard the root ends of the garlic and press or mince."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add coconut oil and swirl to coat the bottom. Add the onion and garlic to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and peel the carrots, then trim off the ends. Using a box grater, coarsely grate and add to pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the cilantro and shave the cilantro leaves off the stems. Chop the stems into small pieces and add to the pot. Mince the leaves and set half aside for garnish, add the rest to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season mixture with salt and pepper. Cook until all vegetables have softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to low. Wash, peel and mince or grate the ginger. Add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pumpkin, honey and cayenne pepper, stirring to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shake can of coconut milk vigorously before opening. Add to the soup, reserving a few tablespoons for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and bring to a boil. Reduce heat and simmer stirring occasionally, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, melt butter and oil over medium heat in a small saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallots into rings. Add to pan breaking up as you go."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn heat up to medium-high. Cook until shallots are starting to darken around the edges, about 2 minutes. Reduce heat to low and continue to cook until golden brown and crispy, 2-3 minutes more. Watch carefully as they can burn easily."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer shallots to a paper towel-lined plate and discard oil. Season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using an immersion (hand) blender, purée the soup until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and cut the lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, ladle soup into bowls. Top with a swirl of coconut milk, crispy shallots, cilantro leaves and a squeeze of lime. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "532.09 kcal",
+    "carbohydrateContent": "39.78 g",
+    "cholesterolContent": "15.47 mg",
+    "fatContent": "41.57 g",
+    "fiberContent": "7.1 g",
+    "proteinContent": "9.75 g",
+    "saturatedFatContent": "33.85 g",
+    "sodiumContent": "128.86 mg",
+    "sugarContent": "22.28 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "1.11 g"
+  }
+}

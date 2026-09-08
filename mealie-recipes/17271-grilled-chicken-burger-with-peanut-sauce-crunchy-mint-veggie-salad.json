@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Burger with Peanut Sauce & Crunchy Mint-Veggie Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-burger-peanut-sauce-crunchy-mint-veggie-salad/17271",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2054/presentation_9da5d758-556d-4249-b888-1504e10652a3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lime",
+    "1 pint grape tomatoes",
+    "2 orange bell peppers",
+    "1 English cucumber",
+    "1 small pkg fresh mint",
+    "¼ cup natural peanut butter",
+    "4 tsp soy sauce",
+    "1 tbsp honey",
+    "2 tsp water",
+    "¼ tsp turmeric, ground",
+    "⅛ tsp curry powder",
+    "⅛ tsp coriander, ground",
+    "2 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "4 tsp mayonnaise",
+    "2 tsp rice vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a small bowl; add peanut butter, soy sauce, honey, water, and spices. Whisk to combine the peanut sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl along with soy sauce, oil, and crushed red pepper. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Add to the bowl with the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, mayo, vinegar, salt, and pepper in another medium bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add chicken and cook until charred and cooked through, 3-4 minutes per side. Remove to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, using a clean cutting board, peel, halve, and thinly slice shallots into half-moons; add to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter tomatoes. Trim, seed, and small dice bell peppers; add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into ¼-inch-thick pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread half of the peanut sauce over the bottom half of each bun; top with chicken and remaining sauce. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Rich and delicious peanut sauce balanced with a refreshing veggie salad",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "593.41 kcal",
+    "carbohydrateContent": "40.39 g",
+    "cholesterolContent": "127.22 mg",
+    "fatContent": "26.33 g",
+    "fiberContent": "7.71 g",
+    "proteinContent": "51.27 g",
+    "saturatedFatContent": "4.22 g",
+    "sodiumContent": "302.68 mg",
+    "sugarContent": "17.24 g",
+    "transFatContent": "0.4 g",
+    "unsaturatedFatContent": "7.37 g"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Masala Steak with Cardamom Root Veggies, Goat Cheese & Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/masala-steak-cardamom-root-veggies-goat-cheese-pistachios/23153",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2595/presentation_f60ac1aa-8bdc-4c1f-93d6-4d53070ce250.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ small pkg fresh basil",
+    "4 medium carrots",
+    "4 medium parsnips",
+    "1 (4 oz) log goat cheese",
+    "1 ½ tsp cardamom, ground",
+    "½ tsp salt",
+    "4 tsp honey",
+    "4 tsp butter, unsalted",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 ½ tsp garam masala",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp butter, unsalted",
+    "½ cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add goat cheese to the bowl with the basil; set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots and parsnips crosswise into ¼-inch thick rounds. Transfer both to a large baking sheet pan, season with cardamom and salt, then stir to combine. Spread out in an even layer and drizzle with honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces and sprinkle over the veggies. Place baking sheet in the oven (it doesn't need to be fully heated) and roast, stirring halfway through, until veggies are tender, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on a plate. Season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with butter. Add steak and grill until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, use the back of a spoon to mash and combine the basil-goat cheese. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates. Top veggies with basil-goat cheese and pistachios. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Indulge in a savory and wholesome meal with our Masala Steak recipe featuring succulent striploin, roasted cardamom root veggies, and a creamy basil-goat cheese topping",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.09 kcal",
+    "carbohydrateContent": "34.92 g",
+    "cholesterolContent": "132.23 mg",
+    "fatContent": "42.13 g",
+    "fiberContent": "8.38 g",
+    "proteinContent": "46.64 g",
+    "saturatedFatContent": "18.41 g",
+    "sodiumContent": "233.76 mg",
+    "sugarContent": "14.59 g",
+    "transFatContent": "1.79 g",
+    "unsaturatedFatContent": "3.71 g"
+  }
+}

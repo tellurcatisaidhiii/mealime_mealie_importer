@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Classic Sloppy Joes with Zesty Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/classic-sloppy-joes-zesty-broccoli-slaw/1718",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/81/presentation_92a35fbe-766f-4986-b595-e2deff151025.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 red bell peppers",
+    "2 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "2 (8 oz) cans tomato sauce",
+    "1 tbsp red wine vinegar",
+    "1 tbsp honey",
+    "1 tbsp Worcestershire sauce",
+    "1 tsp Dijon mustard",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "1 (12 oz) pkg broccoli slaw",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Wash, seed, and small dice bell peppers. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add onion and peppers. Stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and garlic. Breaking apart with a spoon, cook until meat is browned and crumbly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, vinegar, honey, Worcestershire, Dijon, chili powder, salt, and pepper. Stirring occasionally, reduce heat to low and simmer until sauce thickens, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, prepare dressing by whisking together garlic, olive oil, vinegar, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns or rolls if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, fill buns or rolls with sloppy joe mixture and enjoy with broccoli slaw on the side!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "714.59 kcal",
+    "carbohydrateContent": "44.23 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "41.82 g",
+    "fiberContent": "8.51 g",
+    "proteinContent": "42.45 g",
+    "saturatedFatContent": "14.57 g",
+    "sodiumContent": "398.91 mg",
+    "sugarContent": "20.98 g",
+    "transFatContent": "1.84 g",
+    "unsaturatedFatContent": "3.25 g"
+  }
+}

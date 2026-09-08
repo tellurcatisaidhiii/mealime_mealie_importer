@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Italian-Style Sausage Bake with Peppers, Eggplant & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-italian-style-sausage-bake-peppers-eggplant-pine-nuts/21638",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2446/presentation_1af9e6cd-36ba-408f-9a7f-689e643f4d4b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "2 eggplants",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 medium red onions",
+    "¼ cup extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "4 pork sausages",
+    "½ cup pine nuts",
+    "¼ cup red wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice eggplants. Add to the baking sheet with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onions lengthwise into thin strips; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausages to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring veggies and flipping sausages halfway through, until veggies are tender and sausages are nearly cooked through, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add pine nuts. Cook, stirring constantly, until golden brown, 3-5 minutes. Transfer to a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies and sausages are nearly done, change the oven to broil on high. Broil until veggies and sausages are browned, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and roughly chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven, add half of the parsley and vinegar, then toss to combine. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausages and veggies between plates. Top with toasted pine nuts and reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Pair with a glass of Shiraz or Zinfandel and call it a day",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.99 kcal",
+    "carbohydrateContent": "32.3 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "52.08 g",
+    "fiberContent": "13.7 g",
+    "proteinContent": "25.09 g",
+    "saturatedFatContent": "11.23 g",
+    "sodiumContent": "704.02 mg",
+    "sugarContent": "15.42 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "10.89 g"
+  }
+}

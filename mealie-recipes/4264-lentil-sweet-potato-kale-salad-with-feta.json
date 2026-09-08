@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil, Sweet Potato & Kale Salad with Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-sweet-potato-kale-salad-feta/4264",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/628/presentation_4c4944ed-ef59-4b83-a9e9-1a9488bf6569.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup green lentils",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb sweet potatoes",
+    "1 bunch kale",
+    "1 lemon",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "1 tsp pure maple syrup",
+    "1 tsp cumin",
+    "2 shallots",
+    "1 tbsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 cup green lentils, dried",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the lentils, then transfer to a small saucepan and cover with hot water (from the tap) by about 2 inches; season with salt and pepper. Bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, reduce the heat to a simmer and cook the lentils until they are just tender, 15 to 18 minutes. Drain in a colander, then set aside to cool and drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lemon juice and garlic, add olive oil, Dijon, maple syrup, cumin, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shallots to the skillet; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the shallots cook, peel and medium dice the sweet potatoes into ½-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sweet potatoes to the skillet; cook, stirring occasionally, until the potatoes are tender, 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes cook, cut out and discard the kale stems; chop the leaves into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale to the skillet; cook, tossing with the potatoes, until it is softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the feta to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the potatoes and kale to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the lentils to the salad bowl. Pour the dressing over the salad and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between dishes and top with the feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "552.33 kcal",
+    "carbohydrateContent": "75.05 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "20.64 g",
+    "fiberContent": "11.72 g",
+    "proteinContent": "20.49 g",
+    "saturatedFatContent": "6.25 g",
+    "sodiumContent": "376.72 mg",
+    "sugarContent": "12.11 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "2.05 g"
+  }
+}

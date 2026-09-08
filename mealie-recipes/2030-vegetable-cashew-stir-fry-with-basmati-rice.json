@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetable & Cashew Stir Fry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetable-cashew-stir-fry-basmati-rice/2030",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/230/presentation_28cdb2c1-f4f0-4881-b259-0da24728d7c0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "¼ tsp salt",
+    "16 fl oz (2 cups) water",
+    "2 crowns broccoli",
+    "2 red bell peppers",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "4 tbsp soy sauce",
+    "2 tsp cornstarch",
+    "2 tbsp virgin coconut oil",
+    "¼ tsp crushed red pepper",
+    "1 cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli, bell peppers, and sugar snap peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets, cut stems into smaller pieces, and transfer to a large bowl. Seed, medium dice, and add bell peppers to bowl. Halve peas and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and mince or grate ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare sauce by whisking together soy sauce and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic, ginger, and crushed red pepper. Cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add all the vegetables from the bowl to skillet. Stir fry until tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce and cashews to skillet. Stir fry until vegetables and cashews are well coated with sauce, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place rice in a bowl and top with stir fry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "539.81 kcal",
+    "carbohydrateContent": "69.2 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.96 g",
+    "fiberContent": "8.32 g",
+    "proteinContent": "16.36 g",
+    "saturatedFatContent": "9.32 g",
+    "sodiumContent": "44.62 mg",
+    "sugarContent": "10.41 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.13 g"
+  }
+}

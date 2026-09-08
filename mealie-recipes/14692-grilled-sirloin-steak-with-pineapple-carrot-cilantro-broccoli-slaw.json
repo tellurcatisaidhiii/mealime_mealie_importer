@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Sirloin Steak with Pineapple, Carrot, Cilantro & Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-sirloin-steak-pineapple-carrot-cilantro-broccoli-slaw/14692",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1713/presentation_92ef7fe1-798b-48dc-9e76-b80dee0b029f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 medium carrots",
+    "1 small pineapple",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "1 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp turmeric, ground",
+    "2 (12 oz) pkg broccoli slaw",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a large bowl. Add oil, vinegar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; core and small dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with the broccoli slaw; toss to combine the coleslaw and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; add steak to the pan and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and let rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and coleslaw between plates or bowls; enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.72 kcal",
+    "carbohydrateContent": "32.32 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "35.26 g",
+    "fiberContent": "7.55 g",
+    "proteinContent": "43.09 g",
+    "saturatedFatContent": "11.4 g",
+    "sodiumContent": "159.67 mg",
+    "sugarContent": "16.28 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "2.77 g"
+  }
+}

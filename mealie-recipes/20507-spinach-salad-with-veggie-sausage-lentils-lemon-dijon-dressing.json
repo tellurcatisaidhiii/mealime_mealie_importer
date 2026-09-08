@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach Salad with Veggie Sausage, Lentils & Lemon-Dijon Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-salad-veggie-sausage-lentils-lemon-dijon-dressing/20507",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2335/presentation_c831989a-5264-40da-95a6-84dfa2c94b8b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup brown lentils, dried",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 lemon",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (5 oz) pkgs baby spinach",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "2 tsp extra virgin olive oil",
+    "4 pre-cooked vegan sausage"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer, rinse lentils under cold water and place in a medium saucepan; add broth and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook lentils until tender, about 15 minutes; drain and rinse with cold water (from the tap) to cool. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a large bowl; add oil, Dijon, maple syrup, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallots into thin half-moons; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Place sausages on the pan and cook, turning occasionally, until warmed through, about 5 minutes (or cook according to package instructions)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lentils, sausage, and spinach to the bowl with the dressing and veggies; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Add some zest to your salad game with this flavorful spinach salad, featuring savory veggie sausage, hearty lentils, and a bright lemon-Dijon dressing",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.56 kcal",
+    "carbohydrateContent": "52.3 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "29.21 g",
+    "fiberContent": "11.55 g",
+    "proteinContent": "38.06 g",
+    "saturatedFatContent": "4.58 g",
+    "sodiumContent": "988.4 mg",
+    "sugarContent": "6.3 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "10.8 g"
+  }
+}

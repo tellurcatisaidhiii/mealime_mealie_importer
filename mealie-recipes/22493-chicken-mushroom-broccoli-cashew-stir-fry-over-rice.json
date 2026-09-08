@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Mushroom, Broccoli & Cashew Stir-Fry over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-mushroom-broccoli-cashew-stir-fry-over-rice/22493",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2548/presentation_979285bf-17a3-4ab3-a2fd-deda33d93a2d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "1 (18 oz) bag broccoli florets",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tsp cornstarch",
+    "1 tsp salt",
+    "4 tsp toasted sesame oil",
+    "¼ cup cashews, roasted unsalted",
+    "½ cup stir-fry sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; medium dice. Place in a large bowl along with broccoli and mushrooms. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels and cut into bite-sized pieces. Sprinkle with cornstarch and salt on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the chicken and cook, stirring occasionally, until golden and almost cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the skillet, cover with a lid, and continue to cook, stirring occasionally, until just tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, roughly chop cashews."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add stir-fry sauce to the skillet. Continue to cook, stirring occasionally, until sauce is warmed through, 1-2 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls; sprinkle with cashews. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Because everybody needs a good stir-fry recipe that won't let them down",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.3 kcal",
+    "carbohydrateContent": "70 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "20.26 g",
+    "fiberContent": "6.59 g",
+    "proteinContent": "56.9 g",
+    "saturatedFatContent": "4.23 g",
+    "sodiumContent": "630.39 mg",
+    "sugarContent": "17.4 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.17 g"
+  }
+}

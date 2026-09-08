@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Sausage Ragù with Zucchini, Spinach & Basil over Spaghetti Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-sausage-ragu-zucchini-spinach-basil-over-spaghetti-squash/18906",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2196/presentation_412cb8c9-e230-4666-a623-438ffcd98d5f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "2 medium zucchini squash",
+    "2 tomatoes",
+    "1 (5 oz) pkg baby spinach",
+    "1 small pkg fresh basil",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 lb ground pork sausage",
+    "4 cloves garlic",
+    "1 tbsp oregano, dried",
+    "1 ½ tsp salt",
+    "1 tsp black pepper",
+    "½ tsp crushed red pepper",
+    "2 (8 oz) cans tomato sauce",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim each squash, halve lengthwise, and scrape out the seeds. Rub the inside of the squash with oil and season with salt and pepper; arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash roasts, preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add the sausage and cook, breaking it apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice zucchini; small dice tomatoes. Add both to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork is browned, add veggies and spices to the pot; cook, stirring occasionally, until veggies soften, 2-3 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce to the pot; stir to combine the sauce and continue to cook until slightly thickened, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop spinach; pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sauce is done, add spinach and basil to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine, remove from heat, and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove squash from the oven; allow to cool slightly, about 5 minutes. Scrape the inside of the squash with a fork to separate into spaghetti-like strands. (Use an oven mitt or towel to hold it with your other hand.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash and ragù between plates or bowls; top with Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Cozy comfort meal kind of day? Look no further than this rich and delicious pork sausage ragù",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.55 kcal",
+    "carbohydrateContent": "63.64 g",
+    "cholesterolContent": "81.08 mg",
+    "fatContent": "39.52 g",
+    "fiberContent": "14.45 g",
+    "proteinContent": "29.54 g",
+    "saturatedFatContent": "13.31 g",
+    "sodiumContent": "1069.7 mg",
+    "sugarContent": "25.57 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "6.72 g"
+  }
+}

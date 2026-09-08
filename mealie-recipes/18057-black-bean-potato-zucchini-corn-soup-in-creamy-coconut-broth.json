@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean, Potato, Zucchini & Corn Soup in Creamy Coconut Broth",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-potato-zucchini-corn-soup-in-creamy-coconut-broth/18057",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2105/presentation_b4f3eaaa-4638-40de-a6ed-b25031d9632d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 medium yellow potatoes",
+    "2 sticks celery",
+    "2 medium zucchini squash",
+    "1 small pkg fresh thyme",
+    "1 lemon",
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 cup frozen corn"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice carrots and potatoes; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim celery and cut crosswise into thin pieces; add to the bowl with the carrot and potato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add veggies, salt, and pepper. Cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and medium dice zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add beans, zucchini, thyme, broth, coconut milk, and corn to the pot. Stir to combine the soup, cover, and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is simmering, reduce heat to medium-low and cook, stirring occasionally, until the potatoes are fork-tender, about 8 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the soup and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.3 kcal",
+    "carbohydrateContent": "80.01 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "28.36 g",
+    "fiberContent": "21.45 g",
+    "proteinContent": "24.99 g",
+    "saturatedFatContent": "19.18 g",
+    "sodiumContent": "686.14 mg",
+    "sugarContent": "12.97 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "2.17 g"
+  }
+}

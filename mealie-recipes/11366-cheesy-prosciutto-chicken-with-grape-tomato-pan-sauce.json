@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Prosciutto Chicken with Grape Tomato Pan Sauce ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-prosciutto-chicken-grape-tomato-pan-sauce/11366",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1311/presentation_0d1e1eb4-9c4b-4d55-a509-79475dcfaf36.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "½ cup almond meal/flour",
+    "1 tsp Italian seasoning",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ cup mayonnaise",
+    "4 cloves garlic",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "6 tbsp tomato paste",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "4 slices prosciutto",
+    "½ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Place in a medium bowl along with almond meal and Italian seasoning; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over both sides of each cutlet, then dredge in the parmesan mixture, pressing to adhere. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven and bake until golden brown and cooked through, 10-12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place garlic, broth, tomato paste, oil, and spices in a large ovenproof skillet. Whisk to combine the sauce and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; discard stems and roughly chop the leaves (reserving a few whole leaves for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop prosciutto and mozzarella into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add the tomatoes and basil, then stir to combine. Place chicken on top of the tomato mixture and sprinkle with prosciutto and mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the skillet in the oven and broil until cheese is bubbly and slightly golden, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and pan sauce between plates and garnish with reserved basil leaves. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.75 kcal",
+    "carbohydrateContent": "14.57 g",
+    "cholesterolContent": "175.3 mg",
+    "fatContent": "40.67 g",
+    "fiberContent": "3.4 g",
+    "proteinContent": "60.53 g",
+    "saturatedFatContent": "11.13 g",
+    "sodiumContent": "604.36 mg",
+    "sugarContent": "6.82 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "9.84 g"
+  }
+}

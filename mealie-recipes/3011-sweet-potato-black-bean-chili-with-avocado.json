@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato & Black Bean Chili with Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-black-bean-chili-avocado/3011",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/422/presentation_7f5228e5-441c-4847-9876-2f819ad47fef.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 (15 oz) cans black beans",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion into ¼-inch pieces; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is warm, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the saucepan; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, peel and medium dice the sweet potatoes into ½-inch cubes; leave on cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and sweet potatoes to the saucepan and stir to combine; cook, stirring occasionally, for 2 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans to the saucepan and season with chili powder, cumin, salt, and pepper. Stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the diced tomatoes to the saucepan and stir to combine. Bring to a boil, then reduce the heat to medium-low and cover with a lid. Cook the chili until the sweet potatoes are tender, 5 to 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chili cooks, halve the avocados lengthwise and twist to open, then remove the pit with a knife or spoon; scoop out and medium dice the flesh. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Stir half into the chili and transfer the rest to a small bowl (for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the chili into a bowl and garnish with the avocado and remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.61 kcal",
+    "carbohydrateContent": "90.4 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.39 g",
+    "fiberContent": "31.97 g",
+    "proteinContent": "18.53 g",
+    "saturatedFatContent": "5.44 g",
+    "sodiumContent": "630.18 mg",
+    "sugarContent": "15.16 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.11 g"
+  }
+}

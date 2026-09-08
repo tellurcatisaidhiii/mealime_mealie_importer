@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp, Bell Pepper & Tomato Gumbo with Green Onion Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-bell-pepper-tomato-gumbo-green-onion-rice/18159",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2113/presentation_6153964b-f0f9-44c9-8634-a8f839ddf9b6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 small bunches green onions (scallions)",
+    "4 sticks celery",
+    "2 green bell peppers",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 cloves garlic",
+    "⅓ cup butter, unsalted",
+    "¼ cup all-purpose flour",
+    "4 tsp paprika",
+    "2 tsp oregano, dried",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp cayenne pepper",
+    "2 (14.5 oz) cans diced tomatoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise; add half to the bowl with the garlic and set aside. (Set remaining green onions aside for the rice.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add flour and cook, stirring occasionally, until butter is fully melted and mixture is golden brown, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and small dice celery; trim, seed, and small dice bell peppers. Add both to the bowl with the garlic and green onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the flour mixture is golden brown, add veggies to the skillet and cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and spices to the skillet; bring to a boil over high heat. Once boiling, reduce heat to medium and cook, stirring frequently, until thickened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp and tomatoes to the skillet; stir to combine the gumbo. Continue to cook, stirring occasionally, until shrimp are cooked through, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add remaining green onion to the rice, and gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide green onion rice and gumbo between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "All of our problems just aren't as bad when there's a pot of gumbo on the table",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.44 kcal",
+    "carbohydrateContent": "65.83 g",
+    "cholesterolContent": "260.74 mg",
+    "fatContent": "22.44 g",
+    "fiberContent": "9.35 g",
+    "proteinContent": "36.54 g",
+    "saturatedFatContent": "12.31 g",
+    "sodiumContent": "1107.52 mg",
+    "sugarContent": "9.18 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "2.21 g"
+  }
+}

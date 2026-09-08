@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon, Mushroom & Tomato Bake with Caper-Parsley Gremolata over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-mushroom-tomato-bake-caper-parsley-gremolata-over-rice/25073",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2813/presentation_ad82b7a1-1eb8-4625-90ee-30d7f380eef9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "1 pint grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 ½ lb salmon fillet",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "1 shallot",
+    "2 tbsp capers",
+    "¼ cup extra virgin olive oil",
+    "½ tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, pat salmon dry with paper towels. Transfer to one half of a large baking sheet pan, drizzle with oil, and season the top side with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and mushrooms to the other half of the baking sheet. Drizzle veggies with additional oil, then season with Italian seasoning and salt; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring veggies halfway through, until veggies are tender and salmon is cooked through, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince capers. Add to the bowl along with oil, garlic powder, and salt. Stir to combine the gremolata."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, salmon, and veggies between plates; top salmon with gremolata. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.73 kcal",
+    "carbohydrateContent": "47.04 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "33.96 g",
+    "fiberContent": "3.61 g",
+    "proteinContent": "45.07 g",
+    "saturatedFatContent": "5.5 g",
+    "sodiumContent": "100.63 mg",
+    "sugarContent": "5.18 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.15 g"
+  }
+}

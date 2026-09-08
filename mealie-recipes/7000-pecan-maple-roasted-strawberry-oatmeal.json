@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pecan & Maple Roasted Strawberry Oatmeal",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pecan-maple-roasted-strawberry-oatmeal/7000",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/796/presentation_f0445ffe-71d5-43ec-8482-830803904953.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (16 oz) pkg strawberries",
+    "¼ cup pure maple syrup",
+    "½ cup pecans, dry roasted",
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "2 cup oats, quick cooking",
+    "8 fl oz (1 cup) whole milk",
+    "½ cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a baking sheet with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry strawberries; trim stem ends and slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer strawberries to baking sheet, drizzle with maple syrup, and spread out in a single layer. Roast until softened, 10-13 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and water to a medium saucepan and bring to a boil over high heat. Once boiling, stir in oats and reduce heat to medium. Cover and let simmer for 3-5 minutes or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oats between bowls and top with strawberries, pecans, and milk. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "414.03 kcal",
+    "carbohydrateContent": "63.24 g",
+    "cholesterolContent": "6.1 mg",
+    "fatContent": "15.55 g",
+    "fiberContent": "9.95 g",
+    "proteinContent": "10.12 g",
+    "saturatedFatContent": "2.49 g",
+    "sodiumContent": "33.56 mg",
+    "sugarContent": "27.22 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "4.24 g"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lamb Chops with Minty Cucumber & Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lamb-chops-minty-cucumber-tomato-salad/3115",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe_variant/thumbnail/3115/presentation_7bd1d995-2b14-4889-b8b6-781ad9a91e00.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "12 lamb rib chops",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 English cucumbers",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh mint",
+    "1 lemon",
+    "1 medium red onion",
+    "4 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place the lamb chops on a plate; rub with olive oil and season with salt and pepper on both sides; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cucumber in half crosswise, then cut quarter lengthwise into 4 wedges; cut the wedges crosswise into bite-sized chunks. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the mint leaves off the stems; discard the stems. Stack the leaves and cut crosswise into thin ribbons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan/skillet heats up, peel and small dice the onion; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the lamb chops on the grill or skillet and cook until desired doneness, 2 to 5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the lemon and juice one half over the salad. Cut the other half into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and season with salt and pepper. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the salad on plate, add the lamb chops on the side, and squeeze the lemon wedges over the lamb. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "BBQ & Grilling",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.26 kcal",
+    "carbohydrateContent": "15.32 g",
+    "cholesterolContent": "130.41 mg",
+    "fatContent": "50.5 g",
+    "fiberContent": "4.54 g",
+    "proteinContent": "43.04 g",
+    "saturatedFatContent": "17.98 g",
+    "sodiumContent": "144.87 mg",
+    "sugarContent": "7.82 g",
+    "transFatContent": "2.19 g",
+    "unsaturatedFatContent": "4.05 g"
+  }
+}

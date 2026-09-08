@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy African Peanut Curry with Sweet Potato, Kale, Cilantro & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-african-peanut-curry-sweet-potato-kale-cilantro-rice/14027",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1625/presentation_10466709-f0d5-42a2-90a9-499d0221763e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "½ tsp salt",
+    "2 (1 inch) pieces ginger root",
+    "2 jalapeño peppers",
+    "1 lb sweet potato",
+    "1 bunch kale",
+    "1 small bunch cilantro",
+    "1 lime",
+    "4 cloves garlic",
+    "2 medium yellow onions",
+    "4 tsp virgin coconut oil",
+    "2 tbsp curry powder",
+    "1 tsp salt",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ cup natural peanut butter",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, add salt, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl with the garlic; set aside. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and medium dice sweet potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, ginger, jalapeños, curry powder, and salt to the pot. Cook, stirring constantly, until fragrant, about 1 minute. (Reserve bowl for later.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomatoes, peanut butter, and sweet potato to the pot. Stir to combine and bring to a simmer over medium-high heat. Reduce heat and simmer, stirring occasionally, until sweet potato begins to soften, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces, place in the reserved bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely chop peanuts. Shave cilantro leaves off the stems; discard stems and mince the leaves. Set both aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the simmering curry and stir to combine. Continue to simmer, stirring occasionally, until veggies are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the curry finishes cooking, slice lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and curry between bowls; top with peanuts, cilantro, and a squeeze of lime. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "African",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.23 kcal",
+    "carbohydrateContent": "92.66 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "27.99 g",
+    "fiberContent": "15.08 g",
+    "proteinContent": "22.33 g",
+    "saturatedFatContent": "7.5 g",
+    "sodiumContent": "158.02 mg",
+    "sugarContent": "15.65 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.83 g"
+  }
+}

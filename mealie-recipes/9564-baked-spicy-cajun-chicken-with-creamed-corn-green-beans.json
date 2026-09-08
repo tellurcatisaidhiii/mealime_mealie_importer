@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Spicy Cajun Chicken with Creamed Corn & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-spicy-cajun-chicken-creamed-corn-green-beans/9564",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1094/presentation_cf7bff2a-4ad8-47da-94e1-5b7c4ccbcb40.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tbsp all-purpose flour",
+    "1 tbsp paprika",
+    "2 tsp garlic powder",
+    "2 tsp onion powder",
+    "2 tsp thyme",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "½ tsp cayenne pepper",
+    "1 ½ lb chicken drumsticks",
+    "2 tbsp extra virgin olive oil",
+    "3 cups frozen corn",
+    "2 tsp butter, unsalted",
+    "2 tsp all-purpose flour",
+    "4 fl oz (½ cup) heavy cream",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb green beans",
+    "⅛ tsp black pepper",
+    "4 fl oz heavy whipping cream",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine flour and spices in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat chicken with oil. Add drumsticks one by one to the bowl with the spices, rolling and pressing to adhere on all sides. Place chicken on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and bake, turning once, until cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add corn to the colander and rinse under hot water for several minutes to defrost. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour and whisk until smooth. Slowly add cream, whisking to make sure no lumps form. Stir in corn, salt, and pepper. Cover pan; remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans and trim ends."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add green beans to the skillet and season with salt and pepper. Cook, tossing frequently, until bright green and tender-crisp, 4-5 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken, creamed corn, and green beans between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.82 kcal",
+    "carbohydrateContent": "38.06 g",
+    "cholesterolContent": "207.56 mg",
+    "fatContent": "38.84 g",
+    "fiberContent": "6.72 g",
+    "proteinContent": "37.89 g",
+    "saturatedFatContent": "14.71 g",
+    "sodiumContent": "206.9 mg",
+    "sugarContent": "7.43 g",
+    "transFatContent": "0.64 g",
+    "unsaturatedFatContent": "5.31 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Halibut with Cumin Rice & Green Onion-Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-halibut-cumin-rice-green-onion-avocado-salsa/15187",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1784/presentation_fb4dc479-6611-4d8e-8d13-63983e70d519.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 small bunch green onions (scallions)",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "1 lime",
+    "2 cups frozen corn",
+    "2 tsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ tsp paprika",
+    "1 ½ lb halibut fillet",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to the saucepan with the garlic. Add water and spices; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in the colander and run under hot water (from the tap); set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, trim green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add green onions and grill, turning occasionally, until charred and tender, about 5 minutes. Remove to a cutting board to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onions are grilling, halve and pit the avocados; scoop out the flesh with a spoon and small dice. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl with the avocado. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tomatoes and add to the bowl along with the corn and spices; stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat halibut dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill pan to medium-high heat and coat with more oil. Add halibut and grill, flipping once, until fish flakes easily with a fork, 4-5 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop grilled onions into 1-inch pieces, add to the salsa, and gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, salsa, and halibut between plates. Squeeze lime over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.86 kcal",
+    "carbohydrateContent": "71.23 g",
+    "cholesterolContent": "83.35 mg",
+    "fatContent": "25.45 g",
+    "fiberContent": "13.89 g",
+    "proteinContent": "41.41 g",
+    "saturatedFatContent": "3.85 g",
+    "sodiumContent": "154.77 mg",
+    "sugarContent": "8.78 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.65 g"
+  }
+}

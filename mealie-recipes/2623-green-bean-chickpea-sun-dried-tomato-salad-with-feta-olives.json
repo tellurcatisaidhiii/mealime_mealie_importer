@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Green Bean, Chickpea & Sun-Dried Tomato Salad with Feta & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/green-bean-chickpea-sun-dried-tomato-salad-feta-olives/2623",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/300/presentation_4213ddc3-3a34-4fa6-8a24-8143181b338a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb green beans",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "zest and juice of 1 lemon",
+    "1 pint grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 cup Kalamata olives, pitted",
+    "12 sun-dried tomatoes, oil-packed",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F and position rack in the centre. Line a baking sheet with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the green beans. Trim ends, halve, and transfer to the baking sheet. Drizzle with olive oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until lightly charred, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the chickpeas and set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Grate zest from the lemon. In a large bowl, whisk together the minced garlic, lemon zest and juice, olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes and parsley. Halve the tomatoes and add to the bowl. Shave the parsley leaves off the stems; discard the stems, chop the leaves, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the sun-dried tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in the chickpeas, green beans, and feta. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "547.3 kcal",
+    "carbohydrateContent": "47.58 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "34.68 g",
+    "fiberContent": "13 g",
+    "proteinContent": "16.76 g",
+    "saturatedFatContent": "6.66 g",
+    "sodiumContent": "1149.6 mg",
+    "sugarContent": "8.97 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "3.24 g"
+  }
+}

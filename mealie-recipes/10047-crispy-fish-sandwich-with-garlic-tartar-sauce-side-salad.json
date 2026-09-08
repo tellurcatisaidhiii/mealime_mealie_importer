@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Fish Sandwich with Garlic-Tartar Sauce & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-fish-sandwich-garlic-tartar-sauce-side-salad/10047",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1170/presentation_39cae255-1fd2-4d74-b860-c31b7b6d18c3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "1 tbsp capers",
+    "⅓ cup mayonnaise",
+    "2 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "⅛ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "4 tsp white wine vinegar",
+    "1 tsp Dijon mustard",
+    "1 tsp pure maple syrup",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ medium red onion",
+    "4 tomatoes",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "2 eggs",
+    "1 cup panko bread crumbs",
+    "1 ½ lb tilapia fillet",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp all-purpose flour",
+    "4 whole grain buns or rolls",
+    "2 heads butter (Boston) lettuce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; mince capers. Transfer both to a small bowl along with mayo, vinegar, Dijon, and pepper. Whisk to combine the tartar sauce; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine oil, vinegar, Dijon, maple syrup, salt, and pepper in a large salad bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rounds. Set half of the onions aside on a plate. Add the other half to the bowl with the dressing and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the tomatoes, then halve and slice them. Place half of the tomatoes on the plate; transfer the other half to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichoke hearts; transfer to the salad bowl. Set aside while you prepare the fish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk eggs in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread crumbs in a second medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels and place on a plate or other flat surface. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour over both sides of each fillet. Press gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To bread the fish, dip each fillet into the egg, and then the bread crumbs. Press gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add fish to the skillet in a single layer and cook until golden brown and cooked through, about 4 minutes per side. Once done, transfer to a clean plate lined with paper towel."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast the rolls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the lettuce; separate the leaves. Set aside 2 large leaves per sandwich. Chop or tear remaining leaves into bite-sized pieces, add to the salad bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bottom half of a roll on each plate. Layer with tartar sauce, lettuce, tomato, onion, and a crispy fish fillet; close with top half of the roll. Serve salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.07 kcal",
+    "carbohydrateContent": "48.5 g",
+    "cholesterolContent": "180.59 mg",
+    "fatContent": "34.26 g",
+    "fiberContent": "9.69 g",
+    "proteinContent": "49.39 g",
+    "saturatedFatContent": "6.31 g",
+    "sodiumContent": "648.05 mg",
+    "sugarContent": "11.92 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "13.24 g"
+  }
+}

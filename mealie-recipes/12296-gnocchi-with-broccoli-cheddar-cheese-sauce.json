@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gnocchi with Broccoli & Cheddar Cheese Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/gnocchi-broccoli-cheddar-cheese-sauce/12296",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1444/presentation_373fab37-9126-4542-b2bd-b44c7b76be33.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "2 (16 oz) pkg potato gnocchi",
+    "⅔ (8 oz) block cheddar cheese",
+    "3 tbsp butter, unsalted",
+    "3 tbsp all-purpose flour",
+    "20 fl oz (2 ½ cups) whole milk",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry broccoli. Separate into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add broccoli and gnocchi. Cook, stirring occasionally, until gnocchi begins to float to the surface, about 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate the cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the gnocchi and broccoli are done, drain and return to the pot. Cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour and whisk until smooth. Cook, whisking frequently, for 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly pour milk into the pan, whisking constantly. Continue whisking until the sauce has thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese and spices to the pan; whisk until cheese is melted and sauce is smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour sauce into the pot with the gnocchi and broccoli; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi and broccoli between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.84 kcal",
+    "carbohydrateContent": "56.95 g",
+    "cholesterolContent": "113.96 mg",
+    "fatContent": "40.9 g",
+    "fiberContent": "4.94 g",
+    "proteinContent": "22.32 g",
+    "saturatedFatContent": "24.47 g",
+    "sodiumContent": "1015.66 mg",
+    "sugarContent": "11.46 g",
+    "transFatContent": "1.55 g",
+    "unsaturatedFatContent": "1.9 g"
+  }
+}

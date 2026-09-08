@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlicky Bean, Swiss Chard, Bell Pepper & Almond Sauté with Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlicky-bean-swiss-chard-bell-pepper-almond-saute-eggs/27842",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3134/presentation_331d941b-431d-4831-b23b-a76df0805990.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 tbsp red wine vinegar",
+    "1 bunch Swiss chard",
+    "2 cloves garlic",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 tsp smoked paprika",
+    "1 tbsp red wine vinegar",
+    "8 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "⅔ cup almonds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; slice lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add peppers and salt. Cook, stirring occasionally, until tender and starting to brown, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the peppers are cooking, fill a large pot about halfway with hot water (from the tap); add vinegar, cover with a lid, and bring to a boil over medium-high heat. Once the water in the pot is boiling, reduce heat to medium-low."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry chard; fold leaves in half lengthwise and slice off the stems. Cut leaves crosswise into thin (shred-like) strips and thinly slice the stems, keeping them separate. Place leaves in a medium bowl and stems in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic. Add to the bowl with the stems and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are tender, add chard stems, garlic, smoked paprika, and salt to the skillet. Cook, stirring occasionally, until garlic is fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the skillet and continue to cook, stirring occasionally, until warmed through, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard leaves to the skillet in handfuls, waiting for the leaves to wilt slightly before adding the next handful. Add vinegar and stir to combine. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack eggs into additional small bowls (two eggs per bowl)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Adjust the heat of the pot as necessary so that the water is simmering. Working in batches if necessary, gently tip bowls into the pot, sliding the eggs carefully into the water. Cook until whites are set but yolks are still soft, 2½-3 minutes. Using the slotted spoon, transfer eggs to a plate, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies between plates or bowls; top with almonds and poached eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "550.14 kcal",
+    "carbohydrateContent": "45.9 g",
+    "cholesterolContent": "327.36 mg",
+    "fatContent": "29.2 g",
+    "fiberContent": "14.6 g",
+    "proteinContent": "29.69 g",
+    "saturatedFatContent": "4.93 g",
+    "sodiumContent": "590.41 mg",
+    "sugarContent": "12.48 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.83 g"
+  }
+}

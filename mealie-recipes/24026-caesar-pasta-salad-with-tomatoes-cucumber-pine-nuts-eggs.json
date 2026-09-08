@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caesar Pasta Salad with Tomatoes, Cucumber, Pine Nuts & Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caesar-pasta-salad-tomatoes-cucumber-pine-nuts-eggs/24026",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2692/presentation_b9030125-fff7-4daa-af1f-47f508328f54.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "6 hard-cooked eggs, peeled",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 cup shredded cheese, Italian blend",
+    "½ cup Caesar dressing",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter eggs and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes. Add to the bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool. Add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese, dressing, and pine nuts to the bowl, then stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls. Top with eggs and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A hearty pasta salad that packs a delicious punch!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.3 kcal",
+    "carbohydrateContent": "63.46 g",
+    "cholesterolContent": "267.67 mg",
+    "fatContent": "36.84 g",
+    "fiberContent": "4.44 g",
+    "proteinContent": "26.75 g",
+    "saturatedFatContent": "8.59 g",
+    "sodiumContent": "645.02 mg",
+    "sugarContent": "7.5 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "14.45 g"
+  }
+}

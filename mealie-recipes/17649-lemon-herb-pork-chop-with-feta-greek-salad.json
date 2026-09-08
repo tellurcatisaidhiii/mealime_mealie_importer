@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Herb Pork Chop with Feta & Greek Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-herb-pork-chop-feta-greek-salad/17649",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2082/presentation_5ec65b3c-c341-48ed-bf56-e739b06ae8fb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 English cucumber",
+    "2 tomatoes",
+    "2 yellow bell peppers",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "½ tsp rosemary, dried",
+    "½ tsp basil, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 pork chops, bone-in",
+    "1 tbsp red wine vinegar",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "¼ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the garlic; add oil and spices. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels and place in a baking dish. Pour marinade over the chops, turn to coat, and set aside. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chops are marinating, peel and mince additional garlic; place in the reserved bowl along with oil, vinegar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; medium dice tomatoes. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice olives and add to the bowl; stir to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add chops and marinade; pan-fry until golden brown on one side, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Flip chops and sprinkle the top side with half of the feta (reserve remaining feta for the salad). Continue to pan-fry until cheese has softened and chops are cooked through, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and salad between plates; top salad with reserved feta and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "612 kcal",
+    "carbohydrateContent": "15.41 g",
+    "cholesterolContent": "141.72 mg",
+    "fatContent": "40.18 g",
+    "fiberContent": "2.99 g",
+    "proteinContent": "47.08 g",
+    "saturatedFatContent": "10.33 g",
+    "sodiumContent": "525.37 mg",
+    "sugarContent": "8.59 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "3.17 g"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rich Cauliflower Mac & Cheese with Sausage ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rich-cauliflower-mac-cheese-sausage/4602",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/686/presentation_684ab68a-4e9b-4fc8-ac0f-443e57c5e618.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 pork sausages",
+    "2 tsp butter, unsalted",
+    "1 small pkg chives",
+    "½ (8 oz) block cheddar cheese",
+    "4 oz Parmesan cheese",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "1 tsp Dijon mustard",
+    "¼ tsp paprika",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves. Separate into small florets and cut the thick stems into smaller pieces. Transfer to a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add hot water (from the tap) to the pan, so that the cauliflower is just covered. Bring to a boil over high heat. Cook until fork-tender, 4-5 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the sausages."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add the sausage. Cook, stirring often, until browned and cooked through, 5-6 minutes. Once done, transfer to a plate and reduce heat to low."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, wash, dry, and chop chives into small pieces; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar. Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt more butter in skillet. Add garlic and stir until fragrant, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in cream, Dijon, paprika, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cream is warmed, add cheddar and Parmesan. Cook, stirring well, until the cheese is melted and the mixture is smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower to the cheese sauce and stir until well coated. Sprinkle with sausage and chives. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.09 kcal",
+    "carbohydrateContent": "11.81 g",
+    "cholesterolContent": "188.58 mg",
+    "fatContent": "60.2 g",
+    "fiberContent": "3.31 g",
+    "proteinContent": "30.43 g",
+    "saturatedFatContent": "33.16 g",
+    "sodiumContent": "592.45 mg",
+    "sugarContent": "4.97 g",
+    "transFatContent": "1.66 g",
+    "unsaturatedFatContent": "3.48 g"
+  }
+}

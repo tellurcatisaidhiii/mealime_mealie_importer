@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Chicken Thighs & Mushrooms with Creamy Zucchini-Parmesan Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-chicken-thighs-mushrooms-creamy-zucchini-parmesan-rice/14596",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1706/presentation_df09bb01-e367-4401-98f5-7832b36a251a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 lb white mushrooms",
+    "1 small pkg chives",
+    "1 cup basmati rice",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "½ tsp salt",
+    "½ tsp garlic powder",
+    "2 lb chicken thighs, boneless skinless",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp cayenne pepper",
+    "3 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth, salt, and garlic powder to the pan; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the broth is heating, trim and coarsely grate the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth comes to a boil, add zucchini and stir the mixture; cover the saucepan and reduce heat to low. Cook zucchini-rice until liquid is mostly absorbed, about 18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve mushrooms and add to the baking sheet with the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle chicken and mushrooms with oil and season with spices; toss to coat, then spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil, flipping the chicken halfway through, until chicken and mushrooms are golden brown and cooked through, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini-rice is done, add chives and Parmesan to the pan and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, mushrooms, and zucchini-chive rice between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Need a hearty weeknight comfort meal? We've got you",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.59 kcal",
+    "carbohydrateContent": "47.77 g",
+    "cholesterolContent": "227.65 mg",
+    "fatContent": "27.31 g",
+    "fiberContent": "3.05 g",
+    "proteinContent": "64.31 g",
+    "saturatedFatContent": "7.97 g",
+    "sodiumContent": "289.38 mg",
+    "sugarContent": "5.32 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "3.95 g"
+  }
+}

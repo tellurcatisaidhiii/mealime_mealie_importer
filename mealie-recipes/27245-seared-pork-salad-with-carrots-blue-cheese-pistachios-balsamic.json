@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Pork Salad with Carrots, Blue Cheese, Pistachios & Balsamic",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-pork-salad-carrots-blue-cheese-pistachios-balsamic/27245",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3059/presentation_a209c955-2ea1-4dcc-a09a-506f16dd8b51.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "2 tsp Dijon mustard",
+    "¼ tsp black pepper",
+    "4 medium carrots",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "½ cup pistachios, unsalted",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork chops and pan-fry until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, salt, and pepper in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and trim carrots; run the peeler along each carrot to make long, noodle-like strips. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mixed greens (skip this step if they came pre-washed). Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios. Add to the bowl, along with the blue cheese, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice pork chops."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Top with pork and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625 kcal",
+    "carbohydrateContent": "14.67 g",
+    "cholesterolContent": "106.74 mg",
+    "fatContent": "45.7 g",
+    "fiberContent": "4.83 g",
+    "proteinContent": "41.75 g",
+    "saturatedFatContent": "14.16 g",
+    "sodiumContent": "185.26 mg",
+    "sugarContent": "5.71 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "6.66 g"
+  }
+}

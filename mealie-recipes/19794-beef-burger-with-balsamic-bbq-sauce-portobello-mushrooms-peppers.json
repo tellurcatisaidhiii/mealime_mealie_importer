@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Burger with Balsamic BBQ Sauce, Portobello Mushrooms & Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-burger-balsamic-bbq-sauce-portobello-mushrooms-peppers/19794",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2256/presentation_67f9d510-ca60-433f-86dc-94d41a4724ce.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup balsamic vinegar",
+    "½ cup ketchup",
+    "4 tsp brown sugar",
+    "1 tbsp Worcestershire sauce",
+    "1 tbsp Dijon mustard",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 red bell peppers",
+    "4 caps portobello mushrooms",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "¼ tsp black pepper",
+    "8 sun-dried tomatoes, oil-packed",
+    "3 tbsp capers",
+    "1 ½ lb lean ground beef",
+    "2 tsp parsley flakes",
+    "1 tsp salt",
+    "2 tsp extra virgin olive oil",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, ketchup, sugar, Worcestershire, Dijon, and spices in a small saucepan; stir to combine the BBQ sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring sauce to a boil over medium-high heat. Once boiling, reduce heat to low and continue to cook, stirring occasionally, until thickened, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; slice lengthwise into ¼-inch thick strips. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice mushrooms into ½-inch thick pieces; add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, peel, halve, and slice onion lengthwise into ¼-inch thick pieces; add to the bowl with the other veggies. Drizzle with oil, season with spices, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add veggies and cook, turning occasionally, until tender, 8-10 minutes. Transfer veggies to a plate and loosely cover with aluminum foil. (Reserve bowl for the next step)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, mince sun-dried tomatoes and capers; place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to the bowl with sun-dried tomatoes and capers; mix with your hands until well combined. Form the beef mixture into 4 equal-sized patties and place on another plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are done, return the grill pan to medium-high heat and coat with oil. Add burger patties and cook, undisturbed, for 5 minutes; flip patties, and cook an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the burgers, layer the bottom half of each bun with a patty, BBQ sauce, and a small portion of grilled veggies; close with the top half of each bun. (Reserve remaining veggies for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and remaining veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This rich and earthy burger is balanced perfectly with a zippy little balsamic BBQ sauce and sweet red peppers",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.93 kcal",
+    "carbohydrateContent": "50.48 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "35.55 g",
+    "fiberContent": "7.07 g",
+    "proteinContent": "41.45 g",
+    "saturatedFatContent": "11.25 g",
+    "sodiumContent": "673.82 mg",
+    "sugarContent": "27.33 g",
+    "transFatContent": "1.83 g",
+    "unsaturatedFatContent": "2.77 g"
+  }
+}

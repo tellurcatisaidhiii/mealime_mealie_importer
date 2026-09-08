@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Southwest Chicken Salad with Creamy Yogurt Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/southwest-chicken-salad-creamy-yogurt-dressing/1858",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/209/presentation_dcbf0ed4-d919-4d57-b473-45fc99fc216e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 small corn tortillas",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "2 tbsp virgin coconut oil",
+    "½ cup plain Greek yogurt",
+    "½ tsp salt",
+    "½ tsp chili powder",
+    "½ tsp garlic powder",
+    "¼ tsp black pepper",
+    "¼ tsp cumin",
+    "¼ tsp paprika",
+    "2 ears corn",
+    "1 head romaine lettuce",
+    "2 red bell peppers",
+    "2 tomatoes",
+    "1 small bunch green onions (scallions)",
+    "2 avocados",
+    "1 (15 oz) can black beans",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tortillas into thin strips and place on a baking sheet pan. Drizzle with olive oil and season with salt and pepper. Toss to coat, then spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until golden and crispy, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together yogurt, salt, chili powder, garlic powder, pepper, cumin, and paprika."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from corn. Stand up vertically in the middle of a large bowl and slice kernels off the cob."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce, bell peppers, tomatoes, and green onions. Chop lettuce crosswise into 1 inch strips and transfer to the bowl with corn. Seed, medium dice, and add bell peppers to bowl. Medium dice and add tomatoes to bowl. Trim and discard root ends, chop onions, and add to bowl. Halve and pit avocados; scoop out and medium dice the flesh and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Place on paper towels and pat dry. Add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tortillas strips to bowl and pour dressing over top. Toss salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and top with chicken slices. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southwestern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.22 kcal",
+    "carbohydrateContent": "60.48 g",
+    "cholesterolContent": "84.31 mg",
+    "fatContent": "29.72 g",
+    "fiberContent": "22.25 g",
+    "proteinContent": "42.69 g",
+    "saturatedFatContent": "9.56 g",
+    "sodiumContent": "358.94 mg",
+    "sugarContent": "11.91 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.99 g"
+  }
+}

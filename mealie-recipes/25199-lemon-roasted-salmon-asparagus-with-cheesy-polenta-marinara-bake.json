@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Roasted Salmon & Asparagus with Cheesy Polenta Marinara Bake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-roasted-salmon-asparagus-cheesy-polenta-marinara-bake/25199",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2825/presentation_2c528ae7-93c6-4494-b6eb-c3402782336a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "1 (24 oz) jar marinara sauce",
+    "1 cup shredded cheese, Italian blend",
+    "2 small bunches asparagus",
+    "1 ½ lb salmon fillet",
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice polenta crosswise into ½-inch thick rounds. Arrange slices in the bottom of a large baking dish, overlapping slightly. Pour marinara sauce over top, then sprinkle with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until polenta is warmed through and cheese is bubbly, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and snap (or cut) off woody ends of the asparagus. Transfer to one half of a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with paper towels, then place skin-side down on the other half of the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, zest, and juice lemon over top of asparagus and salmon; drizzle with oil and season with spices. Toss the asparagus and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add baking sheet to the oven and roast until asparagus is tender and salmon is cooked through, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon, asparagus, and polenta bake between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.43 kcal",
+    "carbohydrateContent": "60 g",
+    "cholesterolContent": "94.61 mg",
+    "fatContent": "26.41 g",
+    "fiberContent": "8.34 g",
+    "proteinContent": "51.04 g",
+    "saturatedFatContent": "6.63 g",
+    "sodiumContent": "1697.56 mg",
+    "sugarContent": "3.19 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "5.28 g"
+  }
+}

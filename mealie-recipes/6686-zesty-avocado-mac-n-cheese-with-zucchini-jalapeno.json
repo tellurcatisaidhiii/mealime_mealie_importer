@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zesty Avocado Mac 'n' Cheese with Zucchini & Jalapeño",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zesty-avocado-mac-n-cheese-zucchini-jalapeno/6686",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/763/presentation_40c02917-d2bc-4309-b24f-1e3596ec9aa9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "12 oz rotini pasta",
+    "2 tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "2 medium zucchini squash",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "1 avocado",
+    "1 lime",
+    "2 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "3 tbsp all-purpose flour",
+    "14 fl oz (1 ¾ cups) whole milk",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the cheddar cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a medium bowl. Peel and mince or press the garlic into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocado and remove pit; scoop out the flesh into the medium bowl. Mash with a fork, mixing it into the lime juice and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the zucchini into ½-inch half moons and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely dice and set aside. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large non-stick skillet over medium heat and add butter, swirling to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchini and jalapeños to the skillet. Cook, stirring occasionally, until the zucchini begins to brown; 4-5 minutes. Pour contents of skillet into a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-low heat and add butter. Once melted, whisk in the flour and cook for 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk in the milk and cook, stirring constantly, until smooth and thick, about 3-4 minutes. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the grated cheese to the skillet and stir until melted. Remove skillet from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the avocado mixture to the skillet and stir until combined. Fold in the cooked pasta, veggie mixture, and cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide between plates, serve immediately, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "729.72 kcal",
+    "carbohydrateContent": "83.59 g",
+    "cholesterolContent": "70.56 mg",
+    "fatContent": "33.91 g",
+    "fiberContent": "8.12 g",
+    "proteinContent": "24.85 g",
+    "saturatedFatContent": "16.29 g",
+    "sodiumContent": "258.18 mg",
+    "sugarContent": "11.21 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

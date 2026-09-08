@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fried Egg Breakfast Tostadas with Tomato, Avocado, Feta & Hot Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fried-egg-breakfast-tostadas-tomato-avocado-feta-hot-sauce/26711",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3021/presentation_906491ea-94ba-415d-b827-0988ef80c723.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "8 small corn tortillas",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "8 eggs",
+    "½ tsp chili powder",
+    "¼ tsp black pepper",
+    "2 tomatoes",
+    "1 avocado",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 tsp hot sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange tortillas on a large baking sheet pan. Drizzle with oil on both sides, then season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until tortillas are golden and crispy, 5-7 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, wash, dry, and small dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide crispy tortillas between plates; top with eggs, tomatoes, avocado, and feta. Drizzle with hot sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "458.66 kcal",
+    "carbohydrateContent": "30.2 g",
+    "cholesterolContent": "352.5 mg",
+    "fatContent": "30.15 g",
+    "fiberContent": "7.29 g",
+    "proteinContent": "19.42 g",
+    "saturatedFatContent": "9.23 g",
+    "sodiumContent": "479.4 mg",
+    "sugarContent": "3.91 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "4.25 g"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Prosciutto, Strawberry & Goat Cheese Toasts with Arugula Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/prosciutto-strawberry-goat-cheese-toasts-arugula-salad/11873",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1381/presentation_235491e2-8cf1-4cd0-8c82-01728ce4ad65.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (4 oz) logs goat cheese",
+    "1 small pkg fresh basil",
+    "2 (16 oz) pkg strawberries",
+    "1 (5 oz) pkg baby arugula",
+    "8 slices whole grain bread",
+    "¼ cup rice vinegar",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp cinnamon",
+    "2 cloves garlic",
+    "8 slices prosciutto",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into a small bowl and set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread slices on a large baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, 1-2 minutes. Remove toast from the oven and set aside. (Keep the broiler on.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, oil, honey, and spices to the bowl with the basil; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice strawberries. Add to the bowl with the marinade, toss to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the goat cheese and mash with a fork to combine to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread goat cheese mixture evenly over the toast. Return baking sheet to the oven and broil until the cheese browns slightly, 1-2 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a slotted spoon, remove strawberries from the marinade and arrange on top of the toast. (Reserve leftover marinade for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear prosciutto into bite-sized pieces and place on top of toast."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl with the reserved marinade and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toasts and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "571.59 kcal",
+    "carbohydrateContent": "53.81 g",
+    "cholesterolContent": "45.87 mg",
+    "fatContent": "28.89 g",
+    "fiberContent": "9.19 g",
+    "proteinContent": "28.22 g",
+    "saturatedFatContent": "11.69 g",
+    "sodiumContent": "1032.6 mg",
+    "sugarContent": "21.53 g",
+    "transFatContent": "0.43 g",
+    "unsaturatedFatContent": "2.88 g"
+  }
+}

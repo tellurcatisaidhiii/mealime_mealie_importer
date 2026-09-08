@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower-Bacon \"Mac & Cheese\" Gratin with Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-bacon-mac-cheese-gratin-mixed-greens/13343",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1574/presentation_4f9bcd30-5c38-4afc-bc82-c1409246a967.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "1 medium head cauliflower",
+    "8 slices bacon",
+    "⅔ (8 oz) block cream cheese",
+    "⅔ (8 oz) block cheddar cheese",
+    "8 fl oz (1 cup) whole milk",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp paprika",
+    "⅛ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "⅛ tsp salt",
+    "1 (5 oz) pkg spring mix (mixed greens)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); add salt, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add cauliflower and cook until tender-crisp, about 8 minutes. Drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower is cooking, preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook until crispy, 3-5 minutes per side. Transfer to a plate lined with paper towels, crumble or chop into small pieces, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces. Coarsely grate cheddar; set both aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with bacon fat) to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add milk and spices; whisk to combine and bring to a simmer. Once simmering, add cream cheese, a few pieces at a time, whisking until melted and combined, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half the cheddar to the skillet and whisk until melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked cauliflower to the skillet and stir to combine. Sprinkle with remaining cheddar and place in the oven; broil until the top is golden and bubbly, 2-3 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spring mix (skip this step if it came pre-washed). Add to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cauliflower between plates and sprinkle with bacon. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Still creamy and still delicious. After one bite we promise you won't even miss the noodles",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "646.72 kcal",
+    "carbohydrateContent": "15.65 g",
+    "cholesterolContent": "119.86 mg",
+    "fatContent": "55.3 g",
+    "fiberContent": "3.95 g",
+    "proteinContent": "24.04 g",
+    "saturatedFatContent": "24.42 g",
+    "sodiumContent": "815.54 mg",
+    "sugarContent": "8.56 g",
+    "transFatContent": "1.04 g",
+    "unsaturatedFatContent": "5.46 g"
+  }
+}

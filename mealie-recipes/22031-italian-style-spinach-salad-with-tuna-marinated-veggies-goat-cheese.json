@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian-Style Spinach Salad with Tuna, Marinated Veggies & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-style-spinach-salad-tuna-marinated-veggies-goat-cheese/22031",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2503/presentation_24c8c710-578a-4e0b-8eac-6ac6aad5012c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 small bunch fresh dill",
+    "2 avocados",
+    "2 (5 oz) pkgs baby spinach",
+    "4 (6 oz) cans chunk light tuna in water",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 (12 oz) jar roasted red bell peppers",
+    "⅔ cup almonds, sliced",
+    "⅓ cup Italian salad dressing",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, place in a medium bowl, and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes. Add to the bowl with the tuna."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and small dice peppers. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out with a spoon and small dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almonds and dressing to the bowl. Stir to combine the tuna salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach and tuna salad between plates or bowls. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "542.72 kcal",
+    "carbohydrateContent": "26.57 g",
+    "cholesterolContent": "56.19 mg",
+    "fatContent": "34.83 g",
+    "fiberContent": "13.38 g",
+    "proteinContent": "37.71 g",
+    "saturatedFatContent": "7.85 g",
+    "sodiumContent": "1091 mg",
+    "sugarContent": "7.73 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "6.83 g"
+  }
+}

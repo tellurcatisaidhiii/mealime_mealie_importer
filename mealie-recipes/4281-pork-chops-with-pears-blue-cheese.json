@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops with Pears & Blue Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-pears-blue-cheese/4281",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/631/presentation_15984ec1-02a4-4142-b192-2febe2660071.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 pears",
+    "2 medium red onions",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the pears lengthwise, then cut out the core and stem from each section; cut each quarter lengthwise into 4 thin wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onions and remove the outer layer; halve lengthwise, then cut the halves into 4 wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the pork chops horizontally to form thin fillets; pat dry with paper towels and place on a plate. Season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork fillets in the skillet; cook until golden brown, 3 to 4 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork has been transferred, reduce the heat to medium. Add the pears and onions to the skillet; cook, stirring frequently, until they are softened and lightly browned, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the skillet and scrape up any browned bits from the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pork fillets to the skillet and arrange among the pears and onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top the mixture with blue cheese and continue to cook until the pork is cooked through and the cheese begins to melt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork and pear mixture between plates and spoon the pan sauce overtop. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "554.68 kcal",
+    "carbohydrateContent": "33.84 g",
+    "cholesterolContent": "106.74 mg",
+    "fatContent": "31 g",
+    "fiberContent": "6.53 g",
+    "proteinContent": "39.22 g",
+    "saturatedFatContent": "14.8 g",
+    "sodiumContent": "142.47 mg",
+    "sugarContent": "19.91 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "3.52 g"
+  }
+}

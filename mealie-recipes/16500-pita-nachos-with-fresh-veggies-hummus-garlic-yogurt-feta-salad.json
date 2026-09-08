@@ -1,0 +1,189 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pita \"Nachos\" with Fresh Veggies, Hummus, Garlic Yogurt, Feta & Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pita-nachos-fresh-veggies-hummus-garlic-yogurt-feta-salad/16500",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1957/presentation_d89c6ea9-6a48-4252-9622-45fa6644f46c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 tomatoes",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "4 whole grain pitas",
+    "3 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp oregano, dried",
+    "½ tsp thyme, dried",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "2 tbsp water",
+    "2 tsp red wine vinegar",
+    "½ tsp dill, dried",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ cup water",
+    "2 tbsp tahini",
+    "¼ tsp cumin, ground",
+    "¼ tsp paprika",
+    "4 tsp extra virgin olive oil",
+    "1 tsp honey",
+    "⅛ tsp oregano, dried",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pita breads on a cutting board. Holding a knife parallel to the board, cut each pita in half horizontally to separate the two sides; cut or tear the bread into 2-inch pieces and place on a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemons into a small bowl (set lemons aside for later use). Add oil and spices to the bowl; stir to combine the herb oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon herb oil over the pita, toss with your hands to coat, then spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until the pita chips are crisp, 6-8 minutes. Remove from the oven. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Place in the reserved bowl along with yogurt, water, vinegar, and spices; whisk to combine the garlic yogurt and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel additional garlic and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into the blender with the garlic (reserve remaining lemon for the salad dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; add to the blender along with water, tahini, and spices. Blend on high until hummus is smooth; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; small dice tomatoes. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the cucumber and tomato; stir to combine the veggie topping and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lemon into another medium bowl. Add oil, honey, and spices; whisk to combine the dressing. Add mixed greens and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the \"nachos,\" spoon hummus, garlic yogurt, and veggie topping over the pita chips. Sprinkle with feta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide \"nachos\" and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nach-o average nacho!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.93 kcal",
+    "carbohydrateContent": "80.7 g",
+    "cholesterolContent": "28.2 mg",
+    "fatContent": "30.9 g",
+    "fiberContent": "16.5 g",
+    "proteinContent": "29.19 g",
+    "saturatedFatContent": "7.55 g",
+    "sodiumContent": "869.58 mg",
+    "sugarContent": "9.77 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "5.6 g"
+  }
+}

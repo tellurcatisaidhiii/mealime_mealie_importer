@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Pumpkin-Parmesan Chicken with Spinach & Crispy Sage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-pumpkin-parmesan-chicken-spinach-crispy-sage/26843",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3030/presentation_32bc5838-e13e-4c76-b5e4-88b2b12db2e2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg fresh sage",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "2 oz Parmesan cheese",
+    "4 tsp extra virgin olive oil",
+    "2 tbsp tomato paste",
+    "1 (15 oz) can pure pumpkin purée",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "2 (5 oz) pkgs baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and pick sage leaves off the stems; discard stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sage leaves in single layer and cook until crispy, about 30 seconds. Using tongs or a slotted spoon, transfer crispy sage to a paper towel-lined plate and season with salt. (Reserve skillet with oil for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat. Once the skillet is hot, add chicken and pan-fry, without turning, until golden underneath, 5-6 minutes (the chicken will not be cooked all the way through). Remove to a plate. (Reserve skillet with sage oil for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet with sage oil to medium heat, add more oil, and swirl to coat the bottom. Add garlic and tomato paste; cook, stirring constantly, until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan, pumpkin, broth, cream, and salt to the skillet, then stir to combine. Cook, stirring occasionally, until sauce thickens slightly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and add spinach to the skillet in handfuls, waiting for it to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet and nestle into the sauce; cover with a lid. Cook, turning chicken occasionally, until cooked through, 5-7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and sauce between plates or bowls. Top with crispy sage and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.6 kcal",
+    "carbohydrateContent": "19.91 g",
+    "cholesterolContent": "215.32 mg",
+    "fatContent": "43.23 g",
+    "fiberContent": "7.22 g",
+    "proteinContent": "50.13 g",
+    "saturatedFatContent": "19.26 g",
+    "sodiumContent": "186.33 mg",
+    "sugarContent": "6.79 g",
+    "transFatContent": "0.92 g",
+    "unsaturatedFatContent": "3.15 g"
+  }
+}

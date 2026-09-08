@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spanish Rice with Pinto Beans, Tomatoes, Avocado & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spanish-rice-pinto-beans-tomatoes-avocado-cilantro/26915",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3036/presentation_b1ecd249-3ebf-4ed9-abcf-3ac3767a46a6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "1 tsp oregano, dried",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp cayenne pepper",
+    "2 (15 oz) cans pinto beans",
+    "1 cup basmati rice",
+    "2 (14.5 oz) cans diced tomatoes",
+    "16 fl oz (2 cups) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until starting to soften, 2-3 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans. Place in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain. When the veggies are soft, add rice to the pot; cook, stirring constantly, until rice is slightly translucent, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, tomatoes, and broth to the pot. Stir to combine and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the pot comes to a boil, stir the mixture, cover the pot, and reduce heat to low. Simmer until rice is tender and the liquid is mostly absorbed, 15-18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is almost done, halve and pit avocados; using a spoon, scoop out the flesh and thinly slice. Set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half of the cilantro to the rice and stir to combine (reserve the rest for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between plates or bowls; top with avocado and reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.34 kcal",
+    "carbohydrateContent": "88.08 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.49 g",
+    "fiberContent": "21.18 g",
+    "proteinContent": "19.82 g",
+    "saturatedFatContent": "3.43 g",
+    "sodiumContent": "388.89 mg",
+    "sugarContent": "9.99 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.29 g"
+  }
+}

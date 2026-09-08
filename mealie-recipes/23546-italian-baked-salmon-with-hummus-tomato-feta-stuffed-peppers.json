@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Baked Salmon with Hummus, Tomato & Feta Stuffed Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-baked-salmon-hummus-tomato-feta-stuffed-peppers/23546",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2657/presentation_2dbb8351-c94b-40c7-bee6-4b990e97930c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 yellow bell peppers",
+    "2 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ½ lb salmon fillet",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp Italian seasoning",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 cup hummus"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with paper towels. Place on one half of a large baking sheet pan. Drizzle with oil, then season with salt and Italian seasoning."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise; add to the other half of the baking sheet. Drizzle with additional oil, season with salt and pepper, then arrange cut-side down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until peppers are fork-tender and salmon is cooked through, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, small dice tomatoes. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the tomato along with feta. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the salmon is done, remove baking sheet from the oven. Transfer the salmon to a plate, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Change oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide hummus between pepper halves and top with the tomato-feta mixture. Return baking sheet to the oven and broil until cheese is soft and starting to brown, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed peppers and salmon between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Stuffed peppers get a makeover with hummus, feta, fresh tomatoes & a juicy fillet of salmon, to boot!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "578.67 kcal",
+    "carbohydrateContent": "23.3 g",
+    "cholesterolContent": "101.69 mg",
+    "fatContent": "33.44 g",
+    "fiberContent": "5.69 g",
+    "proteinContent": "47.59 g",
+    "saturatedFatContent": "8.75 g",
+    "sodiumContent": "622.08 mg",
+    "sugarContent": "10.76 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "7.63 g"
+  }
+}

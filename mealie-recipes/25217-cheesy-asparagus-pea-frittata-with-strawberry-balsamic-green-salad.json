@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Asparagus & Pea Frittata with Strawberry Balsamic Green Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-asparagus-pea-frittata-strawberry-balsamic-green-salad/25217",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2827/presentation_b893855f-a1fc-478a-a2db-a75ff1e856e0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 (16 oz) pkg strawberries",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tbsp extra virgin olive oil",
+    "2 cups frozen peas",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "12 eggs",
+    "1 cup shredded cheese, Italian blend",
+    "¼ cup almonds, sliced",
+    "⅓ cup balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, snap (or cut) off woody ends of the asparagus; cut spears into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add asparagus, peas, salt, and pepper; cook, stirring occasionally, until asparagus softens, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place eggs in a large bowl; whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the asparagus is soft, reduce heat to medium-low; pour the egg mixture into the skillet. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but top is still runny, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle cheese over the frittata. Place skillet in the oven and broil until top is set and cheese is melted, 3-4 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and divide between plates. Add mixed greens to the plate, top with strawberries and almonds, then drizzle with vinaigrette. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "553.65 kcal",
+    "carbohydrateContent": "29.68 g",
+    "cholesterolContent": "509.11 mg",
+    "fatContent": "35.41 g",
+    "fiberContent": "9.26 g",
+    "proteinContent": "31.82 g",
+    "saturatedFatContent": "9.36 g",
+    "sodiumContent": "683.63 mg",
+    "sugarContent": "14.36 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "4.59 g"
+  }
+}

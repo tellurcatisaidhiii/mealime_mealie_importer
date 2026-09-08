@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Tofu Scramble with Potatoes, Zucchini & Cherry Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-tofu-scramble-potatoes-zucchini-cherry-tomatoes/7150",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/820/presentation_b64b20d1-ab6c-434b-8dee-0506cdc058ab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 medium yellow potatoes",
+    "2 medium zucchini squash",
+    "1 pint grape tomatoes",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp turmeric",
+    "1 tsp salt",
+    "½ tsp basil",
+    "½ tsp oregano",
+    "basil, dried",
+    "oregano, dried",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tofu in half along the long side. Sandwich the tofu between clean towels or paper towels and place on a baking sheet. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the potatoes (cut into ¼-inch cubes). Transfer to a medium saucepan and cover with hot water (from the tap). Bring to a boil over high heat; reduce heat and simmer, covered, for 9 minutes. Once finished, drain the potatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and garlic, and cook, stirring occasionally, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve zucchinis lengthwise, then slice crosswise into half rounds. Add the zucchinis and spices to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble the tofu with your fingers into the skillet. Add the cooked potatoes and stir to combine. Sauté until the veggies are softened, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from the heat and stir in the grape tomatoes. Divide between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "334.37 kcal",
+    "carbohydrateContent": "29.66 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "17.39 g",
+    "fiberContent": "5.83 g",
+    "proteinContent": "20.92 g",
+    "saturatedFatContent": "2.03 g",
+    "sodiumContent": "44.41 mg",
+    "sugarContent": "7.6 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.85 g"
+  }
+}

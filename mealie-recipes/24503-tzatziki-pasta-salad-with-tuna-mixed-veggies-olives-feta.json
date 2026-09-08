@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tzatziki Pasta Salad with Tuna, Mixed Veggies, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tzatziki-pasta-salad-tuna-mixed-veggies-olives-feta/24503",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2759/presentation_1c924e6e-3fd9-4157-a0a4-02d6eddcde45.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz macaroni (elbow) pasta",
+    "1 cup tzatziki sauce",
+    "¼ cup balsamic vinaigrette",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (6 oz) cans chunk light tuna in water",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 (10 oz) bag shredded carrots",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place tzatziki, vinaigrette, and spices in a large bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna. Add to the bowl with the dressing and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes lengthwise. Add to the bowl along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice olives. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool. Add to the bowl with the tuna and veggies, then stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls and top with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A delightful and refreshing pasta salad that makes a perfect packed lunch!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "593.16 kcal",
+    "carbohydrateContent": "71.24 g",
+    "cholesterolContent": "51.03 mg",
+    "fatContent": "21.29 g",
+    "fiberContent": "6.22 g",
+    "proteinContent": "30 g",
+    "saturatedFatContent": "6.25 g",
+    "sodiumContent": "1089.51 mg",
+    "sugarContent": "12.33 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "1.29 g"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Sole with Honey Lemon Broccoli & Almond-Raisin Couscous Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-sole-honey-lemon-broccoli-almond-raisin-couscous-pilaf/17295",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2055/presentation_080c000d-75bb-4d98-8e6d-57a694429662.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 crowns broccoli",
+    "1 lemon",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "1 tsp garlic powder",
+    "4 tsp extra virgin olive oil",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp cumin, ground",
+    "½ tsp garlic powder",
+    "1 ½ lb sole fillets",
+    "1 tbsp honey",
+    "2 tsp extra virgin olive oil",
+    "½ cup almonds, sliced",
+    "½ cup raisins"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and grate carrots; place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pan with the carrot, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, remove broth from the heat, add couscous and garlic powder, and stir to combine. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets and cut stems into smaller pieces. Transfer to a large baking sheet pan, drizzle with oil, and season with spices; toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on lower rack of the oven (it doesn't have to be fully heated) and roast until broccoli is lightly charred and fork-tender, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the broccoli is roasting, place spices in a small bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels and place on another baking sheet; season with spice mix on both sides and drizzle with oil. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on upper rack of the oven and roast fish until flakey and cooked through, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into the reserved bowl; add honey and oil. Whisk to combine the honey-lemon sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the broccoli is done, drizzle the honey-lemon sauce over top and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fluff couscous with a fork, then add almonds and raisins; gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish, couscous, and broccoli between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nutty, delicate, and full of all things good-for-you",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.15 kcal",
+    "carbohydrateContent": "67.68 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "22.18 g",
+    "fiberContent": "11.21 g",
+    "proteinContent": "35.25 g",
+    "saturatedFatContent": "3.12 g",
+    "sodiumContent": "598.98 mg",
+    "sugarContent": "19.09 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.63 g"
+  }
+}

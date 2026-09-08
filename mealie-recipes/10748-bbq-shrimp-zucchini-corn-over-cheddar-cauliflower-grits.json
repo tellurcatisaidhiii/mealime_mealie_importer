@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Shrimp, Zucchini & Corn over Cheddar Cauliflower Grits",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-shrimp-zucchini-corn-over-cheddar-cauliflower-grits/10748",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1261/presentation_a3126c7d-737d-422f-a68c-ef70952f1854.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 medium head cauliflower",
+    "28 fl oz (3 ½ cups) chicken or vegetable broth",
+    "½ cup polenta (cornmeal)",
+    "½ tsp salt",
+    "1 (8 oz) can tomato sauce",
+    "2 tbsp ketchup",
+    "2 tbsp Dijon mustard",
+    "2 tbsp brown sugar",
+    "4 tsp apple cider vinegar",
+    "4 tsp Worcestershire sauce",
+    "1 tsp salt",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "½ tsp chili powder",
+    "½ tsp paprika",
+    "2 medium zucchini squash",
+    "¼ cup butter, unsalted",
+    "½ cup frozen corn",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "2 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and cut cauliflower head into quarters, then trim off and discard leaves and thick stem. Using a box grater or food processor, coarsely grate cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cauliflower, broth, polenta, and salt in a medium saucepan. Stir and bring to a boil over high heat. Cover and reduce heat to medium-low; cook, stirring occasionally, until polenta is soft and the mixture has thickened, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place tomato sauce, ketchup, Dijon, sugar, vinegar, Worcestershire, and spices in a small saucepan. Stir and bring to a boil over high heat. Reduce heat to medium-low and cook, stirring occasionally, for 6 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and medium dice zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and corn to the skillet; cook, stirring occasionally, until vegetables are lightly browned and softened, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine spices in a medium bowl. Add shrimp and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the skillet with the veggies; cook until opaque, 4-5 minutes. Pour the sauce into the skillet and toss to combine; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese and butter to the pan with the cauliflower grits and stir to melt and combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower grits between plates or bowls. Top with vegetables and shrimp. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.09 kcal",
+    "carbohydrateContent": "46.17 g",
+    "cholesterolContent": "289.68 mg",
+    "fatContent": "32.01 g",
+    "fiberContent": "6.51 g",
+    "proteinContent": "41.62 g",
+    "saturatedFatContent": "17.83 g",
+    "sodiumContent": "1403.94 mg",
+    "sugarContent": "17.48 g",
+    "transFatContent": "1.12 g",
+    "unsaturatedFatContent": "2.39 g"
+  }
+}

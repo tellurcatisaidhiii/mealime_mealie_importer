@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Roasted Mushrooms with Cheesy Garlic & Kale Mashed Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-roasted-mushrooms-cheesy-garlic-kale-mashed-potatoes/7894",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/879/presentation_9e4f9aa4-6afc-4766-8342-782093f19ea4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb cremini mushrooms",
+    "1 ½ lb new potatoes",
+    "1 bunch kale",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small bunch green onions (scallions)",
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup balsamic vinegar",
+    "2 tbsp pure maple syrup",
+    "2 tbsp soy sauce",
+    "½ tsp thyme, dried",
+    "½ tsp salt",
+    "1 (8 oz) block cheddar cheese",
+    "4 fl oz (½ cup) whole milk",
+    "½ cup plain Greek yogurt",
+    "½ tsp onion powder",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a large baking sheet with aluminum foil (for easy clean-up)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the garlic. Mince 2 cloves and add to a small bowl; set the other cloves aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, maple syrup, soy sauce, and spices to the bowl with the garlic; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms and place on the baking sheet. Drizzle with sauce and stir to coat, then spread out in an even layer. Place in the oven and bake, stirring halfway through, until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Large dice the potatoes. Transfer potatoes and remaining garlic cloves to a large pot, cover with water, put on the lid, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems, then thinly slice crosswise into shreds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, remove the lid and cook until the potatoes are almost done, about 8 minutes. Add kale to the pot and cook 2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once potatoes, garlic, and kale are done, drain and return to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, milk, yogurt, parsley, and spices to the pot with the potatoes and mash until almost smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir cheese into the mashed potatoes and return to medium-high heat. Cook, stirring constantly, until melted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mashed potatoes between bowls. Spoon mushrooms and their cooking juices over the potatoes and sprinkle with green onion. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "642.58 kcal",
+    "carbohydrateContent": "58.46 g",
+    "cholesterolContent": "62.47 mg",
+    "fatContent": "34.94 g",
+    "fiberContent": "7.72 g",
+    "proteinContent": "29.66 g",
+    "saturatedFatContent": "13.65 g",
+    "sodiumContent": "467.66 mg",
+    "sugarContent": "18.25 g",
+    "transFatContent": "0.73 g",
+    "unsaturatedFatContent": "2.7 g"
+  }
+}

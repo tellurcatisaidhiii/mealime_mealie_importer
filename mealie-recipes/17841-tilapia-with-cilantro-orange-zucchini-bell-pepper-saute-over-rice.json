@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tilapia with Cilantro-Orange Zucchini & Bell Pepper Sauté over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tilapia-cilantro-orange-zucchini-bell-pepper-saute-over-rice/17841",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2094/presentation_0a1775c9-9ec1-463f-8e0a-dab19c7d624b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "2 medium zucchini squash",
+    "1 red bell pepper",
+    "1 orange",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "1 ½ lb tilapia fillet",
+    "¼ cup cornstarch",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tbsp soy sauce",
+    "4 tsp cornstarch",
+    "1 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and large dice zucchini; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and large dice bell pepper; add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and large dice onion; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the tilapia dry with paper towels and place on a plate; sprinkle cornstarch, salt, and pepper over both sides, pressing gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tilapia and cook, flipping once, until crispy and easily flakes with a fork, about 6 minutes. Remove to a clean plate and loosely cover with aluminum foil; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice orange into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the orange juice, along with broth, soy sauce, additional cornstarch, and spices. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add veggies and sauté until fork-tender, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to the skillet with the veggies; continue to cook, stirring often, until sauce is thickened, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, tilapia, veggies, and sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.34 kcal",
+    "carbohydrateContent": "61.27 g",
+    "cholesterolContent": "85.05 mg",
+    "fatContent": "18.04 g",
+    "fiberContent": "4.5 g",
+    "proteinContent": "42.28 g",
+    "saturatedFatContent": "3.22 g",
+    "sodiumContent": "132.69 mg",
+    "sugarContent": "8.32 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

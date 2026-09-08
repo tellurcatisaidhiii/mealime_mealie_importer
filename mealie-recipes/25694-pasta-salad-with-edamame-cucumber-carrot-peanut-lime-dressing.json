@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta Salad with Edamame, Cucumber, Carrot & Peanut-Lime Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pasta-salad-edamame-cucumber-carrot-peanut-lime-dressing/25694",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2903/presentation_15e1f34d-e7dc-493c-8573-33744ccd1651.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "2 limes",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "1 cup peanut sauce",
+    "1 (10 oz) bag shredded carrots",
+    "2 cups edamame"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a large bowl. Add peanut sauce and stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain over the edamame to defrost. Rinse pasta and edamame under cold water to cool. Add to the bowl and stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "592.45 kcal",
+    "carbohydrateContent": "88.61 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "16.76 g",
+    "fiberContent": "11.15 g",
+    "proteinContent": "24.63 g",
+    "saturatedFatContent": "2.8 g",
+    "sodiumContent": "1011.55 mg",
+    "sugarContent": "21.23 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.58 g"
+  }
+}

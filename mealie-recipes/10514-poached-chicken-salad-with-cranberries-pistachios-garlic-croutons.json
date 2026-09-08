@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Poached Chicken Salad with Cranberries, Pistachios & Garlic Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/poached-chicken-salad-cranberries-pistachios-garlic-croutons/10514",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1239/presentation_a0a89736-5551-4ef9-ab1b-a2dc640db8a5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "6 slices whole grain bread",
+    "4 sticks celery",
+    "2 lemons",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "½ cup pistachios, unsalted",
+    "1 cup plain Greek yogurt",
+    "½ cup dried cranberries",
+    "½ tsp thyme",
+    "½ tsp salt",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken, salt, and pepper in a large pot and cover with water by 1-inch; bring to a boil. Reduce heat and simmer until chicken is cooked through, 8-10 minutes. Transfer chicken to a plate to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince garlic; transfer to a medium bowl. Add oil and spices, then whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut bread into bite-sized pieces and add to the bowl; toss to coat. Transfer to a baking sheet pan. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place croutons in the oven and cook, tossing halfway through, until golden and crisp, 6-8 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice celery; place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemons into the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios; add to the bowl along with yogurt, cranberries, and spices. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemons into a large bowl. Add oil and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and croutons to the bowl with the dressing; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using two forks, shred chicken and add to the bowl with the yogurt mixture. Mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad greens on a plate and top with chicken salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "604.38 kcal",
+    "carbohydrateContent": "45.94 g",
+    "cholesterolContent": "127.23 mg",
+    "fatContent": "22.95 g",
+    "fiberContent": "7.69 g",
+    "proteinContent": "55.36 g",
+    "saturatedFatContent": "3.56 g",
+    "sodiumContent": "373.14 mg",
+    "sugarContent": "16.93 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.75 g"
+  }
+}

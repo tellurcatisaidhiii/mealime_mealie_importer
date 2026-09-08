@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Dijon Kale-Peach Salad with Walnuts, Goat Cheese & Bread Crumbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-dijon-kale-peach-salad-walnuts-goat-cheese-bread-crumbs/25922",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2921/presentation_536d4212-8990-4767-ae4f-4b880a19fbdb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 cup walnuts",
+    "2 tbsp extra virgin olive oil",
+    "1 cup panko bread crumbs",
+    "¼ tsp salt",
+    "⅔ cup plain Greek yogurt",
+    "2 tbsp Dijon mustard",
+    "2 tbsp water",
+    "1 tbsp honey",
+    "2 tsp rice vinegar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 bunches kale",
+    "4 peaches",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add walnuts and cook, stirring frequently, until lightly browned, 2-3 minutes. Transfer to a small bowl. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add oil, and swirl to coat the bottom. Add bread crumbs and cook, stirring frequently, until golden and crispy, 3-5 minutes. Transfer to the bowl with the walnuts and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place yogurt, Dijon, oil, water, honey, vinegar, salt, and pepper in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Add to the bowl with the dressing. Using your hands, massage kale with the dressing until wilted, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pit. Medium dice the flesh and add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl and gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls; top with walnuts and crispy bread crumbs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "566.62 kcal",
+    "carbohydrateContent": "43.12 g",
+    "cholesterolContent": "15.04 mg",
+    "fatContent": "38.32 g",
+    "fiberContent": "6.54 g",
+    "proteinContent": "19.6 g",
+    "saturatedFatContent": "7.91 g",
+    "sodiumContent": "264.56 mg",
+    "sugarContent": "20.84 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "14.2 g"
+  }
+}

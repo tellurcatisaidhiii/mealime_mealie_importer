@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Shrimp Tacos with Mango-Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-shrimp-tacos-mango-avocado-salsa/2992",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/413/presentation_daab5e52-2326-431d-9deb-d11083480355.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 mangoes",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 tbsp extra virgin olive oil",
+    "4 tsp chili powder",
+    "1 medium red onion",
+    "16 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water until there are no more ice chunks. Then, lay them out on a paper towel or clean cloth and pat dry. Transfer to a medium bowl. If using fresh shrimp, place them directly into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add half of the cilantro to the shrimp and transfer the rest to a medium bowl (for the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the shrimp with olive oil and season with chili powder; toss to combine. Set aside while you prepare the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes and discard the peels; slice the flesh away from the pit, starting with the flat sides. Small dice the mangoes and add to the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out the flesh from the skin. Small dice the avocados and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the jalapeños lengthwise; remove and discard the seeds and white membranes. Finely dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and pour over the salsa. Toss the salsa until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan / skillet is hot, add the shrimp; cook until they are opaque, 1 to 2 minutes per side. Once done, transfer to a plate and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in a damp paper towel or cloth and microwave until they are heated through, 30 seconds to 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the shrimp have cooled slightly, peel and discard the tails."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place 3 to 4 shrimp into each tortilla and spoon the mango-avocado salsa over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.13 kcal",
+    "carbohydrateContent": "85.08 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "23.75 g",
+    "fiberContent": "17.71 g",
+    "proteinContent": "33.25 g",
+    "saturatedFatContent": "3.72 g",
+    "sodiumContent": "1025.71 mg",
+    "sugarContent": "26.65 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.4 g"
+  }
+}

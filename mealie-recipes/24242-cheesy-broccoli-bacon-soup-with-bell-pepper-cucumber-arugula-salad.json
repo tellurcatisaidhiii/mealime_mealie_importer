@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Broccoli-Bacon Soup with Bell Pepper, Cucumber & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-broccoli-bacon-soup-bell-pepper-cucumber-arugula-salad/24242",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2709/presentation_e5dd10eb-eead-4416-af37-60b04322f412.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "2 orange bell peppers",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby arugula",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (16 oz) jar Alfredo sauce",
+    "1 (18 oz) bag broccoli florets",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "¼ cup Italian salad dressing",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until golden brown and crispy, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, add broth, Alfredo sauce, broccoli, and spices to the pot. Stir to combine the soup and bring to a boil. Once boiling, reduce heat to low and simmer until broccoli is tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is cooking, using a clean cutting board, trim, seed, and medium dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and dressing to the bowl, then toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and top with cheese; serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Get cozy with our creamy Cheesy Broccoli Bacon Soup",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "616.82 kcal",
+    "carbohydrateContent": "24.11 g",
+    "cholesterolContent": "99.18 mg",
+    "fatContent": "48.82 g",
+    "fiberContent": "5.34 g",
+    "proteinContent": "25.69 g",
+    "saturatedFatContent": "21.78 g",
+    "sodiumContent": "1519.64 mg",
+    "sugarContent": "11.07 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "6.67 g"
+  }
+}

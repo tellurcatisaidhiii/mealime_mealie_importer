@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Kung Pao\" Tofu with Bell Peppers, Celery & Cashews over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kung-pao-tofu-bell-peppers-celery-cashews-over-rice/23672",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2669/presentation_1c3ee6a2-e590-49e0-a10b-53090bd9a0b3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "¼ cup cornstarch",
+    "½ tsp salt",
+    "2 tbsp toasted sesame oil",
+    "2 red bell peppers",
+    "2 orange bell peppers",
+    "2 sticks celery",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "4 tsp toasted sesame oil",
+    "½ cup water",
+    "¼ cup soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp brown sugar",
+    "1 tbsp chili-garlic sauce",
+    "1 tbsp cornstarch",
+    "2 tsp toasted sesame oil",
+    "½ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice tofu. Place in a medium bowl, sprinkle with cornstarch and salt, then gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the tofu and cook, turning every few minutes, until golden brown and crispy, about 10 minutes; remove to a plate. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and large dice bell peppers. Trim and large dice celery. Place both in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into 1-inch pieces. Add to the bowl with the ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tofu is done, return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add the bell pepper and celery; cook, stirring occasionally, until tender-crisp, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, add water, soy sauce, vinegar, sugar, chili-garlic sauce, additional cornstarch, and oil to the small bowl. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add crispy tofu, sauce, and cashews to the skillet. Bring the sauce to a boil and cook, stirring frequently, until thickened, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.05 kcal",
+    "carbohydrateContent": "75.11 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "32.54 g",
+    "fiberContent": "5.18 g",
+    "proteinContent": "26.34 g",
+    "saturatedFatContent": "4.62 g",
+    "sodiumContent": "47.73 mg",
+    "sugarContent": "15.57 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "8.25 g"
+  }
+}

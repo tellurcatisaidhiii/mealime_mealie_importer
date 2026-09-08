@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Avocado Toasts with Lemon & Cayenne-Paprika Roasted Chickpeas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/avocado-toasts-lemon-cayenne-paprika-roasted-chickpeas/8994",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1035/presentation_42f17312-b07d-411e-ae5f-0fa794950ab8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 (15 oz) can garbanzo beans (chickpeas)",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp paprika",
+    "¼ tsp salt",
+    "⅛ tsp cayenne pepper",
+    "1 lemon",
+    "2 avocados",
+    "¼ tsp garlic powder",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry, then transfer to a medium bowl. Add oil and spices to the bowl with the chickpeas and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chickpeas to a baking sheet and spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until slightly crispy, 15-20 minutes. Reserve bowl for next step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and juice lemon into the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, halve, and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add avocado, salt, and garlic powder to the bowl with the lemon juice and mash with a potato masher or fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toasts between dishes. Top with a layer of mashed avocado and a pile of warm roasted chickpeas. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "444.92 kcal",
+    "carbohydrateContent": "51.38 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.23 g",
+    "fiberContent": "14.67 g",
+    "proteinContent": "14.58 g",
+    "saturatedFatContent": "3.22 g",
+    "sodiumContent": "433.67 mg",
+    "sugarContent": "4.06 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.85 g"
+  }
+}

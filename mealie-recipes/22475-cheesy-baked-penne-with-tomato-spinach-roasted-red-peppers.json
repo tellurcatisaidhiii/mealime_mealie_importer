@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Baked Penne with Tomato, Spinach & Roasted Red Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-baked-penne-tomato-spinach-roasted-red-peppers/22475",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2546/presentation_f74ed3e0-1070-4893-9eb6-3015a6d928f1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "1 (12 oz) jar roasted red bell peppers",
+    "1 (16oz) bag frozen chopped spinach",
+    "1 (24 oz) jar marinara sauce",
+    "1 (15 oz) pkg ricotta cheese",
+    "1 cup shredded cheese, Italian blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice peppers and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spinach in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in the colander over the spinach; return pasta and spinach to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add diced peppers, marinara sauce, and ricotta to the pot with the pasta and spinach; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pasta over medium heat and cook, stirring occasionally, until just warmed through, 1-2 minutes. Transfer pasta to a large baking dish and top with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven and bake until cheese is melted and sauce is bubbly, 10-12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta bake between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "It's cold outside... and that means it's the season for cheesy pasta bakes. We're not complaining.",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.87 kcal",
+    "carbohydrateContent": "80.36 g",
+    "cholesterolContent": "72.26 mg",
+    "fatContent": "23.85 g",
+    "fiberContent": "9.53 g",
+    "proteinContent": "34.72 g",
+    "saturatedFatContent": "12.67 g",
+    "sodiumContent": "1346.62 mg",
+    "sugarContent": "8.13 g",
+    "transFatContent": "0.62 g",
+    "unsaturatedFatContent": "2.33 g"
+  }
+}

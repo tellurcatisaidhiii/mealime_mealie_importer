@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cajun-Spiced Steak with Garlic Butter Broccoli & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cajun-spiced-steak-garlic-butter-broccoli-carrots/25682",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2901/presentation_268453fb-3fb3-440e-a4af-bd4475cf0592.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 ½ lb ribeye steak",
+    "2 tsp Cajun seasoning",
+    "2 tbsp butter, unsalted",
+    "2 cloves garlic",
+    "1 (18 oz) bag broccoli florets",
+    "1 (10 oz) bag shredded carrots",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; sprinkle Cajun seasoning on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and set aside to rest. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium heat; add more butter and swirl to coat the bottom. Add garlic and cook, stirring frequently, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli, carrots, and salt to the skillet. Cook, stirring frequently, until veggies are tender, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "608.13 kcal",
+    "carbohydrateContent": "15.75 g",
+    "cholesterolContent": "146.61 mg",
+    "fatContent": "46.26 g",
+    "fiberContent": "5.33 g",
+    "proteinContent": "35.75 g",
+    "saturatedFatContent": "22.43 g",
+    "sodiumContent": "607.1 mg",
+    "sugarContent": "5.54 g",
+    "transFatContent": "2.59 g",
+    "unsaturatedFatContent": "2.24 g"
+  }
+}

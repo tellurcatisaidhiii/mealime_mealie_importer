@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sirloin with Creamy Dijon Sauce, Lemon-Garlic Kale, Couscous & Chives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sirloin-creamy-dijon-sauce-lemon-garlic-kale-couscous-chives/16602",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1966/presentation_71b48685-5f30-40cd-94a8-d27bb06e7b0c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "1 tbsp mayonnaise",
+    "1 tbsp red wine vinegar",
+    "2 tsp water",
+    "½ tsp brown sugar",
+    "¼ tsp black pepper",
+    "2 bunches kale",
+    "1 small pkg chives",
+    "1 lemon",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous and salt, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, Dijon, mayo, vinegar, water, sugar, salt, and pepper in a small bowl; whisk to combine the Dijon sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces. Place in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, chop chives into small pieces; add half to the bowl with the kale (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add kale, chives, and garlic to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Season with salt and crushed red pepper; cook, stirring often, until kale is tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the skillet with the kale and stir to combine; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous, steak, and kale between plates. Drizzle Dijon sauce over the steak and garnish with reserved chives. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love getting a little saucy and this creamy dijon is the perfect finishing touch on `a hearty cut of steak",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.89 kcal",
+    "carbohydrateContent": "46.67 g",
+    "cholesterolContent": "106.04 mg",
+    "fatContent": "38.9 g",
+    "fiberContent": "7.63 g",
+    "proteinContent": "47.32 g",
+    "saturatedFatContent": "12.09 g",
+    "sodiumContent": "160.63 mg",
+    "sugarContent": "2.16 g",
+    "transFatContent": "1.41 g",
+    "unsaturatedFatContent": "4.58 g"
+  }
+}

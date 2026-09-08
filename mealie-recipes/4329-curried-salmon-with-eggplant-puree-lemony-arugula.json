@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Salmon with Eggplant Puree & Lemony Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-salmon-eggplant-puree-lemony-arugula/4329",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/643/presentation_2ffb55e1-ee46-4283-8d14-57fb635eeca8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby arugula",
+    "2 eggplants",
+    "1 lemon",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp curry powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to the broil setting and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the eggplants lengthwise and place the halves cut-side-up in a baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggplants in the oven and broil until browned on top, 4 to 5 minutes. Then, flip the halves over and continue to broil until the flesh is tender, another 8 to 10 minutes. Once done, remove from the oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon; divide evenly between a small bowl and a medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lemon juice in the salad bowl, add olive oil, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the arugula to the salad bowl and toss to thoroughly coat with the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the salmon dry with paper towels and place on a plate; rub with curry powder, salt, and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the salmon, skin-side-down, in the skillet; cook until the flesh is opaque and flaky, 3 to 4 minutes per side (depending on thickness). Once done, transfer the salmon to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the small bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Scoop the eggplant flesh out of the skin and transfer to a small saucepan; discard the skin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the eggplant, add the lemon juice and garlic mixture, olive oil, salt, and pepper; purée the mixture with a hand blender or mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the eggplant purée between plates, place the salmon on top, and add the arugula salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "455.12 kcal",
+    "carbohydrateContent": "19.94 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "24.61 g",
+    "fiberContent": "10.87 g",
+    "proteinContent": "40.85 g",
+    "saturatedFatContent": "6.66 g",
+    "sodiumContent": "95.96 mg",
+    "sugarContent": "7.81 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.89 g"
+  }
+}

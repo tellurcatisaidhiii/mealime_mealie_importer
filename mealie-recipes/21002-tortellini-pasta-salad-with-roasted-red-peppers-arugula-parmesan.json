@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tortellini Pasta Salad with Roasted Red Peppers, Arugula & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tortellini-pasta-salad-roasted-red-peppers-arugula-parmesan/21002",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2401/presentation_12997aae-016e-46b2-8213-a5bea6eb6061.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "18 oz cheese tortellini, fresh or frozen",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "1 (12 oz) jar roasted red bell peppers",
+    "⅔ cup Kalamata olives, pitted",
+    "⅔ cup Parmesan cheese, shredded",
+    "½ cup Italian salad dressing",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add tortellini, and stir for a few seconds. Cook, stirring occasionally, until just tender, about 5 minutes (or cook according to package instructions)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives; add to the bowl along with the arugula and cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tortellini is done, drain and rinse under cold water to cool. Add to the bowl along with dressing, salt, and pepper; stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "If you're a pasta salad fan, you are in for a treat because cheese tortellini has entered the chat",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "553.33 kcal",
+    "carbohydrateContent": "59.28 g",
+    "cholesterolContent": "54.17 mg",
+    "fatContent": "25.4 g",
+    "fiberContent": "3.52 g",
+    "proteinContent": "22.17 g",
+    "saturatedFatContent": "7.7 g",
+    "sodiumContent": "1453.36 mg",
+    "sugarContent": "9.8 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.03 g"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Antipasti Pasta Salad with Crispy Prosciutto, Artichokes & Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/antipasti-pasta-salad-crispy-prosciutto-artichokes-mozzarella/9969",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1164/presentation_4b64ace8-a867-4165-b088-69f3f8836075.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "1 tsp extra virgin olive oil",
+    "4 slices prosciutto",
+    "2 red bell peppers",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "2 shallots",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "¼ cup red wine vinegar",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp onion powder",
+    "¼ tsp Italian seasoning",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "⅔ (8 oz) block mozzarella cheese",
+    "½ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat. Once the skillet is hot, add oil and swirl to coat the bottom. Lay prosciutto in the skillet and cook until it browns slightly, about 1 minute per side. Transfer to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell peppers into thin strips. Peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove over medium-high heat. Add more oil and swirl to coat the bottom. Add peppers, shallots, and salt; cook, stirring often, until crisp-tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Add to the skillet with the peppers during the last 30 seconds of cooking. Remove both from heat and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine oil, vinegar, Dijon, and spices in a large salad bowl and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichoke hearts; transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cheese into ½-inch cubes; transfer to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done cooking, drain and rinse under cold, running water. Transfer pasta, bell pepper mixture, and arugula to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear prosciutto into pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls and top with crispy prosciutto. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.79 kcal",
+    "carbohydrateContent": "69.86 g",
+    "cholesterolContent": "39.83 mg",
+    "fatContent": "34.03 g",
+    "fiberContent": "7.87 g",
+    "proteinContent": "24.99 g",
+    "saturatedFatContent": "8.4 g",
+    "sodiumContent": "964.53 mg",
+    "sugarContent": "7.71 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

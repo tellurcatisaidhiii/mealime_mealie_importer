@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Margherita Portobello Mushroom Pizzas with Bacon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/margherita-portobello-mushroom-pizzas-bacon/2678",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/308/presentation_2ff2c026-e026-4326-b317-c25b3c682bad.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "8 caps portobello mushrooms",
+    "4 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tomatoes",
+    "1 small bunch fresh basil",
+    "1 (8 oz) ball fresh mozzarella cheese",
+    "8 slices bacon",
+    "1 English cucumber",
+    "1 pint grape tomatoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F. Line a baking sheet with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mushroom caps, then remove and discard the stems. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the mushrooms on the baking sheet. Rub with olive oil and season with the minced garlic, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the mushrooms in the oven and bake for 5 minutes while you prepare the toppings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes and basil. Slice the tomatoes horizontally into rounds. Pick the basil leaves off the stems; discard the stems and slice the leaves crosswise into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the fresh mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or cut the bacon into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove mushrooms from the oven and drain any excess liquid. Sprinkle a little of the mozzarella into each cap, then top with bacon, tomato rounds, and ½ of the basil. Finish off with the remaining mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and cook until the mushrooms are tender and the cheese is melted, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the cucumber and grape tomatoes. Quarter the cucumber lengthwise, then chop crosswise. Halve the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the mushroom pizzas on a plate and sprinkle with the remaining basil. Serve with grape tomatoes and cucumber on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.7 kcal",
+    "carbohydrateContent": "17.7 g",
+    "cholesterolContent": "81.79 mg",
+    "fatContent": "49.61 g",
+    "fiberContent": "4.88 g",
+    "proteinContent": "25.29 g",
+    "saturatedFatContent": "16.98 g",
+    "sodiumContent": "751.2 mg",
+    "sugarContent": "10.29 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "5.86 g"
+  }
+}

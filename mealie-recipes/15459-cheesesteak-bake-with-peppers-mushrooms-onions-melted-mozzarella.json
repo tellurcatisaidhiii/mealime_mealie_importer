@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Cheesesteak\" Bake with Peppers, Mushrooms, Onions & Melted Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesesteak-bake-peppers-mushrooms-onions-melted-mozzarella/15459",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1808/presentation_2f06dd5c-236a-4bd4-a0c5-b5ad1dc2dc25.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 green bell pepper",
+    "1 lb white mushrooms",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "2 tsp butter, unsalted",
+    "⅔ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mushrooms into ¼-inch thick pieces; add to the baking sheet with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; peel, halve, and thinly slice onion into half-moons. Add both to the baking sheet, toss to combine the veggies, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces and sprinkle over the veggies; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and let rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven. Turn oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain. Arrange steak slices over the roasted veggies and sprinkle with cheese. Return baking sheet to the oven and broil until cheese is melted, about 1 minute. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the cheesesteak bake between plates and top with parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "A delicious low maintenance dinner for those nights you just want to put your feet up",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.95 kcal",
+    "carbohydrateContent": "14.53 g",
+    "cholesterolContent": "166.18 mg",
+    "fatContent": "50.98 g",
+    "fiberContent": "4.15 g",
+    "proteinContent": "45.12 g",
+    "saturatedFatContent": "24.91 g",
+    "sodiumContent": "343.39 mg",
+    "sugarContent": "7.18 g",
+    "transFatContent": "2.63 g",
+    "unsaturatedFatContent": "2.45 g"
+  }
+}

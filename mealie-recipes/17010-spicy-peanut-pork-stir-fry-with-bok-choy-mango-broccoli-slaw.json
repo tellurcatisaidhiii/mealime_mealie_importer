@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Peanut Pork Stir-Fry with Bok Choy, Mango & Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-peanut-pork-stir-fry-bok-choy-mango-broccoli-slaw/17010",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2000/presentation_28f2eb47-2679-46f8-b8cc-4a84b64eda8e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "4 tsp soy sauce",
+    "2 tsp toasted sesame oil",
+    "¼ tsp crushed red pepper",
+    "4 pork chops, boneless",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "6 baby bok choy",
+    "2 mangoes",
+    "¼ cup natural peanut butter",
+    "2 tbsp fish sauce",
+    "2 tbsp water",
+    "4 tsp honey",
+    "½ tsp turmeric, ground",
+    "¼ tsp curry powder",
+    "¼ tsp coriander, ground",
+    "2 tbsp toasted sesame oil",
+    "2 tsp rice vinegar",
+    "2 tsp honey",
+    "1 tsp chili-garlic sauce",
+    "1 (12 oz) pkg broccoli slaw",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, oil, and crushed red pepper to the bowl with the garlic; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice pork chops crosswise into ½-inch thick strips, add to the bowl with the marinade, toss to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork marinates, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince ginger; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the ginger; add peanut butter, fish sauce, water, honey, and spices. Whisk to combine the peanut sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, soy sauce, vinegar, honey, and chili-garlic sauce in a large bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork strips and marinade; stir-fry until browned and cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice bok choy crosswise into shred-like strips; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice flesh away from the pits, starting with the flat sides; large dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to the bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add peanut sauce, stir to combine, and cook until sauce is warmed through and pork is coated, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork stir-fry and slaw between plates. Sprinkle pork with additional crushed red pepper and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Sweet and spicy, bold and creamy, if you're trying to steal someones heart- this will do the trick!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.31 kcal",
+    "carbohydrateContent": "49.93 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "39.92 g",
+    "fiberContent": "8.05 g",
+    "proteinContent": "42.84 g",
+    "saturatedFatContent": "9.45 g",
+    "sodiumContent": "258.01 mg",
+    "sugarContent": "36.46 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "10.84 g"
+  }
+}

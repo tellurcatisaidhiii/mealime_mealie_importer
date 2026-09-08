@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetarian Mushroom Tomato Sauce over Crisp Zucchini Noodles",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetarian-mushroom-tomato-sauce-over-crisp-zucchini-noodles/8952",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1030/presentation_58dd580f-0a96-418c-8bb2-ccbbf3a54c6f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup red lentils",
+    "2 cup water",
+    "1 tsp salt",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 lb cremini mushrooms",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 tbsp tomato paste",
+    "2 tsp oregano",
+    "1 tsp thyme",
+    "1 small pkg fresh basil",
+    "4 medium zucchini squash",
+    "4 oz Parmesan cheese",
+    "oregano, dried",
+    "red lentils, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Add water and salt; bring to a boil, then reduce the heat to a simmer, cover with a lid, and cook until the lentils are tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Add oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions and garlic; sauté, until onions are translucent, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and slice the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms, more oil, and salt to the skillet and cook, stirring occasionally, for 5-10 minutes, until the liquid released by the mushrooms has mostly cooked off."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and their juices, tomato paste, oregano, and thyme; stir to combine. Reduce heat to medium and simmer, stirring occasionally, for 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir the lentils and basil into the sauce and continue to simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash zucchini, trim ends, and use a julienne (or regular) peeler to make noodles. Use paper towel or a clean dish cloth to squeeze excess moisture out of the zucchini noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles between plates; top with the hot sauce to warm the noodles. Sprinkle with cheese and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\"",
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "532.7 kcal",
+    "carbohydrateContent": "58.27 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "23.54 g",
+    "fiberContent": "13.77 g",
+    "proteinContent": "30.07 g",
+    "saturatedFatContent": "7.03 g",
+    "sodiumContent": "69.57 mg",
+    "sugarContent": "17.58 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "2.66 g"
+  }
+}

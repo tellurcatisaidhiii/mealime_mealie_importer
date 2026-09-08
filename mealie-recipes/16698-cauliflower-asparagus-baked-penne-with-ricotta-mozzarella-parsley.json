@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower-Asparagus Baked Penne with Ricotta, Mozzarella & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-asparagus-baked-penne-ricotta-mozzarella-parsley/16698",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1975/presentation_cbc4fea7-e8c6-4439-a4cf-9b742ec8fc4b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch asparagus",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "10 oz penne pasta",
+    "1 tsp salt",
+    "2 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "1 (15 oz) pkg ricotta cheese",
+    "2 tsp Italian seasoning",
+    "½ tsp black pepper",
+    "⅔ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cauliflower head into quarters, then trim off and discard the leaves and thick stem. Roughly chop into ½-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, uncover, add cauliflower, pasta, and salt; stir for a few seconds. Cook until pasta is almost tender, about 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, snap or cut off the woody ends of the asparagus and cut into 1-inch pieces. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add half to the bowl with the garlic (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is almost tender, add asparagus to the pot; continue to cook until the pasta and veggies are tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add tomato sauce, ricotta, and spices to the bowl with the garlic and parsley; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta and veggies are done, drain in a colander. Add pasta and veggies to the bowl with the sauce; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the saucy pasta to a large baking dish, spread out in an even layer, and sprinkle with cheese. Place baking dish in the oven and bake until cheese is melted and bubbly, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta bake between bowls and top with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This cheesy pasta bake is our current 'Meatless Monday' obsession",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "646.26 kcal",
+    "carbohydrateContent": "74.4 g",
+    "cholesterolContent": "84.08 mg",
+    "fatContent": "24.3 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "35.69 g",
+    "saturatedFatContent": "14.29 g",
+    "sodiumContent": "398.28 mg",
+    "sugarContent": "12.51 g",
+    "transFatContent": "0.62 g",
+    "unsaturatedFatContent": "1.34 g"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zesty Cottage Cheese Crema \"Nachos\" with Avocado & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zesty-cottage-cheese-crema-nachos-avocado-cilantro/30665",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3438/presentation_9522df62-9420-4ddc-b696-be42714915dd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 avocado",
+    "½ small bunch cilantro",
+    "2 cloves garlic",
+    "1 ½ cups cottage cheese",
+    "½ cup salsa",
+    "1 tsp chili powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic. Add to the blender along with cottage cheese, salsa, and spices. Blend the mixture on high for several minutes until smooth, scraping down the sides of the blender as needed. Add water, 1 tablespoon at a time, if needed, to reach a saucy consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and small dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and roughly chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chips between plates, arranging them in a single layer. Top with cottage cheese crema, avocado, and cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "silicone spatula"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "334.14 kcal",
+    "carbohydrateContent": "33.37 g",
+    "cholesterolContent": "14.48 mg",
+    "fatContent": "17.64 g",
+    "fiberContent": "6.4 g",
+    "proteinContent": "13.69 g",
+    "saturatedFatContent": "3.34 g",
+    "sodiumContent": "737.45 mg",
+    "sugarContent": "3.49 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.69 g"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef & Broccoli Stir Fry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-broccoli-stir-fry-basmati-rice/2023",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/232/presentation_cd3f21c2-c872-4736-b51d-2520f9943cf3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "4 crowns broccoli",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tbsp virgin coconut oil",
+    "¼ tsp crushed red pepper",
+    "4 tbsp soy sauce",
+    "1 tbsp toasted sesame oil",
+    "¼ tsp black pepper",
+    "salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli. Separate into bite-sized florets and cut stems into smaller pieces. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Peel and mince garlic. Peel and mince or grate ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add steak and stir fry until browned, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat skillet with more oil, then add onion, garlic, ginger, and crushed red pepper. Stir fry until onion is softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli and stir fry until bright green and tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add steak, soy sauce, sesame oil, and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place rice in a bowl and top with stir fry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.46 kcal",
+    "carbohydrateContent": "52.92 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "34.21 g",
+    "fiberContent": "5.79 g",
+    "proteinContent": "46 g",
+    "saturatedFatContent": "16.33 g",
+    "sodiumContent": "136.12 mg",
+    "sugarContent": "4.26 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "2.92 g"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Peanut Chicken Wraps with Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-peanut-chicken-wraps-broccoli-slaw/1967",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/144/presentation_cb076597-74e9-46b1-b396-b933613eac31.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb chicken breasts, boneless skinless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "4 tbsp natural peanut butter",
+    "2 tbsp honey",
+    "2 tbsp soy sauce",
+    "2 tbsp water",
+    "¼ cup peanuts, roasted unsalted",
+    "2 red bell peppers",
+    "8 small flour tortillas",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add broccoli slaw and, stirring frequently, cook until tender-crisp, 2-3 minutes. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add chicken and cook until cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare sauce by whisking together the minced garlic and ginger, peanut butter, honey, soy sauce, and water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanuts and sauce to bowl with broccoli and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Seed and slice into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide broccoli slaw, bell peppers, and chicken among tortillas. Roll up tightly and place seam side down in skillet. Cook until golden brown, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place wraps on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.03 kcal",
+    "carbohydrateContent": "52.56 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "26.85 g",
+    "fiberContent": "6.56 g",
+    "proteinContent": "40.14 g",
+    "saturatedFatContent": "9.44 g",
+    "sodiumContent": "463.67 mg",
+    "sugarContent": "16.16 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "5.08 g"
+  }
+}

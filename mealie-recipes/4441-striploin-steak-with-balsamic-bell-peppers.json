@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Striploin Steak with Balsamic Bell Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/striploin-steak-balsamic-bell-peppers/4441",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/657/presentation_cb52d9fb-3b00-4992-bcbb-c998679fa887.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Cut the quarters lengthwise into ¼-inch-thick strips. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; cut lengthwise into ¼-inch-thick wedges. Add to the bowl with the bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the peppers and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the steak has been transferred, reduce the heat to medium and add more coconut oil to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peppers, onion, and garlic to the skillet and season with salt and pepper. Cook, stirring occasionally, until the peppers are just tender and lightly browned, 3 to 5 minutes. Once done, remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the peppers with balsamic vinegar and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the steak and bell peppers between plates."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "463.26 kcal",
+    "carbohydrateContent": "12.05 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "29.89 g",
+    "fiberContent": "2.39 g",
+    "proteinContent": "37.61 g",
+    "saturatedFatContent": "15.62 g",
+    "sodiumContent": "82.55 mg",
+    "sugarContent": "7.99 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "1.32 g"
+  }
+}

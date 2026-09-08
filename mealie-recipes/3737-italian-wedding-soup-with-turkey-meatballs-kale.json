@@ -1,0 +1,181 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Wedding Soup with Turkey Meatballs & Kale",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-wedding-soup-turkey-meatballs-kale/3737",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/506/presentation_06204c84-4c69-4f43-a6f4-e1de293bf1bd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 bunches kale",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "1 ½ lb ground turkey",
+    "½ tsp black pepper",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "1 tsp Italian seasoning",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery; small dice the celery (cut into ¼-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Small dice the carrots (cut into ¼-inch cubes) and add to the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the bowl with the celery and carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the other vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the carrots, celery, onion, and garlic to the pot; season with salt and pepper. Cook, stirring occasionally, until the vegetables are softened, 5 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate about 1 ½ cups of Parmesan and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine the ground turkey, ¾ of the grated Parmesan (save the rest for garnishing), salt, and pepper; mix together until well combined. Form the mixture into meatballs, each about 1 inch in diameter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the meatballs to the skillet; cook, turning occasionally, until browned on all sides (they don't need to be cooked through), 5 to 7 minutes. Once done, transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the vegetables are softened, add broth, Italian seasoning, and crushed red pepper to the saucepan and bring the mixture to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the center stems from the kale leaves; slice the leaves crosswise into 1-inch strips and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, add the kale and meatballs to the pot; season with additional salt and pepper. Reduce the heat to a simmer and cook until the meatballs are cooked through, 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Stir the parsley into the soup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls and garnish with the remaining Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "525.71 kcal",
+    "carbohydrateContent": "23.05 g",
+    "cholesterolContent": "127.01 mg",
+    "fatContent": "27.31 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "52.57 g",
+    "saturatedFatContent": "7.74 g",
+    "sodiumContent": "330.93 mg",
+    "sugarContent": "4.68 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "5.54 g"
+  }
+}

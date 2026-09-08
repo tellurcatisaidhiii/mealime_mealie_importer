@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Pasta Marinara with Roasted Edamame, Mushrooms & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-pasta-marinara-roasted-edamame-mushrooms-bell-pepper/23732",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2672/presentation_a01ace5d-f25e-4cea-8605-6c670a51a23d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "2 yellow bell peppers",
+    "1 medium red onion",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "2 cups edamame",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (24 oz) jar marinara sauce",
+    "1 cup shredded cheese, Italian blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; medium dice. Transfer to a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion. Add to the baking dish with the bell pepper along with mushrooms and edamame. Drizzle with oil, season with spices, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until veggies are just tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander and return to the pot. Cover and set aside to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are tender, remove from oven. Pour marinara sauce over the veggies, stir to combine, and spread out in an even layer. Sprinkle with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking dish to the oven and continue to bake until sauce is warmed through and cheese is melted, about 5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the veggie sauce to the pot with the pasta and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Nothing like a cheesy pasta to sneak in those veggies!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.82 kcal",
+    "carbohydrateContent": "86.17 g",
+    "cholesterolContent": "18.07 mg",
+    "fatContent": "18.24 g",
+    "fiberContent": "11.73 g",
+    "proteinContent": "31.92 g",
+    "saturatedFatContent": "4.89 g",
+    "sodiumContent": "920 mg",
+    "sugarContent": "10.74 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "3.84 g"
+  }
+}

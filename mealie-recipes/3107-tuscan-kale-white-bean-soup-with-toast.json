@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuscan Kale & White Bean Soup with Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuscan-kale-white-bean-soup-toast/3107",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/448/presentation_da8f4868-c247-4eb3-8d55-136c31c61e73.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "2 bunches kale",
+    "1 small pkg fresh rosemary",
+    "1 medium yellow onion",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "4 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "½ tsp crushed red pepper",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "2 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the ends and peel the carrots; discard the peels and trimmings. Small dice the carrots (cut into ¼-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Open the cans of beans, but don't drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the saucepan and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the carrots and onion to the saucepan; cook, stirring frequently, until the vegetables have softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One by one, holding a sprig of rosemary at its top, run you fingers down it to remove the leaves. Discard the sprigs and chop the leaves; transfer the leaves to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the minced garlic and crushed red pepper to the saucepan; cook, stirring constantly, until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans and their liquid, broth, rosemary, salt, and pepper to the saucepan. Increase the heat to high and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup comes to a boil, reduce the heat to a simmer, cover, and cook for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup cooks, fold each kale leaf lengthwise, slice away and discard the stems, and chop the leaves into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the saucepan, stir in the kale and ½ of the Parmesan (save the rest for garnishing), then cover again and continue to cook until the kale is wilted, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the buns in half and toast (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, ladle the soup into a bowl and garnish with the remaining Parmesan. Serve with the toasted bun on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "515.21 kcal",
+    "carbohydrateContent": "61.24 g",
+    "cholesterolContent": "4.82 mg",
+    "fatContent": "20.86 g",
+    "fiberContent": "13.67 g",
+    "proteinContent": "27.37 g",
+    "saturatedFatContent": "4.41 g",
+    "sodiumContent": "571.08 mg",
+    "sugarContent": "12.71 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "3.07 g"
+  }
+}

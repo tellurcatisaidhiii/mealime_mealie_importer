@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Chicken Thighs with Creamy Zucchini and Cauliflower Purée",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-chicken-thighs-creamy-zucchini-cauliflower-puree/15133",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1778/presentation_73566d0f-98b6-47e1-bcc6-cff227db8314.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "1 medium head cauliflower",
+    "2 medium zucchini squash",
+    "2 tomatoes",
+    "½ tsp Italian seasoning",
+    "½ (8 oz) block cream cheese",
+    "2 oz Parmesan cheese",
+    "½ cup water",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken to the skillet and pan-fry until cooked through and golden brown, 3-4 minutes per side. Transfer to a plate and loosely cover with aluminum foil. (Reserve skillet with drippings.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot with about 1-inch of hot water from the tap; cover and place over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Roughly chop into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add cauliflower, reduce heat to medium, and cook until tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve zucchini lengthwise, then slice crosswise into ¼-inch thick half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add the zucchini, tomato, and spices; cook, stirring occasionally, until veggies start to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, cut cream cheese into small pieces. Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese, Parmesan, and water to the skillet. Cook, stirring occasionally, until the cheeses melt and combine, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet with the creamy zucchini and cook, turning to coat, until warmed through, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower is done, drain in a colander, and transfer to a blender. Add oil, salt, and pepper; purée until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower purée, chicken, veggies, and sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Every fall we're on the hunt for some new comfort dishes and we can't get enough of these easy weeknight chicken thighs",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.18 kcal",
+    "carbohydrateContent": "15.22 g",
+    "cholesterolContent": "251.49 mg",
+    "fatContent": "44.2 g",
+    "fiberContent": "4.86 g",
+    "proteinContent": "56.03 g",
+    "saturatedFatContent": "13.69 g",
+    "sodiumContent": "361.47 mg",
+    "sugarContent": "8.06 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "4.99 g"
+  }
+}

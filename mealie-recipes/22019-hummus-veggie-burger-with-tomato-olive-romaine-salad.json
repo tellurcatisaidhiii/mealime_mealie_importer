@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hummus Veggie Burger with Tomato, Olive & Romaine Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hummus-veggie-burger-tomato-olive-romaine-salad/22019",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2502/presentation_dc257f76-b7c9-40ee-aa6c-eb218df77cf7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "2 red bell peppers",
+    "2 hearts romaine hearts",
+    "4 tsp extra virgin olive oil",
+    "4 veggie burger patties, plant-based",
+    "¼ tsp salt",
+    "½ cup Kalamata olives, pitted",
+    "¼ cup balsamic vinaigrette",
+    "4 whole grain buns or rolls",
+    "1 cup hummus"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, flipping once, until golden brown and cooked through, 8-10 minutes (or cook patties according to package instructions). Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice half of the tomatoes and place on a plate; season with salt. Medium dice remaining tomatoes and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers. Add to the bowl with the tomato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves. Set aside one leaf per burger, adding them to the plate with the sliced tomato. Chop (or tear) remaining leaves into bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl, along with the vinaigrette, and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread top and bottom halves of each bun with hummus. Layer the bottom halves with lettuce, tomato, and burger patties, then close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.46 kcal",
+    "carbohydrateContent": "50.39 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "40 g",
+    "fiberContent": "13.18 g",
+    "proteinContent": "31.6 g",
+    "saturatedFatContent": "10.92 g",
+    "sodiumContent": "1292.48 mg",
+    "sugarContent": "14.39 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "4.93 g"
+  }
+}

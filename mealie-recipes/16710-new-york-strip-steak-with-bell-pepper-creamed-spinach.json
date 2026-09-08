@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "New York Strip Steak with Bell Pepper & Creamed Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/new-york-strip-steak-bell-pepper-creamed-spinach/16710",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1976/presentation_0226feb9-fa76-4036-84a6-6aa7ee2dbe08.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 oz Parmesan cheese",
+    "½ (8 oz) block cream cheese",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 (5 oz) pkgs baby spinach",
+    "1 tsp salt",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 fl oz (1 cup) whole milk",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp butter, unsalted",
+    "2 red bell peppers"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap), cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water is heating, finely grate Parmesan; cut cream cheese into small pieces. Place both in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the spinach (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, uncover. Working in batches if necessary, add salt and spinach, stirring until wilted, about 1 minute. Drain in a colander and rinse with cold water to cool. (Reserve pot for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium heat. Once the pot is hot, add butter and swirl to coat the bottom. Add onion, garlic, salt, and pepper to the pot; cook, stirring occasionally, until onion is soft, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using your hands, squeeze as much water from the spinach as you can. Add spinach to the bowl with the Parmesan and cream cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the onion is soft, add Parmesan, cream cheese, spinach, and milk to the pot. Cook, stirring frequently, until cheeses melt and combine, 3-4 minutes. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry bell peppers; trim, seed, and slice into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat; add more butter and swirl to coat the bottom. Add bell pepper and cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pepper is cooking, reheat the spinach, if necessary. (Return the pot to low heat and cook, stirring occasionally, until warmed through, 2-3 minutes.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide steak between plates and top with peppers; serve with spinach on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "We are here for this rich and delicious gourmet moment",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.09 kcal",
+    "carbohydrateContent": "17.45 g",
+    "cholesterolContent": "173.94 mg",
+    "fatContent": "48.65 g",
+    "fiberContent": "4.98 g",
+    "proteinContent": "49.95 g",
+    "saturatedFatContent": "25.15 g",
+    "sodiumContent": "309.03 mg",
+    "sugarContent": "8.56 g",
+    "transFatContent": "2.24 g",
+    "unsaturatedFatContent": "2.42 g"
+  }
+}

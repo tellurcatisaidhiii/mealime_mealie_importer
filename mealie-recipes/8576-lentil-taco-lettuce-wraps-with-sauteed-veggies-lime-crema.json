@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil Taco Lettuce Wraps with Sautéed Veggies & Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-taco-lettuce-wraps-sauteed-veggies-lime-crema/8576",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/966/presentation_4c5d1484-1ef7-43fb-ba60-29aaebb615dd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup red lentils",
+    "2 cup water",
+    "2 red bell peppers",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 head butter (Boston) lettuce",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup walnuts",
+    "2 cloves garlic",
+    "2 tbsp water",
+    "2 tsp chili powder",
+    "1 tsp oregano",
+    "1 tsp cumin",
+    "¼ cup vegan mayonnaise",
+    "cumin, ground",
+    "oregano, dried",
+    "red lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Add water and bring to a boil, then reduce the heat to a simmer, cover with a lid, and cook until the lentils are just tender, 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed bell peppers, slice into thin strips. Peel, halve, and thinly slice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat. Once the skillet is hot, add oil and swirl to coat. Add onions, bell peppers, salt, and pepper; cook, stirring occasionally, until soft, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter tomatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado; slice crosswise and then lengthwise to form cubes while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and roughly chop the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop walnuts and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, water, and spices to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cooked lentils to the bowl and stir until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the crema, juice the lime into a small bowl; add mayo and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Top with lentil taco \"meat\", veggies, cilantro, and crema. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Wraps",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.42 kcal",
+    "carbohydrateContent": "50.01 g",
+    "cholesterolContent": "8.26 mg",
+    "fatContent": "50.35 g",
+    "fiberContent": "14.29 g",
+    "proteinContent": "18.81 g",
+    "saturatedFatContent": "5.98 g",
+    "sodiumContent": "107.28 mg",
+    "sugarContent": "7.46 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "22.66 g"
+  }
+}

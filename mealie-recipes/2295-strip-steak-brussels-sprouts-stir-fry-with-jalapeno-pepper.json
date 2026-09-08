@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strip Steak & Brussels Sprouts Stir Fry with Jalapeño Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strip-steak-brussels-sprouts-stir-fry-jalapeno-pepper/2295",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/256/presentation_fb8a08d4-7766-4ff3-9843-54d12bf26866.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT50M",
+  "recipeIngredient": [
+    "2 lb brussels sprouts",
+    "2 medium carrots",
+    "2 jalapeño peppers",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "4 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "4 tbsp water",
+    "½ tsp cornstarch",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tbsp virgin coconut oil",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash brussels sprouts, carrots, jalapeños, and green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and slice carrots on the diagonal into ¼ inch rounds. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve, seed, and thinly slice jalapeños crosswise. Peel and mince garlic. Peel and mince or grate ginger. Transfer all to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onion root ends and slice on the diagonal. Add whites to bowl with jalapeño, garlic, and ginger; transfer the greens to a separate bowl and save for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim rough ends of brussels sprouts and halve lengthwise. Transfer to a separate bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare sauce by whisking together soy sauce, vinegar, water, and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add steak strips in a single layer and cook until browned, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil to skillet, followed by brussels sprouts. Cook, stirring occasionally, until golden brown, 2-3 minutes. Transfer to plate with steak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil to skillet, followed by green onion whites, jalapeño, garlic, and ginger. Stir and cook until fragrant, 15-30 seconds. Add carrot and cook, stirring occasionally, until tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return steak and sprouts to skillet and add sauce. Cook, stirring occasionally, until sauce is thickened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place stir fry on a plate and garnish with remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "669.47 kcal",
+    "carbohydrateContent": "28.87 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "44.45 g",
+    "fiberContent": "10.66 g",
+    "proteinContent": "46.21 g",
+    "saturatedFatContent": "27.8 g",
+    "sodiumContent": "159.25 mg",
+    "sugarContent": "7.52 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "1.99 g"
+  }
+}

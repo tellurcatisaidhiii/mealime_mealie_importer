@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Mexican Zucchini Boats with Black Beans, Salsa & Tossed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-mexican-zucchini-boats-black-beans-salsa-tossed-salad/26300",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2954/presentation_85afa726-c3d0-4902-b93d-892d722b7d94.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 orange bell peppers",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans black beans",
+    "2 cup salsa",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "1 ⅓ cups shredded cheese, Mexican blend",
+    "1 cup frozen corn",
+    "¼ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise. Scrape out the soft flesh from the middle of each half, place in a medium bowl, and set aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange zucchini halves, cut-side up, on a baking sheet pan; drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place zucchini boats in the oven and bake until starting to soften, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop reserved zucchini flesh and return to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Add to the bowl with the zucchini along with salsa and spices; stir to combine the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove zucchini boats from the oven, divide filling between them, and top with cheese. (Wipe bowl clean with paper towels and set aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return zucchini boats to the oven and continue to bake until flesh is tender, filling is warmed through, and cheese is bubbly, about 10 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, rinse corn under hot water (from the tap) to thaw. Pat dry with paper towels and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the corn, along with the mixed greens, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Right before serving, add dressing to the bowl with the mixed greens and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini boats and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.62 kcal",
+    "carbohydrateContent": "68.89 g",
+    "cholesterolContent": "39.15 mg",
+    "fatContent": "24.34 g",
+    "fiberContent": "21.67 g",
+    "proteinContent": "27.46 g",
+    "saturatedFatContent": "8.38 g",
+    "sodiumContent": "2375.72 mg",
+    "sugarContent": "10.85 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.7 g"
+  }
+}

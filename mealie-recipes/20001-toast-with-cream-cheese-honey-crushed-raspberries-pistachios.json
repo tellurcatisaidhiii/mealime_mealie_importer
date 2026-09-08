@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Toast with Cream Cheese, Honey-Crushed Raspberries & Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/toast-cream-cheese-honey-crushed-raspberries-pistachios/20001",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2301/presentation_56f30f08-eb40-4177-9bdf-ed3b5c65cfa1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 (6 oz) pkgs raspberries",
+    "4 tsp honey",
+    "⅛ tsp cardamom, ground",
+    "⅛ tsp cinnamon, ground",
+    "8 slices whole grain bread",
+    "¼ cup pistachios, unsalted",
+    "⅔ (8 oz) block cream cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry raspberries; place in a medium bowl along with honey, cardamom, and cinnamon. Using a fork or potato masher, gently crush the raspberries until they reach a chunky, jam-like consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a large baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread cream cheese over the toast, then top with crushed raspberries and pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toasts between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Here to show you a fancy breakfast moment doesn't have to be complicated",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "403.74 kcal",
+    "carbohydrateContent": "47.86 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "19.27 g",
+    "fiberContent": "10.21 g",
+    "proteinContent": "12.96 g",
+    "saturatedFatContent": "8.55 g",
+    "sodiumContent": "411.62 mg",
+    "sugarContent": "14.44 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "2.93 g"
+  }
+}

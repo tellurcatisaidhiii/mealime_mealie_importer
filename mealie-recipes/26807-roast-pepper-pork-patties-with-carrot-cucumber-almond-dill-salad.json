@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roast Pepper-Pork Patties with Carrot, Cucumber, Almond & Dill Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roast-pepper-pork-patties-carrot-cucumber-almond-dill-salad/26807",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3029/presentation_faa52fb5-8089-489a-a07c-9495a985d210.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 (12 oz) jar roasted red bell peppers",
+    "1 ½ lb lean ground pork",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 small bunch fresh dill",
+    "1 English cucumber",
+    "1 (10 oz) bag shredded carrots",
+    "¼ cup almonds, sliced",
+    "¼ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop roasted peppers. Divide between two medium bowls. (Set one bowl aside for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork, bread crumbs, eggs, salt, and pepper to the first bowl with the peppers. Use your hands to combine the pork mixture. Using a ¼-cup measure, form the mixture into ½-inch thick patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add patties and cook, flipping once, until golden and cooked through, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave dill leaves off the stems; discard stems and mince the leaves. Add to the second bowl with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots, almonds, and vinaigrette to the bowl, then stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide patties and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.89 kcal",
+    "carbohydrateContent": "20.56 g",
+    "cholesterolContent": "197.51 mg",
+    "fatContent": "44.58 g",
+    "fiberContent": "4.12 g",
+    "proteinContent": "37 g",
+    "saturatedFatContent": "10.58 g",
+    "sodiumContent": "634.6 mg",
+    "sugarContent": "8.54 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "5.36 g"
+  }
+}

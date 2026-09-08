@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rotisserie Chicken Noodle Soup with Vegetables, Cilantro & Lime",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rotisserie-chicken-noodle-soup-vegetables-cilantro-lime/17727",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2087/presentation_72aa03e3-2214-4c8a-9873-a0d37a8b2760.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 medium zucchini squash",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 ½ tsp chili powder",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "4 oz penne pasta"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, halve, and small dice onion; peel and mince garlic. Place both in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into thin rounds; add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery crosswise into thin pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, trim and halve zucchini lengthwise, then slice crosswise into thin half-moons; add to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies have softened, add shredded chicken, broth, and pasta to the pot; cover and bring to a boil. Once the soup is boiling, reduce heat to medium and simmer, stirring occasionally, until veggies and pasta are cooked through, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with lime wedges on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "The kind of soup that will leave you feeling so good, so warm, so cozy",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "550.05 kcal",
+    "carbohydrateContent": "39.02 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "22.87 g",
+    "fiberContent": "4.57 g",
+    "proteinContent": "51.93 g",
+    "saturatedFatContent": "4.64 g",
+    "sodiumContent": "666.43 mg",
+    "sugarContent": "7.19 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "3.36 g"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pumpkin-Black Bean Soup with Sweet Potatoes & Tender Kale",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pumpkin-black-bean-soup-sweet-potatoes-tender-kale/9438",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1083/presentation_14e8bf36-ba9f-42ec-abc8-ee4af3649627.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 jalapeño peppers",
+    "1 lb sweet potato",
+    "1 bunch kale",
+    "1 small bunch cilantro",
+    "2 limes",
+    "4 cloves garlic",
+    "2 medium yellow onions",
+    "2 tbsp extra virgin olive oil",
+    "1 (15 oz) can black beans",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 (15 oz) cans pure pumpkin purée",
+    "1 (13.5 fl oz) can coconut milk",
+    "2 tsp salt",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Peel and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeños with a spoon. Finely dice. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add the oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ginger, garlic, onion, and jalapeño to the pot; cook, stirring occasionally, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and dice sweet potatoes into ½-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sweet potato, beans, broth, tomatoes with their juices, pumpkin, coconut milk, and spices to the pot. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring to a boil over high heat, reduce heat to medium-low, and simmer until vegetables are tender, 15-20 min minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off stems. Chop or tear leaves into bite-sized pieces and add to pot during the last 5 minutes of cook time."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the pot and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the soup between bowls and top with cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.67 kcal",
+    "carbohydrateContent": "88.95 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.26 g",
+    "fiberContent": "24.4 g",
+    "proteinContent": "23.14 g",
+    "saturatedFatContent": "19.73 g",
+    "sodiumContent": "498.11 mg",
+    "sugarContent": "25.79 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

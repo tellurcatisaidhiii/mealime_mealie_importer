@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Basil Pesto Gnocchi Bake with Asparagus, Mushrooms, Tomato & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/basil-pesto-gnocchi-bake-asparagus-mushrooms-tomato-parmesan/26363",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2990/presentation_001c96eb-caff-4d10-bf35-f1611e420dbd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup basil pesto",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 small bunch asparagus",
+    "2 pints grape tomatoes",
+    "2 medium red onions",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "2 (16 oz) pkgs potato gnocchi",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pesto, oil, salt, and pepper in a small bowl, then stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and snap (or cut) off woody ends of the asparagus; cut crosswise into 2-inch pieces. Divide between two baking sheet pans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and add tomatoes to the baking sheets with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onions. Add to the baking sheets along with the mushrooms and gnocchi. Drizzle with the pesto oil, stir to combine, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are tender and gnocchi is golden, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi bake between plates or bowls and top with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Super simple & stacked with flavor, this is sure to go into the regular rotation!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.11 kcal",
+    "carbohydrateContent": "59.21 g",
+    "cholesterolContent": "47.3 mg",
+    "fatContent": "44.26 g",
+    "fiberContent": "8.16 g",
+    "proteinContent": "20.42 g",
+    "saturatedFatContent": "15.46 g",
+    "sodiumContent": "1120.87 mg",
+    "sugarContent": "13.73 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "4.61 g"
+  }
+}

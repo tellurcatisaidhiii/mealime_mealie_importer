@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "One-Pan Cheesy Cauliflower & Broccoli Chicken ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/one-pan-cheesy-cauliflower-broccoli-chicken/9204",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1060/presentation_b00dac54-424b-4931-91aa-180c0c1b35ce.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium head cauliflower",
+    "1 crown broccoli",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "⅔ (8 oz) block cheddar cheese",
+    "¼ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken, onion, paprika, salt, and pepper to the skillet. Cook, stirring occasionally, until the chicken is cooked through, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Add to bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cauliflower, broccoli, and broth to the skillet and cover. Cook, stirring occasionally, until the vegetables are tender, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the vegetables are tender, remove skillet from the heat. Add cheese, yogurt, salt, and pepper; stir until smooth and creamy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken and vegetables between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "501.8 kcal",
+    "carbohydrateContent": "14.99 g",
+    "cholesterolContent": "163.53 mg",
+    "fatContent": "25.21 g",
+    "fiberContent": "4.79 g",
+    "proteinContent": "54.61 g",
+    "saturatedFatContent": "9.6 g",
+    "sodiumContent": "404.78 mg",
+    "sugarContent": "5.44 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "2.18 g"
+  }
+}

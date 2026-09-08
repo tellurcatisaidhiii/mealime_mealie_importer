@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Ginger Chicken Stir-Fry with Noodles, Carrots & Bok Choy",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-ginger-chicken-stir-fry-noodles-carrots-bok-choy/21935",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2498/presentation_37e810d8-7608-4f4c-928d-91d29c933dae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "4 tsp toasted sesame oil",
+    "1 lb ground chicken",
+    "6 baby bok choy",
+    "1 (10 oz) bag shredded carrots",
+    "⅔ cup stir-fry sauce",
+    "4 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and thinly slice onion lengthwise. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, ginger, and chicken; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim bok choy; cut crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, add bok choy, carrots, stir-fry sauce, and chili-garlic sauce to the skillet. Cook, stirring occasionally, until the veggies have softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander. Add to the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.59 kcal",
+    "carbohydrateContent": "84.56 g",
+    "cholesterolContent": "121.34 mg",
+    "fatContent": "20 g",
+    "fiberContent": "6.85 g",
+    "proteinContent": "39.48 g",
+    "saturatedFatContent": "4.47 g",
+    "sodiumContent": "731.13 mg",
+    "sugarContent": "22.37 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "4.94 g"
+  }
+}

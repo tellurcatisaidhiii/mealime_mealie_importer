@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Cajun Ham, Butternut Squash, Pepper & Zucchini Hash with Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-cajun-ham-butternut-squash-pepper-zucchini-hash-eggs/23057",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2588/presentation_cffad133-d5b7-4c2f-a9c2-c99b8a459568.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "1 medium yellow onion",
+    "4 cup frozen butternut squash, pieces",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp Cajun seasoning",
+    "½ tsp salt",
+    "16 oz ham steak, boneless",
+    "1 ⅓ cups shredded cheese, Mexican blend",
+    "4 tsp extra virgin olive oil",
+    "8 eggs",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, seed, and medium dice bell peppers. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and medium dice zucchini. Add to the baking sheet with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Add to the baking sheet along with butternut squash. Drizzle veggies with oil, then season with Cajun seasoning and salt. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until veggies start to soften, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are baking, medium dice ham."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are starting to soften, remove baking sheet from the oven. Add the ham and stir to combine, then sprinkle with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to bake until veggies are soft and cheese is melted, 5-6 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve divide the hash and eggs between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Start your day strong by eating the rainbow with this hearty breakfast hash",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.89 kcal",
+    "carbohydrateContent": "26.24 g",
+    "cholesterolContent": "413.6 mg",
+    "fatContent": "35.93 g",
+    "fiberContent": "3.91 g",
+    "proteinContent": "46.46 g",
+    "saturatedFatContent": "12.51 g",
+    "sodiumContent": "2661.37 mg",
+    "sugarContent": "13.59 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.88 g"
+  }
+}

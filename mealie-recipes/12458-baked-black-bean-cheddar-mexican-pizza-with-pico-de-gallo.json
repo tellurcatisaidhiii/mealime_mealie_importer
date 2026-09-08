@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Black Bean & Cheddar \"Mexican Pizza\" with Pico de Gallo ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-black-bean-cheddar-mexican-pizza-pico-de-gallo/12458",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1460/presentation_ee189e1d-4e1a-4ab2-8762-bcedd0fda8a3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "3 tbsp tomato paste",
+    "½ tsp cumin",
+    "½ tsp garlic powder",
+    "½ tsp chili powder",
+    "¼ tsp salt",
+    "2 (15 oz) cans black beans",
+    "1 tsp cumin",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp onion powder",
+    "½ (8 oz) block cheddar cheese",
+    "8 small flour tortillas",
+    "2 limes",
+    "4 tomatoes",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "½ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F and coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a small saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomato paste, and spices to the pan. Bring to a simmer, whisking frequently, and cook until slightly thickened, 3-4 minutes. Remove sauce from the heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse the beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place beans and spices in a medium bowl. Crush with a fork or potato masher until almost smooth, with some texture remaining; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place half the tortillas on the baking sheet and spread with bean filling; place remaining tortillas on top, pressing gently to adhere. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon sauce over the tortillas and top with cheese. Place in the oven and bake until the cheese is melted and bubbly, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the reserved bowl and add salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Peel and small dice onion; add both to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the pico de gallo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove pizzas from the oven and cut into quarters."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide pizzas between plates; top with pico de gallo and yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "575.4 kcal",
+    "carbohydrateContent": "78.46 g",
+    "cholesterolContent": "30.47 mg",
+    "fatContent": "17.7 g",
+    "fiberContent": "18.48 g",
+    "proteinContent": "29.16 g",
+    "saturatedFatContent": "7.1 g",
+    "sodiumContent": "1120.8 mg",
+    "sugarContent": "10.67 g",
+    "transFatContent": "1.04 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

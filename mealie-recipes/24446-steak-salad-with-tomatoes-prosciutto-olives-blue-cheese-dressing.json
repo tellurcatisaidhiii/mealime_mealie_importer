@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Salad with Tomatoes, Prosciutto, Olives & Blue Cheese Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-salad-tomatoes-prosciutto-olives-blue-cheese-dressing/24446",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2724/presentation_db4a09da-a2ac-43b9-88ca-613f53f60f8b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 slices prosciutto",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 pint grape tomatoes",
+    "1 small pkg chives",
+    "4 hearts romaine hearts",
+    "¼ cup Kalamata olives, pitted",
+    "½ cup blue cheese dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, working in batches if necessary, add the prosciutto and cook until crispy, about 1 minute per side. Remove to a plate and set aside. (Reserve skillet for the steak.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the steak dry with paper towels and place on another plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add oil, and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add to the plate with the prosciutto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces. Add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice olives. Add to the plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the root ends from the romaine hearts; cut each heart lengthwise into halves, then separate the leaves. Divide between plates and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, top romaine with steak, tomatoes, olives, and chives; crumble crispy prosciutto over top and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Juicy steak slices served on a bed of crisp greens, topped with fresh tomatoes, savory prosciutto, and a rich and creamy blue cheese dressing that ties everything together.",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634 kcal",
+    "carbohydrateContent": "9.93 g",
+    "cholesterolContent": "133.03 mg",
+    "fatContent": "46.93 g",
+    "fiberContent": "3.56 g",
+    "proteinContent": "45.62 g",
+    "saturatedFatContent": "14.07 g",
+    "sodiumContent": "946.83 mg",
+    "sugarContent": "5.39 g",
+    "transFatContent": "1.76 g",
+    "unsaturatedFatContent": "9.99 g"
+  }
+}

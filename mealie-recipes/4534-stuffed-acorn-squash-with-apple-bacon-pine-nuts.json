@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Stuffed Acorn Squash with Apple, Bacon & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/stuffed-acorn-squash-apple-bacon-pine-nuts/4534",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/669/presentation_888b9862-bacb-48a2-8514-9a6bc1ded211.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 acorn squash",
+    "2 Gala apples",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "8 slices bacon",
+    "1 medium yellow onion",
+    "2 tsp sage",
+    "¼ tsp thyme",
+    "2 tbsp pure maple syrup",
+    "⅛ tsp salt",
+    "⅔ cup pine nuts",
+    "sage, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the center position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut squash in half lengthwise. Scoop out seeds; discard. Slice a small piece off the bottom of each squash half just enough so that they will sit level."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle cut-side with olive oil and season with salt and pepper. Flip squash halves, scooped sides down, in cast iron skillet (or a baking sheet). Bake until golden and fork-tender, 30-35 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat a nonstick skillet to medium-high heat. Chop bacon into ¼-inch pieces and cook until almost crispy. Drain most of the fat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and dice onion. Add to pan, stirring to combine. Sprinkle with thyme and sage. Cook together until onion is soft and caramelized."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Core, peel, and medium dice the apples. Add to pan, drizzle with maple syrup and salt. Cook 2-3 minutes until apple just starts to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pine nuts and cook for 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the squash from the oven. Stuff each half with the bacon mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash halves between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.67 kcal",
+    "carbohydrateContent": "57.24 g",
+    "cholesterolContent": "36.96 mg",
+    "fatContent": "40.43 g",
+    "fiberContent": "13.16 g",
+    "proteinContent": "13.16 g",
+    "saturatedFatContent": "8.99 g",
+    "sodiumContent": "383.8 mg",
+    "sugarContent": "20.95 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "11.71 g"
+  }
+}

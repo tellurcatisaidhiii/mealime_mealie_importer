@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sun-Dried Tomato Pasta with Spinach & Fresh Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sun-dried-tomato-pasta-spinach-fresh-basil/9066",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1044/presentation_5e5c261d-dd3e-4c1a-a8ad-e63f345a006f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup water",
+    "½ cup cashews, roasted unsalted",
+    "14 oz penne pasta",
+    "1 tsp salt",
+    "1 pint grape tomatoes",
+    "2 small pkgs fresh basil",
+    "1 lemon",
+    "1 (5 oz) pkg baby spinach",
+    "24 sun-dried tomatoes, oil-packed",
+    "2 cloves garlic",
+    "12 sun-dried tomatoes, oil-packed",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Boil water in a kettle. (If you do not have a kettle, boil water in a saucepan, starting with hot tap water.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, pour boiling water over cashews and set aside to soak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and set aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and slice into ribbons. Add to the bowl with the tomatoes, setting some aside to use as garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the sun-dried tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a blender. Peel and mince garlic; add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add additional sun-dried tomatoes, oil, salt, and pepper to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cashews, and the water you soaked them in, to the blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spinach in a large colander in the sink. When the pasta is cooked, carefully empty into the colander over the spinach to drain and to wilt the spinach. Return the pasta and spinach to the pot and stir in the cashew-cream sauce, dried and fresh tomatoes, and basil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates, garnish with reserved basil, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "613.82 kcal",
+    "carbohydrateContent": "91.82 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.5 g",
+    "fiberContent": "7.21 g",
+    "proteinContent": "19.16 g",
+    "saturatedFatContent": "3.36 g",
+    "sodiumContent": "114.08 mg",
+    "sugarContent": "9.64 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.36 g"
+  }
+}

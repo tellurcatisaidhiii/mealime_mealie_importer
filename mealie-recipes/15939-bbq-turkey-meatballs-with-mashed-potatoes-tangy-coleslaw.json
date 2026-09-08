@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Turkey Meatballs with Mashed Potatoes & Tangy Coleslaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-turkey-meatballs-mashed-potatoes-tangy-coleslaw/15939",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1884/presentation_ec2c206e-81a6-4366-9977-1fb381ed630d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium red potatoes",
+    "1 lemon",
+    "2 medium carrots",
+    "1 medium head napa cabbage",
+    "2 cloves garlic",
+    "1 ½ lb ground turkey",
+    "¼ cup panko bread crumbs",
+    "4 tsp chili powder",
+    "1 tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 (8 oz) cans tomato sauce",
+    "¼ cup apple cider vinegar",
+    "2 tsp brown sugar",
+    "2 tsp cumin, ground",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp Dijon mustard",
+    "¼ tsp black pepper",
+    "4 fl oz (½ cup) whole milk",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and large dice potatoes. Transfer to a medium saucepan, cover with hot water (from the tap), and bring to a boil. Reduce heat to medium and cook until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and return to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a medium bowl along with turkey, bread crumbs, chili powder, and salt. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the turkey mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add meatballs and cook, turning occasionally, until browned on all sides, about 4 minutes (the meatballs will not be cooked all the way through). Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the meatballs have been removed, return the skillet (with cooking juices) to medium heat. Add tomato sauce, vinegar, sugar, and spices; stir to combine the sauce and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, return meatballs to the skillet and turn to coat. Cover and simmer, stirring occasionally, until the meatballs are cooked through, about 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into another medium bowl; add oil, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve lengthwise, then thinly slice crosswise into shreds. Add to the bowl and stir to combine the coleslaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, oil, salt, and pepper to the saucepan with the potatoes and mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mashed potatoes, coleslaw, and saucy meatballs between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A little it of Southern love",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.77 kcal",
+    "carbohydrateContent": "59.92 g",
+    "cholesterolContent": "120.42 mg",
+    "fatContent": "32.19 g",
+    "fiberContent": "10.3 g",
+    "proteinContent": "43.97 g",
+    "saturatedFatContent": "6.6 g",
+    "sodiumContent": "235.34 mg",
+    "sugarContent": "15.77 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "6.34 g"
+  }
+}

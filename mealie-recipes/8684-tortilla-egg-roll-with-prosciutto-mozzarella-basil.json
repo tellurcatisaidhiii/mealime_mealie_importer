@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tortilla Egg Roll with Prosciutto, Mozzarella & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tortilla-egg-roll-prosciutto-mozzarella-basil/8684",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/978/presentation_1973e9a9-5a93-4dd3-9c7f-9636fcd53ad7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "½ (8 oz) block mozzarella cheese",
+    "½ small pkg fresh basil",
+    "8 eggs",
+    "⅛ tsp crushed red pepper",
+    "½ tsp extra virgin olive oil",
+    "1 large flour tortilla",
+    "2 slices prosciutto",
+    "1 ½ tsp extra virgin olive oil",
+    "3 large flour tortillas",
+    "6 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash basil. Pick leaves off the stems; discard the stems and thinly slice the leaves into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with crushed red pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour one-quarter of the egg mixture (or about ⅓ cup) into the skillet and swirl to make an omelet the size of a tortilla. Let cook, undisturbed, for 30 seconds. Before the egg fully sets, place a tortilla on top and press down gently with a spatula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the egg is cooked, after about 1 minute, flip the tortilla. Working quickly, sprinkle one-quarter of the cheese and basil over the egg, followed by 2 slices prosciutto; let cook 30-60 seconds more. Transfer to a plate and roll tortilla tightly to close. Cover with aluminum foil until ready to serve."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil (½ tsp per tortilla) to the skillet and repeat with remaining egg mixture, tortillas, cheese, basil, and prosciutto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, slice rolls in half and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "478.66 kcal",
+    "carbohydrateContent": "34.13 g",
+    "cholesterolContent": "369.66 mg",
+    "fatContent": "24.68 g",
+    "fiberContent": "1.5 g",
+    "proteinContent": "29.42 g",
+    "saturatedFatContent": "9.31 g",
+    "sodiumContent": "1248.35 mg",
+    "sugarContent": "4.36 g",
+    "transFatContent": "0.95 g",
+    "unsaturatedFatContent": "3.04 g"
+  }
+}

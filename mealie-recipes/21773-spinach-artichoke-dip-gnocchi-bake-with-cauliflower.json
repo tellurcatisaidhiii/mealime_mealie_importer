@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Spinach & Artichoke Dip\" Gnocchi Bake with Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-artichoke-dip-gnocchi-bake-cauliflower/21773",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2484/presentation_64fd0ac2-bb52-4bf0-9b2a-62cd23791238.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 (16 oz) jar Alfredo sauce",
+    "1 tsp onion powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (16 oz) pkgs potato gnocchi",
+    "2 (10 oz) bags cauliflower florets",
+    "1 (16oz) bag frozen chopped spinach",
+    "⅔ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water heats up, drain and roughly chop artichoke hearts. Place in a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Alfredo sauce and spices to the baking dish with the artichokes. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add gnocchi and cauliflower. Cook, stirring occasionally, until gnocchi begins to float to the surface, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place frozen spinach in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the gnocchi and cauliflower are done, drain in the colander over the spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi, cauliflower, and spinach to the baking dish. Stir to combine with the sauce, then top with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven and bake until cheese is golden, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi bake between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Two of your favorite comfort foods combined to make the ultimate cozy dinner",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.52 kcal",
+    "carbohydrateContent": "60.18 g",
+    "cholesterolContent": "102.85 mg",
+    "fatContent": "37.95 g",
+    "fiberContent": "12.71 g",
+    "proteinContent": "23.95 g",
+    "saturatedFatContent": "23.22 g",
+    "sodiumContent": "1936.62 mg",
+    "sugarContent": "7.19 g",
+    "transFatContent": "0.57 g",
+    "unsaturatedFatContent": "2.08 g"
+  }
+}

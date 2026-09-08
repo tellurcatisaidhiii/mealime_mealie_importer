@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican-Style Frittata with Bell Pepper, Cheddar & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-style-frittata-bell-pepper-cheddar-avocado/3998",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/579/presentation_8734de12-6e6a-411f-863e-d04122ff44cf.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "2 avocados",
+    "1 small bunch green onions (scallions)",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "12 eggs",
+    "4 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to the broil setting and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stems, seeds, and membranes. Slice the quarters crosswise into small strips and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stems, seeds, and membranes. Finely dice the peppers and add to the bowl with the bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat an ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; quarter the onion lengthwise, then thinly slice crosswise. Add to the bowl with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peppers, onion, and about ¾ of the green onions (save the rest for garnishing) to the skillet; season with chili powder, cumin, salt, and pepper. Cook, stirring frequently, until the vegetables have softened, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate about 1 cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, combine and whisk together the cheddar, eggs, water, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. While tilting the skillet with one hand, lift up the edges of the frittata with a spatula and let the eggs run underneath during the first few minutes of cooking. Cook until most of the frittata is set, but the top is still runny, 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; thinly slice the flesh crosswise (without piercing the skin) and scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the skillet to the oven and broil until the top is set and lightly browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, separate the frittata into wedges and divide between plates; top with avocado slices and remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "567.8 kcal",
+    "carbohydrateContent": "19.06 g",
+    "cholesterolContent": "519.98 mg",
+    "fatContent": "44.08 g",
+    "fiberContent": "9.66 g",
+    "proteinContent": "27 g",
+    "saturatedFatContent": "12.76 g",
+    "sodiumContent": "386.42 mg",
+    "sugarContent": "5.82 g",
+    "transFatContent": "0.4 g",
+    "unsaturatedFatContent": "5.6 g"
+  }
+}

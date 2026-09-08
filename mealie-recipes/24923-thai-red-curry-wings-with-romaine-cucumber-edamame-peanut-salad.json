@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Red Curry Wings with Romaine, Cucumber, Edamame & Peanut Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-red-curry-wings-romaine-cucumber-edamame-peanut-salad/24923",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2797/presentation_e32048b8-67f6-4a3d-9f01-38289837882c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp toasted sesame oil",
+    "2 lb chicken wings, split with tips removed",
+    "4 tsp cornstarch",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 tbsp Thai curry paste, red",
+    "4 tsp water",
+    "2 tsp rice vinegar",
+    "1 English cucumber",
+    "2 hearts romaine hearts",
+    "1 ⅓ cups edamame",
+    "½ cup peanuts, roasted unsalted",
+    "½ cup peanut sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and place in a medium bowl. Sprinkle with cornstarch, salt, and pepper, then toss to coat. Transfer to the baking sheet and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, turning once, until wings are cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place curry paste, water, vinegar, and oil in a clean medium bowl. Stir to combine the wing sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Place in another clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop (or tear) lettuce into bite-sized pieces. Add to the bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in a colander and rinse under hot, running water (from the tap) to defrost; add to the bowl with the salad, along with the peanuts, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, remove from oven and add to the bowl with the wing sauce. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut sauce to the bowl with the salad and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "In the mood for something fun and flavorful?  We've got you!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "616.98 kcal",
+    "carbohydrateContent": "26.63 g",
+    "cholesterolContent": "156.49 mg",
+    "fatContent": "40.79 g",
+    "fiberContent": "6.97 g",
+    "proteinContent": "38.67 g",
+    "saturatedFatContent": "9.18 g",
+    "sodiumContent": "921.93 mg",
+    "sugarContent": "10 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "10.66 g"
+  }
+}

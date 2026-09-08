@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Southwest White Chicken Chili with Avocado & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/southwest-white-chicken-chili-avocado-crusty-bread/1339",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/217/presentation_c23d4086-2dc1-4560-95fc-d6a6e43b41a6.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 jalapeño peppers",
+    "about 2 tbsp virgin coconut oil",
+    "1 lb chicken breasts, boneless skinless",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 small bunch cilantro",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 tsp cumin",
+    "1 tsp oregano",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "4 slices whole grain bread",
+    "2 avocados",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic. Wash, seed, and mince jalapeño."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pot with oil. Add onion, garlic, and jalapeño. Stirring frequently, cook until onion is softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to pot and, stirring occasionally, cook until no longer pink, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, broth, ½ of the cilantro (save the rest for garnishing), cumin, oregano, salt, and pepper. Bring to a boil. Reduce heat to medium-low and simmer, stirring occasionally, for about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out and medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, add chili to a bowl and garnish with avocado and remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southwestern",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "648.9 kcal",
+    "carbohydrateContent": "57.78 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "28.29 g",
+    "fiberContent": "17.51 g",
+    "proteinContent": "45.81 g",
+    "saturatedFatContent": "9.49 g",
+    "sodiumContent": "531.07 mg",
+    "sugarContent": "8.96 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "3.42 g"
+  }
+}

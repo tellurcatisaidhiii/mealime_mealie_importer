@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Lasagna Noodle Soup with Carrots, Spinach & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-lasagna-noodle-soup-carrots-spinach-basil/23183",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2597/presentation_8aa9fcc7-90cb-4169-8b30-811dbea71480.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb lean ground beef",
+    "1 (10 oz) bag shredded carrots",
+    "2 tsp onion powder",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "8 no-boil lasagna noodles",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "1 small pkg fresh basil",
+    "1 (16oz) bag frozen chopped spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add beef, carrots, and spices. Cook, breaking the meat apart with a spoon, until almost cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, break lasagna noodles into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add noodles, broth, and tomato sauce to the pot; stir to combine the soup and bring to a boil. Once boiling, reduce heat to low and simmer until noodles start to soften, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is cooking, wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and half of the basil to the pot (reserve remaining basil for serving). Return soup to a simmer and continue to cook, stirring occasionally, until spinach is warmed through and noodles are tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and top with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A cozy bowl of this lasagna soup is the perfect choice for a chilly day",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.02 kcal",
+    "carbohydrateContent": "60.56 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "29.72 g",
+    "fiberContent": "9.92 g",
+    "proteinContent": "51.31 g",
+    "saturatedFatContent": "10.68 g",
+    "sodiumContent": "381.64 mg",
+    "sugarContent": "9.71 g",
+    "transFatContent": "1.53 g",
+    "unsaturatedFatContent": "2.08 g"
+  }
+}

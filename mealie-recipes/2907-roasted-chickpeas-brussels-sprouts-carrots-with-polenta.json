@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Chickpeas, Brussels Sprouts & Carrots with Polenta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-chickpeas-brussels-sprouts-carrots-polenta/2907",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/358/presentation_99c17cb7-9586-439c-8c13-c01f6af0ceaf.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 tbsp extra virgin olive oil",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 cups water",
+    "1 cup polenta (cornmeal)",
+    "1 lb brussels sprouts",
+    "4 medium carrots",
+    "1 small pkg fresh thyme",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "4 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 500°F. Lightly coat a large baking sheet with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, bring broth and water to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking constantly, until the polenta is incorporated into the liquid. Cook, stirring occasionally, until grains are soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter Brussels sprouts. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel carrots; halve lengthwise and cut into ¼-inch-thick pieces on an angle. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; place on a clean towel (or paper towels) and pat dry. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss the vegetables and chickpeas and spread out evenly on the sheet. Place in the oven and roast until the vegetables are tender and chickpeas are golden brown, 15 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide the thyme leaves off the stems; discard the stems and chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and whisk together the thyme, garlic, oil, vinegar, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the sheet from the oven. Pour the sauce over the vegetables and chickpeas; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sheet back in the oven and continue to cook until the vegetables are tender, about 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to the polenta and season with salt and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the polenta between plates and top with the roasted vegetables and chickpeas. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.54 kcal",
+    "carbohydrateContent": "74.67 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "29.06 g",
+    "fiberContent": "16.22 g",
+    "proteinContent": "18.68 g",
+    "saturatedFatContent": "3.95 g",
+    "sodiumContent": "383.56 mg",
+    "sugarContent": "7.87 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "4.42 g"
+  }
+}

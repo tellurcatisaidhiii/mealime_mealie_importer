@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentils with Cauliflower, Carrots, Caper-Anchovy Salsa Verde & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentils-cauliflower-carrots-caper-anchovy-salsa-verde-feta/24386",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2720/presentation_d5e44bfb-a489-4f14-85ab-59492a3c54a8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "4 medium carrots",
+    "2 small bunches Italian (flat-leaf) parsley",
+    "2 medium red onions",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ cups green lentils, dried",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 anchovy fillets, packed in oil",
+    "2 tbsp capers",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate cauliflower into bite-sized florets and cut stems into smaller pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice carrots. Add to the baking sheet with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onions lengthwise into ¼-inch thick pieces. Add to the baking sheet along with whole (unpeeled) garlic cloves. Drizzle with oil, then season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until the veggies are golden and fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a strainer, rinse lentils under cold water; drain and transfer to a medium saucepan. Add broth and salt, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the lentils are cooking, shave parsley leaves off the stems; discard stems and mince the leaves. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets and capers. Add both to the bowl with the parsley along with additional oil, vinegar, and pepper; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are done, drain and return to the pan. Cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, carefully transfer roasted garlic to the cutting board. Using the back of a spoon, press on the cloves to remove the skins. Mash with a fork, add to the bowl with the parsley mixture, and stir to combine the salsa verde."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the salsa verde to the pan with the lentils. Stir to combine. (Reserve remaining salsa verde for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lentils between plates or bowls; top with the veggies, feta, and reserved salsa verde. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This hearty salad servers up the perfect amount of salt and crunch!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.83 kcal",
+    "carbohydrateContent": "71.53 g",
+    "cholesterolContent": "26.84 mg",
+    "fatContent": "26.5 g",
+    "fiberContent": "14.63 g",
+    "proteinContent": "32.55 g",
+    "saturatedFatContent": "7.48 g",
+    "sodiumContent": "518.67 mg",
+    "sugarContent": "11.28 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "2.9 g"
+  }
+}

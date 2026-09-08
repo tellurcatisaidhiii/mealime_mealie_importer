@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoky Bacon-Wrapped Chicken Thighs with Roasted Zucchini & Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoky-bacon-wrapped-chicken-thighs-roasted-zucchini-asparagus/4707",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/700/presentation_debaa527-f0a3-49c4-b607-d44bd788fe53.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 tsp chili powder",
+    "1 tsp paprika",
+    "1 tsp onion powder",
+    "½ tsp cinnamon",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "10 slices bacon",
+    "2 medium zucchini squash",
+    "2 small bunches asparagus",
+    "1 small bunch green onions (scallions)",
+    "1 small pkg fresh mint",
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine chili powder, paprika, onion powder, cinnamon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towel; sprinkle chicken with half of the spice blend. Wrap each thigh in 1-2 strips of bacon, place in a baking dish, and sprinkle with the remaining spice blend."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven and bake until chicken is golden brown and cooked through (internal temperature of chicken reaches 165°F), 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the zucchini; medium dice the zucchini (cut into ½-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; transfer to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle and transfer to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the mint leaves off the stems; discard the stems and mince the leaves. Save some of the mint for garnish and add the rest to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and add the juice to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the vegetables with olive oil and season with salt and pepper; toss to coat, then arrange in a single layer on a baking sheet and place in the oven. Cook until vegetables are fork tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove both pans from oven. Change oven setting to broil and position rack near the top. Return chicken pan to oven and broil until bacon crisps, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken and vegetables between plates and garnish with fresh mint. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.03 kcal",
+    "carbohydrateContent": "13.6 g",
+    "cholesterolContent": "259.39 mg",
+    "fatContent": "44.76 g",
+    "fiberContent": "5.51 g",
+    "proteinContent": "58.28 g",
+    "saturatedFatContent": "12.94 g",
+    "sodiumContent": "697.31 mg",
+    "sugarContent": "6.76 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "7.67 g"
+  }
+}

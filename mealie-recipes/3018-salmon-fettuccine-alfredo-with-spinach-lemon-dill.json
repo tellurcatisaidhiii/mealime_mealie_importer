@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Fettuccine Alfredo with Spinach, Lemon & Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-fettuccine-alfredo-spinach-lemon-dill/3018",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/428/presentation_9245729a-9374-4fff-aede-fd05d698f5ef.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "1 ½ lb salmon fillet",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp butter, unsalted",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 fl oz (1 cup) whole milk",
+    "2 tbsp salt",
+    "10 oz (1 quarter coin = 2 oz) fettuccine pasta",
+    "1 oz Parmesan cheese",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot (for the pasta) about halfway with water; cover and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan warms up, place the salmon on a plate and season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the pan and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon, skin-side down, in the pan; cook until it is cooked through, 3 to 5 minutes per side. Cook in batches if necessary. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the salmon has been transferred, reduce the heat to medium-low and add more butter to the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and flour to the pan; whisk until the mixture is smooth, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the broth and whisk until smooth, then add the milk and cook, stirring frequently, until the sauce is thickened, 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, season with salt and add the pasta; stir for the few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce cooks, pick the tender dill stems off the tough stems; discard the tough stems and finely chop the tender ones."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the Parmesan to the sauce and season with salt and pepper; stir until smooth, then turn off the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the lemon and transfer to a small bowl, then juice the lemon into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the pasta in a colander, reserving about 1 cup of the pasta water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a fork or your hands, flake the salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta, spinach, ¾ of the dill (save the rest for garnishing), salmon, lemon zest and juice, and ½ of the reserved pasta water to the sauce; toss to combine. Return sauté pan to the stove over medium-low heat; cook for 2-3 minutes or until spinach has wilted, adding more pasta water to thin out the sauce as needed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between dishes, sprinkle with the remaining dill, and season with freshly ground pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.12 kcal",
+    "carbohydrateContent": "63.69 g",
+    "cholesterolContent": "110.34 mg",
+    "fatContent": "24.29 g",
+    "fiberContent": "3.52 g",
+    "proteinContent": "53.75 g",
+    "saturatedFatContent": "10.26 g",
+    "sodiumContent": "162.62 mg",
+    "sugarContent": "5.91 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "4.45 g"
+  }
+}

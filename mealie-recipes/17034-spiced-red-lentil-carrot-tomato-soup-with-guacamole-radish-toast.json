@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Red Lentil, Carrot & Tomato Soup with Guacamole-Radish Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-red-lentil-carrot-tomato-soup-guacamole-radish-toast/17034",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2001/presentation_e38a6d40-fc8e-48fa-b4f7-2212488f5c45.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 avocados",
+    "1 lemon",
+    "1 bunch radish",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 ⅓ cup red lentils, dried",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 tbsp cumin, ground",
+    "1 tbsp coriander, ground",
+    "1 tbsp paprika",
+    "1 ½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp salt",
+    "4 slices whole grain bread",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; trim and small dice celery. Add both to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and cook, stirring occasionally, until starting to soften, 3-4 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse lentils under cold water; drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies have softened, add lentils, broth, tomatoes, and spices to the pot; stir to combine, cover, and bring to a boil over medium-high heat. Once boiling, reduce heat to a simmer, cover, and cook, stirring occasionally, until lentils are tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocados. Scoop out the flesh and place in the reserved bowl; mash with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; add to the bowl with the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice half of the lemon into the bowl; add salt, stir to combine the guacamole, and set aside. (Reserve remaining lemon for the soup.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler. Arrange bread slices on a baking sheet pan and place in the oven; broil until toasted, flipping halfway, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice radishes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the lentils are tender, juice remaining lemon into the pot and stir to combine the soup. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide guacamole between toast slices and top with radish; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with guacamole-radish toast on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "When it's been a long week and you're just in the mood to chop and stir, this tasty lentil soup is exactly what you need",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.66 kcal",
+    "carbohydrateContent": "84.64 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "27.81 g",
+    "fiberContent": "23.18 g",
+    "proteinContent": "31.69 g",
+    "saturatedFatContent": "4.42 g",
+    "sodiumContent": "355.99 mg",
+    "sugarContent": "12.4 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "4.73 g"
+  }
+}

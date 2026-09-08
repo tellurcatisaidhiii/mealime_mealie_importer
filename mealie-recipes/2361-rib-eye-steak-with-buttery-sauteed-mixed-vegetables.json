@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rib Eye Steak with Buttery Sautéed Mixed Vegetables",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rib-eye-steak-buttery-sauteed-mixed-vegetables/2361",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/265/presentation_dd6268f1-4594-4f22-b6cb-33db58b3a05b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb green beans",
+    "2 medium carrots",
+    "2 red bell peppers",
+    "1 ½ lb ribeye steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "4 tbsp butter, unsalted",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans, carrots, and bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green bean ends and transfer to a large bowl. Seed and slice peppers into strips lengthwise; add to bowl. Trim ends, peel, and thinly slice carrots on the diagonal; add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or skillet with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a separate skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in skillet and add garlic; cook until fragrant, 15-30 seconds. Add vegetables and cook, stirring often, until tender-crisp, 5-6 minutes. Season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve steak with sautéed vegetables on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.63 kcal",
+    "carbohydrateContent": "15.6 g",
+    "cholesterolContent": "146.61 mg",
+    "fatContent": "49.59 g",
+    "fiberContent": "5.3 g",
+    "proteinContent": "34.57 g",
+    "saturatedFatContent": "25.34 g",
+    "sodiumContent": "117.72 mg",
+    "sugarContent": "7.68 g",
+    "transFatContent": "2.59 g",
+    "unsaturatedFatContent": "2.3 g"
+  }
+}

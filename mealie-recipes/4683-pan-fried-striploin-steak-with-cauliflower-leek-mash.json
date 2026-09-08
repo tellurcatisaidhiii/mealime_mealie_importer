@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Striploin Steak with Cauliflower & Leek Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-striploin-steak-cauliflower-leek-mash/4683",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/694/presentation_bb9a3bf7-0f0e-4c6b-9948-affee59a704c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "4 slices bacon",
+    "2 leeks",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "2 tbsp butter, unsalted",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves. Separate into small florets and cut the thick stems into smaller pieces. Transfer to medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the saucepan, cover, and bring to a boil. Reduce to a simmer and cook until cauliflower is tender and easy to mash, about 12 minutes. Drain any excess liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the bacon into small pieces. Add to the skillet and cook until crispy, 4-6 minutes. Once cooked, remove bacon bits from skillet with slotted spoon and drain on paper towel, leaving the drippings in the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and the dark green top of the leek, leaving only the white and pale green parts. Cut the leek in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice on the diagonal into ¼ inch thick pieces. Slice on the diagonal into ¼ inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bacon has been transferred, add the leeks to the skillet and season with salt and pepper. Cook, stirring occasionally, until tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and cook until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cauliflower is ready, mash with a fork or potato masher, adding the leeks, butter, and parsley to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the cauliflower mash and steak between plates. Top the cauliflower with bacon bits. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "663.73 kcal",
+    "carbohydrateContent": "16.83 g",
+    "cholesterolContent": "137.71 mg",
+    "fatContent": "47.78 g",
+    "fiberContent": "4.16 g",
+    "proteinContent": "45.35 g",
+    "saturatedFatContent": "23.46 g",
+    "sodiumContent": "347.68 mg",
+    "sugarContent": "5.12 g",
+    "transFatContent": "1.65 g",
+    "unsaturatedFatContent": "3.55 g"
+  }
+}

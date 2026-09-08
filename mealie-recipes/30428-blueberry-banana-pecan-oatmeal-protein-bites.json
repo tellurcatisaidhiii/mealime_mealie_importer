@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Blueberry, Banana & Pecan Oatmeal Protein Bites",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/blueberry-banana-pecan-oatmeal-protein-bites/30428",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3391/presentation_bbb7d22b-6c47-4028-8a92-5a2f66132147.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 bananas",
+    "½ cup pecan halves",
+    "2 eggs",
+    "2 tbsp pure maple syrup",
+    "1 (6 oz) pkg blueberries",
+    "1 ½ cup oats, quick cooking",
+    "2 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "1 tsp cinnamon, ground",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F. Line two baking sheet pans with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and place in a medium bowl. Mash with a fork or potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans. Add to the bowl with the banana along with eggs and maple syrup. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry blueberries. Add to the bowl along with oats, protein powder, cinnamon, and salt. Stir once more to combine the batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼-cup measure, scoop batter onto the baking sheets, leaving some space between. Use the back of a spoon to spread each \"bite\" into a 3-inch circle. Place in the oven and bake until just firm to the touch, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Allow to cool for a few minutes before transferring to plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "395.15 kcal",
+    "carbohydrateContent": "50.41 g",
+    "cholesterolContent": "83.92 mg",
+    "fatContent": "14.85 g",
+    "fiberContent": "7.69 g",
+    "proteinContent": "18.6 g",
+    "saturatedFatContent": "2.01 g",
+    "sodiumContent": "55.26 mg",
+    "sugarContent": "18.44 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.1 g"
+  }
+}

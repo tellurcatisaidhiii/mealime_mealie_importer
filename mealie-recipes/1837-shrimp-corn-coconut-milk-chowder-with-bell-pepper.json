@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp, Corn & Coconut Milk Chowder with Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-corn-coconut-milk-chowder-bell-pepper/1837",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/90/presentation_79525779-a330-40fa-8db2-18cc0e411bb8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 medium yellow potatoes",
+    "2 red bell peppers",
+    "4 ears corn",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "1 (13.5 fl oz) can coconut milk",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp cumin",
+    "1 tsp coriander",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 slices whole grain bread",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a medium bowl, cover with water, and set aside to thaw. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash potatoes and bell peppers. Peel and medium dice potatoes. Seed and medium dice peppers. Remove husks and silks from corn. Stand up in the middle of a medium bowl and slice kernels off the cob. Transfer everything to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add onion and, stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, potatoes, bell pepper, and corn to saucepan. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut milk, broth, cumin, coriander, salt, and pepper. Bring to a boil. Reduce heat and simmer until potatoes are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain shrimp and rinse under cold water until there are no more ice chunks. Place on paper towels and pat dry. Add to saucepan while the chowder is cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, pour soup into a bowl and enjoy with bread on the side!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "742.71 kcal",
+    "carbohydrateContent": "81.75 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "32.25 g",
+    "fiberContent": "11.95 g",
+    "proteinContent": "39.21 g",
+    "saturatedFatContent": "24.83 g",
+    "sodiumContent": "1211.54 mg",
+    "sugarContent": "18.35 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "2.18 g"
+  }
+}

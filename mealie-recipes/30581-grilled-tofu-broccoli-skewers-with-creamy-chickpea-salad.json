@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Tofu & Broccoli Skewers with Creamy Chickpea Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-tofu-broccoli-skewers-creamy-chickpea-salad/30581",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3433/presentation_3f142ca9-9aa2-4184-ad0c-b0461ef45ac6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "⅓ cup mayonnaise",
+    "2 tbsp Dijon mustard",
+    "4 tsp white wine vinegar",
+    "1 tsp dill, dried",
+    "½ tsp curry powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 crowns broccoli",
+    "4 sticks celery",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp soy sauce",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, Dijon, vinegar, and spices in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and separate broccoli into bite-sized florets; small dice stems. Place florets in a large bowl and set aside for the skewers. Add stems to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas in a colander. Add to the bowl and stir to combine the chickpea salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Large dice tofu and add to the bowl with the broccoli florets. Drizzle with soy sauce and oil, then season with spices. Gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, thread tofu and broccoli onto skewers, alternating ingredients, and place on a plate. (If you don't have skewers, you can cook the tofu and broccoli directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add skewers and cook, turning occasionally, until tofu is warmed through and broccoli is tender-crisp, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chickpea salad and tofu-broccoli skewers between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "599.37 kcal",
+    "carbohydrateContent": "41.51 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "38.22 g",
+    "fiberContent": "12.05 g",
+    "proteinContent": "30.04 g",
+    "saturatedFatContent": "4.96 g",
+    "sodiumContent": "392.14 mg",
+    "sugarContent": "4.02 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "12.72 g"
+  }
+}

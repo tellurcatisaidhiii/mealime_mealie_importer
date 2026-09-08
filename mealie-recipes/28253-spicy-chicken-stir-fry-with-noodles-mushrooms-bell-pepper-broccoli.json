@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Chicken Stir-Fry with Noodles, Mushrooms, Bell Pepper & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-chicken-stir-fry-noodles-mushrooms-bell-pepper-broccoli/28253",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3196/presentation_afe22e4a-9ff0-403d-894e-f4a808954019.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "1 ½ lb chicken thighs, boneless skinless",
+    "2 tsp cornstarch",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "1 lb cremini mushrooms",
+    "1 red bell pepper",
+    "2 crowns broccoli",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "¼ cup soy sauce",
+    "2 tbsp water",
+    "2 tsp fish sauce",
+    "2 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot with hot water (from the tap) and bring to a boil. Remove from heat and add rice noodles. Soak for 10 minutes or according to package directions. Drain in a colander and rinse."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and slice crosswise into thin strips. Sprinkle with cornstarch, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and stir-fry until cooked through, 4-5 minutes. Transfer chicken to a plate and loosely cover with aluminum foil. (Reserve skillet with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, thinly slice mushrooms. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell pepper lengthwise into thin strips. Add to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium heat. Once the skillet is hot, add veggies, salt, and pepper; stir-fry until veggies are fork-tender, 5-6 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, place soy sauce, water, fish sauce, chili-garlic sauce, and cornstarch in the reserved bowl. Whisk to combine the stir-fry sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add sauce to the skillet. Continue to cook, stirring occasionally, until sauce has thickened, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions and cut crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce has thickened, add drained noodles, chicken, and green onions to the skillet. Toss to combine and continue to cook until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "607.29 kcal",
+    "carbohydrateContent": "76.76 g",
+    "cholesterolContent": "159.89 mg",
+    "fatContent": "12.76 g",
+    "fiberContent": "5.85 g",
+    "proteinContent": "45.59 g",
+    "saturatedFatContent": "2.73 g",
+    "sodiumContent": "333.76 mg",
+    "sugarContent": "5.87 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.81 g"
+  }
+}

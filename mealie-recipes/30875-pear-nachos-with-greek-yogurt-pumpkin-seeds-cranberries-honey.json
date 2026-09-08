@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pear \"Nachos\" with Greek Yogurt, Pumpkin Seeds, Cranberries & Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pear-nachos-greek-yogurt-pumpkin-seeds-cranberries-honey/30875",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3459/presentation_24643a65-1bb6-4b5b-a613-fc4bee3c0e25.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "1 ⅓ cups plain Greek yogurt",
+    "¼ cup water",
+    "4 pears",
+    "½ cup pumpkin seeds",
+    "½ cup dried cranberries",
+    "2 tbsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt in a small bowl, add water, and whisk until smooth. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, quarter, and core pears; slice lengthwise into thin wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide pear wedges between plates. Top with yogurt, pumpkin seeds, and cranberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, drizzle pear \"nachos\" with honey and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "313.64 kcal",
+    "carbohydrateContent": "53.55 g",
+    "cholesterolContent": "4.08 mg",
+    "fatContent": "8.01 g",
+    "fiberContent": "7.36 g",
+    "proteinContent": "13.41 g",
+    "saturatedFatContent": "1.41 g",
+    "sodiumContent": "34.72 mg",
+    "sugarContent": "38.86 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.21 g"
+  }
+}

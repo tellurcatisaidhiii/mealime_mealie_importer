@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Scallop Zucchini Noodle Salad with Spinach, Radish & Citrus Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/scallop-zucchini-noodle-salad-spinach-radish-citrus-dressing/12542",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1469/presentation_ab2c93a1-ad32-4443-93c9-2808926a05f8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 orange",
+    "2 (1 inch) pieces ginger root",
+    "4 medium zucchini squash",
+    "1 bunch radish",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby spinach",
+    "2 avocados",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "½ tsp salt",
+    "1 ½ lb sea scallops",
+    "½ tsp black pepper",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest orange into a small bowl and set aside. Juice orange into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate ginger; add to the bowl with the orange juice along with oil, vinegar, and salt. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and, using a julienne (or regular) peeler, peel into thin noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Once it is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini noodles and salt to the skillet; cook, stirring occasionally, until just tender, 2-3 minutes. Transfer noodles to the bowl with the dressing and toss to coat. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes. Trim and medium dice cucumber. Add both to the bowl with the zucchini noodles and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the scallops dry with paper towels and place on a plate; rub with oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add scallops in a single layer; cook until they develop a nice sear and are opaque throughout, 1½-2 minutes per side. Work in batches if necessary. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add spinach to the bowl with the zucchini and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Slice thinly while still in skin, then scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with avocado, scallops, orange zest, and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564 kcal",
+    "carbohydrateContent": "31.64 g",
+    "cholesterolContent": "40.82 mg",
+    "fatContent": "39.05 g",
+    "fiberContent": "12.6 g",
+    "proteinContent": "27.89 g",
+    "saturatedFatContent": "5.73 g",
+    "sodiumContent": "745.11 mg",
+    "sugarContent": "11.23 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "5.33 g"
+  }
+}

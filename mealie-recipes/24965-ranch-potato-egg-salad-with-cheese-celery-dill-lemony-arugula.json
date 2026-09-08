@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ranch Potato-Egg Salad with Cheese, Celery, Dill & Lemony Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ranch-potato-egg-salad-cheese-celery-dill-lemony-arugula/24965",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2801/presentation_cfd7483e-22ad-405a-ab91-ec47f4f24d31.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "1 small bunch fresh dill",
+    "4 sticks celery",
+    "1 (5 oz) pkg baby arugula",
+    "1 lemon",
+    "1 tsp salt",
+    "⅔ cup ranch dressing",
+    "¼ tsp salt",
+    "8 hard-cooked eggs, peeled",
+    "1 cup shredded cheese, Italian blend",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes; place in a large pot, along with salt, and cover with hot water (from the tap). Bring to a boil, reduce heat to low, and simmer until fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave dill leaves off the stems; discard stems and mince the leaves. Place in a large bowl along with dressing and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop eggs. Add to the bowl, along with the cheese, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and rinse under cold water to cool, then pat dry with paper towels. Add to the bowl and stir to combine the potato salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula between plates or bowls; squeeze lemon over top and drizzle with oil. Top with potato-egg salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "568.62 kcal",
+    "carbohydrateContent": "36.1 g",
+    "cholesterolContent": "345.62 mg",
+    "fatContent": "37.64 g",
+    "fiberContent": "5.47 g",
+    "proteinContent": "22.13 g",
+    "saturatedFatContent": "9.51 g",
+    "sodiumContent": "733.01 mg",
+    "sugarContent": "7.29 g",
+    "transFatContent": "0.28 g",
+    "unsaturatedFatContent": "12.57 g"
+  }
+}

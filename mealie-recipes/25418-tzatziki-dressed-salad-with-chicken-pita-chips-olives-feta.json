@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tzatziki-Dressed Salad with Chicken, Pita Chips, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tzatziki-dressed-salad-chicken-pita-chips-olives-feta/25418",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2875/presentation_401b0887-3643-4db2-a3c3-fb81566aa9eb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 whole grain pitas",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "1 cup tzatziki sauce",
+    "4 tsp red wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "1 pint grape tomatoes",
+    "2 yellow bell peppers",
+    "4 hearts romaine hearts",
+    "½ cup Kalamata olives, pitted",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on a flat surface. Holding a knife parallel to the cutting board, cut the pita in half horizontally to separate the two sides; cut or tear the bread into 2-inch pieces and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle pita with oil and season with salt; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until the pita chips are crisp, 6-8 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place tzatziki, vinegar, oil, and salt in a large bowl. Stir to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) lettuce into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones; separate the meat into shred-like pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pita chips and feta to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.15 kcal",
+    "carbohydrateContent": "50.23 g",
+    "cholesterolContent": "178.48 mg",
+    "fatContent": "32.27 g",
+    "fiberContent": "8.62 g",
+    "proteinContent": "51.83 g",
+    "saturatedFatContent": "8.74 g",
+    "sodiumContent": "1493.64 mg",
+    "sugarContent": "9.79 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "3.44 g"
+  }
+}

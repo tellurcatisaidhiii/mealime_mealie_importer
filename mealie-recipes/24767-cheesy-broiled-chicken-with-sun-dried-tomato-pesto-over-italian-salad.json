@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Broiled Chicken with Sun-Dried Tomato Pesto over Italian Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-broiled-chicken-sun-dried-tomato-pesto-over-italian-salad/24767",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2782/presentation_661ed65d-26f6-4a11-a322-18ab17aff256.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 heads butter (Boston) lettuce",
+    "4 tomatoes",
+    "1 English cucumber",
+    "1 small pkg fresh basil",
+    "½ cup sun-dried tomato pesto",
+    "1 cup shredded cheese, Italian blend",
+    "½ cup balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Transfer cutlets to a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle chicken with oil, then season with salt and pepper. Place baking sheet in the oven and broil, flipping the chicken halfway through, until almost cooked through, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, chop or tear lettuce into bite-sized pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is almost cooked through, remove from the oven. Spread each cutlet with pesto and sprinkle with cheese. Return baking sheet to the oven and continue to broil until the cheese is melted and chicken is cooked through, 2-3 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and drizzle with vinaigrette; top with chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Cheesy chicken but make it into a salad? Yes please",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "566.78 kcal",
+    "carbohydrateContent": "15.9 g",
+    "cholesterolContent": "142.24 mg",
+    "fatContent": "34.25 g",
+    "fiberContent": "3.38 g",
+    "proteinContent": "49.77 g",
+    "saturatedFatContent": "7.9 g",
+    "sodiumContent": "723.06 mg",
+    "sugarContent": "8.93 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "1.69 g"
+  }
+}

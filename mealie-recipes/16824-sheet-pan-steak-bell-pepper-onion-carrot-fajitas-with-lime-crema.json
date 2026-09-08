@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Steak, Bell Pepper, Onion & Carrot Fajitas with Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-steak-bell-pepper-onion-carrot-fajitas-lime-crema/16824",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1986/presentation_20c4e643-25e1-4724-b83c-8cc888ccc6f3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "2 medium carrots",
+    "2 limes",
+    "1 tbsp chili powder",
+    "1 tbsp cumin, ground",
+    "2 tsp garlic powder",
+    "2 tsp paprika",
+    "1 ½ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp cayenne pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp extra virgin olive oil",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "1 cup plain Greek yogurt",
+    "1 tsp garlic powder",
+    "1 tsp cumin, ground",
+    "⅛ tsp salt",
+    "8 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a small bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and place in the center of the baking sheet; drizzle with oil and sprinkle with half of the spice mixture on both sides (reserve remaining spices for the veggies)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into strips; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion into ½-inch thick half-moons; add to the bowl with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter carrots lengthwise, then cut crosswise into 3-inch long pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle remaining spice mixture over the veggies, drizzle with oil, and toss to combine. Add veggies to the baking sheet, spreading out in an even layer around the steak. (Reserve spice bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime over steak and veggies; juice the other lime into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the baking sheet in the oven and roast, stirring veggies and flipping steak halfway through, until veggies are tender and steak is cooked to desired doneness, 13-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add yogurt and spices to the bowl with the lime juice; whisk to combine the lime crema."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak and veggies are done, transfer steak to the cutting board and thinly slice against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates; fill with steak and veggies, then drizzle with lime crema. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Finished with a zippy lime crema, these fajitas are a easy weeknight staple the whole family will love",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.59 kcal",
+    "carbohydrateContent": "49.02 g",
+    "cholesterolContent": "106.82 mg",
+    "fatContent": "34.88 g",
+    "fiberContent": "6.55 g",
+    "proteinContent": "49.67 g",
+    "saturatedFatContent": "11.79 g",
+    "sodiumContent": "514.65 mg",
+    "sugarContent": "11.73 g",
+    "transFatContent": "2.05 g",
+    "unsaturatedFatContent": "3.12 g"
+  }
+}

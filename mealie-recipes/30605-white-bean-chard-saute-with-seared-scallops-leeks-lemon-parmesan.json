@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean-Chard Sauté with Seared Scallops, Leeks, Lemon & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-chard-saute-seared-scallops-leeks-lemon-parmesan/30605",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3434/presentation_9a834cab-9d11-4df0-bd92-0c92ebfcc94b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 leeks",
+    "1 bunch Swiss chard",
+    "1 lemon",
+    "4 cloves garlic",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 ½ lb sea scallops",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "½ tsp thyme, dried",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "3 oz Parmesan cheese",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and dark green top of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Thinly slice crosswise and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold chard leaves in half lengthwise and slice off the stems. Cut leaves crosswise into thin (shred-like) strips and thinly slice the stems, keeping them separate. Place leaves in another medium bowl and add stems to the bowl with the leek. Set the leaves aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the leek and chard stems, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the scallops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add scallops in a single layer; cook until golden brown and opaque throughout, 1½-2 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with any cooking juices) to medium-high heat, add more butter, and swirl to coat the bottom. Add leek, chard stems, garlic, and spices; cook, stirring often, until softened, 1-2 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard leaves to the skillet in handfuls, waiting for the leaves to wilt slightly before adding the next handful. Add beans and continue to cook, stirring occasionally, until chard is tender, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the skillet and cook, stirring occasionally, until the sauce has thickened slightly, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest lemon into the reserved bowl. Cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add half to the bowl with the lemon zest and stir to combine. Add remaining Parmesan to the skillet, along with pumpkin seeds, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide bean and chard sauté between plates or bowls. Top with scallops, lemon zest, and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "614.9 kcal",
+    "carbohydrateContent": "49.16 g",
+    "cholesterolContent": "86.22 mg",
+    "fatContent": "27.37 g",
+    "fiberContent": "10.65 g",
+    "proteinContent": "46.97 g",
+    "saturatedFatContent": "12.77 g",
+    "sodiumContent": "1157.83 mg",
+    "sugarContent": "8.51 g",
+    "transFatContent": "0.63 g",
+    "unsaturatedFatContent": "4.19 g"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Herbed Salmon with Roasted Green Beans & Cauliflower Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/herbed-salmon-roasted-green-beans-cauliflower-mash/1265",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/113/presentation_b61c1f86-29bb-4bfa-b6e0-e5d4f7f80d8d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "1 lb green beans",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 medium heads cauliflower",
+    "1 ½ lb salmon fillet",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "⅛ tsp parsley flakes",
+    "about 2 tbsp virgin coconut oil",
+    "4 tbsp extra virgin olive oil",
+    "1 tsp parsley flakes",
+    "1 lemon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans and trim ends. Transfer to a sheet pan. Drizzle with oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread out evenly and place in the oven. Tossing once halfway through, roast until tender-crisp, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and remove leaves from cauliflower; cut into bite-sized florets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once water in saucepan is boiling, add cauliflower. Reduce heat to medium, cover, and cook until very tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season salmon fillet with salt, pepper, and parsley flakes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add salmon and cook until opaque, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain cauliflower and return to saucepan. Add oil, parsley flakes, salt, and pepper. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place cauliflower mash on a plate, add salmon on top, and have green beans on the side. Garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "571.89 kcal",
+    "carbohydrateContent": "23.65 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "35.24 g",
+    "fiberContent": "9.11 g",
+    "proteinContent": "44.62 g",
+    "saturatedFatContent": "10.94 g",
+    "sodiumContent": "175.13 mg",
+    "sugarContent": "9.63 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.54 g"
+  }
+}

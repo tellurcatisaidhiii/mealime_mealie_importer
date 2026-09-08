@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Salad with Walnuts, Goat Cheese & Blueberry-Basil Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-salad-walnuts-goat-cheese-blueberry-basil-dressing/21446",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2434/presentation_170c8f38-6f23-43f2-aa1c-09b01399735e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small pkg fresh basil",
+    "2 (6 oz) pkgs blueberries",
+    "1 English cucumber",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "¼ cup balsamic vinegar",
+    "¼ cup water",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅔ cup walnuts",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate, loosely cover with aluminum foil, and set aside to rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil off the stems and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the blueberries (reserve remaining blueberries for the salad), vinegar, water, oil, Dijon, honey, salt, and pepper to the blender. Blend on high until smooth, then set dressing aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and remaining blueberries to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and steak between plates or bowls. Crumble goat cheese over top and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.64 kcal",
+    "carbohydrateContent": "26.04 g",
+    "cholesterolContent": "116.75 mg",
+    "fatContent": "47.22 g",
+    "fiberContent": "5.78 g",
+    "proteinContent": "46.44 g",
+    "saturatedFatContent": "15.86 g",
+    "sodiumContent": "207.69 mg",
+    "sugarContent": "16.23 g",
+    "transFatContent": "1.57 g",
+    "unsaturatedFatContent": "10.18 g"
+  }
+}

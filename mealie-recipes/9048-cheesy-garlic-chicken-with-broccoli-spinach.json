@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Garlic Chicken with Broccoli & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-garlic-chicken-broccoli-spinach/9048",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1041/presentation_821a09e1-96a7-432c-9470-0748e9495c22.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (5 oz) pkgs baby spinach",
+    "2 crowns broccoli",
+    "1 (8 oz) block mozzarella cheese",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp butter, unsalted",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "6 cloves garlic",
+    "1 (15 oz) pkg ricotta cheese",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and place over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach. (Skip this step if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add the spinach, and stir. Cook 30-60 seconds, then remove to a colander with a slotted spoon. Rinse spinach under cold water, then press out excess water with the back of a spoon or your hands; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the pot returns to a boil, add the broccoli, cover, and reduce heat to medium. Cook until broccoli is fork-tender, about 4 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and cut into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and spices to the skillet. Cook, stirring occasionally, until golden and cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic. When the chicken is done, add the garlic to the skillet and cook 1 minute more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach, broccoli, mozzarella, and ricotta to the skillet; continue to cook, stirring frequently, until cheese is melted and starting to bubble."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken sauté between plates, sprinkle with crushed red pepper, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.75 kcal",
+    "carbohydrateContent": "14.83 g",
+    "cholesterolContent": "238.66 mg",
+    "fatContent": "37.48 g",
+    "fiberContent": "4.21 g",
+    "proteinContent": "67.72 g",
+    "saturatedFatContent": "21.04 g",
+    "sodiumContent": "608.29 mg",
+    "sugarContent": "4.63 g",
+    "transFatContent": "0.97 g",
+    "unsaturatedFatContent": "1.98 g"
+  }
+}

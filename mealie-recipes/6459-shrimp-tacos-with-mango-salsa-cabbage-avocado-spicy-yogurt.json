@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Tacos with Mango Salsa, Cabbage, Avocado & Spicy Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-tacos-mango-salsa-cabbage-avocado-spicy-yogurt/6459",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/713/presentation_258c7360-321d-458e-a5c4-1ad86c885281.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 limes",
+    "2 mangoes",
+    "1 small bunch cilantro",
+    "1 jalapeño pepper",
+    "½ small head red cabbage",
+    "2 avocados",
+    "1 medium red onion",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup plain Greek yogurt",
+    "1 tsp chili-garlic sauce",
+    "2 cloves garlic",
+    "2 tsp virgin coconut oil",
+    "12 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice limes into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice the flesh away from the pit, starting with the flat sides. Medium dice and add to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion; add to the bowl along with salt and pepper. Stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, chili-garlic sauce, and salt in a small bowl; whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic and stir until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the skillet and season with salt and pepper. Cook until opaque, 1-2 minutes per side. Once done, chop into small pieces and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the root end of the cabbage; quarter cabbage lengthwise and remove the core. Slice crosswise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates, top with cabbage, avocado, shrimp, salsa, and spicy yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "643.62 kcal",
+    "carbohydrateContent": "81.16 g",
+    "cholesterolContent": "217.38 mg",
+    "fatContent": "21.98 g",
+    "fiberContent": "16.83 g",
+    "proteinContent": "38.9 g",
+    "saturatedFatContent": "5.17 g",
+    "sodiumContent": "1057.1 mg",
+    "sugarContent": "30.94 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.6 g"
+  }
+}

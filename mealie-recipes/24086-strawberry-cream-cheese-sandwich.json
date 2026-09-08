@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry & Cream Cheese Sandwich",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-cream-cheese-sandwich/24086",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2696/presentation_1f70497d-a6fe-4cfa-b9fc-94e62777fb43.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "⅔ (8 oz) block cream cheese",
+    "⅔ (16 oz) pkg strawberries",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place cream cheese on the counter and let soften slightly while you prepare the strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and cut strawberries lengthwise into ½-inch thick slices. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread on a flat surface. Divide cream cheese between the slices and spread out in an even layer. Cover half of the slices with strawberries, then close sandwiches with remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut sandwiches in half and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    }
+  ],
+  "description": "The sweetest little sandwich you ever saw",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "317.91 kcal",
+    "carbohydrateContent": "35.23 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "15.5 g",
+    "fiberContent": "5.35 g",
+    "proteinContent": "10.8 g",
+    "saturatedFatContent": "8.12 g",
+    "sodiumContent": "410.75 mg",
+    "sugarContent": "7.9 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "1.7 g"
+  }
+}

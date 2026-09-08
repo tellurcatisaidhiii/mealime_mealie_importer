@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Pork Sausage & Bell Pepper Quesadilla with Lettuce & Tomato",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-pork-sausage-bell-pepper-quesadilla-lettuce-tomato/28103",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3186/presentation_9e1c5f0b-1716-43b8-b35e-5f87c0e61123.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "1 head butter (Boston) lettuce",
+    "2 tomatoes",
+    "2 tsp extra virgin olive oil",
+    "1 lb ground pork sausage",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim, seed, and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, pork, and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the quesadillas, lay tortillas on a flat surface and divide pork and bell pepper between them, arranging on one half of each tortilla. Top with cheese and fold in half to close. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until cheese is melted and tortillas are golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop lettuce crosswise into thin (shred-like) strips. Transfer to another plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to plate with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut each quesadilla into wedges and divide between plates; top with lettuce and tomatoes. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "707.1 kcal",
+    "carbohydrateContent": "42.69 g",
+    "cholesterolContent": "100.38 mg",
+    "fatContent": "47.13 g",
+    "fiberContent": "3.75 g",
+    "proteinContent": "28.88 g",
+    "saturatedFatContent": "16.95 g",
+    "sodiumContent": "1509.02 mg",
+    "sugarContent": "6.25 g",
+    "transFatContent": "1.24 g",
+    "unsaturatedFatContent": "6.79 g"
+  }
+}

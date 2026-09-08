@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey-Basil Fettuccine with Bell Peppers & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-basil-fettuccine-bell-peppers-broccoli/20380",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2325/presentation_1861b020-9495-4dd2-bfda-ff63d12b6253.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz fettuccine pasta",
+    "2 red bell peppers",
+    "2 crowns broccoli",
+    "1 small pkg fresh basil",
+    "3 tbsp butter, unsalted",
+    "1 ½ lb ground turkey",
+    "3 tbsp all-purpose flour",
+    "8 fl oz (1 cup) whole milk",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes; drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add turkey and cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the turkey is cooking, separate broccoli into bite-sized florets and cut stems into smaller pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add veggies to the skillet; cook, stirring occasionally, until tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, sprinkle with flour and continue to cook, stirring constantly, for 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, salt, and pepper to the skillet; cook, stirring occasionally, until the sauce thickens, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta and basil to the skillet; toss to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "An easy, healthy pasta perfect for a busy weeknight",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.25 kcal",
+    "carbohydrateContent": "69.9 g",
+    "cholesterolContent": "146.67 mg",
+    "fatContent": "25.44 g",
+    "fiberContent": "6.06 g",
+    "proteinContent": "48.53 g",
+    "saturatedFatContent": "10.38 g",
+    "sodiumContent": "162.06 mg",
+    "sugarContent": "8.96 g",
+    "transFatContent": "0.6 g",
+    "unsaturatedFatContent": "4.72 g"
+  }
+}

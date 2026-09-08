@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sautéed Chicken Thighs with Roasted Parsnips & Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sauteed-chicken-thighs-roasted-parsnips-grape-tomatoes/1353",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/196/presentation_9647084c-b4e5-42cb-b231-dfbf4c8df900.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "8 medium parsnips",
+    "1 pint grape tomatoes",
+    "1 small bunch green onions",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp thyme",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ tsp salt",
+    "about 2 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "4 tbsp balsamic vinegar",
+    "1 small bunch green onions (scallions)",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash parsnips, tomatoes, and green onions. Peel the parsnips, halve crosswise, then halve or quarter lengthwise to form equal-size pieces. Trim root ends and cut green onions into 2 inch pieces. Transfer everything to a sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with oil and season with thyme, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast, tossing once halfway through, until parsnips are tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season chicken with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until browned and cooked through, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chicken to a plate; return skillet to stove and reduce heat to low. Add garlic and vinegar. Scrape up any browned bits from bottom of skillet. Return chicken to skillet and coat with sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken with roasted parsnips, tomatoes, and onions on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.53 kcal",
+    "carbohydrateContent": "43.13 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "30.75 g",
+    "fiberContent": "11.09 g",
+    "proteinContent": "48.28 g",
+    "saturatedFatContent": "10.49 g",
+    "sodiumContent": "247.26 mg",
+    "sugarContent": "14.11 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.88 g"
+  }
+}

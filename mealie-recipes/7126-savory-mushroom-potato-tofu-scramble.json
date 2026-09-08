@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Savory Mushroom & Potato Tofu Scramble",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/savory-mushroom-potato-tofu-scramble/7126",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/816/presentation_552188bb-9269-4c1d-8a7d-4d53b46494ec.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 medium yellow potatoes",
+    "1 lb cremini mushrooms",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "¼ cup extra virgin olive oil",
+    "½ tsp thyme",
+    "½ tsp paprika",
+    "½ tsp turmeric",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "thyme, dried",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tofu in half along the long side. Sandwich the tofu between clean towels or paper towels and place on a baking sheet. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the potatoes (cut into ¼-inch cubes). Transfer to a medium saucepan and cover with hot water (from the tap). Bring to a boil; reduce heat and simmer, covered, for 9 minutes. Once finished, drain the potatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until slightly softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the mushrooms and add to the skillet along with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble the tofu with your fingers into the skillet. Add the cooked potatoes and stir to combine. Sauté until the mushrooms are softened, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the potatoes and veggies between plates and top with minced parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "390.62 kcal",
+    "carbohydrateContent": "28.64 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.98 g",
+    "fiberContent": "4.9 g",
+    "proteinContent": "22.07 g",
+    "saturatedFatContent": "2.9 g",
+    "sodiumContent": "43.71 mg",
+    "sugarContent": "5.3 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.5 g"
+  }
+}

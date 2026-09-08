@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak with Spicy West African Tomato Salsa, Peanuts & Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-spicy-west-african-tomato-salsa-peanuts-cauliflower-rice/27209",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3057/presentation_d7c8d8aa-7d20-4f42-a2b2-f30535196b68.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 lime",
+    "2 tomatoes",
+    "1 green bell pepper",
+    "1 jalapeño pepper",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 shallots",
+    "2 cloves garlic",
+    "2 tsp Dijon mustard",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cauliflower head into quarters; using a box grater, hold the stem end of the cauliflower and coarsely grate. (Alternatively, transfer cauliflower to the bowl of a food processor; pulse until rice-like in consistency.) Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the bowl with the cauliflower, then stir to combine. Transfer cauliflower rice to a large baking sheet pan and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring cauliflower halfway through, until the rice is golden and tender, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallots and garlic. Place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the shallot, then add oil, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon to reduce spice level, then mince. Add to the bowl, stir to combine the salsa, and set aside. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and cauliflower rice between plates. Top steak with salsa and peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "African",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.81 kcal",
+    "carbohydrateContent": "17.56 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "50.68 g",
+    "fiberContent": "5.8 g",
+    "proteinContent": "37.82 g",
+    "saturatedFatContent": "17.4 g",
+    "sodiumContent": "137.49 mg",
+    "sugarContent": "7.06 g",
+    "transFatContent": "2.14 g",
+    "unsaturatedFatContent": "3.85 g"
+  }
+}

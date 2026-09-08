@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broccoli-Cheese Soup with Honey Mustard Kale & Apple Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broccoli-cheese-soup-honey-mustard-kale-apple-salad/26258",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2951/presentation_fef75b36-4acf-4eed-9776-0f151475bc13.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (18 oz) bag broccoli florets",
+    "1 (10 oz) bag shredded carrots",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 bunch kale",
+    "⅓ cup honey mustard dressing",
+    "2 Gala apples",
+    "1 ⅓ cups shredded cheese, Mexican blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place broth in a large pot. Bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is boiling, add broccoli, carrots, cream, and spices to the pot, then stir to combine. Reduce heat to low and cook, stirring occasionally, until broccoli is tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces. Place kale and dressing in a medium bowl. Using your hands, massage kale with the dressing until wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, quarter, and core apples; small dice. Add to the bowl with the kale, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the broccoli is tender, using a hand blender, purée the soup until smooth. (If using a regular blender, work in batches as needed, then return soup to the pot.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add most of the cheese to the pot (reserving a small handful for garnish). Continue to cook, stirring constantly, until the cheese is melted and combined, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and top with reserved cheese. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Who knew soup & salad could be this comforting?",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.65 kcal",
+    "carbohydrateContent": "42.8 g",
+    "cholesterolContent": "123.32 mg",
+    "fatContent": "44.44 g",
+    "fiberContent": "8.44 g",
+    "proteinContent": "21.02 g",
+    "saturatedFatContent": "21.83 g",
+    "sodiumContent": "548.22 mg",
+    "sugarContent": "21.45 g",
+    "transFatContent": "0.84 g",
+    "unsaturatedFatContent": "7.04 g"
+  }
+}

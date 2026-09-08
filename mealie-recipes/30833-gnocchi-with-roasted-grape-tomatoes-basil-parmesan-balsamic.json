@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gnocchi with Roasted Grape Tomatoes, Basil, Parmesan & Balsamic",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/gnocchi-roasted-grape-tomatoes-basil-parmesan-balsamic/30833",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3452/presentation_a4e04662-aaf0-4b10-879e-51b73db81ec4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 pints grape tomatoes",
+    "8 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp crushed red pepper",
+    "2 (16 oz) pkgs potato gnocchi",
+    "4 oz Parmesan cheese",
+    "1 small pkg fresh basil",
+    "2 tsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry grape tomatoes. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic and add to the baking sheet with the tomatoes. Drizzle veggies with oil, then season with salt and crushed red pepper; stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until tomatoes are burst and browned in spots, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tomatoes have about 10 minutes left, fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add gnocchi and salt. Cook, stirring occasionally, until gnocchi begins to float to the surface, about 3 minutes. Drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a peeler, shave Parmesan into curls. Place half in a small bowl. (Reserve remaining Parmesan for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add half to bowl with the Parmesan. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tomatoes are done, remove from the oven. Add drained gnocchi, Parmesan, basil, and vinegar to the baking sheet. Gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi and tomatoes between plates or bowls. Top with reserved Parmesan and basil, then drizzle with oil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.54 kcal",
+    "carbohydrateContent": "53.38 g",
+    "cholesterolContent": "56.57 mg",
+    "fatContent": "35.84 g",
+    "fiberContent": "6.19 g",
+    "proteinContent": "18.62 g",
+    "saturatedFatContent": "15.42 g",
+    "sodiumContent": "696.64 mg",
+    "sugarContent": "10.36 g",
+    "transFatContent": "0.77 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

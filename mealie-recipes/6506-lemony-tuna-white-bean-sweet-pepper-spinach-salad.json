@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony Tuna, White Bean & Sweet Pepper Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-tuna-white-bean-sweet-pepper-spinach-salad/6506",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/718/presentation_8a11d774-0443-4671-9b87-0029a6cfc6dd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 (5 oz) pkgs baby spinach",
+    "2 yellow bell peppers",
+    "1 pint grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 (6 oz) cans chunk light tuna in water",
+    "2 avocados"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the lemon and transfer to a small bowl, then juice the lemon into the same bowl. Peel and mince (or press) the garlic; add to bowl with the lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the bowl with the lemon juice and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the tuna and transfer to a large salad bowl; flake with a fork. Place the spinach in the bowl with the tuna."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell pepper into quarters lengthwise; remove and discard the seeds and white membranes. Medium dice the pepper and add to the bowl with the spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the root ends from the green onions and cut them crosswise, into ¼ inch pieces at an angle; add them to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and add them to the salad bowl as well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the salad bowl along with the dressing; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve avocado and remove pit; scoop out the flesh and cut into slices; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls and top with avocado slices. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "499.23 kcal",
+    "carbohydrateContent": "50.42 g",
+    "cholesterolContent": "21.6 mg",
+    "fatContent": "24.22 g",
+    "fiberContent": "17.82 g",
+    "proteinContent": "28.2 g",
+    "saturatedFatContent": "3.55 g",
+    "sodiumContent": "497.68 mg",
+    "sugarContent": "12.19 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.17 g"
+  }
+}

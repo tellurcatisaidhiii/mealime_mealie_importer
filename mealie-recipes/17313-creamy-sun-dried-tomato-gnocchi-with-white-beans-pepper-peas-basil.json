@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Sun-Dried Tomato Gnocchi with White Beans, Pepper, Peas & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-sun-dried-tomato-gnocchi-white-beans-pepper-peas-basil/17313",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2058/presentation_bff953b6-911c-4315-ad01-a3b9a18cf74e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 yellow bell peppers",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "8 sun-dried tomatoes, oil-packed",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp water",
+    "4 tsp cornstarch",
+    "16 fl oz (2 cups) almond milk, unsweetened",
+    "¼ cup nutritional yeast flakes",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 small pkgs fresh basil",
+    "2 (16 oz) pkg potato gnocchi",
+    "2 cups frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers, then trim, seed, and small dice. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince sun-dried tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies to the pot; cook, stirring frequently, until softened, 4-5 minutes. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place water and cornstarch in the reserved bowl; whisk to combine the slurry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add cornstarch slurry, almond milk, nutritional yeast, salt, and pepper to the pot; stir to combine and bring to a simmer. Once simmering, cook, stirring occasionally, until sauce thickens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce simmers, wash and dry basil. Pick leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, gnocchi, peas, and half of the basil to the pot (reserve remaining basil for garnish). Continue to cook, stirring occasionally, until warmed through, 4-5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide creamy gnocchi between bowls. Top with remaining basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "What's more comforting than a dish of pillowy gnocchi tossed in a creamy sauce?",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.81 kcal",
+    "carbohydrateContent": "92.65 g",
+    "cholesterolContent": "37.3 mg",
+    "fatContent": "25.33 g",
+    "fiberContent": "16.68 g",
+    "proteinContent": "25.79 g",
+    "saturatedFatContent": "10.28 g",
+    "sodiumContent": "1145.03 mg",
+    "sugarContent": "16.83 g",
+    "transFatContent": "0.58 g",
+    "unsaturatedFatContent": "2.28 g"
+  }
+}

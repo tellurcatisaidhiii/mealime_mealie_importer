@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Linguine Alfredo with Deli Turkey, Bell Pepper, Spinach & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/linguine-alfredo-deli-turkey-bell-pepper-spinach-side-salad/24062",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2695/presentation_7ed59eea-502b-4855-ab5a-33e72fbcc2c7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz linguine pasta",
+    "2 orange bell peppers",
+    "2 tsp extra virgin olive oil",
+    "2 (5 oz) pkgs baby spinach",
+    "1 (16 oz) jar Alfredo sauce",
+    "½ cup water",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "16 oz oven roasted turkey breast, sliced",
+    "¼ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, trim, and seed bell peppers; slice lengthwise into thin strips. Place half in a medium bowl and set aside for the salad. (Reserve remaining pepper for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper and cook, stirring occasionally, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the spinach (skip this step if it came pre-washed). Add half to the bowl with the bell pepper and set aside. (Reserve remaining spinach for the sauce.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bell pepper is soft, add Alfredo sauce, water, and spices to the skillet. Stir to combine and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is heating, stack turkey slices one on top of another, then medium dice. Add to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add remaining spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and transfer to the skillet with the sauce; toss to combine. Return to medium heat and continue to cook, tossing occasionally, until sauce coats the pasta, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing to the bowl with the bell pepper and spinach. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Bring your Alfredo to life with vibrant bell peppers and fresh spinach served with a crisp side salad",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "642.24 kcal",
+    "carbohydrateContent": "65.51 g",
+    "cholesterolContent": "107.78 mg",
+    "fatContent": "28.41 g",
+    "fiberContent": "4.5 g",
+    "proteinContent": "31.46 g",
+    "saturatedFatContent": "12.86 g",
+    "sodiumContent": "1864.69 mg",
+    "sugarContent": "8.97 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.28 g"
+  }
+}

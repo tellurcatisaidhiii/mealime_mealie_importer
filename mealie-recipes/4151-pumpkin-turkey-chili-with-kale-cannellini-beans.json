@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pumpkin & Turkey Chili with Kale & Cannellini Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pumpkin-turkey-chili-kale-cannellini-beans/4151",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/609/presentation_0b59a5d5-a725-4894-b786-15fc4241aa2d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 jalapeño peppers",
+    "1 bunch kale",
+    "1 medium yellow onion",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb ground turkey",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 cloves garlic",
+    "2 tbsp chili powder",
+    "2 tsp cumin",
+    "1 tsp oregano",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 (15 oz) can pure pumpkin purée",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup plain Greek yogurt",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the saucepan heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add to the bowl with the pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground turkey to the saucepan; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes. Once done, transfer to a bowl, leaving some of the juices in the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the turkey has been transferred, add the pepper and onion to the saucepan; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, chili powder, cumin, and oregano to the saucepan; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the turkey to the saucepan, then add in the beans, diced tomatoes, and pumpkin purée; season with salt and pepper. Bring the mixture to a boil, then reduce to a simmer and cook for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the kale stems; chop leaves crosswise into bite-sized pieces. Stir the kale into the chili while it is cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chili between bowls and top with spoonfuls of Greek yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.81 kcal",
+    "carbohydrateContent": "55.72 g",
+    "cholesterolContent": "118.9 mg",
+    "fatContent": "19.92 g",
+    "fiberContent": "17.47 g",
+    "proteinContent": "52.52 g",
+    "saturatedFatContent": "7.07 g",
+    "sodiumContent": "433.38 mg",
+    "sugarContent": "17.01 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "4.8 g"
+  }
+}

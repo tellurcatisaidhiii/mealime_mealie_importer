@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Carrot Flatbread with Arugula, Apricots, Almonds & Minted Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-carrot-flatbread-arugula-apricots-almonds-minted-yogurt/13925",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1616/presentation_614b7757-d6fd-4b53-bd6f-779b4a2467af.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium carrots",
+    "1 small pkg fresh mint",
+    "1 lime",
+    "1 (5 oz) pkg baby arugula",
+    "4 tsp pure maple syrup",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 flatbreads or naan",
+    "1 ⅓ cups plain Greek yogurt",
+    "¼ tsp salt",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp pure maple syrup",
+    "½ tsp crushed red pepper",
+    "12 dried apricots",
+    "¼ cup almonds",
+    "4 tsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots into ¼-inch thick rounds. Place in a large bowl along with maple syrup, oil, and salt; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer carrots to a large baking sheet pan and spread out in a single layer. Place in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until fork-tender, about 12 minutes. Remove from oven and set aside to cool. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the carrots are roasting, arrange flatbreads on another large baking sheet. Add to the oven and bake, flipping halfway through, until slightly crispy, about 8 minutes. Remove from the oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick mint leaves off the stems; discard stems and mince the leaves. Place in a small bowl along with yogurt and salt; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Transfer to the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the garlic; add oil, maple syrup, salt, and crushed red pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice apricots and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop almonds and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the carrots have cooled to room temperature, transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide minted yogurt between flatbreads and spread out in an even layer. Top each flatbread with carrot-arugula salad and slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide flatbreads between plates. Sprinkle with almonds and drizzle with vinegar. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664 kcal",
+    "carbohydrateContent": "85.61 g",
+    "cholesterolContent": "41.31 mg",
+    "fatContent": "26.78 g",
+    "fiberContent": "7.76 g",
+    "proteinContent": "23.45 g",
+    "saturatedFatContent": "10.07 g",
+    "sodiumContent": "537.17 mg",
+    "sugarContent": "24.11 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "3.1 g"
+  }
+}

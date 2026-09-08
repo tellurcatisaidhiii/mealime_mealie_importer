@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Bacon, Potato, Leek, Goat Cheese & Arugula Salad with Thyme",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-bacon-potato-leek-goat-cheese-arugula-salad-thyme/15633",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1824/presentation_a7e48341-dc55-44ab-bd79-dd5b097c3c92.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb new potatoes",
+    "4 leeks",
+    "1 small pkg fresh thyme",
+    "2 (5 oz) pkgs baby arugula",
+    "8 slices bacon",
+    "2 shallots",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ cup apple cider vinegar",
+    "2 (4 oz) logs goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes, transfer to a large pot, cover with hot water (from the tap), and bring to a boil over high heat. Once boiling, reduce heat to medium, and cook until fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, transfer bacon to a paper towel-lined plate. (Set skillet with drippings aside for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off the root ends and the dark green tops of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Add leeks, shallots, salt, and pepper; cook, stirring occasionally, until leeks begin to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar to the skillet; continue to cook, stirring occasionally, until the liquid is reduced by about half, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the skillet from the heat and stir in thyme."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and rinse under cold water to cool. Add drained potatoes to the skillet and toss with the warm dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula between plates or bowls; top with potatoes, warm dressing, and bacon. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This isn't your average potato salad... it's light and crispy, loaded with peppery greens, and perfect for a holiday spread!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.27 kcal",
+    "carbohydrateContent": "55.92 g",
+    "cholesterolContent": "62.95 mg",
+    "fatContent": "35.24 g",
+    "fiberContent": "9.68 g",
+    "proteinContent": "25.28 g",
+    "saturatedFatContent": "15.88 g",
+    "sodiumContent": "655.61 mg",
+    "sugarContent": "9.46 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "4.41 g"
+  }
+}

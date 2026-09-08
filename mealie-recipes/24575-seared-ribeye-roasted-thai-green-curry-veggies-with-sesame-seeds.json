@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Ribeye & Roasted Thai Green Curry Veggies with Sesame Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-ribeye-roasted-thai-green-curry-veggies-sesame-seeds/24575",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2764/presentation_a50547e7-4476-4ee5-8015-73c0210cfbb6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "¼ cup Thai curry paste, green",
+    "¼ cup water",
+    "3 tbsp toasted sesame oil",
+    "2 tsp sesame seeds",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "2 red bell peppers",
+    "1 (18 oz) bag broccoli florets",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place curry paste, water, oil, sesame seeds, and spices in a large bowl. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; large dice. Add to the bowl with the marinade along with the broccoli and mushrooms; stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer veggies to a large baking sheet pan and spread out in an even layer. Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are fork-tender, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates; sprinkle veggies with more sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Short on time but don't want to compromise on flavor? We've got you covered",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.55 kcal",
+    "carbohydrateContent": "20.39 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "50.68 g",
+    "fiberContent": "6.67 g",
+    "proteinContent": "40.12 g",
+    "saturatedFatContent": "17.4 g",
+    "sodiumContent": "869.7 mg",
+    "sugarContent": "7.37 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "8.06 g"
+  }
+}

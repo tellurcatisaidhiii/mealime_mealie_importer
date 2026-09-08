@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Kale, Grapefruit & Mint Salad with Thai Peanut Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-kale-grapefruit-mint-salad-thai-peanut-dressing/13985",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1621/presentation_28e89ada-c1ae-40a5-804b-71b155b11de7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 grapefruits",
+    "2 bunches kale",
+    "1 small pkg fresh mint",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp natural peanut butter",
+    "4 tsp rice vinegar",
+    "4 tsp honey",
+    "2 tsp fish sauce",
+    "2 tsp soy sauce",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from grapefruits. Slice between the membranes to release segments, transfer to a small bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl, along with oil, peanut butter, vinegar, honey, fish sauce, and soy sauce. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Working in batches if necessary, add the chicken and grill until cooked through, 3-4 minutes per side; remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl with the kale and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Top with grapefruit segments, grilled chicken, and peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "585.15 kcal",
+    "carbohydrateContent": "34.73 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "29.82 g",
+    "fiberContent": "6.46 g",
+    "proteinContent": "49.06 g",
+    "saturatedFatContent": "4.63 g",
+    "sodiumContent": "116.51 mg",
+    "sugarContent": "17.05 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "5.35 g"
+  }
+}

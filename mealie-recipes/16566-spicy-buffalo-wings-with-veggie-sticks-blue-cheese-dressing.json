@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy \"Buffalo\" Wings with Veggie Sticks & Blue Cheese Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-buffalo-wings-veggie-sticks-blue-cheese-dressing/16566",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1962/presentation_7abf0cce-03a5-4788-9b6a-8aff1c866872.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb chicken wings, split with tips removed",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "½ cup avocado oil mayonnaise",
+    "2 tbsp water",
+    "2 tsp white wine vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 English cucumber",
+    "2 medium carrots",
+    "2 red bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp chili-garlic sauce",
+    "1 tbsp white wine vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 475°F. Line a baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels, place on the baking sheet, and drizzle with oil. Season with salt and pepper, toss to combine, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wings in the oven (it doesn't have to be fully heated) and bake, turning once, until cooked through, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place blue cheese in a small bowl; add mayo, water, vinegar, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into 3-inch pieces; place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter carrots lengthwise, then cut crosswise into 3-inch long pieces; add to the plate with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips; add to the plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, chili-garlic sauce, and vinegar in a small saucepan; whisk to combine the sauce and bring to a simmer over medium heat. Once simmering, remove from heat and cover with a lid to keep warm. (If the sauce separates, whisk together once more, right before serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, drizzle with the warm sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings, veggies, and dressing between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Been a while since you've made it to wing night? Now you can wing it at home",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.45 kcal",
+    "carbohydrateContent": "11.47 g",
+    "cholesterolContent": "214.78 mg",
+    "fatContent": "58.44 g",
+    "fiberContent": "3.44 g",
+    "proteinContent": "32.24 g",
+    "saturatedFatContent": "15.1 g",
+    "sodiumContent": "358.19 mg",
+    "sugarContent": "6.1 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "5.33 g"
+  }
+}

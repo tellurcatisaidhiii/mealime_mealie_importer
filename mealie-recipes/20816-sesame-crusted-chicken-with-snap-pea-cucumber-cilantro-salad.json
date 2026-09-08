@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Crusted Chicken with Snap Pea, Cucumber & Cilantro Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-crusted-chicken-snap-pea-cucumber-cilantro-salad/20816",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2389/presentation_28301cc7-bc01-4d8e-bc9f-c027ba5d22be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "1 English cucumber",
+    "2 (8 oz) pkg sugar snap peas",
+    "4 tsp toasted sesame oil",
+    "¼ tsp salt",
+    "⅔ cup sesame seeds",
+    "½ cup cornstarch",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with oil and salt; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sesame seeds and cornstarch in another medium bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over both sides of the chicken, then dredge in the sesame coating, pressing gently to adhere. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add the chicken and cook until the coating is golden and chicken is cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, trim and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut snap peas crosswise into thin pieces, add to the bowl, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Sesame crust gives this chicken a delicate, nutty flavor with a light crunch in each bite",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.34 kcal",
+    "carbohydrateContent": "32.4 g",
+    "cholesterolContent": "128.74 mg",
+    "fatContent": "35.35 g",
+    "fiberContent": "7.8 g",
+    "proteinContent": "47.89 g",
+    "saturatedFatContent": "5.56 g",
+    "sodiumContent": "122.13 mg",
+    "sugarContent": "6.66 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "14.4 g"
+  }
+}

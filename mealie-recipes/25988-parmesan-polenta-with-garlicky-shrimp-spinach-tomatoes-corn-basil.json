@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Parmesan Polenta with Garlicky Shrimp, Spinach, Tomatoes, Corn & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/parmesan-polenta-garlicky-shrimp-spinach-tomatoes-corn-basil/25988",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2926/presentation_8957a1b9-9883-4b49-86ec-a5ced6bb7110.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "6 cup water",
+    "1 ½ cups polenta (cornmeal)",
+    "½ tsp salt",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh basil",
+    "2 (5 oz) pkgs baby spinach",
+    "1 lemon",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "½ tsp crushed red pepper",
+    "2 oz Parmesan cheese",
+    "2 cups frozen corn",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring water to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated; add salt. Cover and cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice garlic. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tomatoes and salt; cook, stirring occasionally, until the tomatoes are beginning to burst, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Place half in another medium bowl along with the spinach. (Set remaining basil aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tomatoes are done, add to the bowl with the garlic. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add shrimp, salt, and crushed red pepper; cook until just opaque and starting to color, 1 minute per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp are done, add garlic and tomatoes to the skillet. Continue to cook, stirring occasionally, until garlic is fragrant, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and basil to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove shrimp sauté from heat, juice lemon into the skillet, and stir to combine. Cover to keep warm and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is done, add Parmesan, corn, oil, and pepper to the pan; stir to combine. Continue to cook until corn is warmed through, 1-2 minutes more; if the polenta is too firm, add hot water, 1 tablespoon at a time, until you reach a desired consistency. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta between plates or bowls; top with shrimp-tomato sauté and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.65 kcal",
+    "carbohydrateContent": "62.84 g",
+    "cholesterolContent": "223.96 mg",
+    "fatContent": "23.38 g",
+    "fiberContent": "6.82 g",
+    "proteinContent": "37.31 g",
+    "saturatedFatContent": "5.26 g",
+    "sodiumContent": "1033.53 mg",
+    "sugarContent": "6.95 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "3.18 g"
+  }
+}

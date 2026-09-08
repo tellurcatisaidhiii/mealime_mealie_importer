@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apple, Bacon & Cheddar Frittata",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apple-bacon-cheddar-frittata/2292",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/255/presentation_ba3d96e1-7ef7-4432-807b-1662f78a6a65.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "12 eggs",
+    "4 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "6 strips bacon",
+    "½ (8 oz) block cheddar cheese",
+    "1 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and thinly slice apples into ⅛ inch wedges. Transfer to a bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together eggs, water, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop bacon into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bacon to skillet and cook, stirring occasionally, until crispy, 3-4 minutes. Transfer to a plate, leaving the grease in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack about 4 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 1 cup of cheddar. Add ½ to bowl with eggs and mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once bacon has been transferred, add butter and apple slices to skillet. Stir to combine, and cook until apples are slightly softened, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return about ½ of the bacon to the skillet. Spread out the apples and bacon evenly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle remaining cheddar and bacon over top. Place skillet in the oven until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and place on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "552.59 kcal",
+    "carbohydrateContent": "14.53 g",
+    "cholesterolContent": "555.44 mg",
+    "fatContent": "41.9 g",
+    "fiberContent": "2.22 g",
+    "proteinContent": "28.98 g",
+    "saturatedFatContent": "17.08 g",
+    "sodiumContent": "649.84 mg",
+    "sugarContent": "10.56 g",
+    "transFatContent": "0.56 g",
+    "unsaturatedFatContent": "5.8 g"
+  }
+}

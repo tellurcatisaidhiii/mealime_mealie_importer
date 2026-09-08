@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Steak Salad with Cucumber, Napa Cabbage & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-steak-salad-cucumber-napa-cabbage-peanuts/3114",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/393/presentation_97cbdea2-0cd0-4bdb-b996-ff65e2ac9a7a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "1 English cucumber",
+    "2 limes",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 tbsp soy sauce",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "4 tbsp toasted sesame oil",
+    "4 tbsp rice vinegar",
+    "¼ tsp crushed red pepper",
+    "½ tsp salt",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak in a shallow bowl and pierce with a fork in multiple places."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour ½ of the lime juice (save the rest for the salad dressing) and soy sauce over the steak; turn to coat. Set aside to marinate for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan warms up, peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill pan or skillet with coconut oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels, then place in the grill pan or skillet and cook until desired doneness, 2 to 5 minutes per side. Once done, transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the minced garlic, sesame oil, rice vinegar, crushed red pepper, and salt to the remaining lime juice and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the tough core of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the cucumber; halve the cucumber lengthwise, then thinly slice crosswise on an angle. Add to the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the salad; toss until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the peanuts into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the salad on a plate, place the steak slices on the side, and sprinkle with the peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "646.63 kcal",
+    "carbohydrateContent": "14.76 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "48.34 g",
+    "fiberContent": "4.44 g",
+    "proteinContent": "42.84 g",
+    "saturatedFatContent": "18.34 g",
+    "sodiumContent": "98.01 mg",
+    "sugarContent": "5.14 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "8.08 g"
+  }
+}

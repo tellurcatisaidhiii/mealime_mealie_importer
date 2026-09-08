@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Basil Fettuccine with Seared Salmon & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-basil-fettuccine-seared-salmon-broccoli/30641",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3437/presentation_523bb9d9-11ff-4a40-84ae-9c7023050372.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz fettuccine pasta",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "4 crowns broccoli",
+    "1 small pkg fresh basil",
+    "1 lemon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap). Add salt, cover, and bring to a boil over high heat. Once boiling, uncover, add pasta, and stir for a few seconds; cook until almost done, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Place in a medium bowl along with oil and spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on a cutting board. Holding the tail end (or corner) firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin); discard the skin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the salmon into 1-inch cubes. Add to the bowl with the garlic-oil, stir to coat, and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is almost done, add broccoli to the pot. Continue to cook, stirring occasionally, until pasta reaches desired firmness and broccoli is tender, 2-3 minutes more. Drain pasta and set aside. (Reserve a ⅓-cup pasta water before draining.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add salmon and cook, turning occasionally, until cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon is cooking, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the salmon is done, juice lemon into the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta, broccoli, reserved pasta cooking water, and half of the basil to the skillet. Toss to combine and continue to cook until heated through, about 2 minutes. Remove from heat. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and top with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "641.37 kcal",
+    "carbohydrateContent": "66.86 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "18.82 g",
+    "fiberContent": "7.27 g",
+    "proteinContent": "51.41 g",
+    "saturatedFatContent": "3.39 g",
+    "sodiumContent": "141.09 mg",
+    "sugarContent": "5.2 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.66 g"
+  }
+}

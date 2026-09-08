@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea & Zucchini Sauté with Couscous, Feta & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-zucchini-saute-couscous-feta-almonds/3111",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/435/presentation_471bd44c-6092-4892-a64f-16fa83681364.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "4 medium zucchini squash",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 cloves garlic",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "1 tsp cumin",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup whole wheat couscous",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "¼ cup almonds, sliced",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the zucchini; halve the zucchini lengthwise, then cut the halves crosswise into ¼-inch-thick half-rounds at a 45° angle. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the ends of the onion and remove the outer layer; medium dice the onion (cut into ½-inch pieces)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is heated, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring occasionally, until it has softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and roughly chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the broth to a small saucepan; bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and cumin to the skillet and stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchini and broth to the skillet; season with salt and pepper. Cook, stirring occasionally, until the zucchini is tender, 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the saucepan comes to a boil, add couscous and salt; give it a stir and cover with a lid. Remove from the heat and let it stand for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the feta into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the almonds into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas, tomatoes, and parsley to the zucchini. Stir and cook until the mixture is heated through, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the couscous and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the couscous into a bowl or on a plate, top with the zucchini and chickpea sauté, and sprinkle with the crumbled feta and almonds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582.93 kcal",
+    "carbohydrateContent": "80.08 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "21.23 g",
+    "fiberContent": "18.05 g",
+    "proteinContent": "26.25 g",
+    "saturatedFatContent": "6.14 g",
+    "sodiumContent": "600.48 mg",
+    "sugarContent": "10.22 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.37 g"
+  }
+}

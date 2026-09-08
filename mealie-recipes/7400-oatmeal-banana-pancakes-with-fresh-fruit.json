@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Oatmeal Banana Pancakes with Fresh Fruit",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/oatmeal-banana-pancakes-fresh-fruit/7400",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/851/presentation_394b51d1-cb88-49f2-9b04-7a4c69eb40a5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "2 kiwifruit",
+    "½ (6 oz) pkg blueberries",
+    "4 bananas",
+    "2 ⅔ cup oats, quick cooking",
+    "8 fl oz (1 cup) whole milk",
+    "½ tsp cinnamon",
+    "1 tbsp butter, unsalted",
+    "¼ cup pure maple syrup",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bananas, oats, milk, and cinnamon to the blender. Purée for 30 seconds, until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼-cup measure, pour the batter into the skillet. Cook for 1-2 minutes on each side, until browned. Work in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the strawberries in half. Peel and slice the kiwis."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the pancakes, strawberries, kiwis, and blueberries between plates. Top with maple syrup and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "496.42 kcal",
+    "carbohydrateContent": "97.22 g",
+    "cholesterolContent": "13.84 mg",
+    "fatContent": "9.44 g",
+    "fiberContent": "12.55 g",
+    "proteinContent": "10.44 g",
+    "saturatedFatContent": "3.63 g",
+    "sodiumContent": "34.7 mg",
+    "sugarContent": "40.9 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "1.88 g"
+  }
+}

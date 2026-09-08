@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Meatballs with Sautéed Kale & Lemon Parsley Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-meatballs-sauteed-kale-lemon-parsley-dressing/8940",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1029/presentation_cb6e152f-8790-4c80-a4b0-a40ffd699dc9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 cloves garlic",
+    "½ medium red onion",
+    "1 ½ lb ground turkey",
+    "2 eggs",
+    "½ cup almond meal/flour",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "¼ cup extra virgin olive oil",
+    "2 bunches kale",
+    "2 tbsp butter, unsalted",
+    "¼ tsp crushed red pepper",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; set aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion and add to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ⅓ of the minced garlic, ground turkey, eggs, almond flour, salt, and pepper to the bowl with the onion and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat a large baking dish with a thin layer of olive oil. Using a tablespoon measure, form the turkey mixture into rounded meatballs and place in the dish. Place in the oven and bake until cooked through, about 18 minutes"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lemon, then zest into the bowl with the parsley; add oil and ⅓ of the garlic and stir to combine the dressing. Save the lemon to juice later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Add butter and swirl to coat the bottom. Add the remaining ⅓ of the garlic and cook for 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into the skillet; add kale and spices. Cook, stirring frequently, for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, cover with a lid, and cook until tender, about 5 minutes. Top kale with meatballs, then remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide kale and meatballs between dishes and top with parsley dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.93 kcal",
+    "carbohydrateContent": "15.97 g",
+    "cholesterolContent": "214.68 mg",
+    "fatContent": "48.99 g",
+    "fiberContent": "3.76 g",
+    "proteinContent": "43.7 g",
+    "saturatedFatContent": "11.37 g",
+    "sodiumContent": "196.98 mg",
+    "sugarContent": "2.65 g",
+    "transFatContent": "0.47 g",
+    "unsaturatedFatContent": "8.44 g"
+  }
+}

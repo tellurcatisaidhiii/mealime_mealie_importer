@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beet, Orange & Spinach Salad with Goat Cheese & Chopped Walnuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beet-orange-spinach-salad-goat-cheese-chopped-walnuts/1075",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/117/presentation_8503f683-15ed-4641-a4cc-6ecd298f7be3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 beets",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (5 oz) pkg baby spinach",
+    "4 oranges",
+    "6 tbsp extra virgin olive oil",
+    "2 tsp balsamic vinegar",
+    "½ tsp Dijon mustard",
+    "1 (5 oz) pkg goat cheese",
+    "½ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, trim root ends, peel, and thinly slice beets into half rounds. Transfer to a sheet pan, drizzle with oil, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until beets are tender, 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach and oranges. Peel and thinly slice oranges into half rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into a medium bowl. Roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of spinach on a plate and top with beet and orange slices. Sprinkle with goat cheese, walnuts, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "507.23 kcal",
+    "carbohydrateContent": "26.92 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "41.98 g",
+    "fiberContent": "7.15 g",
+    "proteinContent": "10.77 g",
+    "saturatedFatContent": "8.74 g",
+    "sodiumContent": "197.75 mg",
+    "sugarContent": "18.68 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "9.07 g"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Chili-Garlic Salad with Grilled Chicken Thighs & Fresh Herbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-chili-garlic-salad-grilled-chicken-thighs-fresh-herbs/8366",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/945/presentation_6c8887a7-e897-4e0e-8a84-3ea000a9817b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp fish sauce",
+    "4 tsp rice vinegar",
+    "2 tsp chili-garlic sauce",
+    "1 tsp honey",
+    "4 medium carrots",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 small pkg fresh mint",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the chicken thighs dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once grill pan is hot, coat the bottom with oil. Add chicken and grill until cooked through and golden, flipping once, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, fish sauce, vinegar, chili-garlic sauce, and honey to bowl with garlic; whisk to combine dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, remove from the grill pan and transfer to a plate; cover with aluminum foil and let rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a julienne peeler (or regular peeler), peel the carrots into noodle-like sticks; transfer to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes; trim ends from the cucumber, slice lengthwise, and cut crosswise into thin half moons. Add both to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard the stems and mince the leaves. Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add both to the bowl and toss the salad to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates and top with chicken, green onions, and peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "561.08 kcal",
+    "carbohydrateContent": "21.22 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "30.42 g",
+    "fiberContent": "6.88 g",
+    "proteinContent": "52.32 g",
+    "saturatedFatContent": "5.57 g",
+    "sodiumContent": "280.44 mg",
+    "sugarContent": "9.74 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "5.34 g"
+  }
+}

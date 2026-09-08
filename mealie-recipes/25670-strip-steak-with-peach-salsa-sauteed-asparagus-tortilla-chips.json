@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strip Steak with Peach Salsa, Sautéed Asparagus & Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strip-steak-peach-salsa-sauteed-asparagus-tortilla-chips/25670",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2899/presentation_a1ec8650-5277-4be5-8841-208c6bb07fe7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 small bunches asparagus",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 peaches",
+    "1 cup salsa",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Remove to a clean plate and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and snap (or cut) off woody ends of the asparagus; cut spears into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add asparagus, salt, and pepper; cook, stirring occasionally, until tender, 4-5 minutes. Remove from heat, cover with a lid to keep warm, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pit. Medium dice the flesh. Place in a medium bowl, along with the salsa, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide steak, asparagus, and chips between plates; top steak with half of the salsa. Serve remaining salsa on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "666.61 kcal",
+    "carbohydrateContent": "45.99 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "36.65 g",
+    "fiberContent": "8.25 g",
+    "proteinContent": "43.5 g",
+    "saturatedFatContent": "11.49 g",
+    "sodiumContent": "910.13 mg",
+    "sugarContent": "15.19 g",
+    "transFatContent": "1.38 g",
+    "unsaturatedFatContent": "4.66 g"
+  }
+}

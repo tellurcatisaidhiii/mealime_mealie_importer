@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach, Carrot & Rice Noodle Soup with Crispy Tofu",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-carrot-rice-noodle-soup-crispy-tofu/21158",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2415/presentation_8ee1a551-8638-4cec-b08a-96765eb07cf5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 (5 oz) pkg baby spinach",
+    "1 tsp salt",
+    "2 tbsp cornstarch",
+    "4 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "10 oz flat rice (pad thai) noodles",
+    "3 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim carrots, then slice crosswise into thin rounds. Place in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice tofu. Place in a medium bowl, sprinkle with salt and cornstarch, then gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tofu and pan-fry, turning occasionally, until browned and crispy, 5-7 minutes. Return crispy tofu to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add additional oil and swirl to coat the bottom. Add ginger and garlic; cook, stirring occasionally, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pot and bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is boiling, add carrots, noodles, and soy sauce; stir to combine the soup. Bring to a simmer over medium heat and continue to cook until noodles are tender, 8-10 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions and cut crosswise into thin pieces; add to the soup and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the soup in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with crispy tofu and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "666.81 kcal",
+    "carbohydrateContent": "81.7 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.18 g",
+    "fiberContent": "5.3 g",
+    "proteinContent": "34.46 g",
+    "saturatedFatContent": "3.58 g",
+    "sodiumContent": "369.34 mg",
+    "sugarContent": "5.4 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "3.06 g"
+  }
+}

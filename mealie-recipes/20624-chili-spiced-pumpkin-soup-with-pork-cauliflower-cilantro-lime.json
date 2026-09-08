@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chili-Spiced Pumpkin Soup with Pork, Cauliflower, Cilantro & Lime",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chili-spiced-pumpkin-soup-pork-cauliflower-cilantro-lime/20624",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2374/presentation_352bbaab-ad8f-411f-b968-c891e06f9693.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch cilantro",
+    "1 lime",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground pork",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp cayenne pepper",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (15 oz) cans pure pumpkin purée"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate cauliflower into bite-sized florets and cut stems into smaller pieces; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, shave cilantro leaves off the stems; discard stems and mince the leaves. Add half of the cilantro to the bowl with the cauliflower (reserving the rest for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add pork and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the cauliflower and cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add veggies to the pot and cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and pumpkin to the pot; stir to combine and bring the soup to a boil over high heat. Once boiling, reduce heat to medium and simmer, stirring occasionally, until the cauliflower is soft, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, juice lime into the pot, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and sprinkle with reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Creamy, fragrant, and finished with a fresh kick- there's a new soup on the block and we can't get enough",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "604.68 kcal",
+    "carbohydrateContent": "35.19 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "35.39 g",
+    "fiberContent": "10.71 g",
+    "proteinContent": "44.3 g",
+    "saturatedFatContent": "10.24 g",
+    "sodiumContent": "293.65 mg",
+    "sugarContent": "11.96 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "4.65 g"
+  }
+}

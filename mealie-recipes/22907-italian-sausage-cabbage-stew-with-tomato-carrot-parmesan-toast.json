@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Sausage-Cabbage Stew with Tomato, Carrot, Parmesan & Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-sausage-cabbage-stew-tomato-carrot-parmesan-toast/22907",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2580/presentation_eea42842-a7de-49ce-96b9-7faa39051497.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 lb ground pork sausage",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 slices whole grain bread",
+    "2 tsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard root end of cabbage; halve lengthwise, then slice crosswise into thin (shred-like) strips. Place in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion, garlic, ground sausage, salt, and pepper. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and halve carrots lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery crosswise. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausage is done, add veggies, broth, and tomatoes to the pot. Stir to combine the stew and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves. Add half to the pot and stir to combine (set remaining parsley aside for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the stew is simmering, reduce heat to medium and continue to cook, stirring occasionally, until the veggies are soft, about 8 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the stew is cooking, preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread slices on a baking sheet pan. Drizzle with oil, then sprinkle with Italian seasoning. Place in the oven and broil until toasted, 1-2 minutes. Remove from oven and cut toasts in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide stew between bowls; sprinkle with Parmesan and reserved parsley. Serve with toast on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Looking to get lots of fresh, nutritious veggies in one meal? Try this Italian-style stew for size",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.36 kcal",
+    "carbohydrateContent": "43.6 g",
+    "cholesterolContent": "81.08 mg",
+    "fatContent": "42.81 g",
+    "fiberContent": "10.67 g",
+    "proteinContent": "35.04 g",
+    "saturatedFatContent": "13.92 g",
+    "sodiumContent": "1201.37 mg",
+    "sugarContent": "13.07 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "6.94 g"
+  }
+}

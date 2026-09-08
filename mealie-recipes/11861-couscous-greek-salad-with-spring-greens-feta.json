@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": " Couscous Greek Salad with Spring Greens & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/couscous-greek-salad-spring-greens-feta/11861",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1380/presentation_77ea424a-efc8-47b3-bacc-ade21b5f10a2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ⅓ cups whole wheat couscous",
+    "1 lemon",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 yellow bell pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "½ cup Kalamata olives, pitted",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "¼ cup red wine vinegar",
+    "1 tsp honey",
+    "1 tsp salt",
+    "1 medium red onion",
+    "1 (15 oz) can garbanzo beans (chickpeas)",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince olives and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the bowl with the olives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl along with oil, vinegar, honey, and salt; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Add to the bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then slice crosswise into ¼-inch pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell pepper into thin strips; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the couscous is done, transfer to a large baking sheet pan and spread out in an even layer to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems, mince leaves, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add couscous and feta to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mixed greens between bowls. Top with couscous salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "627.3 kcal",
+    "carbohydrateContent": "79.75 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "28.04 g",
+    "fiberContent": "15.72 g",
+    "proteinContent": "21.82 g",
+    "saturatedFatContent": "6.66 g",
+    "sodiumContent": "763.69 mg",
+    "sugarContent": "10.02 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "2.72 g"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mozzarella & Bruschetta Grilled Chicken with Balsamic Glaze",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mozzarella-bruschetta-grilled-chicken-balsamic-glaze/7424",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/855/presentation_d2d4308c-713e-4ece-bd3e-fb3343450fcf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "½ cup balsamic vinegar",
+    "1 tbsp brown sugar",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp oregano",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 small pkgs fresh basil",
+    "8 tomatoes",
+    "4 tsp extra virgin olive oil",
+    "2 shallots",
+    "4 cloves garlic",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place a small saucepan on medium-high heat; add balsamic vinegar and brown sugar; stir until sugar is dissolved. Cook until reduced by half, or until thick enough to coat the back of a spoon, 10-15 minutes. Once done, remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken breasts in half horizontally, forming thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mix the spices together in a small bowl. Rub chicken fillets with the spice mixture on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When hot, coat grill pan with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken fillets in the grill pan; cook until they are golden brown and cooked through, 5-6 minutes per side. Once done, remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler. Line a baking sheet with foil for easy clean-up (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallots and garlic and add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl with the tomatoes. Add the oil, salt, and pepper and stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the fresh mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cooked chicken on the baking sheet pan. Top with sliced mozzarella. Place in the oven and cook for 2-3 minutes, until the cheese begins to melt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken between plates, top with tomato mixture, and a drizzle of balsamic glaze. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "562.07 kcal",
+    "carbohydrateContent": "24.21 g",
+    "cholesterolContent": "169 mg",
+    "fatContent": "26.9 g",
+    "fiberContent": "3.88 g",
+    "proteinContent": "54.29 g",
+    "saturatedFatContent": "9.77 g",
+    "sodiumContent": "456.77 mg",
+    "sugarContent": "16.48 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "2.39 g"
+  }
+}

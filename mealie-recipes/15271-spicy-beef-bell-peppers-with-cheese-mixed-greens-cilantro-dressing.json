@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Beef Bell Peppers with Cheese, Mixed Greens & Cilantro Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-beef-bell-peppers-cheese-mixed-greens-cilantro-dressing/15271",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1792/presentation_e2fcbd12-0277-4be3-855f-65d3f6c7c85a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 green bell peppers",
+    "2 red chili peppers",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "2 tsp chili powder",
+    "1 tsp paprika",
+    "1 tsp cumin, ground",
+    "½ tsp garlic powder",
+    "1 (8 oz) block mozzarella cheese",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise. Transfer to a baking sheet pan, drizzle with oil, season with salt and pepper, then arrange cut-side down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until peppers are tender and charred, 5-6 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter chili peppers lengthwise; seed and remove ribs with a spoon. Finely dice. (Be careful with chili peppers; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the ground beef and chili pepper; cook, breaking the meat apart with a spoon, until the beef is browned and cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef is cooking, shave cilantro leaves off the stems; discard stems and mince the leaves. Place half in a medium bowl and set aside (reserve remaining cilantro for the next step)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add reserved cilantro and spices to the skillet with the beef; stir to combine and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide beef mixture between pepper halves and top with cheese. Return baking sheet to the oven and broil until cheese is melted and bubbly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add oil, vinegar, and spices to the bowl with the cilantro; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed peppers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These stuffed bell peppers make a super simple dinner or next day lunch and are a great way to sneak in some extra veggies!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.08 kcal",
+    "carbohydrateContent": "13.63 g",
+    "cholesterolContent": "160.5 mg",
+    "fatContent": "48.22 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "47.17 g",
+    "saturatedFatContent": "18.6 g",
+    "sodiumContent": "497.32 mg",
+    "sugarContent": "6.13 g",
+    "transFatContent": "1.78 g",
+    "unsaturatedFatContent": "2.48 g"
+  }
+}

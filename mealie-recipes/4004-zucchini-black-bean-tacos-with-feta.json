@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini & Black Bean Tacos with Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-black-bean-tacos-feta/4004",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/573/presentation_2a0e8201-7f0d-444c-b66b-819cd134b4aa.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "1 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "16 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the zucchini; medium dice the zucchini (cut into ½-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the black beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, chili powder, cumin, salt, and pepper to the skillet; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchini to the skillet; cook, stirring frequently, until just tender, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the feta in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the black beans to the skillet; cook until the mixture is heated through, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the zucchini and black bean mixture between the tortillas and top with the feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.4 kcal",
+    "carbohydrateContent": "84.8 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "16.96 g",
+    "fiberContent": "21.66 g",
+    "proteinContent": "21.99 g",
+    "saturatedFatContent": "5.86 g",
+    "sodiumContent": "809.73 mg",
+    "sugarContent": "6.22 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "3.1 g"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Wrap with Curried Pineapple-Apricot Chutney & Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-wrap-curried-pineapple-apricot-chutney-mixed-greens/21584",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2442/presentation_0aed57d6-067f-46cb-afa3-375710ce204c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "8 dried apricots",
+    "¼ cup water",
+    "¼ cup apple cider vinegar",
+    "2 tsp brown sugar",
+    "1 tsp curry powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp pure maple syrup",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 large flour tortillas",
+    "2 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and small dice the flesh. Place half in a small saucepan. (Place the remaining pineapple in a medium bowl and set aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice apricots and add to the pan with the pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, vinegar, sugar, and spices to the pan. Stir to combine the chutney and bring to a simmer over medium-high heat. Once simmering, reduce heat to low and cook, stirring occasionally, until thickened, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and pan-fry until cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, add oil, vinegar, maple syrup, salt, and pepper to the bowl with the pineapple. Stir to combine the salad dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing, along with the mixed greens, and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface; spread each with a layer of mayo and chutney. Top with chicken and a small portion of salad. Roll tightly to close. (Reserve remaining salad for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut wraps in half and divide between plates. Serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.7 kcal",
+    "carbohydrateContent": "59.25 g",
+    "cholesterolContent": "128.74 mg",
+    "fatContent": "23.86 g",
+    "fiberContent": "5.17 g",
+    "proteinContent": "45.29 g",
+    "saturatedFatContent": "4.18 g",
+    "sodiumContent": "542.1 mg",
+    "sugarContent": "23.39 g",
+    "transFatContent": "0.81 g",
+    "unsaturatedFatContent": "5.9 g"
+  }
+}

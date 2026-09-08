@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roast Chicken Thighs with Tomato-Zucchini Couscous & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roast-chicken-thighs-tomato-zucchini-couscous-goat-cheese/19356",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2229/presentation_a683d277-25aa-4c13-b08d-9b7444df968e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "¼ tsp salt",
+    "4 medium zucchini squash",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh basil",
+    "1 lemon",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 tsp oregano, dried",
+    "½ tsp rosemary, dried",
+    "½ tsp thyme, dried",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large pot, bring broth to a boil. Once boiling, remove from heat, add couscous and salt, and stir to combine. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and large dice onion; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter zucchini lengthwise, then slice crosswise into ¼-inch thick pieces; add to the baking sheet with the onion, along with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; sprinkle over the veggies, then drizzle with oil and season with spices. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a plate; season with salt and pepper on both sides. Add chicken to the baking sheet and nestle into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast until veggies are tender and chicken is cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop olives; pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add both to the pot with the couscous."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the pot and stir to combine. Cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, transfer roasted veggies to the pot with the couscous and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggie couscous and chicken thighs between plates; crumble goat cheese over couscous. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This delicious mediterranean inspired dinner is our new weeknight go to!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.54 kcal",
+    "carbohydrateContent": "53.21 g",
+    "cholesterolContent": "226.18 mg",
+    "fatContent": "26.78 g",
+    "fiberContent": "10.13 g",
+    "proteinContent": "62.27 g",
+    "saturatedFatContent": "7.76 g",
+    "sodiumContent": "675.47 mg",
+    "sugarContent": "10.32 g",
+    "transFatContent": "0.28 g",
+    "unsaturatedFatContent": "3.37 g"
+  }
+}

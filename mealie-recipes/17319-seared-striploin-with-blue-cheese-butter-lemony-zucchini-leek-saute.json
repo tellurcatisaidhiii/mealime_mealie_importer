@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Striploin with Blue Cheese Butter & Lemony Zucchini-Leek Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-striploin-blue-cheese-butter-lemony-zucchini-leek-saute/17319",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2059/presentation_0c5b43ce-b795-4a55-84d7-58aef76d5ecc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (4 oz) pkg crumbled blue cheese",
+    "¼ cup butter, unsalted",
+    "½ tsp thyme, dried",
+    "2 leeks",
+    "4 medium zucchini squash",
+    "1 lemon",
+    "2 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp butter, unsalted",
+    "2 tsp butter, unsalted",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅓ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place blue cheese, butter, and thyme in a small bowl; set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces and place in another small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the leek and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve zucchini lengthwise, then cut crosswise into ¼-inch thick half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, return the skillet to medium-high heat, add more butter, and swirl to coat the bottom. Add the leek, garlic, and spices; sauté until soft and golden, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and water to the skillet; continue to cook, stirring occasionally, until the liquid is evaporated and zucchini is fork-tender, 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the zucchini is cooking, gently mash the softened butter, blue cheese, and thyme with the back of a spoon to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is done, juice lemon into the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggie sauté between plates; top steak with blue cheese butter and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This is definitely a drop the mic (spatula?) moment",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.28 kcal",
+    "carbohydrateContent": "14.82 g",
+    "cholesterolContent": "171.36 mg",
+    "fatContent": "49.18 g",
+    "fiberContent": "3.02 g",
+    "proteinContent": "45.41 g",
+    "saturatedFatContent": "26.23 g",
+    "sodiumContent": "103.55 mg",
+    "sugarContent": "7.11 g",
+    "transFatContent": "2.26 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

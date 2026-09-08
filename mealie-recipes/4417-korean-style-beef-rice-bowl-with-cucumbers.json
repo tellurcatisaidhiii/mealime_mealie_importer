@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Korean-Style Beef Rice Bowl with Cucumbers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/korean-style-beef-rice-bowl-cucumbers/4417",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/655/presentation_529a9a28-eac3-4cc1-b871-9c087a1bb38f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cups water",
+    "2 English cucumbers",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp rice vinegar",
+    "2 tsp honey",
+    "¼ tsp crushed red pepper",
+    "2 cloves garlic",
+    "4 tbsp soy sauce",
+    "1 tsp toasted sesame oil",
+    "1 ½ lb lean ground beef",
+    "2 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water to the saucepan; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, combine and whisk together rice vinegar, honey, and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumbers; slice the cucumbers crosswise into very thin rounds. Add to the salad bowl and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the ginger and garlic, add soy sauce, sesame oil, and honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the ground beef to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the soy sauce mixture and about ¾ of the green onions (save the rest for garnishing) to the beef; stir to combine and cook for an additional 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice, beef, and cucumbers between plates; garnish with the remaining green onions and chili-garlic sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Korean",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "614.92 kcal",
+    "carbohydrateContent": "52.54 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "27.33 g",
+    "fiberContent": "3.39 g",
+    "proteinContent": "38.06 g",
+    "saturatedFatContent": "10.05 g",
+    "sodiumContent": "123.62 mg",
+    "sugarContent": "9.35 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.43 g"
+  }
+}

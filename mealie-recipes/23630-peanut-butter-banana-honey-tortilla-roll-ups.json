@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Butter, Banana & Honey Tortilla Roll-Ups",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-butter-banana-honey-tortilla-roll-ups/23630",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2664/presentation_3c7be14d-fe1b-446a-ac4e-85f67d2d5a70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT8M",
+  "recipeIngredient": [
+    "2 large flour tortillas",
+    "⅓ cup natural peanut butter",
+    "2 tsp honey",
+    "2 bananas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a cutting board. Spread peanut butter evenly over each tortilla, then drizzle with honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas and place at one end of each tortilla. Roll each tortilla up around the banana, then slice crosswise into 1-inch rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roll-ups between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "description": "The classic combo of peanut butter & banana is brought to you this convenient and easy-to-eat package!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "300.25 kcal",
+    "carbohydrateContent": "37.58 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "14.46 g",
+    "fiberContent": "4.22 g",
+    "proteinContent": "8.3 g",
+    "saturatedFatContent": "2.2 g",
+    "sodiumContent": "214.28 mg",
+    "sugarContent": "12.54 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "4.34 g"
+  }
+}

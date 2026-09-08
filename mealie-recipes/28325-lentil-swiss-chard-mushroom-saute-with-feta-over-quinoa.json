@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil, Swiss Chard & Mushroom Sauté with Feta over Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-swiss-chard-mushroom-saute-feta-over-quinoa/28325",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3201/presentation_c1a4b53d-7c12-47e0-80f0-e203f4a95ee5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 bunch Swiss chard",
+    "3 tbsp extra virgin olive oil",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans lentils",
+    "⅓ cup French vinaigrette",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry chard; fold leaves in half lengthwise and slice off the stems. Cut leaves and stems into bite-sized pieces, keeping them separate. Place leaves in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chard stems, mushrooms, and spices. Cook, stirring often, until veggies are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse lentils."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are tender, add lentils to the skillet and continue to cook until warmed through, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard leaves to the skillet in handfuls, waiting for the leaves to wilt slightly before adding the next handful. Add vinaigrette and stir to combine. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa and lentil sauté between plates or bowls, then crumble goat cheese over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.64 kcal",
+    "carbohydrateContent": "62.65 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "31.32 g",
+    "fiberContent": "15.72 g",
+    "proteinContent": "29.04 g",
+    "saturatedFatContent": "7.08 g",
+    "sodiumContent": "988.58 mg",
+    "sugarContent": "9.39 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.27 g"
+  }
+}

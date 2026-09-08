@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower & Chickpea Coconut Curry with Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-chickpea-coconut-curry-couscous/1051",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/50/presentation_dc32970f-2e38-49ea-ba2c-caa419503132.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "4 tomatoes",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp curry powder",
+    "1 (13.5 oz) can coconut milk",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ⅓ cups whole wheat couscous",
+    "1 small bunch cilantro"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and tomatoes. Cut the cauliflower into bite-sized florets. Medium dice the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onion and cook, stirring frequently, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and curry powder to pan and stir with onion until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower and chickpeas and stir until heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, coconut milk, salt, and pepper; bring to a boil. Reduce heat to a simmer and cover. Cook until cauliflower is tender and liquid thickens, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, bring broth to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave the leaves off the stems; discard the stems and mince the leaves. Stir ½ into the curry (save the rest for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover couscous and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place couscous in a bowl, top with curry and garnish with remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "773.59 kcal",
+    "carbohydrateContent": "106.13 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "32.97 g",
+    "fiberContent": "25.61 g",
+    "proteinContent": "28.4 g",
+    "saturatedFatContent": "24.57 g",
+    "sodiumContent": "430.38 mg",
+    "sugarContent": "15.26 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.17 g"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Sticky Sesame Chicken with Roasted Broccoli & Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-sticky-sesame-chicken-roasted-broccoli-peppers/4711",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/701/presentation_2a4012d0-c2db-4428-a215-d65af7e5020d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 crowns broccoli",
+    "1 (8 oz) pkg sugar snap peas",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "2 tsp virgin coconut oil",
+    "2 cloves garlic",
+    "¼ cup tamari soy sauce",
+    "3 tbsp honey",
+    "2 tsp toasted sesame oil",
+    "2 tbsp sesame seeds",
+    "¼ cup water",
+    "2 tsp cornstarch",
+    "2 tbsp water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken breasts dry with paper towels, rub with olive oil, season generously with salt and pepper on both sides and place in the middle of a parchment paper lined baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the onion. Cut the sugar snap peas crosswise (at an angle) into 1-inch pieces and add to a mixing bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers into quarters lengthwise; remove and discard the seeds and white membranes. Medium dice, add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into bite-sized pieces and add to bowl with other vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the vegetables with oil and season with salt and pepper; toss to coat, then arrange in a single layer on baking sheet around the chicken breasts. Bake in the oven for 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a small saucepan over medium heat. Once the pan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Peel and mince or grate the ginger. Add to the saucepan, cook stirring until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, honey, sesame oil, sesame seeds and water to the saucepan. Bring sauce to a boil, then reduce heat to low, stirring frequently."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine cornstarch with water in a small bowl and pour into sauce. Let sauce thicken for 2-3 minutes then remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove chicken from oven, drizzle sauce over top and return to oven for another 5 minutes or until sauce is sticky and chicken is cooked through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, slice chicken into strips. Divide between plates and sprinkle sesame seeds over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "539.97 kcal",
+    "carbohydrateContent": "35.13 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "24.73 g",
+    "fiberContent": "7.01 g",
+    "proteinContent": "46.57 g",
+    "saturatedFatContent": "5.5 g",
+    "sodiumContent": "118.77 mg",
+    "sugarContent": "21.31 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.26 g"
+  }
+}

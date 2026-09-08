@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak & Greek Salad Lettuce Wraps with Garlicky Yogurt Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-greek-salad-lettuce-wraps-garlicky-yogurt-sauce/11609",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1360/presentation_c782b74d-e417-46d4-a6b6-8c4e14ebbf39.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp oregano",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 English cucumber",
+    "2 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "1 medium red onion",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "½ cup Kalamata olives, pitted",
+    "⅔ cup plain Greek yogurt",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place in a medium bowl along with oil, vinegar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels, then slice against the grain into ¼-inch thick strips. Transfer steak to another medium bowl, pour half of the dressing over the steak, and turn to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, halve, and thinly slice onion into half-moons. Transfer to the bowl with the remaining dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes. Roughly chop olives. Add both to the bowl and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, peel and mince additional garlic. Place in a small bowl along with yogurt, salt, and pepper; whisk to combine the yogurt sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add steak strips to the hot grill pan and cook to desired doneness, about 1 minute per side for medium-rare. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill with Greek salad, steak, and feta. Serve with yogurt sauce on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.63 kcal",
+    "carbohydrateContent": "19.85 g",
+    "cholesterolContent": "130.94 mg",
+    "fatContent": "47.94 g",
+    "fiberContent": "5.76 g",
+    "proteinContent": "47.78 g",
+    "saturatedFatContent": "15.95 g",
+    "sodiumContent": "803.78 mg",
+    "sugarContent": "7.46 g",
+    "transFatContent": "1.68 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

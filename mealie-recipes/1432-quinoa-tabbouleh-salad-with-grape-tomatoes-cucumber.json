@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Tabbouleh Salad with Grape Tomatoes & Cucumber",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-tabbouleh-salad-grape-tomatoes-cucumber/1432",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/48/presentation_69347da2-33a2-454a-a916-866f1179d67d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cups quinoa",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "4 cloves garlic",
+    "2 lemons",
+    "6 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp cumin",
+    "2 pints grape tomatoes",
+    "2 English cucumbers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small pkg fresh mint",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, lemon juice, oil, salt, pepper, and cumin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes, cucumbers, parsley, and mint. Halve and add tomatoes to bowl with dressing. Medium dice and add cucumbers to bowl. Shave parsley leaves off the stems; discard the stems, mince the leaves, and add to bowl. Pick mint leaves off the stems; discard the stems, mince the leaves, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa, fluff with a fork, and drain any excess liquid. Add quinoa to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "513.56 kcal",
+    "carbohydrateContent": "58.54 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.26 g",
+    "fiberContent": "9.07 g",
+    "proteinContent": "15.96 g",
+    "saturatedFatContent": "3.77 g",
+    "sodiumContent": "81.52 mg",
+    "sugarContent": "11.26 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "4.73 g"
+  }
+}

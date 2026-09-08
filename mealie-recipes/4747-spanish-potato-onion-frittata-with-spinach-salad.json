@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spanish Potato & Onion Frittata with Spinach Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spanish-potato-onion-frittata-spinach-salad/4747",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/710/presentation_9466c504-d7d5-40dd-92e4-4fb73b4844c8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "1 small pkg chives",
+    "1 (5 oz) pkg baby spinach",
+    "2 medium carrots",
+    "2 tomatoes",
+    "1 tsp salt",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "½ tsp thyme",
+    "½ tsp oregano",
+    "12 eggs",
+    "¼ cup water",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp balsamic vinegar",
+    "¼ cup extra virgin olive oil",
+    "2 tsp honey",
+    "1 tsp Dijon mustard",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach and chives if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a mandoline or knife, slice the potatoes into very thin slices and transfer to a colander. Sprinkle with salt and toss to coat; set aside in the sink or on a plate to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a non-stick skillet over medium high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Peel and mince (or press) the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom. Add onion, garlic, thyme, and oregano to the pan, stirring until soft and golden brown, 4-5 minutes; remove from skillet and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shake excess water from the potato slices and quickly pat dry with a paper towel."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil and the potatoes to the pan; turn the heat down to low and cover with a lid. Cook potatoes, stirring occasionally, until tender, 5-7 minutes. Once cooked, spread onion in a layer on top of the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, crack the eggs into a medium bowl, add water and season with salt and pepper. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet gently so you don't disturb the potatoes. Cover with a lid and cook until the base and sides are set, about 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While frittata is cooking on the stove, combine balsamic, oil, honey, Dijon, salt, and pepper in a large bowl to make the dressing for the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends. Using a box grater, coarsely grate. Medium dice tomatoes and add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once frittata edges are set transfer the pan to the oven and broil until the center eggs are firm and the top becomes golden brown, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the bowl with the dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When frittata is done cooking, remove from oven and place a cutting board on top of the skillet. Using oven mitts, flip the pan to turn the frittata out onto the cutting board so that potatoes are facing up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and divide between plates. Garnish with chives and serve with spinach salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Spanish",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "576.69 kcal",
+    "carbohydrateContent": "51.9 g",
+    "cholesterolContent": "491.04 mg",
+    "fatContent": "31.58 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "23.12 g",
+    "saturatedFatContent": "6.81 g",
+    "sodiumContent": "280.13 mg",
+    "sugarContent": "12.8 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "4.74 g"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Peach & Spinach Salad with Feta & Balsamic Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-peach-spinach-salad-feta-balsamic-vinaigrette/4444",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/652/presentation_54ac1633-067a-42d7-a303-0ecc18b2c302.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 peaches",
+    "1 (5 oz) pkg baby spinach",
+    "2 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "½ tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the spinach to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the peaches lengthwise (around the pit) and twist the quarters to separate, then remove and discard the pit; cut each quarter lengthwise into thin wedges. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season the cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken cutlets in the skillet; cook until they are golden brown on the outside and cooked through in the center, 2 to 4 minutes per side. Once done, transfer to a plate. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the garlic, add olive oil, balsamic vinegar, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the salad and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates and top with the chicken strips. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "472.19 kcal",
+    "carbohydrateContent": "18.24 g",
+    "cholesterolContent": "149.31 mg",
+    "fatContent": "24.54 g",
+    "fiberContent": "3.19 g",
+    "proteinContent": "44.85 g",
+    "saturatedFatContent": "7.11 g",
+    "sodiumContent": "366.05 mg",
+    "sugarContent": "14.51 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "2.51 g"
+  }
+}

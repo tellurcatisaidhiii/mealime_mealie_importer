@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Veggie-Packed Cajun \"Dirty Rice\" with Beef, Celery, Peppers & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/veggie-packed-cajun-dirty-rice-beef-celery-peppers-carrots/16692",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1974/presentation_8ba696df-95e0-4ffe-aed0-f0f9e9e6c956.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "4 sticks celery",
+    "2 green bell peppers",
+    "4 medium carrots",
+    "2 medium yellow onions",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "1 ½ tsp salt",
+    "1 tsp paprika",
+    "1 tsp thyme, dried",
+    "1 tsp oregano, dried",
+    "¼ tsp cayenne pepper",
+    "¼ tsp black pepper",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, peel, halve, and small dice onions; peel and mince garlic. Place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the veggies and cook, stirring often, until they begin to soften, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, add ground beef and spices to the skillet. Continue to cook, breaking the meat apart with a spoon, until the beef is browned and crumbly, 4-5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked rice and additional broth to the skillet; continue to cook, stirring occasionally, until heated through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide \"dirty rice\" between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This hearty Cajun style rice is bursting with robust flavors that are guaranteed to hit the spot",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "678.18 kcal",
+    "carbohydrateContent": "55.93 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "32.02 g",
+    "fiberContent": "5.42 g",
+    "proteinContent": "40.96 g",
+    "saturatedFatContent": "10.9 g",
+    "sodiumContent": "250.8 mg",
+    "sugarContent": "7.6 g",
+    "transFatContent": "1.51 g",
+    "unsaturatedFatContent": "1.75 g"
+  }
+}

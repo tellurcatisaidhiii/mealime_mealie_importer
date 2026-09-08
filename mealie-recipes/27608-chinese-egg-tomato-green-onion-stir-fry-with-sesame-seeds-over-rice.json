@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chinese Egg, Tomato & Green Onion Stir-Fry with Sesame Seeds over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chinese-egg-tomato-green-onion-stir-fry-sesame-seeds-over-rice/27608",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3118/presentation_e618f9f4-fb4d-457b-b8ad-1419917f6754.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 (1 inch) piece ginger root",
+    "8 tomatoes",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "12 eggs",
+    "½ tsp salt",
+    "2 tbsp neutral vegetable oil",
+    "¼ cup soy sauce",
+    "¼ cup water",
+    "¼ cup ketchup",
+    "2 tsp cornstarch",
+    "2 tsp brown sugar",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, peel and mince ginger and garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise, then cut into ½-inch thick wedges. Add to the bowl with the ginger and garlic, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into another medium bowl. Add salt, then beat with a whisk or fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and cut green onions crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green onions (reserving a small handful for serving) and cook, stirring frequently, until beginning to soften, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs to the skillet and cook, stirring frequently, until just set, about 3 minutes. Remove to a plate. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add tomatoes and soy sauce; cook, stirring occasionally, until beginning to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place water, ketchup, cornstarch, and sugar in a small bowl. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the tomatoes have softened, reduce heat to medium. Add sauce and continue to cook, stirring frequently, until sauce thickens slightly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return eggs to the skillet, using a spoon to break them up. Continue to cook, stirring occasionally, until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Top with reserved green onions and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.92 kcal",
+    "carbohydrateContent": "59.36 g",
+    "cholesterolContent": "491.04 mg",
+    "fatContent": "29.29 g",
+    "fiberContent": "4.87 g",
+    "proteinContent": "24.95 g",
+    "saturatedFatContent": "6.49 g",
+    "sodiumContent": "348.21 mg",
+    "sugarContent": "13.25 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "9.26 g"
+  }
+}

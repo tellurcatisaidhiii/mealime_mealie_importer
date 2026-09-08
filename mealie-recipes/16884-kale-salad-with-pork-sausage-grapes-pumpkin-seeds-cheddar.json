@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kale Salad with Pork Sausage, Grapes, Pumpkin Seeds & Cheddar",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kale-salad-pork-sausage-grapes-pumpkin-seeds-cheddar/16884",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1990/presentation_8a9686e7-aaa4-4db1-a7f3-5065dc33f8ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 bunches kale",
+    "⅔ lb red grapes",
+    "2 tsp extra virgin olive oil",
+    "4 pork sausages",
+    "1 ½ tbsp extra virgin olive oil",
+    "1 tbsp honey",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "¼ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, juice lemons into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sausages and cook, turning occasionally, until browned and cooked through, 10-15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add oil, honey, salt, and pepper to the bowl with the lemon juice; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and add to the bowl with the dressing. Using your hands, massage the dressing into the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grapes and add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice cheese and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into bite-sized rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausage and pumpkin seeds to the bowl with the kale; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates and top with diced cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "646.11 kcal",
+    "carbohydrateContent": "29.42 g",
+    "cholesterolContent": "105.38 mg",
+    "fatContent": "47.19 g",
+    "fiberContent": "2.92 g",
+    "proteinContent": "30.02 g",
+    "saturatedFatContent": "15.6 g",
+    "sodiumContent": "902.52 mg",
+    "sugarContent": "17.75 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "6.36 g"
+  }
+}

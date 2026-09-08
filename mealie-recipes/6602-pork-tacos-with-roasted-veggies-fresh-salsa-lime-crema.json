@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Tacos with Roasted Veggies, Fresh Salsa & Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-tacos-roasted-veggies-fresh-salsa-lime-crema/6602",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/722/presentation_fdc2bbf1-b36f-4276-8775-bfbbba759a1c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT50M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 pint grape tomatoes",
+    "1 tsp garlic powder",
+    "1 tsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "⅔ cup frozen corn",
+    "2 tsp extra virgin olive oil",
+    "½ cup plain Greek yogurt",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "4 pork chops, boneless",
+    "1 tbsp extra virgin olive oil",
+    "12 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a large baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a medium bowl; stir to combine the spice mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve onion. Mince half and place in a small bowl; set aside. Thinly slice remaining onion and transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into strips; add bell pepper and corn to the baking sheet with the sliced onion. Sprinkle veggies with half of the spice mix and drizzle with oil; toss to combine. (Reserve remaining spice mix for the pork.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread veggies out in an even layer. Place in the oven (it doesn't have to be fully heated) and roast until softened, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest limes into another small bowl; add yogurt, salt, and pepper. Whisk to combine the lime crema and set aside. (Reserve limes for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one of the reserved limes into the bowl with minced onion; cut the remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Halve tomatoes. Add both to the bowl with onion and lime juice along with oil, salt, and pepper; stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels, then thinly slice into bite-sized strips. Place in the bowl with remaining spice mix, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom; add the pork and cook, stirring occasionally, until golden brown and cooked through, 5-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates, then fill with pork, veggies, and cheese. Serve with fresh salsa, lime crema, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "732.35 kcal",
+    "carbohydrateContent": "51.29 g",
+    "cholesterolContent": "116.02 mg",
+    "fatContent": "39.43 g",
+    "fiberContent": "8.72 g",
+    "proteinContent": "47.79 g",
+    "saturatedFatContent": "13.47 g",
+    "sodiumContent": "365.19 mg",
+    "sugarContent": "8.43 g",
+    "transFatContent": "0.47 g",
+    "unsaturatedFatContent": "5.52 g"
+  }
+}

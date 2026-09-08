@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Steak, Broccoli & Bell Pepper Salad with Sesame Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-steak-broccoli-bell-pepper-salad-sesame-dressing/22883",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2578/presentation_841ec108-3b9b-4f09-8f60-958ee3d08b51.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 yellow bell peppers",
+    "4 tsp toasted sesame oil",
+    "1 (18 oz) bag broccoli florets",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup stir-fry sauce",
+    "¼ cup water",
+    "4 tsp sesame seeds",
+    "2 (5 oz) pkgs spring mix (mixed greens)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, trim, and seed bell peppers; slice lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper and broccoli; cook, stirring occasionally, until starting to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the steak dry with paper towels and slice crosswise into thin strips. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies have softened, add steak and stir-fry sauce to the skillet. Cook, stirring occasionally, until veggies are tender and steak is cooked through, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place water, additional stir-fry sauce, oil, and sesame seeds in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mixed greens (skip this step if they came pre-washed). Add to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide dressed greens between plates or bowls; top with warm steak and veggies. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Finished with a toasted sesame oil dressing, this high protein salad will keep you going all day long!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582.64 kcal",
+    "carbohydrateContent": "27.07 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "35.66 g",
+    "fiberContent": "5.7 g",
+    "proteinContent": "41.89 g",
+    "saturatedFatContent": "11.46 g",
+    "sodiumContent": "500.82 mg",
+    "sugarContent": "15.95 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "6.02 g"
+  }
+}

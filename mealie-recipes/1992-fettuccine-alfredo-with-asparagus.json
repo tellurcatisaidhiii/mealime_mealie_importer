@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fettuccine Alfredo with Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fettuccine-alfredo-asparagus/1992",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/224/presentation_efff3669-42b3-4af3-bae9-75eeb7e1b8d8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) fettuccine pasta",
+    "2 small bunches asparagus",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "3 tbsp all-purpose flour",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 fl oz (1 cup) whole milk",
+    "2 oz Parmesan cheese",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 9-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash asparagus and snap off woody ends. Cut diagonally into 2 inch pieces. Add to pasta during the last 2-3 minutes of cooking time."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to pan and swirl to coat. Add garlic and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour into pan and whisk until combined with the butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and whisk until smooth. Then add milk and stir until sauce is thickened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan, salt, and pepper to sauce. Stir until smooth, then reduce heat to low until pasta is ready."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta and asparagus in a colander, reserving about 1 cup of the pasta water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta, asparagus, and ½ of the reserved pasta water to sauce. Toss to combine. Add more pasta water to thin out the sauce if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place on a plate, garnish with freshly ground pepper, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "520.33 kcal",
+    "carbohydrateContent": "77.92 g",
+    "cholesterolContent": "31.21 mg",
+    "fatContent": "13.36 g",
+    "fiberContent": "5.52 g",
+    "proteinContent": "22.85 g",
+    "saturatedFatContent": "7.57 g",
+    "sodiumContent": "54.59 mg",
+    "sugarContent": "7.85 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "1.07 g"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Eggplant Pasta Alla Norma",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-eggplant-pasta-alla-norma/1436",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/96/presentation_71762ac3-a7bc-4e74-9178-3338b40231fb.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggplant",
+    "4 tbsp extra virgin olive oil",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) linguine pasta",
+    "1 medium yellow onion",
+    "6 cloves garlic",
+    "about 2 tbsp extra virgin olive oil",
+    "1 small pkg fresh basil",
+    "½ tsp crushed red pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 tsp white wine vinegar",
+    "⅛ tsp brown sugar",
+    "1 tsp Italian seasoning",
+    "1 oz Parmesan cheese",
+    "2 eggplants",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and large dice eggplant. Transfer to a sheet pan. Drizzle with oil and season with oregano, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and, stirring halfway though, bake until softened and browned, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onion and, stirring frequently, cook until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry basil. Pick leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and pepper to pan. Stir until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, vinegar, sugar, spices, and ½ of the basil (save the rest for garnishing). Cook for 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave or grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta and add to pan with tomatoes. Add eggplant and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta in a shallow bowl or on a plate. Garnish with remaining basil and sprinkle with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.51 kcal",
+    "carbohydrateContent": "92.24 g",
+    "cholesterolContent": "4.82 mg",
+    "fatContent": "24.85 g",
+    "fiberContent": "17.33 g",
+    "proteinContent": "18.96 g",
+    "saturatedFatContent": "4.44 g",
+    "sodiumContent": "35.34 mg",
+    "sugarContent": "15.84 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "3.18 g"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Shrimp Scampi\" Caesar Salad with Kale, Romaine & Toasted Bread Crumbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-scampi-caesar-salad-kale-romaine-toasted-bread-crumbs/25307",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2834/presentation_673f1cf8-15f4-427c-bef8-4d5eb1f24e6e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 bunch kale",
+    "1 head romaine lettuce",
+    "2 tbsp butter, unsalted",
+    "⅔ cup panko bread crumbs",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 cloves garlic",
+    "¼ cup butter, unsalted",
+    "½ tsp salt",
+    "½ tsp crushed red pepper",
+    "2 oz Parmesan cheese",
+    "2 cloves garlic",
+    "4 anchovy fillets, packed in oil",
+    "½ cup mayonnaise",
+    "1 tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest one lemon into a large bowl. (Reserve remaining lemons for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces. Add to the bowl with the lemon zest along with bread crumbs, salt, and pepper; stir to combine. Transfer bread crumb mixture to a baking sheet pan and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't need to be fully heated) and bake, stirring halfway through, until bread crumbs are golden and toasted, about 5 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, if using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add additional butter and swirl to coat the bottom. Add garlic and spices; cook, stirring occasionally, until garlic is golden and fragrant, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the garlic is golden, juice one lemon into the skillet, then add parsley and shrimp. Cook, stirring occasionally, until the shrimp are opaque and cooked through, about 3 minutes. Remove from heat. (Reserve remaining lemon for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the shrimp are cooking, juice remaining lemon into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; mince anchovy fillets. Add both to the bowl along with mayo, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear kale and lettuce leaves into bite-sized pieces. Add both to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with shrimp scampi and bread crumbs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.25 kcal",
+    "carbohydrateContent": "23.66 g",
+    "cholesterolContent": "292.05 mg",
+    "fatContent": "47.52 g",
+    "fiberContent": "5.44 g",
+    "proteinContent": "35.41 g",
+    "saturatedFatContent": "17.84 g",
+    "sodiumContent": "1286.35 mg",
+    "sugarContent": "4.37 g",
+    "transFatContent": "0.95 g",
+    "unsaturatedFatContent": "14.86 g"
+  }
+}

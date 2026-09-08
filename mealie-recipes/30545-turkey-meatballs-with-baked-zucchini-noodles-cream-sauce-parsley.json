@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Meatballs with Baked Zucchini Noodles, Cream Sauce & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-meatballs-baked-zucchini-noodles-cream-sauce-parsley/30545",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3430/presentation_7a2cf611-e89b-4533-8dde-095ce18d9444.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium zucchini squash",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ½ lb ground turkey",
+    "1 cup panko bread crumbs",
+    "2 eggs",
+    "1 tsp salt",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "½ tsp oregano, dried",
+    "¼ tsp nutmeg, ground",
+    "¼ tsp cloves, ground",
+    "4 tsp extra virgin olive oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "2 tsp Worcestershire sauce",
+    "1 tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim zucchini; run a vegetable peeler along the length of the zucchini to make ribbons. Transfer to a large baking sheet pan, drizzle with oil, and season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated), and bake, tossing halfway through, until zucchini is tender, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Place half in a medium bowl (reserve remaining parsley for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add turkey, bread crumbs, eggs, and spices to the bowl with the parsley; use your hands to combine. Using a tablespoon measure, form the mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add meatballs and cook, turning often, until browned on all sides, 3-4 minutes (the meatballs will not be cooked all the way through). Transfer meatballs to a clean plate. (Reserve skillet with drippings for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium heat. Add broth, cream, Worcestershire, Dijon, and salt. Whisk to combine the sauce and bring to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until sauce has thickened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return meatballs to the skillet along with any juices from the plate. Gently stir to cover with sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and bake until meatballs are cooked through, 5-7 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini noodles, meatballs, and sauce between plates. Top with remaining parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.28 kcal",
+    "carbohydrateContent": "25.61 g",
+    "cholesterolContent": "280.72 mg",
+    "fatContent": "46.4 g",
+    "fiberContent": "4.52 g",
+    "proteinContent": "44.99 g",
+    "saturatedFatContent": "19.41 g",
+    "sodiumContent": "344.4 mg",
+    "sugarContent": "10.61 g",
+    "transFatContent": "1 g",
+    "unsaturatedFatContent": "6.41 g"
+  }
+}

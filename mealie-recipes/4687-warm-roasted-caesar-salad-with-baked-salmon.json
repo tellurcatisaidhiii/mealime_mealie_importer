@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Roasted Caesar Salad with Baked Salmon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-roasted-caesar-salad-baked-salmon/4687",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/695/presentation_6d0afe3e-0036-4d34-93f6-b4f6e5dcddf6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 heads romaine lettuce",
+    "2 cloves garlic",
+    "6 anchovy fillets, packed in oil",
+    "1 tsp salt",
+    "2 tsp Dijon mustard",
+    "¼ cup extra virgin olive oil",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line two baking sheets with parchment paper (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. Leave the lettuce intact while washing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and transfer to a small bowl for the dressing. Mince the anchovy fillets and add to the bowl. Add salt and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and add to the dressing bowl. Add mustard, olive oil, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon dry with paper towels and place, on a sheet pan. Rub the salmon with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon in the oven and roast for 5 minutes while you prepare the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut romaine lengthwise and rub with ¾ of the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place lettuce on the second baking sheet and place in the oven for 7-10 minutes, until the salmon is cooked through and the tops of the lettuce begin to char."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the pan from the oven. Sprinkle the lettuce with the Parmesan cheese. Chop the lettuce into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of romaine on a plate, top with salmon and drizzle with remaining dressing. Serve immediately, enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "522.64 kcal",
+    "carbohydrateContent": "13.44 g",
+    "cholesterolContent": "91.28 mg",
+    "fatContent": "31.49 g",
+    "fiberContent": "6.91 g",
+    "proteinContent": "47.78 g",
+    "saturatedFatContent": "6.96 g",
+    "sodiumContent": "325.37 mg",
+    "sugarContent": "4.49 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "5.85 g"
+  }
+}

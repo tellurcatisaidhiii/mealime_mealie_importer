@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Rosemary Chicken Drumsticks with Sautéed Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-rosemary-chicken-drumsticks-sauteed-brussels-sprouts/3106",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/447/presentation_a02fe0c4-14cf-4112-b966-107ce54b9921.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb brussels sprouts",
+    "1 small pkg fresh rosemary",
+    "2 ½ lb chicken drumsticks",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "1 lemon",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and position the rack in the center. Place a baking dish (one that is big enough to hold the chicken) inside the oven to warm up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the stem ends of the Brussels sprouts, then remove the outer layer of leaves; halve the sprouts lengthwise (or quarter if they are large)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat dry the chicken with paper towels and place on a plate, then generously season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the drumsticks in the skillet; cook, turning every 1 minute or so, until the they are browned on all sides (but not cooked through). Once done, remove the baking dish from the oven and transfer the chicken to it."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, one by one, holding a sprig of rosemary at its top, run you fingers down it to remove the leaves. Discard the sprigs and chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, return the skillet to the stove and reduce the heat to medium. Add the rosemary, garlic, ½ of the lemon juice, and ½ of the broth to the skillet. Deglaze the skillet by scraping up browned bits from the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the skillet sauce over top of the chicken. Place the chicken in the oven and bake until it is cooked through, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more coconut oil to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the Brussels sprouts to the skillet and cook until they are lightly browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sprouts are browned, add the remaining broth and season with salt and pepper. Cook, stirring occasionally, until the sprouts are tender and the liquid has evaporated, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the chicken and Brussels sprouts on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.8 kcal",
+    "carbohydrateContent": "25.18 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "41.24 g",
+    "fiberContent": "9.92 g",
+    "proteinContent": "60.72 g",
+    "saturatedFatContent": "19.23 g",
+    "sodiumContent": "379.37 mg",
+    "sugarContent": "5.41 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "6.32 g"
+  }
+}

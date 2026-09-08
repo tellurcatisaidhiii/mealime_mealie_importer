@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hawaiian-Style Ham Sandwich with Pineapple, Avocado & Ranch Coleslaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hawaiian-style-ham-sandwich-pineapple-avocado-ranch-coleslaw/21266",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2420/presentation_0040b394-ba2c-4d20-957d-53b30d5868ef.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "1 small bunch green onions (scallions)",
+    "1 avocado",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "½ cup ranch dressing",
+    "16 oz ham steak, boneless",
+    "2 tsp brown sugar",
+    "½ tsp black pepper",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and medium dice. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise. Add to the bowl with the pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cabbage and dressing to the bowl; toss to combine the slaw and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut ham steak into 8 portions and transfer to a large baking sheet pan. Sprinkle steaks with sugar and pepper on the top-side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil steaks until golden brown, 4-5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the sandwiches, layer the bottom half of each bun with two ham steaks and a small portion of slaw. Close with the top half of each bun. (Reserve remaining slaw for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide sandwiches between plates and serve with remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Get on island time with this sweet n salty ham and pineapple sandwich",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "555.07 kcal",
+    "carbohydrateContent": "49.07 g",
+    "cholesterolContent": "58.91 mg",
+    "fatContent": "27.42 g",
+    "fiberContent": "11.08 g",
+    "proteinContent": "31.54 g",
+    "saturatedFatContent": "5.19 g",
+    "sodiumContent": "1942.23 mg",
+    "sugarContent": "23.5 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "10.28 g"
+  }
+}

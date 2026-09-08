@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Sausage Soup with Rotini Pasta, Bell Pepper, Tomato & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-sausage-soup-rotini-pasta-bell-pepper-tomato-spinach/17373",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2065/presentation_0338b9a5-99d2-49e3-95e3-89caa82cd098.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 pork sausages",
+    "4 tsp extra virgin olive oil",
+    "2 tsp parsley flakes",
+    "2 tsp oregano, dried",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 red bell peppers",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 cup water",
+    "6 oz rotini pasta",
+    "3 tbsp balsamic vinegar",
+    "2 (5 oz) pkgs baby spinach",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, use the tip of a knife to slice down the length of each sausage; peel off casings and discard."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion, garlic, sausage, and spices; cook, breaking the meat apart with a spoon, until sausage is brown and crumbly, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry bell peppers; using a clean cutting board, trim, seed, and small dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausage is done, add bell pepper to the pot and stir to combine. Continue to cook, stirring occasionally, until starting to soften, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomatoes, water, pasta, and vinegar to the pot; stir to combine. Cover and bring to a boil; once boiling, reduce heat to medium, and simmer until pasta is cooked through, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is simmering, wash and dry the spinach (skip this step if the spinach came pre-washed), then roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the soup in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls and top with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This cozy bowl of soup has everything you need... it's comforting, full of nourishing veggies, and finished with just the right amount of cheese",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.31 kcal",
+    "carbohydrateContent": "54.94 g",
+    "cholesterolContent": "86.08 mg",
+    "fatContent": "37.24 g",
+    "fiberContent": "9.05 g",
+    "proteinContent": "38.24 g",
+    "saturatedFatContent": "12.01 g",
+    "sodiumContent": "844.61 mg",
+    "sugarContent": "12.66 g",
+    "transFatContent": "0.25 g",
+    "unsaturatedFatContent": "4.91 g"
+  }
+}

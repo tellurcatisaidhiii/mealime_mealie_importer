@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa-Spinach Salad with Shrimp, Strawberries, Basil, Feta & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-spinach-salad-shrimp-strawberries-basil-feta-almonds/16626",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1968/presentation_30a49e84-b06e-4947-ae74-5eb03e154710.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 lemon",
+    "2 yellow bell peppers",
+    "1 (16 oz) pkg strawberries",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby spinach",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "¼ cup extra virgin olive oil",
+    "1 tbsp pure maple syrup",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 shallot",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl. Add oil, maple syrup, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallot into half-moons. Add to the bowl with the dressing and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter strawberries lengthwise; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the bowl (reserving a small handful for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked quinoa to a baking sheet pan. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shrimp and season with salt and pepper; cook until opaque, 1-2 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled quinoa to the bowl with the dressing and salad fixings; gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach between plates; top with quinoa salad, shrimp, almonds, and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "If you haven't been on vacation in a while, let this delicious salad transport you to the Mediterranean Sea",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.3 kcal",
+    "carbohydrateContent": "52.29 g",
+    "cholesterolContent": "239.46 mg",
+    "fatContent": "32.89 g",
+    "fiberContent": "7.76 g",
+    "proteinContent": "39.73 g",
+    "saturatedFatContent": "8 g",
+    "sodiumContent": "1294.88 mg",
+    "sugarContent": "16.88 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "5.13 g"
+  }
+}

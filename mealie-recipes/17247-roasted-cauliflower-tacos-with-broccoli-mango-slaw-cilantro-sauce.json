@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Cauliflower Tacos with Broccoli-Mango Slaw & Cilantro Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-cauliflower-tacos-broccoli-mango-slaw-cilantro-sauce/17247",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2051/presentation_51e3d1d3-f75d-405a-9052-1f7ee75d3f24.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 mango",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "2 limes",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 ½ tsp cumin, ground",
+    "1 ½ tsp paprika",
+    "1 ½ tsp chili powder",
+    "½ tsp salt",
+    "1 (12 oz) pkg broccoli slaw",
+    "⅔ cup pumpkin seeds",
+    "¼ tsp salt",
+    "½ cup plain Greek yogurt",
+    "12 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil and spices to the bowl with the garlic; whisk to combine the spice oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut leaves from the cauliflower, separate into bite-sized florets, and cut the thick stems into smaller pieces; add to the bowl with the spice oil and toss to coat. Transfer to the baking sheet and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until cauliflower is golden brown and tender, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel mango and slice flesh away from the pit, starting with the flat sides. Small dice and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Small dice and add to the bowl with the mango. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half of the cilantro to the bowl. (Place remaining cilantro in a small bowl and set aside for the sauce.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the mango. Add broccoli slaw, pumpkin seeds, and salt; toss to combine the slaw and set aside. (Reserve remaining lime for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice reserved lime into the bowl with the cilantro; add yogurt and salt. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates; fill with slaw, cauliflower, and sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh and light, this tacos are a summertime dream!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "543.68 kcal",
+    "carbohydrateContent": "65.59 g",
+    "cholesterolContent": "1.53 mg",
+    "fatContent": "27.11 g",
+    "fiberContent": "13.38 g",
+    "proteinContent": "20.27 g",
+    "saturatedFatContent": "4.31 g",
+    "sodiumContent": "127.85 mg",
+    "sugarContent": "18.2 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.82 g"
+  }
+}

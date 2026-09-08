@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus Soup with Chicken Slices & Garlicky Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-soup-chicken-slices-garlicky-grape-tomatoes/2506",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/284/presentation_ca5cd2b0-3ab0-4db4-8ba4-e158f0c4358c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "4 shallots",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (5 oz) pkg baby spinach",
+    "1 pint grape tomatoes",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "6 tbsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash the asparagus and snap (or cut) off the woody ends. Cut off about 2 inches of the tips and reserve in a bowl. Chop the remaining stalks into 1 inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallots into rings. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the pot and swirl to coat bottom. Add reserved asparagus tips and cook until slightly softened, 2-3 minutes. Transfer back to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once tips have been removed, add more butter to the pot followed by asparagus stalks, shallots, and garlic. Season with salt and pepper. Increase heat to medium-high and cook, stirring occasionally, until softened, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes. Peel and mince the remaining garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to skillet and swirl to coat bottom. Add chicken and cook until golden brown and cooked through, 3-4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the asparagus and mix. Pour in the broth and bring to a boil. Turn heat off and purée with a hand (immersion) blender or transfer to a regular blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil and garlic to the skillet; cook until fragrant, 15-30 seconds. Reduce heat to low. Add the tomatoes and vinegar; cook, stirring frequently, until the vinegar has thickened slightly and the tomatoes have begun to burst, 4-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken on an angle into bite-sized strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, pour soup into a bowl, scatter the asparagus tips over top, and season with additional salt and pepper if desired. Place chicken slices on the side and top with tomatoes. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "494.16 kcal",
+    "carbohydrateContent": "22.04 g",
+    "cholesterolContent": "155.11 mg",
+    "fatContent": "24.59 g",
+    "fiberContent": "5.28 g",
+    "proteinContent": "47.65 g",
+    "saturatedFatContent": "9.74 g",
+    "sodiumContent": "178.76 mg",
+    "sugarContent": "10.41 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

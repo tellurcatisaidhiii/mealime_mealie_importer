@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crunchy Broccoli-Grape Salad with Blue Cheese & Creamy Yogurt Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crunchy-broccoli-grape-salad-blue-cheese-creamy-yogurt-dressing/22547",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2554/presentation_38a00ec3-e06d-4beb-a500-0dde4101f446.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "½ cup plain Greek yogurt",
+    "2 tbsp mayonnaise",
+    "1 tbsp apple cider vinegar",
+    "1 tbsp brown sugar",
+    "½ tsp salt",
+    "¼ tsp garlic powder",
+    "¼ tsp onion powder",
+    "¼ tsp crushed red pepper",
+    "2 crowns broccoli",
+    "1 lb red grapes",
+    "½ (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, mayo, vinegar, sugar, and spices in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and separate broccoli into bite-sized florets; cut stems into smaller pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve grapes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add blue cheese to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Packed with nutrients and just enough creaminess to steal our hearts",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "241.67 kcal",
+    "carbohydrateContent": "31.56 g",
+    "cholesterolContent": "16.69 mg",
+    "fatContent": "10.36 g",
+    "fiberContent": "3.31 g",
+    "proteinContent": "9.51 g",
+    "saturatedFatContent": "3.68 g",
+    "sodiumContent": "58.52 mg",
+    "sugarContent": "23.61 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "3.43 g"
+  }
+}

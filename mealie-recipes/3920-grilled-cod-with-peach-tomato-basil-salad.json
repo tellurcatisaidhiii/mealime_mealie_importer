@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Cod with Peach, Tomato & Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-cod-peach-tomato-basil-salad/3920",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/562/presentation_6290d329-3d6c-4485-b647-071ff50284aa.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 peaches",
+    "4 tomatoes",
+    "1 small pkg fresh basil",
+    "2 shallots",
+    "1 ½ lb cod fillet",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes lengthwise and cut out and discard the stem ends; cut the halves into thin wedges. Transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the peaches lengthwise (around the pit) and twist the quarters to separate, then remove and discard the pits; cut each quarter lengthwise into thin wedges. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan / skillet heats up, pat the cod fillets dry with paper towels and place on a plate; rub with olive oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the cod in the grill pan / skillet; cook until it is cooked through and flakes easily, 2 to 3 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and balsamic vinegar, then season with salt and pepper; gently toss until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the fish and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "302.62 kcal",
+    "carbohydrateContent": "22.36 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "11.52 g",
+    "fiberContent": "4.4 g",
+    "proteinContent": "29.05 g",
+    "saturatedFatContent": "1.62 g",
+    "sodiumContent": "525.27 mg",
+    "sugarContent": "17.34 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "1.61 g"
+  }
+}

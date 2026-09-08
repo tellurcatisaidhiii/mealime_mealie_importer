@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Toast with Goat Cheese, Raspberries & Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/toast-goat-cheese-raspberries-honey/22391",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2539/presentation_189f5919-9023-4429-99ce-54f4728d27e6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "4 slices whole grain bread",
+    "1 (6 oz) pkg raspberries",
+    "1 (4 oz) log goat cheese",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry raspberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide goat cheese between toast slices and spread out in an even layer. Top with raspberries and drizzle with honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "199.1 kcal",
+    "carbohydrateContent": "24.65 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "7.35 g",
+    "fiberContent": "4.7 g",
+    "proteinContent": "9.75 g",
+    "saturatedFatContent": "4.36 g",
+    "sodiumContent": "250.27 mg",
+    "sugarContent": "9.15 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "0.81 g"
+  }
+}

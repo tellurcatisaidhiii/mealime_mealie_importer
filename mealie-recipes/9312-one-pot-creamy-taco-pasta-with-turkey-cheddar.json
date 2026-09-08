@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "One-Pot Creamy Taco Pasta with Turkey & Cheddar",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/one-pot-creamy-taco-pasta-turkey-cheddar/9312",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1071/presentation_7e75c59e-8daa-46b7-8f3e-ce016ef6c70b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 yellow bell pepper",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "1 lb ground turkey",
+    "12 oz rotini pasta",
+    "1 (14.5 oz) can diced tomatoes",
+    "4 ½ cup water",
+    "2 tbsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 ½ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "¼ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add the oil, bell pepper, onion, garlic, and ground turkey. Break apart the turkey with a spoon until crumbly. Stirring occasionally, cook until turkey is cooked through and vegetables are tender, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta, tomatoes, water, and spices to the pot. Stir and bring to a boil over high heat. Reduce heat to medium-low and cook, stirring occasionally until pasta is cooked and most of the water is absorbed, 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate the cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pasta is done, remove from heat. If more than ½ cup of liquid is remaining in the pot, carefully strain off excess liquid using a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese, yogurt, and half of the cilantro to the pot with the pasta and stir until cheese is melted and creamy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between bowls. Garnish with remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.47 kcal",
+    "carbohydrateContent": "77.47 g",
+    "cholesterolContent": "107.95 mg",
+    "fatContent": "24.22 g",
+    "fiberContent": "7.66 g",
+    "proteinContent": "44.63 g",
+    "saturatedFatContent": "8.69 g",
+    "sodiumContent": "283.57 mg",
+    "sugarContent": "8.75 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "4.22 g"
+  }
+}

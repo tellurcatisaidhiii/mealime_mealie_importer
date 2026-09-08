@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Peanut Butter & Banana Smoothie",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-peanut-butter-banana-smoothie/7036",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/801/presentation_5c2b4bf7-4f16-417e-bc25-c57a194ba2aa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT5M",
+  "recipeIngredient": [
+    "4 bananas",
+    "1 cup plain Greek yogurt",
+    "24 fl oz (3 cups) almond milk, unsweetened",
+    "¼ cup natural peanut butter",
+    "1 tsp cinnamon",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the bananas and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, almond milk, peanut butter, cinnamon, and 8 ice cubes to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "268.02 kcal",
+    "carbohydrateContent": "35.79 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "10.65 g",
+    "fiberContent": "5.12 g",
+    "proteinContent": "10.93 g",
+    "saturatedFatContent": "1.36 g",
+    "sodiumContent": "164.91 mg",
+    "sugarContent": "18.71 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.13 g"
+  }
+}

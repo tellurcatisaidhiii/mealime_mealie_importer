@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Chicken & Mango Salad with Jalapeño-Peanut Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-chicken-mango-salad-jalapeno-peanut-dressing/2987",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/410/presentation_247fdf78-6785-4f39-abcc-45b829f7c36b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 heads butter (Boston) lettuce",
+    "2 red bell peppers",
+    "2 mangoes",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "½ cup peanuts, roasted unsalted",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "6 tbsp natural peanut butter",
+    "2 tbsp soy sauce",
+    "2 tbsp hot water",
+    "2 tsp honey",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the lettuce cores; chop the lettuce into bite-sized pieces and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers into quarters lengthwise; remove and discard the seeds and white membranes. Medium dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes and slice the flesh away from the pit, starting with the flat sides. Medium dice the mangoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out and chop the peanuts; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the jalapeños into quarters lengthwise; remove and discard the seeds and white membranes. Mince the peppers and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes and add the juice to the bowl with the jalapeño."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into bite-sized cubes, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the skillet; cook until it is cooked through and golden brown; 3 to 4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, prepare the dressing by adding peanut butter, soy sauce, water, honey, and sesame oil to the bowl with the jalapeño and lime juice; whisk together until smooth. If the dressing is too thick, add more water to thin it out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the salad and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the salad in a bowl and drizzle with the jalapeño-peanut dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.61 kcal",
+    "carbohydrateContent": "46.05 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "30.92 g",
+    "fiberContent": "9.23 g",
+    "proteinContent": "40.08 g",
+    "saturatedFatContent": "7.2 g",
+    "sodiumContent": "72.15 mg",
+    "sugarContent": "31.89 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "7.37 g"
+  }
+}

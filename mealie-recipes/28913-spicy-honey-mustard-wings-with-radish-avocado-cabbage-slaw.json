@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Honey Mustard Wings with Radish, Avocado & Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-honey-mustard-wings-radish-avocado-cabbage-slaw/28913",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3243/presentation_77bb6bae-f7d9-43a3-a69c-7e70d4b57c6f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tsp extra virgin olive oil",
+    "2 lb chicken wings, split with tips removed",
+    "2 tbsp cornstarch",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 bunch radish",
+    "1 avocado",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "⅔ cup honey mustard dressing",
+    "2 tbsp hot sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and place in a large bowl. Sprinkle with cornstarch, salt, and pepper, then toss to coat. Transfer to the baking sheet and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wings in the oven (it doesn't have to be fully heated) and bake, turning once, until cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "About 5 minutes before the wings are done, wash, dry, trim, and thinly slice radishes. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and small dice. Add to the bowl with the radish along with shredded cabbage and half of the dressing. Toss to combine the slaw and set aside. (Place remaining dressing in another medium bowl and reserve for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add hot sauce to the reserved bowl with the dressing and whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, remove from oven. Add to the bowl with the sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "626.38 kcal",
+    "carbohydrateContent": "25.33 g",
+    "cholesterolContent": "168.21 mg",
+    "fatContent": "47.12 g",
+    "fiberContent": "7.02 g",
+    "proteinContent": "27.71 g",
+    "saturatedFatContent": "9.49 g",
+    "sodiumContent": "569.28 mg",
+    "sugarContent": "11.06 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "14.71 g"
+  }
+}

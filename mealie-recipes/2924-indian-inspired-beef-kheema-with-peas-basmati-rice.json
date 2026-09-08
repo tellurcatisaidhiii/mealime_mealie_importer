@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian-Inspired Beef Kheema with Peas & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-inspired-beef-kheema-peas-basmati-rice/2924",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/369/presentation_3a709c03-de66-47c5-a72c-b1330d5bd57a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "¼ tsp salt",
+    "2 tomatoes",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "4 tsp curry powder",
+    "1 ½ lb lean ground beef",
+    "1 cup water",
+    "1 tsp salt",
+    "2 cups frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low, stir, and cover. Cook until the liquid is absorbed, 15-18 minutes. Remove from the heat and let the rice stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onions to the skillet and cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, peel and mince the ginger; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add to the bowl of ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add curry powder to the bowl of ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the spice mixture to the onions; cook, stirring constantly, for about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef and cook, breaking apart into smaller pieces, until browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tomato, water and season with salt; bring to a boil. Reduce heat to medium-low and simmer for 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peas and half of the cilantro (save the rest for garnishing) to the skillet; stir to combine and cook until the peas are warmed through, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the rice between four plates (or two plates and two lunch containers), top with the beef kheema, and garnish with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.6 kcal",
+    "carbohydrateContent": "54.05 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "30.07 g",
+    "fiberContent": "6.17 g",
+    "proteinContent": "40.1 g",
+    "saturatedFatContent": "12.88 g",
+    "sodiumContent": "202.77 mg",
+    "sugarContent": "6.49 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.12 g"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Turnip & Mushroom Stew with Garlic Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-turnip-mushroom-stew-garlic-bread/2140",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/241/presentation_6f234264-8b2e-4177-8dc4-d70e54ae91d8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 medium turnips",
+    "½ lb cremini mushrooms",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "1 small pkg fresh rosemary",
+    "1 (5 oz) pkg baby spinach",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 tbsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash turnips and mushrooms. Peel and medium dice turnips. Slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice chicken. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pot with oil. Add chicken and cook until lightly browned, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil to pot, then add onion, garlic, turnip, and mushrooms. Cook, stirring frequently, until onion is softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the broiler and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash rosemary and slide leaves off the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken, rosemary, spinach, and broth to pot. Season with salt and pepper. Stir to combine and bring to a boil. Reduce heat to a simmer, cover, and cook until turnips are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince remaining garlic. In a small bowl, mix together garlic, olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place halves of bun or roll cut side up on a baking sheet pan. Spread the oil mixture over top. Place in the oven and broil until bread in golden brown, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour stew into a bowl and enjoy with garlic bread!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "530.61 kcal",
+    "carbohydrateContent": "23.26 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "25.29 g",
+    "fiberContent": "5.27 g",
+    "proteinContent": "53.61 g",
+    "saturatedFatContent": "10.05 g",
+    "sodiumContent": "430.61 mg",
+    "sugarContent": "6.97 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "3.79 g"
+  }
+}

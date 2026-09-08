@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cream of Fennel Soup with Potato, Leek, Celery & Pumpkin Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cream-fennel-soup-potato-leek-celery-pumpkin-seeds/29744",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3336/presentation_1a152094-a1be-446d-91d5-2062a2cbffeb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 leeks",
+    "4 fennel bulbs",
+    "4 sticks celery",
+    "2 medium red potatoes",
+    "2 tbsp butter, unsalted",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "12 fl oz (1 ½ cups) heavy whipping cream",
+    "¼ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and dark green top of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and dark green stalks of the fennel, leaving only the white bulbs. Halve fennel bulbs lengthwise and medium dice. Add to the bowl with the leek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, trim and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add potato and broth to the pot. Stir to combine and bring to a boil over high heat. Once the soup is boiling, reduce heat and simmer until potatoes are tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are tender, using a hand blender, purée the soup until smooth. (If using a regular blender, work in batches as needed, then return soup to the pot.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream to the pot and continue to cook, stirring occasionally, until just warmed through, 1 minute more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with pumpkin seeds and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.91 kcal",
+    "carbohydrateContent": "51.91 g",
+    "cholesterolContent": "137.74 mg",
+    "fatContent": "46.3 g",
+    "fiberContent": "11.16 g",
+    "proteinContent": "20.09 g",
+    "saturatedFatContent": "26.06 g",
+    "sodiumContent": "368.84 mg",
+    "sugarContent": "16.14 g",
+    "transFatContent": "1.52 g",
+    "unsaturatedFatContent": "4.11 g"
+  }
+}

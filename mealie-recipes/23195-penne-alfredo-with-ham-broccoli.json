@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Penne Alfredo with Ham & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/penne-alfredo-ham-broccoli/23195",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2598/presentation_37fe8b55-6507-4f0c-b606-af9137c61100.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 (18 oz) bag broccoli florets",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "16 oz ham steak, boneless",
+    "1 (16 oz) jar Alfredo sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, broccoli, salt, and pepper; cook, stirring occasionally, until veggies start to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice ham."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add ham and Alfredo sauce to the skillet. Stir to combine and continue to cook until heated through, 1-2 minutes more. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander. Add to the skillet with the sauce and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This creamy pasta is ready in just 20 minutes",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "667.71 kcal",
+    "carbohydrateContent": "66.22 g",
+    "cholesterolContent": "103.24 mg",
+    "fatContent": "28.13 g",
+    "fiberContent": "6.12 g",
+    "proteinContent": "38.12 g",
+    "saturatedFatContent": "13.42 g",
+    "sodiumContent": "2120.89 mg",
+    "sugarContent": "6.24 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

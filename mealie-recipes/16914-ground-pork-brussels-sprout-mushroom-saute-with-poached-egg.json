@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Pork, Brussels Sprout & Mushroom Sauté with Poached Egg",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-pork-brussels-sprout-mushroom-saute-poached-egg/16914",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1992/presentation_ac3b127c-d2a8-4338-bc5f-e183ff665f2d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb Brussels sprouts",
+    "½ lb white mushrooms",
+    "1 small pkg chives",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground pork",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp apple cider vinegar",
+    "½ cup water",
+    "2 tsp Dijon mustard",
+    "4 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice Brussels sprouts; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and add to the bowl with the Brussels sprouts; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic, pork, and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork is cooking, fill a medium saucepan about halfway with hot water (from the tap); add vinegar, cover with a lid, and bring to a boil over medium-high heat. Once the water in the pan is boiling, reduce heat to medium-low."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, reduce heat to medium. Add Brussels sprouts, mushrooms, water, and Dijon to the skillet; stir to combine, cover, and cook, undisturbed, until veggies are tender, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, gently crack eggs into small bowls, 2 eggs per bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Adjust the heat of the saucepan as necessary so that the water is simmering. Gently tip bowls into the pan, sliding the eggs carefully into the water. Cook until whites are set but yolks are still soft, 2½-3 minutes. Using a slotted spoon, transfer eggs to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are poaching, mince the chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork and veggie sauté between plates or bowls. Top with a poached egg, season with salt and pepper, then sprinkle with chives. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A cozy meal for any time of day",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "545.55 kcal",
+    "carbohydrateContent": "14.48 g",
+    "cholesterolContent": "279.35 mg",
+    "fatContent": "36.74 g",
+    "fiberContent": "5.36 g",
+    "proteinContent": "42.22 g",
+    "saturatedFatContent": "10.53 g",
+    "sodiumContent": "210.88 mg",
+    "sugarContent": "3.99 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "5.14 g"
+  }
+}

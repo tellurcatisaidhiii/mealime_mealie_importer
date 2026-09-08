@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Sweet Potato-Chickpea Bake with Spinach, Carrot & Feta Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-sweet-potato-chickpea-bake-spinach-carrot-feta-salad/16752",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1980/presentation_baf5748f-b76f-46ae-9e53-377c0df33dd6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "4 medium carrots",
+    "1 (5 oz) pkg baby spinach",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "¼ cup extra virgin olive oil",
+    "4 tsp sesame seeds",
+    "1 tsp cumin, ground",
+    "1 tsp coriander, ground",
+    "1 tsp paprika",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp brown sugar",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup plain Greek yogurt",
+    "2 tbsp mayonnaise",
+    "2 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, sesame seeds, spices, and sugar in a large bowl; stir to combine the spice oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice sweet potatoes crosswise into ½-inch thick rounds. Add to the bowl with the spice oil along with chickpeas; using your hands, gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chickpeas and sweet potato to a large baking sheet pan, then spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, flipping sweet potato halfway through, until sweet potato is tender and chickpeas are crisp, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wipe reserved bowl clean with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Place in the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the dill."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta, yogurt, mayo, water, salt, and pepper to the bowl; whisk to combine the dressing. (Add additional water, a few teaspoons at a time, if necessary, to reach a drizzling consistency.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and julienne or coarsely grate carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop spinach, add to the bowl, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chickpeas, sweet potato, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Who said getting your vegetables in has to be boring and bland? This oh-so-good-for-you meal is loaded with herbs and spices that will seriously have you craving your veggies",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.38 kcal",
+    "carbohydrateContent": "76.05 g",
+    "cholesterolContent": "31.24 mg",
+    "fatContent": "31.79 g",
+    "fiberContent": "16.79 g",
+    "proteinContent": "21.72 g",
+    "saturatedFatContent": "7.74 g",
+    "sodiumContent": "727.01 mg",
+    "sugarContent": "14.33 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "7.16 g"
+  }
+}

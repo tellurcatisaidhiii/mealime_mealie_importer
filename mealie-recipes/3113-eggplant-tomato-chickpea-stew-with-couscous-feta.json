@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eggplant, Tomato & Chickpea Stew with Couscous & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/eggplant-tomato-chickpea-stew-couscous-feta/3113",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/429/presentation_82c73113-ba86-4f47-9064-10e9a0287c4a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggplants",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "1 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "½ tsp curry powder",
+    "½ tsp salt",
+    "1 cup whole wheat couscous",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the eggplants; medium dice the eggplants (cut into ½-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion (cut into ¼-inch cubes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the pan and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the pan; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince (or crush) the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to a small saucepan and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic to the pan; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the eggplant, diced tomatoes, and broth to the pan; season with cumin, salt, pepper, and curry powder. Bring to a boil, then reduce the heat to medium-low; cook, stirring occasionally, until the eggplant is tender, 8 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, remove the saucepan from the heat. Add salt and couscous and stir. Cover the saucepan and let it sit for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggplant cooks, drain and rinse the chickpeas in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the feta in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and chop almost all of the leaves (save a few for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir the chickpeas and chopped basil into the pan; cook for another 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the couscous and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the couscous onto a plate, top with the stew, and garnish with the feta and remaining basil leaves. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Skillets & Sautés",
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "612.85 kcal",
+    "carbohydrateContent": "93.74 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "18.96 g",
+    "fiberContent": "27.92 g",
+    "proteinContent": "27.54 g",
+    "saturatedFatContent": "6.01 g",
+    "sodiumContent": "618.51 mg",
+    "sugarContent": "15.16 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "2.95 g"
+  }
+}

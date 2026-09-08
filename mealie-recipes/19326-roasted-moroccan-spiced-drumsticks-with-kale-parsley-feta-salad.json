@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Moroccan-Spiced Drumsticks with Kale, Parsley & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-moroccan-spiced-drumsticks-kale-parsley-feta-salad/19326",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2226/presentation_88b2395b-75f7-4044-9edf-1f70b1d2cf77.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ tsp cumin, ground",
+    "1 ½ tsp coriander, ground",
+    "1 tsp salt",
+    "½ tsp paprika",
+    "½ tsp turmeric, ground",
+    "¼ tsp cinnamon, ground",
+    "⅛ tsp cayenne pepper",
+    "2 ½ lb chicken drumsticks",
+    "1 lemon",
+    "1 bunch kale",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl, along with oil and spices, and whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the bowl with the marinade and turn to coat. Transfer drumsticks to the baking sheet, spreading them out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, turning once, until the chicken is golden brown and cooked through, 30-35 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a clean medium bowl. Add oil, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Finely chop leaves and add to the bowl with the dressing; using your hands, massage kale with the dressing until wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into ¼-inch thick pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes; add to the bowl, along with feta, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "One bite of this and you'll think you're at a Moroccan bazaar!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.14 kcal",
+    "carbohydrateContent": "14.69 g",
+    "cholesterolContent": "285.96 mg",
+    "fatContent": "42.24 g",
+    "fiberContent": "3.78 g",
+    "proteinContent": "58.62 g",
+    "saturatedFatContent": "12.6 g",
+    "sodiumContent": "593.54 mg",
+    "sugarContent": "5.29 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "7.01 g"
+  }
+}

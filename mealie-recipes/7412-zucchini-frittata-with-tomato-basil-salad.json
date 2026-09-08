@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini Frittata with Tomato Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-frittata-tomato-basil-salad/7412",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/853/presentation_f98dbbf8-809d-46cb-ba93-a02cdf1d3222.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "4 tomatoes",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 (8 oz) block mozzarella cheese",
+    "12 eggs",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the skillet and cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends from the zucchini and grate coarsely."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and salt to the skillet; cook, stirring occasionally, until zucchini is tender and most of the liquid has evaporated, 5-6 minutes. Use a spoon to remove excess liquid if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate mozzarella. Whisk eggs in a large bowl; add half the cheese and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the zucchini evenly in the skillet. Reduce heat to medium-low and pour in the egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into wedges and place in a medium salad bowl; drizzle with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle remaining cheese over the frittata; place skillet in the oven and broil until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick leaves off the stems of the basil, roll up crosswise, and thinly slice into ribbons. Add to the bowl with the tomatoes and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and divide between plates with the tomato salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "493.55 kcal",
+    "carbohydrateContent": "13.32 g",
+    "cholesterolContent": "535.87 mg",
+    "fatContent": "35.01 g",
+    "fiberContent": "3.09 g",
+    "proteinContent": "32.05 g",
+    "saturatedFatContent": "12.98 g",
+    "sodiumContent": "559.82 mg",
+    "sugarContent": "7.96 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "4.15 g"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Moroccan-Style Turkey Meatball Stew with Carrot Couscous & Herbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/moroccan-style-turkey-meatball-stew-carrot-couscous-herbs/20543",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2338/presentation_0eee3b70-3663-4023-b31a-5eee940039fd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "2 sticks celery",
+    "4 tomatoes",
+    "1 lemon",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "4 cloves garlic",
+    "1 ½ lb ground turkey",
+    "2 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "2 (8 oz) cans tomato sauce",
+    "1 cup water",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pan with the carrot, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, remove pan from the heat, add couscous, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; pick mint leaves off the stems. Discard stems and mince the leaves. Place half of the herbs in a medium bowl and set remainder aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the herbs along with turkey and spices. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the turkey mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add meatballs and cook, turning often, until just browned on all sides, 4-5 minutes (the meatballs will not be cooked all the way through). Once done, transfer to a clean plate. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onion; trim and small dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat, add more oil, and swirl to coat the bottom. Add onion and celery; cook, stirring occasionally, until veggies start to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, medium dice tomatoes; add to the skillet along with the tomato sauce, water, and spices. Stir to combine and bring the stew to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the stew is boiling, reduce heat to medium, then return meatballs (and any accumulated juices) to the skillet; continue to cook, stirring occasionally, until meatballs are cooked through, 5-6 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the meatballs are done, juice lemon into the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous and meatball stew between plates or bowls; sprinkle with reserved herbs and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "A meal that feels like a hug after a long day",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.72 kcal",
+    "carbohydrateContent": "56.1 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "24.46 g",
+    "fiberContent": "11.68 g",
+    "proteinContent": "45.79 g",
+    "saturatedFatContent": "5.14 g",
+    "sodiumContent": "212.02 mg",
+    "sugarContent": "10.87 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "5.38 g"
+  }
+}

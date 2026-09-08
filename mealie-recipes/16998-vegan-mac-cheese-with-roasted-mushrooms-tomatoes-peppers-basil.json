@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan \"Mac & Cheese\" with Roasted Mushrooms, Tomatoes, Peppers & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-mac-cheese-roasted-mushrooms-tomatoes-peppers-basil/16998",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1999/presentation_82f2a9f1-b597-4c05-8414-37dd973c3cec.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz macaroni (elbow) pasta",
+    "1 lb cremini mushrooms",
+    "2 green bell peppers",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh basil",
+    "4 tsp extra virgin olive oil",
+    "1 tsp garlic powder",
+    "½ tsp black pepper",
+    "12 fl oz (1 ½ cups) almond milk, unsweetened",
+    "⅔ cup nutritional yeast flakes",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp arrowroot starch/powder",
+    "2 tbsp Dijon mustard",
+    "½ tsp onion powder",
+    "½ tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Remove from heat and drain in a colander. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the baking sheet with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes to the baking sheet. Drizzle veggies with oil and season with spices; toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, tossing once, until veggies are tender and tomatoes start to burst, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, place almond milk, nutritional yeast, oil, arrowroot starch, Dijon, onion powder, and garlic powder in the reserved pot; whisk until smooth. Place the pot over medium heat and bring the sauce to a simmer, whisking occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, continue to cook, whisking constantly, until the sauce becomes thick and stretchy, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return drained pasta to the pot with the cheese sauce, add half of the basil (reserving the rest for serving), and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If needed, warm the mac & cheese over medium heat, stirring constantly, until heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mac & cheese between plates or bowls; top with roasted veggies and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Ketchup, you've been replaced. This mac & cheese packs a seriously delicious plant powered punch!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.39 kcal",
+    "carbohydrateContent": "80.32 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.11 g",
+    "fiberContent": "11.51 g",
+    "proteinContent": "25.54 g",
+    "saturatedFatContent": "2.93 g",
+    "sodiumContent": "100.2 mg",
+    "sugarContent": "9.94 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.9 g"
+  }
+}

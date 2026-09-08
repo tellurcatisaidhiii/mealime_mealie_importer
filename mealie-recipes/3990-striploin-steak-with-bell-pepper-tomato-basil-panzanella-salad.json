@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Striploin Steak with Bell Pepper, Tomato & Basil Panzanella Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/striploin-steak-bell-pepper-tomato-basil-panzanella-salad/3990",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/574/presentation_62c40825-63a2-44b0-8c1b-df500b758057.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 small pkg fresh basil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "½ tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 whole grain buns or rolls",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the garlic, add olive oil, red wine vinegar, Dijon, salt, and pepper; whisk together and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stems, seeds, and membranes. Large dice the peppers (cut into ¾-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the buns into 1-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and the bread cubes. Cook, tossing occasionally, until the bread is crisp and lightly browned, 4 to 6 minutes. Once done, transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bread cubes have been transferred, increase the heat to medium-high. Once heated, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the steak has been transferred, add the bell peppers to the skillet. Cook, tossing occasionally, until just tender, 3 to 4 minutes. Once done, return to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes crosswise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bell peppers and bread to the salad bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the steak against the grain into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the steak strips and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks",
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.84 kcal",
+    "carbohydrateContent": "19.99 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "40.9 g",
+    "fiberContent": "4.35 g",
+    "proteinContent": "40.92 g",
+    "saturatedFatContent": "14.71 g",
+    "sodiumContent": "185.5 mg",
+    "sugarContent": "9.68 g",
+    "transFatContent": "1.55 g",
+    "unsaturatedFatContent": "3.23 g"
+  }
+}

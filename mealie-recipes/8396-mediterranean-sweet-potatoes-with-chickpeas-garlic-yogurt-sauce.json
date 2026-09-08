@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Sweet Potatoes with Chickpeas & Garlic-Yogurt Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-sweet-potatoes-chickpeas-garlic-yogurt-sauce/8396",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/948/presentation_f55a17a5-ebd1-495a-975e-00264dbbe3ef.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "2 lemons",
+    "2 pints grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp cumin",
+    "½ tsp coriander",
+    "½ tsp paprika",
+    "½ tsp cinnamon",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "1 tsp dill",
+    "3 tbsp water",
+    "cinnamon, ground",
+    "coriander, ground",
+    "cumin, ground",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large sheet pan with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and cut sweet potatoes lengthwise into 4-6 wedges each, depending on size, then transfer to the sheet pan. Drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread wedges out in an even layer, then place in the oven and bake for 10 minutes, until potatoes begin to soften slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place drained chickpeas in the bowl with the lemon juice; add oil and spices. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove sweet potatoes from the oven and flip using tongs. Sprinkle chickpeas (and any leftover seasoning) over the sweet potatoes in an even layer and return to the oven. Bake until chickpeas become crispy and potatoes can be pierced easily with a fork, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate the zest from remaining lemon into a small bowl, then juice into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lemon zest and juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt and spices to the bowl and whisk to combine the sauce. Add 2-3 tablespoons cold water, if needed, to reach drizzling consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide potatoes and chickpeas between plates. Top with tomatoes, parsley, and garlic-yogurt sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "521.32 kcal",
+    "carbohydrateContent": "86.04 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "12.48 g",
+    "fiberContent": "17.47 g",
+    "proteinContent": "20.83 g",
+    "saturatedFatContent": "1.57 g",
+    "sodiumContent": "434.08 mg",
+    "sugarContent": "16.65 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.3 g"
+  }
+}

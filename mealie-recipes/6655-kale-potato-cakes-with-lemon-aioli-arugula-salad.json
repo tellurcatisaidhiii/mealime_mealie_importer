@@ -1,0 +1,181 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kale-Potato Cakes with Lemon Aioli & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kale-potato-cakes-lemon-aioli-arugula-salad/6655",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/758/presentation_a6b0c41d-ad22-476e-a0d8-09dc3d69fd9f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "1 bunch kale",
+    "1 small bunch green onions (scallions)",
+    "2 (5 oz) pkgs baby arugula",
+    "2 lemons",
+    "1 pint grape tomatoes",
+    "4 cloves garlic",
+    "2 tsp salt",
+    "½ (8 oz) block mozzarella cheese",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp pure maple syrup",
+    "4 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "½ cup mayonnaise",
+    "1 tsp garlic powder",
+    "½ tsp paprika",
+    "2 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and chop the potatoes into 1-inch cubes; peel and smash the garlic (press firmly with the flat side of a knife or bottom of a pot)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the potatoes and garlic in a medium saucepan, season with salt, and cover with water. Cover with a lid and place on the stove at high heat; bring the water to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold leaves of kale in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potato water comes to a boil, uncover, turn down to medium, and cook until potatoes are almost done, 8 minutes. Add kale to the pot and cook 2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate the zest from the lemons and transfer to a small bowl, then juice the lemons into a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, maple syrup, Dijon, salt, and pepper to the salad bowl with the lemon juice; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and add them to the bowl with the dressing. Chop green onions into ¼-inch pieces, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once potatoes and kale are done, drain and return to the pot. Cook, shaking the pan occasionally, over medium-low heat until dry, about 2 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a potato masher or fork, mash potato and kale until almost smooth, with a few small chunks remaining. Add bread crumbs, cheese, egg, green onions, Dijon, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add mayonaise, garlic powder, and paprika to the small bowl with the lemon zest and mix to make the aioli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot add oil. Using a ⅓ measuring cup for each cake, drop potato mixture into the pan, pressing to make ½-inch thick rounds. Cook 3 minutes on each side, until crisp and golden; set aside. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss arugula with salad dressing and tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide potato cakes and salad between plates. Serve with aioli and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.65 kcal",
+    "carbohydrateContent": "62.66 g",
+    "cholesterolContent": "122.53 mg",
+    "fatContent": "42.53 g",
+    "fiberContent": "9.71 g",
+    "proteinContent": "19.17 g",
+    "saturatedFatContent": "11.33 g",
+    "sodiumContent": "408.17 mg",
+    "sugarContent": "14.96 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "15.12 g"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Savory Cottage Cheese with Cucumber, Tomato & Sesame Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/savory-cottage-cheese-cucumber-tomato-sesame-seeds/25994",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2927/presentation_2ec44094-5949-4ad3-8d01-7398e3ee4f4c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT8M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "3 cups cottage cheese",
+    "4 tsp extra virgin olive oil",
+    "2 tsp sesame seeds",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes lengthwise. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and medium dice cucumber. Add to the bowl with the tomatoes and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cottage cheese, tomato, and cucumber between bowls. Drizzle with oil, then sprinkle with sesame seeds, salt, and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "241.68 kcal",
+    "carbohydrateContent": "11.52 g",
+    "cholesterolContent": "28.96 mg",
+    "fatContent": "13.09 g",
+    "fiberContent": "1.93 g",
+    "proteinContent": "20.39 g",
+    "saturatedFatContent": "3.75 g",
+    "sodiumContent": "542.64 mg",
+    "sugarContent": "7.67 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.18 g"
+  }
+}

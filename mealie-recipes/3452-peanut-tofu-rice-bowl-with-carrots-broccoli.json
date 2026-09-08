@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Tofu Rice Bowl with Carrots & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-tofu-rice-bowl-carrots-broccoli/3452",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/480/presentation_affaade0-e7e8-4236-9920-3aec18557a0d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) water",
+    "2 crowns broccoli",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "6 tbsp natural peanut butter",
+    "2 tbsp soy sauce",
+    "4 tbsp water",
+    "2 tsp honey",
+    "¼ tsp crushed red pepper",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water to the saucepan; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, drain and large dice the tofu (cut into ¾-inch cubes); place the cubes on paper towels or a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom, then add the ginger and cook until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tofu to the skillet and season with salt and pepper; cook, stirring occasionally, until golden brown, 8 to 10 minutes. Once done, remove skillet from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the broccoli heads into small, bite-sized florets and thinly slice the thicker stem portions; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Using a box grater, coarsely grate the carrots. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the tofu has been transferred, add the broccoli to the skillet and cook until slightly softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl (that will be used to make the dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and add to the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut butter, soy sauce, water, honey, and crushed red pepper to the garlic, and lime juice; whisk together until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange rice, tofu, broccoli, and carrots in a bowl, then drizzle with the peanut sauce, and sprinkle with the sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.1 kcal",
+    "carbohydrateContent": "62.71 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.57 g",
+    "fiberContent": "7.6 g",
+    "proteinContent": "30.09 g",
+    "saturatedFatContent": "8.78 g",
+    "sodiumContent": "90.05 mg",
+    "sugarContent": "9.46 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "5.47 g"
+  }
+}

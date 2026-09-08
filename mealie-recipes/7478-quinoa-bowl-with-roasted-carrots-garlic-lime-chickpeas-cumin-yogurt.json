@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Bowl with Roasted Carrots, Garlic-Lime Chickpeas & Cumin Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-bowl-roasted-carrots-garlic-lime-chickpeas-cumin-yogurt/7478",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/862/presentation_02932987-1a18-4794-a2cb-893d41e69310.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 medium carrots",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 limes",
+    "2 tsp extra virgin olive oil",
+    "4 tsp honey",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp chili powder",
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cups frozen corn",
+    "1 cup plain Greek yogurt",
+    "2 tsp cumin",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F and place the rack in the center position. Line a large sheet pan with parchment paper (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel carrots, cut in half lengthwise, and add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil and honey over carrots and sprinkle with spices. Place carrots in the oven and cook, until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave the parsley leaves off the stems; discard the stems and mince the leaves. Add to a medium bowl (reserving some for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Zest the limes and add both to the bowl with the parsley. Add salt, pepper, and oil; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Add to the lime zest mixture​, along with the corn, and toss to coat. Spread out on another baking sheet and place in the oven with the carrots for the last 5 minutes of cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl. Add yogurt, cumin, and salt; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa between bowls, add roasted carrots, chickpeas, and corn. Drizzle with cumin yogurt and top with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "600.54 kcal",
+    "carbohydrateContent": "95.54 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "15.19 g",
+    "fiberContent": "16.68 g",
+    "proteinContent": "27.82 g",
+    "saturatedFatContent": "1.99 g",
+    "sodiumContent": "430.1 mg",
+    "sugarContent": "19.24 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4 g"
+  }
+}

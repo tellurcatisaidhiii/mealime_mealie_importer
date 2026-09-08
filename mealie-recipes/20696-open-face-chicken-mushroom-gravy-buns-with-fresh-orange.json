@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open-Face Chicken & Mushroom Gravy Buns with Fresh Orange",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-face-chicken-mushroom-gravy-buns-fresh-orange/20696",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2380/presentation_82def2bd-2c6b-4b14-b8dc-77d51eee0466.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 tbsp butter, unsalted",
+    "1 lb ground chicken",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 tbsp all-purpose flour",
+    "16 fl oz (2 cups) whole milk",
+    "2 tsp Worcestershire sauce",
+    "2 oranges",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add mushrooms, chicken, and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour into the skillet; continue to cook, stirring constantly, until lightly golden, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk and Worcestershire to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to medium-low and continue to cook, stirring occasionally, until gravy has thickened, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the oranges, then cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide buns between plates and top with gravy; serve with orange wedges on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "A little play on biscuits and gravy, for a morning when you need something a little more hearty",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "501 kcal",
+    "carbohydrateContent": "41.53 g",
+    "cholesterolContent": "141.27 mg",
+    "fatContent": "20.98 g",
+    "fiberContent": "5.45 g",
+    "proteinContent": "39.95 g",
+    "saturatedFatContent": "8.02 g",
+    "sodiumContent": "376.71 mg",
+    "sugarContent": "18.89 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "3.73 g"
+  }
+}

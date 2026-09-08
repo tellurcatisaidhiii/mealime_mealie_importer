@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Chicken Katsu with Steamed Rice & Scallion-Cucumber-Apple Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-chicken-katsu-steamed-rice-scallion-cucumber-apple-slaw/10790",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1264/presentation_00e1f4c2-fba4-4fa3-bdf8-63e7fc0c24bf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 eggs",
+    "½ cup all-purpose flour",
+    "1 cup panko bread crumbs",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp rice vinegar",
+    "4 tsp toasted sesame oil",
+    "2 tsp honey",
+    "⅛ tsp salt",
+    "2 English cucumbers",
+    "2 Granny Smith apples",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp ketchup",
+    "4 tsp Worcestershire sauce",
+    "4 tsp brown sugar",
+    "1 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a baking sheet with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, whisk the eggs. Place flour and bread crumbs on two separate plates."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dredge chicken fillets in flour, shake off excess, then dip into the bowl with the egg. Let the excess drip off, then dredge the chicken fillets in the bread crumbs, pressing to adhere. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake for 12 minutes. Increase oven temperature to 450°F and continue to bake until the crust is golden brown and the chicken is cooked through, 4-6 minutes more. Watch carefully because the bread crumbs can burn quickly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic; place in a large bowl along with vinegar, oil, honey, and salt. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumbers; thinly slice into match-like sticks. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Core, quarter, and cut the apples into thin match-like sticks. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the green onions. Slice onions lengthwise into long, thin strips, then cut crosswise into bite-sized pieces. Add to the bowl and toss to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the katsu sauce by whisking together ketchup, Worcestershire, sugar, and sesame seeds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, chicken, and slaw between bowls and drizzle with katsu sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Japanese",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.51 kcal",
+    "carbohydrateContent": "91.26 g",
+    "cholesterolContent": "206.01 mg",
+    "fatContent": "13.28 g",
+    "fiberContent": "6.48 g",
+    "proteinContent": "50.01 g",
+    "saturatedFatContent": "2.75 g",
+    "sodiumContent": "356.99 mg",
+    "sugarContent": "23.34 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.84 g"
+  }
+}

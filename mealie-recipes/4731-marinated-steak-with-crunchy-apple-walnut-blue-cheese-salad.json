@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Marinated Steak with Crunchy Apple, Walnut & Blue Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/marinated-steak-crunchy-apple-walnut-blue-cheese-salad/4731",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/706/presentation_b9116487-9362-4a8b-8d3e-d2c743792586.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 lemons",
+    "1 head romaine lettuce",
+    "2 Granny Smith apples",
+    "2 cloves garlic",
+    "2 tbsp soy sauce",
+    "2 tbsp white wine vinegar",
+    "2 tsp Worcestershire sauce",
+    "1 tsp Dijon mustard",
+    "1 tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "¼ cup plain Greek yogurt",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "4 tsp water",
+    "2 tsp white wine vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "½ cup walnuts",
+    "4 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into the bowl with the garlic; add soy sauce, vinegar, Worcestershire, Dijon, and pepper. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak in the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; transfer to another medium bowl along with yogurt, blue cheese, water, vinegar, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine into bite-sized pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and let rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter, core, and cut apples into matchsticks, add to the bowl with the romaine, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and steak between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.62 kcal",
+    "carbohydrateContent": "24.83 g",
+    "cholesterolContent": "125.71 mg",
+    "fatContent": "44.51 g",
+    "fiberContent": "6.72 g",
+    "proteinContent": "48.76 g",
+    "saturatedFatContent": "19.83 g",
+    "sodiumContent": "125.04 mg",
+    "sugarContent": "13.26 g",
+    "transFatContent": "1.55 g",
+    "unsaturatedFatContent": "7.71 g"
+  }
+}

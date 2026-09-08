@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Cottage Cheese \"Nacho\" Dip with Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-cottage-cheese-nacho-dip-tortilla-chips/30416",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3390/presentation_582a350d-f854-49c2-9fbf-a32219fd747e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "1 lime",
+    "1 ½ cups cottage cheese",
+    "⅔ cup shredded cheese, Mexican blend",
+    "1 cup salsa",
+    "1 ½ tsp chili powder",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lime into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cottage cheese, shredded cheese, salsa, and chili powder to the blender. Blend on high for several minutes until smooth, scraping down the sides of the blender as needed. Add water, 1 tablespoon at a time, if needed, to reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide dip between bowls and serve with tortilla chips on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "silicone spatula"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Tex-Mex",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "331.44 kcal",
+    "carbohydrateContent": "31.87 g",
+    "cholesterolContent": "32.09 mg",
+    "fatContent": "15.65 g",
+    "fiberContent": "3.8 g",
+    "proteinContent": "17.62 g",
+    "saturatedFatContent": "5.43 g",
+    "sodiumContent": "1213.06 mg",
+    "sugarContent": "3.12 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.95 g"
+  }
+}

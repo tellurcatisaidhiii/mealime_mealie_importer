@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai-Style Omelet (Kai Jeow) with Spicy Cucumber-Herb Salad & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-style-omelet-kai-jeow-spicy-cucumber-herb-salad-rice/14971",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1766/presentation_70d11675-82ad-40f5-94d3-98a9e7d3d5ee.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 English cucumbers",
+    "2 red chili peppers",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp toasted sesame oil",
+    "4 tsp rice vinegar",
+    "2 tsp fish sauce",
+    "2 tsp brown sugar",
+    "¼ tsp salt",
+    "12 eggs",
+    "4 tsp fish sauce",
+    "1 ½ tsp toasted sesame oil",
+    "1 ½ tbsp toasted sesame oil",
+    "4 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, fish sauce, sugar, and salt in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and halve cucumbers lengthwise; cut crosswise into thin half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the chili peppers into rounds; add to the bowl with the cucumber. (Be careful with chili peppers; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; pick mint leaves off the stems. Discard stems, roughly chop the leaves, and add to the bowl. Stir to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into the bowl with the green onions. Add fish sauce and whisk to combine the egg batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add one-quarter of the egg batter (a scant 1 cup per omelet) to the skillet and swirl to cover the bottom. As eggs begin to set, use a spatula to pull the cooked edges towards the center. Then tilt the skillet, allowing the uncooked egg to move to the edges. Cook until set, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold the omelet in half and remove to a plate; cut in half. Loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat and add more oil (1½ teaspoons per omelet). Repeat with remaining egg batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, salad, and omelets between plates. Spoon chili-garlic sauce over the omelets and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Kai Jeow is a popular street food in Thailand where it is loved for it's comforting flavors and quick assembly. The omelette incorporates fish sauce for extra flavor and is fried to golden perfection in toasted sesame oil.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.83 kcal",
+    "carbohydrateContent": "53.58 g",
+    "cholesterolContent": "491.04 mg",
+    "fatContent": "27.91 g",
+    "fiberContent": "4.62 g",
+    "proteinContent": "25.46 g",
+    "saturatedFatContent": "6.49 g",
+    "sodiumContent": "249.02 mg",
+    "sugarContent": "8.37 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "8.69 g"
+  }
+}

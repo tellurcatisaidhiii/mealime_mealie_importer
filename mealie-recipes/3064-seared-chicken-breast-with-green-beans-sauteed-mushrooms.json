@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Chicken Breast with Green Beans & Sautéed Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-chicken-breast-green-beans-sauteed-mushrooms/3064",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/436/presentation_a80988b4-9e04-41f6-b1f2-94d049dda763.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb green beans",
+    "1 lb white mushrooms",
+    "1 lemon",
+    "2 shallots",
+    "4 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green beans; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off the mushroom stem ends, then quarter the mushrooms lengthwise from cap to stem (you may need to cut them further if the mushrooms are large). Transfer everything to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic and add to the bowl with the shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the chicken with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is heated, add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the skillet and cook until it is cooked through and golden brown, 2 to 3 minutes per side. Once done, transfer the chicken to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add more butter to the skillet, followed by the shallot, garlic, and mushrooms; season with salt and pepper. Cook, stirring occasionally, until the mushrooms have softened, 5 to 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, season with salt and add in the green beans. Cook the beans until they are bright green and tender-crisp, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beans are cooked, drain them in a colander and rinse under cold water to stop the cooking process. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add additional butter and the lemon juice to the skillet. Stir together, scraping up any browned bits from the bottom of the skillet, until the butter has melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the chicken and green beans on a plate and spoon the lemon butter and sautéed mushrooms over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "453.74 kcal",
+    "carbohydrateContent": "20.29 g",
+    "cholesterolContent": "169.93 mg",
+    "fatContent": "22.56 g",
+    "fiberContent": "6.49 g",
+    "proteinContent": "45.74 g",
+    "saturatedFatContent": "12.05 g",
+    "sodiumContent": "99.27 mg",
+    "sugarContent": "9.24 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "1.77 g"
+  }
+}

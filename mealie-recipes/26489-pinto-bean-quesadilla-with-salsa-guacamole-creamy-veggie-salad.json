@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pinto Bean Quesadilla with Salsa, Guacamole & Creamy Veggie Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pinto-bean-quesadilla-salsa-guacamole-creamy-veggie-salad/26489",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3002/presentation_f9d9f1d2-a3c6-43e7-9675-9ff58bd093a1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (15 oz) cans pinto beans",
+    "4 large flour tortillas",
+    "1 ⅓ cups shredded cheese, Mexican blend",
+    "1 tsp chili powder",
+    "4 tsp butter, unsalted",
+    "1 English cucumber",
+    "1 (10 oz) bag shredded carrots",
+    "¼ cup ranch dressing",
+    "½ tsp chili powder",
+    "¼ tsp salt",
+    "⅔ cup salsa",
+    "⅔ cup guacamole"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, lay tortillas on a flat surface and divide beans and cheese between them, arranging on one half of each tortilla. Season with chili powder, then fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and halve cucumber lengthwise, then cut crosswise into thin half-moons. Place in a medium bowl along with carrots, dressing, additional chili powder, and salt. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates; serve with salsa, guacamole, and salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.73 kcal",
+    "carbohydrateContent": "77.85 g",
+    "cholesterolContent": "49.47 mg",
+    "fatContent": "32.71 g",
+    "fiberContent": "15.66 g",
+    "proteinContent": "26.09 g",
+    "saturatedFatContent": "11.94 g",
+    "sodiumContent": "1744.23 mg",
+    "sugarContent": "9.56 g",
+    "transFatContent": "0.94 g",
+    "unsaturatedFatContent": "6.49 g"
+  }
+}

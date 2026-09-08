@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Shrimp Scampi\" Pita Pizza with Cucumber, Bell Pepper & Romaine Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-scampi-pita-pizza-cucumber-bell-pepper-romaine-salad/21875",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2492/presentation_d3d3a52b-8a11-4461-bc93-49264cd32e6e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 red bell peppers",
+    "1 English cucumber",
+    "1 lemon",
+    "1 head romaine lettuce",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tbsp mayonnaise",
+    "2 tbsp white wine vinegar",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "2 shallots",
+    "2 cloves garlic",
+    "¼ cup butter, unsalted",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off stems; discard the stems and mince the leaves. Place half in a large bowl. (Set remaining parsley aside for the pizzas.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, vinegar, oregano, and salt to the bowl with the parsley. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince shallots and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add shrimp, shallot, garlic, salt, and pepper. Cook, stirring occasionally, until shrimp are opaque, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp are done, zest and juice lemon into the skillet. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange pitas on a large baking sheet pan. Top with shrimp and sauce from the skillet, then sprinkle with cheese. Place in the oven and bake until the cheese is melted, 4-5 minutes. Remove from oven and cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear lettuce into bite-sized pieces. Add to the bowl with the dressing and veggies; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizzas and salad between plates. Sprinkle pizzas with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "609.18 kcal",
+    "carbohydrateContent": "53.85 g",
+    "cholesterolContent": "272.25 mg",
+    "fatContent": "27.97 g",
+    "fiberContent": "11.24 g",
+    "proteinContent": "39.88 g",
+    "saturatedFatContent": "12.88 g",
+    "sodiumContent": "1469.84 mg",
+    "sugarContent": "8.12 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "5.4 g"
+  }
+}

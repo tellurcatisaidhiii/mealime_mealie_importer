@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Chicken with Cranberry & Pistachio Quinoa Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-chicken-cranberry-pistachio-quinoa-salad/4335",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/644/presentation_1400fa86-5db2-4e39-8744-221a13e05ca5.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "½ cup pistachios, unsalted",
+    "2 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "1 (5 oz) pkg baby spinach",
+    "¼ cup dried cranberries",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine the quinoa and broth; bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the pistachios and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the quinoa for 15 minutes. Once done, remove the quinoa from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season the cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pistachios to the skillet; cook, stirring frequently, until the nuts are toasted and fragrant, 3 to 5 minutes. Return to the small bowl and wipe out the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pistachios have been transferred, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken cutlets in the skillet; cook until they are golden brown on the outside and cooked through in the center, 2 to 4 minutes per side. Once done, transfer to a plate and cover with foil to keep warm. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the quinoa and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add olive oil to the skillet followed by the garlic, spinach, cooked quinoa, pistachios, and cranberries. Season with salt and pepper and cook for 1 to 2 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the quinoa salad and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "562.1 kcal",
+    "carbohydrateContent": "41.58 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "21.69 g",
+    "fiberContent": "5.85 g",
+    "proteinContent": "51.14 g",
+    "saturatedFatContent": "3.29 g",
+    "sodiumContent": "146.56 mg",
+    "sugarContent": "9.04 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.17 g"
+  }
+}

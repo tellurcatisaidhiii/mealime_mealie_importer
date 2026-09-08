@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy \"French Onion\" Beef & Potato Skillet with Sautéed Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-french-onion-beef-potato-skillet-sauteed-spinach/21779",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2485/presentation_040f6d17-0a4f-45f0-8017-0d42b9010a98.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "1 tsp salt",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "4 tsp butter, unsalted",
+    "1 ½ lb lean ground beef",
+    "1 tsp thyme, dried",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "6 fl oz (¾ cup) chicken or vegetable broth",
+    "4 tsp Worcestershire sauce",
+    "2 (5 oz) pkgs baby spinach",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter potatoes; place in a large pot, along with salt, and cover with hot water (from the tap). Bring to a boil, reduce heat to low, and simmer until fork-tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and slice onions crosswise into thin half-moons. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add onion and garlic to the skillet; cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to the skillet. Cook, breaking the meat apart with a spoon, until browned and crumbly 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef is cooking, coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and add to the skillet with the beef and onions. Gently crush some of the potatoes using a fork or potato masher. Add broth and Worcestershire to the skillet and stir to combine. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle mozzarella over the beef and potatoes. Place skillet in the oven and bake until the mozzarella is melted and golden, 7-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the spinach. (Skip this step if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pot to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add additional butter and swirl to coat the bottom. Add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Season with salt and pepper, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide beef-potato skillet and spinach between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "French onion soup but make it a skillet dinner - done!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.74 kcal",
+    "carbohydrateContent": "37.54 g",
+    "cholesterolContent": "158.71 mg",
+    "fatContent": "40.45 g",
+    "fiberContent": "6.75 g",
+    "proteinContent": "44.56 g",
+    "saturatedFatContent": "18.59 g",
+    "sodiumContent": "449.44 mg",
+    "sugarContent": "5.55 g",
+    "transFatContent": "1.94 g",
+    "unsaturatedFatContent": "1.51 g"
+  }
+}

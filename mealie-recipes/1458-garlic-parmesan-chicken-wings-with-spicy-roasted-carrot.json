@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic Parmesan Chicken Wings with Spicy Roasted Carrot ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-parmesan-chicken-wings-spicy-roasted-carrot/1458",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/133/presentation_2f58631d-53c1-49fd-962d-1bb94a11e0d7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 tsp oregano",
+    "1 tsp thyme",
+    "½ tsp cumin",
+    "½ tsp salt",
+    "2 lb chicken wings, split with tips removed",
+    "about 2 tbsp virgin coconut oil",
+    "8 medium carrots",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp cayenne pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 cloves garlic",
+    "1 oz Parmesan cheese",
+    "cumin, ground",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, mix together oregano, thyme, cumin, and salt. Add chicken wings and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken wings and brown on both sides, 2-3 minutes per side. Reduce heat to medium-low and cook, occasionally flipping, until cooked through, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry carrots; trim ends and thinly slice, using a mandoline or knife, into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Brush a sheet pan with oil to prevent sticking. Transfer carrots to sheet. Drizzle with oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread out in a single layer and place in the oven. Bake until crispy, 10-12 minutes. Watch carefully because they can burn quickly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems, discard the stems and mince the leaves. Peel and mince garlic. Grate ¼ cup of Parmesan. In a large bowl, mix together parsley, garlic, Parmesan, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken wings to bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken wings and carrots on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "478.01 kcal",
+    "carbohydrateContent": "14.35 g",
+    "cholesterolContent": "161.31 mg",
+    "fatContent": "34.63 g",
+    "fiberContent": "4.22 g",
+    "proteinContent": "29.04 g",
+    "saturatedFatContent": "13.88 g",
+    "sodiumContent": "212.47 mg",
+    "sugarContent": "6.03 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "5.11 g"
+  }
+}

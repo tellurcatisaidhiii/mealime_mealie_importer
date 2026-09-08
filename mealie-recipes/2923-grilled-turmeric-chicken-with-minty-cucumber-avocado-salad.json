@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Turmeric Chicken with Minty Cucumber-Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-turmeric-chicken-minty-cucumber-avocado-salad/2923",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/370/presentation_40756de7-e163-471d-97ce-38d9256044e1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ cups plain Greek yogurt",
+    "1 lemon",
+    "2 tsp turmeric",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken breasts, boneless skinless",
+    "2 English cucumbers",
+    "2 avocados",
+    "1 small pkg fresh mint",
+    "2 shallots",
+    "2 tbsp virgin coconut oil",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, combine and mix together the yogurt, lemon juice, turmeric, cumin, salt, and pepper. Transfer half of the yogurt mixture to another large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board; cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in one of the bowls and coat in the yogurt mixture; set aside for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the cucumber ends; small dice the cucumbers and add to the other bowl of yogurt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out the flesh and discard the skins. Small dice the flesh and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan/skillet heats up, pick the mint leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl and toss the salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the chicken to a plate, wiping off excess marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill pan or skillet with coconut oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the grill pan or skillet; cook until cooked through and golden brown, 3 to 4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chicken and cucumber-avocado salad between four plates (or two plates and two lunch containers). Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.76 kcal",
+    "carbohydrateContent": "22.57 g",
+    "cholesterolContent": "170.15 mg",
+    "fatContent": "28.28 g",
+    "fiberContent": "9.89 g",
+    "proteinContent": "64.27 g",
+    "saturatedFatContent": "9.53 g",
+    "sodiumContent": "150.98 mg",
+    "sugarContent": "7.73 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.04 g"
+  }
+}

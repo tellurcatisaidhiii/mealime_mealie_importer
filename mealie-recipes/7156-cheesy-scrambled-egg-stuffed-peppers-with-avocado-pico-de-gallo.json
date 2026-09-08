@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Scrambled Egg Stuffed Peppers with Avocado & Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-scrambled-egg-stuffed-peppers-avocado-pico-de-gallo/7156",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/821/presentation_15e7c3bc-77ec-4412-b5bc-439a80434058.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 orange bell peppers",
+    "1 lime",
+    "1 small bunch cilantro",
+    "2 tomatoes",
+    "1 jalapeño pepper",
+    "1 avocado",
+    "1 shallot",
+    "½ tsp salt",
+    "8 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "½ (8 oz) block cheddar cheese",
+    "½ tsp oregano",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack in the center of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers lengthwise into thirds; remove and discard the stem, seeds, and white membrane. Transfer bell pepper pieces, skin-side down, onto a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Broil the peppers for 6-8 minutes, flipping them over with tongs halfway through cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems. Mince the leaves and add to the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallot; small dice the tomatoes. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño pepper lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely dice and add to the pico de gallo. Season with salt and stir to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with salt and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium heat. Add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reposition the bell pepper pieces, skin-side down, on the baking sheet. Divide the scrambled eggs among the bell pepper pieces and top with cheddar cheese and oregano. Place bell peppers under the broiler for 1 minute, or until the cheese has melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocado and remove pit. Thinly slice the flesh while still in the skin and then scoop out the slices using a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the bell peppers between dishes; top with pico de gallo and sliced avocado. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "430.16 kcal",
+    "carbohydrateContent": "18.41 g",
+    "cholesterolContent": "371.77 mg",
+    "fatContent": "31.68 g",
+    "fiberContent": "6.17 g",
+    "proteinContent": "21.37 g",
+    "saturatedFatContent": "13.08 g",
+    "sodiumContent": "328.24 mg",
+    "sugarContent": "9.64 g",
+    "transFatContent": "0.6 g",
+    "unsaturatedFatContent": "3.29 g"
+  }
+}

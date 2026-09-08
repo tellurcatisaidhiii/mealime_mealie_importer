@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fresh Corn \"Polenta\" with Fried Eggs & Goat Cheese-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fresh-corn-polenta-fried-eggs-goat-cheese-arugula-salad/10640",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1250/presentation_9b44fa2e-14c5-49f5-a6b9-22b01ad7543a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 ears corn",
+    "½ small bunch green onions (scallions)",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg baby arugula",
+    "1 tsp extra virgin olive oil",
+    "2 fl oz (¼ cup) heavy cream",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp red wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "8 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (4 oz) log goat cheese",
+    "2 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from corn. Using your hands, snap each ear in half. Working over a large bowl, coarsely grate corn off of the cob, catching all of the kernels and corn juices in the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add oil and swirl to coat the bottom. Add corn and its juices to the saucepan, along with cream, salt, and pepper. Cook, stirring frequently, until the corn is cooked and most of the liquid has evaporated, about 5 minutes. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan. Add to the saucepan with the corn and stir to combine the polenta. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place oil, vinegar, salt, and pepper in the reserved bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Cooking in batches if necessary, gently crack eggs into the skillet and season with salt and pepper. Cook until the tops of the whites are set but the yolks are still runny, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions; cut crosswise into ¼-inch pieces at an angle. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes. Add to the bowl along with the arugula and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta, eggs, and salad between plates. Top the salad with goat cheese and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "556.68 kcal",
+    "carbohydrateContent": "35.32 g",
+    "cholesterolContent": "370.37 mg",
+    "fatContent": "36.24 g",
+    "fiberContent": "4.89 g",
+    "proteinContent": "28.47 g",
+    "saturatedFatContent": "14.6 g",
+    "sodiumContent": "273.63 mg",
+    "sugarContent": "13.31 g",
+    "transFatContent": "0.55 g",
+    "unsaturatedFatContent": "4.12 g"
+  }
+}

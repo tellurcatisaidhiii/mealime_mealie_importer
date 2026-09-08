@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony White Bean-Arugula Salad with Prosciutto & Homemade Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-white-bean-arugula-salad-prosciutto-homemade-croutons/11054",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1286/presentation_e219faaa-b934-4b5a-b5a2-2b76c48f3f2b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 slices whole grain bread",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp Italian seasoning",
+    "¼ tsp garlic powder",
+    "2 lemons",
+    "1 pint grape tomatoes",
+    "2 (5 oz) pkgs baby arugula",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "½ tsp garlic powder",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "20 slices prosciutto",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut bread into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread cubes to the skillet and season with spices. Toast the bread, tossing occasionally, until croutons are golden brown, 6-7 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a large bowl. Add oil, Dijon, honey, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans, then add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear prosciutto into bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a vegetable peeler to shave the Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates. Top with croutons and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "609.15 kcal",
+    "carbohydrateContent": "56.23 g",
+    "cholesterolContent": "59.34 mg",
+    "fatContent": "27.49 g",
+    "fiberContent": "11.67 g",
+    "proteinContent": "40.18 g",
+    "saturatedFatContent": "8.26 g",
+    "sodiumContent": "1746.63 mg",
+    "sugarContent": "16.02 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "2.44 g"
+  }
+}

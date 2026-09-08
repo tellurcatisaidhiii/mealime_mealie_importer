@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple-Dijon Chicken Drumsticks with Lemony Dill, Kale & Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-dijon-chicken-drumsticks-lemony-dill-kale-cabbage-slaw/26423",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2994/presentation_1bde695c-492b-4d6e-a2ff-411966150129.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp pure maple syrup",
+    "4 tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 ½ lb chicken drumsticks",
+    "2 lemons",
+    "1 bunch kale",
+    "1 medium head napa cabbage",
+    "1 small bunch fresh dill",
+    "3 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, maple syrup, Dijon, salt, and pepper in a large baking dish; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, add to the baking dish with the marinade, and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven (it doesn't have to be fully heated) and bake, turning halfway through, until chicken is cooked through, 25-30 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into a large bowl. Add oil, salt, and pepper, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise. Add to the bowl. Using your hands, massage the greens with the dressing until wilted, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the dill leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl and toss to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.48 kcal",
+    "carbohydrateContent": "20.64 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "44.37 g",
+    "fiberContent": "3.85 g",
+    "proteinContent": "55.72 g",
+    "saturatedFatContent": "9.51 g",
+    "sodiumContent": "344.05 mg",
+    "sugarContent": "10.39 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "7.75 g"
+  }
+}

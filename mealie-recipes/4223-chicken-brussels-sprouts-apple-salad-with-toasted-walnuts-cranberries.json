@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Brussels Sprouts & Apple Salad with Toasted Walnuts & Cranberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-brussels-sprouts-apple-salad-toasted-walnuts-cranberries/4223",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/623/presentation_82134890-aacc-4c94-beb7-22a7c267e873.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb brussels sprouts",
+    "2 Gala apples",
+    "½ cup walnuts",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 shallots",
+    "¼ cup dried cranberries",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "1 tsp honey",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken breasts dry with paper towels and place on a plate; rub with olive oil and season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the walnuts to the skillet and toast, stirring frequently, until fragrant and lightly browned, 2 to 3 minutes. Transfer to a bowl. Wipe out the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the walnuts have been transferred, reduce the heat to medium and place the chicken breasts in the skillet; cook until the chicken is golden brown and cooked through (check doneness with a thermometer or cut into the chicken with a knife), 6 to 8 minutes per side. Once done, transfer the chicken to plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, trim off and discard the stems ends of the Brussels sprouts, then remove the outer layer of leaves; halve the sprouts lengthwise, then thinly slice crosswise. Transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add the Brussels sprouts and shallots to the skillet; cook, stirring frequently, until softened, 3 to 4 minutes. Once done, transfer back to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sprouts cook, quarter the apples lengthwise, then cut out the core and stem from each section; large dice the apples into ¾-inch cubes and transfer to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the toasted walnuts and dried cranberries to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and whisk together olive oil, vinegar, honey, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When cool enough to handle, large dice the chicken breasts into ¾-inch cubes. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the salad and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.94 kcal",
+    "carbohydrateContent": "39.98 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "37.11 g",
+    "fiberContent": "10.52 g",
+    "proteinContent": "46.62 g",
+    "saturatedFatContent": "5.14 g",
+    "sodiumContent": "124.03 mg",
+    "sugarContent": "21.05 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "9.49 g"
+  }
+}

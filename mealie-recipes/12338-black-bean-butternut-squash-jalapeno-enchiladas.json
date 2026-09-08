@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean, Butternut Squash & Jalapeño Enchiladas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-butternut-squash-jalapeno-enchiladas/12338",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1448/presentation_7a449dd2-c6ca-44ca-8389-e55bd2fa99aa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small butternut squash",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 jalapeño peppers",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp chili powder",
+    "1 tsp salt",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp cayenne pepper",
+    "½ tsp cumin",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp all-purpose flour",
+    "2 (8 oz) cans tomato sauce",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "2 tbsp chili powder",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 tsp cumin",
+    "½ tsp oregano",
+    "1 (15 oz) can black beans",
+    "1 (8 oz) block mozzarella cheese",
+    "½ cup plain Greek yogurt",
+    "8 small flour tortillas",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and peel the butternut squash; halve and remove seeds with a spoon. Small dice squash and place in a medium bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; peel and mince garlic. Add both to the bowl with the squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter jalapeños lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and spices to the pot; cook, stirring occasionally, until squash is fork-tender, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, measure oil into a medium saucepan and place over medium-high heat. Once the oil is hot, whisk in the flour; continuing to whisk, cook the flour until lightly golden, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly whisk in tomato sauce, broth, and spices. Bring to a boil, then reduce heat and simmer until thickened, 4-5 minutes. Remove enchilada sauce from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans. Grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, half the cheese (reserving the rest for later), and yogurt to the pot with the veggies. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread a thin layer of the enchilada sauce over the bottom of a medium baking dish; set remaining sauce aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide vegetable mixture evenly between them; roll up and place, seam-side down, in the baking dish. Top with remaining sauce and cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place enchiladas in the oven and bake until the cheese is melted, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide enchiladas between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.14 kcal",
+    "carbohydrateContent": "79.49 g",
+    "cholesterolContent": "46.36 mg",
+    "fatContent": "30.57 g",
+    "fiberContent": "16.93 g",
+    "proteinContent": "32.01 g",
+    "saturatedFatContent": "10.49 g",
+    "sodiumContent": "1050.36 mg",
+    "sugarContent": "12.73 g",
+    "transFatContent": "1.03 g",
+    "unsaturatedFatContent": "3.63 g"
+  }
+}

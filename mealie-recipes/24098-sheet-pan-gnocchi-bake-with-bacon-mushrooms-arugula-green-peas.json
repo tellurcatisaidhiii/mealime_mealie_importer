@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Gnocchi Bake with Bacon, Mushrooms, Arugula & Green Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-gnocchi-bake-bacon-mushrooms-arugula-green-peas/24098",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2697/presentation_0b31eee5-8bc6-42d9-8c55-28bc8f89b66d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb cremini mushrooms",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "8 slices bacon",
+    "2 (16 oz) pkgs potato gnocchi",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp Dijon mustard",
+    "4 tsp white wine vinegar",
+    "4 tsp Worcestershire sauce",
+    "2 tsp honey",
+    "1 (5 oz) pkg baby arugula",
+    "1 ½ cups frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter mushrooms. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into thin strips. Peel and mince garlic. Add both to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice bacon and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi, oil, and spices to the bowl. Stir to combine, divide between two baking sheet pans, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until gnocchi is golden brown and bacon is crispy, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place Dijon, vinegar, Worcestershire, and honey in a small bowl. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the gnocchi is done, remove from the oven. Divide the sauce, arugula, and peas between the baking sheets; stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheets to the oven and continue to roast until arugula is wilted and peas are warmed through, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi bake between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This rich and earthy gnocchi bake is guaranteed to be a crowd pleaser. We recommend making extra for seconds!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.75 kcal",
+    "carbohydrateContent": "62.85 g",
+    "cholesterolContent": "74.26 mg",
+    "fatContent": "41.93 g",
+    "fiberContent": "7.29 g",
+    "proteinContent": "20.95 g",
+    "saturatedFatContent": "17 g",
+    "sodiumContent": "1183.5 mg",
+    "sugarContent": "13.84 g",
+    "transFatContent": "0.65 g",
+    "unsaturatedFatContent": "5.14 g"
+  }
+}

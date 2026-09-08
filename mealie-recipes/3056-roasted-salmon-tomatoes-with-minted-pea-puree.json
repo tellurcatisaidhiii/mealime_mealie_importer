@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Salmon & Tomatoes with Minted Pea Puree",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-salmon-tomatoes-minted-pea-puree/3056",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/431/presentation_0902df20-9047-4cd9-9a99-c1a7654b3f51.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 tomatoes",
+    "1 small pkg fresh mint",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "4 tbsp butter, unsalted",
+    "4 cups frozen peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each of the tomatoes into 8 wedges; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the tomatoes with olive oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon dry with paper towels and place, skin-side down, on a baking sheet (that is also big enough to hold the tomatoes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rub the salmon with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the tomatoes to the baking sheet and arrange in a single layer around the salmon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sheet in the oven; cook until the salmon is cooked through, 10 to 12 minutes, and the tomatoes are tender, 12 to 15 minutes. Remove the salmon from the oven once it is done and continue to cook the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince (or press) the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is heated, add butter and the garlic. Cook until the butter has melted and the garlic is fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peas to the saucepan and mix with the butter; cook until the peas are warmed through but still bright green, 4 to 6 minutes. Once done, remove the saucepan from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the peas cook, pick the mint leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the minced mint to the peas and season with salt and pepper. Mash the peas with an immersion blender, potato masher, or fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the minted pea purée, salmon, and tomatoes on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "575.01 kcal",
+    "carbohydrateContent": "27.38 g",
+    "cholesterolContent": "107.05 mg",
+    "fatContent": "31.58 g",
+    "fiberContent": "8.93 g",
+    "proteinContent": "45.99 g",
+    "saturatedFatContent": "10.84 g",
+    "sodiumContent": "237.52 mg",
+    "sugarContent": "11.71 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "5.2 g"
+  }
+}

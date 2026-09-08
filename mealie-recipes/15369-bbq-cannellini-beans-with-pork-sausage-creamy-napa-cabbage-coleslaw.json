@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Cannellini Beans with Pork Sausage & Creamy Napa Cabbage Coleslaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-cannellini-beans-pork-sausage-creamy-napa-cabbage-coleslaw/15369",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1800/presentation_56965cae-5ccb-4fdb-b1d2-8f87287abf13.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "¼ cup plain Greek yogurt",
+    "3 tbsp mayonnaise",
+    "2 tbsp apple cider vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp brown sugar",
+    "1 tsp onion powder",
+    "¾ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork sausages",
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "1 medium yellow onion",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 tsp extra virgin olive oil",
+    "¾ cup water",
+    "¼ cup ketchup",
+    "4 tsp apple cider vinegar",
+    "4 tsp brown sugar",
+    "1 tbsp Worcestershire sauce",
+    "1 tsp Dijon mustard",
+    "½ tsp paprika",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place in a large bowl along with yogurt, mayo, vinegar, Dijon, sugar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange sausages on a baking sheet pan and place in the oven (it doesn't have to be fully heated); bake, flipping once, until sausages are golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry cabbage. Trim off and discard the root end, halve lengthwise, then thinly slice crosswise; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and coarsely grate carrots; add to to the bowl and toss to combine the slaw. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic. Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic and onion; cook, stirring often, until starting to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place water, ketchup, vinegar, sugar, Worcestershire, Dijon, and spices in a small bowl; whisk to combine the BBQ sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and BBQ sauce to the skillet. Continue to cook, stirring often, until liquid has reduced to a saucy consistency, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into rounds. Add to the skillet with the beans, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide slaw, beans, and sausage between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Just like your mama used to make it",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.94 kcal",
+    "carbohydrateContent": "55.86 g",
+    "cholesterolContent": "84.06 mg",
+    "fatContent": "39.03 g",
+    "fiberContent": "11.75 g",
+    "proteinContent": "33.86 g",
+    "saturatedFatContent": "10.42 g",
+    "sodiumContent": "1212.96 mg",
+    "sugarContent": "21.97 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "9.03 g"
+  }
+}

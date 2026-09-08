@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp & Zucchini Coconut Curry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-zucchini-coconut-curry-basmati-rice/4036",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/594/presentation_3a91b0e3-606e-49b9-98dd-8147fc20f664.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "2 cups water",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 medium zucchini squash",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "2 tsp curry powder",
+    "1 tsp turmeric",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (13.5 fl oz) can coconut milk",
+    "2 tsp fish sauce",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water until there are no more ice chunks. Then, lay them out on a clean towel or paper towels and pat dry. If using fresh shrimp, skip the first step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the pan; cook, stirring frequently, until slightly softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, trim off and discard the ends of the zucchini; quarter the zucchini lengthwise, then slice crosswise into ¼-inch-thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchini to the pan; cook, stirring occasionally, until slightly softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the zucchini cooks, trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger. Add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, ginger, curry powder, turmeric, salt, and pepper to the pan; cook, stirring, until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the coconut milk, and fish sauce to the pan; bring to a boil, then reduce the heat to medium-low and cook for 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shrimp and ¾ of the cilantro (save the rest for garnishing) to the pan; cook until the shrimp are opaque and pink, 3 to 4 minutes, then remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice between bowls, top with the shrimp and zucchini curry, and garnish with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.83 kcal",
+    "carbohydrateContent": "56.3 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "26.18 g",
+    "fiberContent": "5.21 g",
+    "proteinContent": "31.68 g",
+    "saturatedFatContent": "21.24 g",
+    "sodiumContent": "1005.43 mg",
+    "sugarContent": "10.81 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.1 g"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Pear, Walnut & Blue Cheese Toasts with Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-pear-walnut-blue-cheese-toasts-honey/8910",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1026/presentation_5ed9b12a-f8b8-4973-a852-a6d82a121af2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "8 slices whole grain bread",
+    "⅔ cup walnuts",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "2 pears",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high; position rack under the broiler. Line a large baking sheet pan with aluminum foil (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread slices on the baking sheet. Place in the oven and broil, flipping halfway through, 2-3 minutes, or until toasted. Remove toast from the oven and set aside. (Keep the broiler on.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop walnuts and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add blue cheese to the bowl with the walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and medium dice the pears; transfer to the bowl with the walnuts and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top each piece of toast with equal portions of walnut mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until walnuts are toasted and the cheese becomes bubbly, 1-2 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toasts between dishes, drizzle with honey, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "442.51 kcal",
+    "carbohydrateContent": "49.74 g",
+    "cholesterolContent": "21.19 mg",
+    "fatContent": "21.35 g",
+    "fiberContent": "7.73 g",
+    "proteinContent": "16.89 g",
+    "saturatedFatContent": "6.78 g",
+    "sodiumContent": "292.99 mg",
+    "sugarContent": "17.91 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "9.19 g"
+  }
+}

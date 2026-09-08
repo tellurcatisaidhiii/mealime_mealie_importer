@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open-Faced Curried Tofu Salad Sandwiches with Lettuce & Cucumber",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-faced-curried-tofu-salad-sandwiches-lettuce-cucumber/16011",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1890/presentation_93f6c321-d0b0-4c7f-9a41-0bb97dcc80d2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 red bell pepper",
+    "1 English cucumber",
+    "1 head butter (Boston) lettuce",
+    "½ cup vegan mayonnaise",
+    "¼ cup nutritional yeast flakes",
+    "1 tsp Dijon mustard",
+    "1 tsp rice vinegar",
+    "4 tsp curry powder",
+    "1 ½ tsp salt",
+    "1 tsp onion powder",
+    "½ tsp turmeric, ground",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "8 slices whole grain bread",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a large baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, nutritional yeast, Dijon, vinegar, and spices in a medium bowl; stir to combine the creamy dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble tofu with your fingers into the bowl with the dressing; using a fork, mash to combine the tofu mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the tofu mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl. Stir to combine the tofu salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a small bowl along with oil and salt. Stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on the baking sheet and drizzle with garlic oil. Place in the oven and broil until golden brown and toasted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and slice cucumber crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates; top with lettuce, tofu salad, and cucumber slices. Season cucumber with salt and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This is a great vegan substitute and twist on the classic egg salad sandwich",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.38 kcal",
+    "carbohydrateContent": "45.99 g",
+    "cholesterolContent": "16.52 mg",
+    "fatContent": "42.31 g",
+    "fiberContent": "10.52 g",
+    "proteinContent": "31.33 g",
+    "saturatedFatContent": "4.87 g",
+    "sodiumContent": "511.23 mg",
+    "sugarContent": "8.51 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "18.29 g"
+  }
+}

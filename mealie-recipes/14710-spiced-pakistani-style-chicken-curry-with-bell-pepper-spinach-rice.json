@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Pakistani-Style Chicken Curry with Bell Pepper, Spinach & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-pakistani-style-chicken-curry-bell-pepper-spinach-rice/14710",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1715/presentation_0ef5a619-3078-4e3c-84d8-117dd0a7bab4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 limes",
+    "2 (1 inch) pieces ginger root",
+    "2 red bell peppers",
+    "1 small bunch cilantro",
+    "2 (5 oz) pkgs baby spinach",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "½ tsp chili powder",
+    "½ tsp turmeric, ground",
+    "½ tsp coriander, ground",
+    "½ tsp cumin, ground",
+    "¼ tsp black pepper",
+    "⅛ tsp cinnamon, ground",
+    "2 lb chicken thighs, boneless skinless",
+    "4 cloves garlic",
+    "2 medium yellow onions",
+    "2 tbsp extra virgin olive oil",
+    "2 (8 oz) cans tomato sauce",
+    "½ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice cooks, juice the limes into a large bowl. Add spices and stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and cut into bite-size pieces. Add to the bowl with the marinade and stir to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add ginger, garlic, and onion; cook, stirring often, until onion is soft, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the skillet and cook, stirring occasionally, until partially cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, seed, and medium dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bell peppers, tomato sauce, and water to the skillet. Stir to combine and bring to a boil over high. Once boiling, reduce heat to medium-low; simmer, stirring occasionally, until chicken is cooked through, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, remove from heat. Stir handfuls of spinach into the skillet, waiting for the spinach to wilt slightly before adding the next handful. Add half the cilantro (reserving the rest for garnish) and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and chicken curry between bowls. Top with reserved cilantro and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Characterized by a rich, tomato base and fragrant additions of cilantro and ginger. Traditionally, meat would be simmered and stir-fried in a heavy karahi pan over an open fire.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.29 kcal",
+    "carbohydrateContent": "61.81 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "18.58 g",
+    "fiberContent": "7.65 g",
+    "proteinContent": "56.09 g",
+    "saturatedFatContent": "3.94 g",
+    "sodiumContent": "341.07 mg",
+    "sugarContent": "10.15 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "3.56 g"
+  }
+}

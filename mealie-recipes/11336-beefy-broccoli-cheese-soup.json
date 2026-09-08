@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beefy Broccoli & Cheese Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beefy-broccoli-cheese-soup/11336",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1307/presentation_a750a30a-071a-421a-b347-a36703204701.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb lean ground beef",
+    "1 tsp oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 crown broccoli",
+    "12 fl oz (1 ½ cups) whole milk",
+    "⅔ (8 oz) block cheddar cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to the pot and, breaking apart with a spoon, cook until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer beef to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium-high heat, add oil, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the pot; cook, stirring frequently, until softened, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pot and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry broccoli. Separate into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli to the pot and cook, stirring occasionally, until broccoli is tender, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, ladle half the soup into a blender and purée until smooth. Return to the pot along with the cooked beef."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to medium, add milk, stir, and cook 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese to the pot (reserving a small amount for garnish) and stir until melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and top with reserved cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.23 kcal",
+    "carbohydrateContent": "14.13 g",
+    "cholesterolContent": "163.41 mg",
+    "fatContent": "45.27 g",
+    "fiberContent": "1.79 g",
+    "proteinContent": "50.23 g",
+    "saturatedFatContent": "19.55 g",
+    "sodiumContent": "486.09 mg",
+    "sugarContent": "6.97 g",
+    "transFatContent": "2.07 g",
+    "unsaturatedFatContent": "2.04 g"
+  }
+}

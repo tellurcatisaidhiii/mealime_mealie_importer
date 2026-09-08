@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Golden Carrot Orange Smoothie with Turmeric & Ginger",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/golden-carrot-orange-smoothie-turmeric-ginger/7358",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/847/presentation_7a8ae7ea-d35b-42a4-8a2b-334755cf96d9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "4 oranges",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "2 cup frozen mangoes",
+    "24 fl oz (3 cups) almond milk, unsweetened",
+    "1 cup cashews, roasted unsalted",
+    "2 tsp turmeric",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the oranges; remove the white pith, and cut into chunks. Add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots and ginger, and cut into chunks. Add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mango, almond milk, cashews, turmeric, and 4 ice cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "368.19 kcal",
+    "carbohydrateContent": "47.85 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "18.42 g",
+    "fiberContent": "7.76 g",
+    "proteinContent": "8.61 g",
+    "saturatedFatContent": "3.38 g",
+    "sodiumContent": "190.66 mg",
+    "sugarContent": "28.22 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.28 g"
+  }
+}

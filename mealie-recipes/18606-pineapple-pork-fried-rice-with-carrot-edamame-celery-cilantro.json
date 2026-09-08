@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pineapple Pork Fried Rice with Carrot, Edamame, Celery & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pineapple-pork-fried-rice-carrot-edamame-celery-cilantro/18606",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2176/presentation_53182980-be0f-4c02-b8d8-1a013993715d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 small pineapple",
+    "1 small bunch green onions (scallions)",
+    "4 sticks celery",
+    "2 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp virgin coconut oil",
+    "1 cup edamame, shelled",
+    "⅓ cup soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and medium dice. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice green onion and celery crosswise into ¼-inch pieces; add both to the bowl with the pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into ¼-inch thick rounds; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on the cutting board; thinly slice crosswise into bite-sized strips, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add pork and stir-fry until browned and cooked through, 3-4 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add pineapple, veggies, and edamame; stir-fry until veggies are fork-tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add cooked rice, pork (with any accumulated juices), and soy sauce to the skillet; continue to cook, stirring constantly, until combined and heated through, 1-2 minutes more. Remove from heat, add cilantro, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fried rice between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Whether you like pineapple on pizza or not, you're going to love this pineapple fried rice that's bursting with texture and flavor",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.87 kcal",
+    "carbohydrateContent": "65.98 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "30.99 g",
+    "fiberContent": "7.43 g",
+    "proteinContent": "43.2 g",
+    "saturatedFatContent": "14.78 g",
+    "sodiumContent": "194.02 mg",
+    "sugarContent": "15.29 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "4.29 g"
+  }
+}

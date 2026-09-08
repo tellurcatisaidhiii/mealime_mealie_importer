@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Dijon Chicken with Mushroom & Quinoa Risotto",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-dijon-chicken-mushroom-quinoa-risotto/1275",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/125/presentation_c614e7c5-f14f-452f-ac63-2f8965a46b69.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "½ cup water",
+    "2 lbs chicken thighs, boneless skinless",
+    "6 cloves garlic",
+    "4 tbsp pure maple syrup",
+    "4 tbsp Dijon mustard",
+    "1 tbsp rice vinegar",
+    "1 tsp rosemary",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb white mushrooms",
+    "about 2 tbsp extra virgin olive oil",
+    "½ tsp rosemary",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "1 (5 oz) pkg baby spinach",
+    "rosemary, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa, broth, and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken thighs in a baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, mix together ½ of the garlic (save the rest for the mushrooms), maple syrup, Dijon, vinegar, rosemary, salt, and pepper. Pour over top chicken and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until chicken is cooked through, 15-20 minutes. Scoop sauce over chicken halfway though."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and cook until fragrant, 15-30 seconds. Add mushrooms and season with rosemary, salt, and pepper. Stirring occasionally, cook until tender, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to mushrooms and cook until liquid thickens, 2-3 minutes. Add spinach and stir until wilted. Then stir in quinoa and Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place risotto on a plate and top with chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.64 kcal",
+    "carbohydrateContent": "50.25 g",
+    "cholesterolContent": "218.01 mg",
+    "fatContent": "22.91 g",
+    "fiberContent": "5.72 g",
+    "proteinContent": "61.16 g",
+    "saturatedFatContent": "5.31 g",
+    "sodiumContent": "293.1 mg",
+    "sugarContent": "17.5 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "4.92 g"
+  }
+}

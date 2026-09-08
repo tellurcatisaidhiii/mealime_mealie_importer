@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato Patties with Smoked Salmon & Creamy Greek Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-patties-smoked-salmon-creamy-greek-salad/10934",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1277/presentation_ff132112-acd7-40e4-92c7-b980cae890cd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggs",
+    "2 lb sweet potatoes",
+    "2 shallots",
+    "2 tbsp all-purpose flour",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup extra virgin olive oil",
+    "1 small bunch fresh dill",
+    "1 pint grape tomatoes",
+    "2 English cucumbers",
+    "1 cup plain Greek yogurt",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 tbsp apple cider vinegar",
+    "1 tbsp capers",
+    "4 tsp honey",
+    "½ cup Kalamata olives, pitted",
+    "2 (4 oz) pkgs smoked salmon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and coarsely grate the sweet potatoes. Use a paper towel or a clean cloth to squeeze out the excess moisture and add to the bowl with the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots. Add to the bowl along with flour, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼ cup measure, form the potato mixture into patties. Working in batches if necessary, add patties to the skillet and flatten into ½-thick circles using the back of a spatula. Cook, flipping once, until golden and cooked through, 6-8 minutes. Remove to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the dill leaves off the stems; discard the stems and mince the leaves. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, feta, vinegar, capers, and honey to the bowl with the dill; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim cucumbers; quarter lengthwise, then slice crosswise into ¼-inch thick pieces. Add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide patties, salmon, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.43 kcal",
+    "carbohydrateContent": "70.56 g",
+    "cholesterolContent": "123.04 mg",
+    "fatContent": "29.86 g",
+    "fiberContent": "10.19 g",
+    "proteinContent": "29.59 g",
+    "saturatedFatContent": "7.53 g",
+    "sodiumContent": "1869.58 mg",
+    "sugarContent": "24.41 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "2.77 g"
+  }
+}

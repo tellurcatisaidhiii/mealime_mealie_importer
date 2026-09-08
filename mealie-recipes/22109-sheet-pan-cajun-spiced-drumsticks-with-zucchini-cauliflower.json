@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Cajun-Spiced Drumsticks with Zucchini & Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-cajun-spiced-drumsticks-zucchini-cauliflower/22109",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2511/presentation_bcd44bdb-d178-4c15-b48d-a03099481858.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 ½ lb chicken drumsticks",
+    "4 medium zucchini squash",
+    "2 (10 oz) bags cauliflower florets",
+    "2 tbsp extra virgin olive oil",
+    "3 tbsp Cajun seasoning",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and slice zucchini crosswise into ½-inch thick rounds. Add to the bowl with the chicken along with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle chicken and veggies with oil, then sprinkle with Cajun seasoning and salt. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chicken and veggies between two baking sheet pans, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast, flipping halfway through, until veggies are tender and chicken is cooked through, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These delicious drumsticks will give you time to put your feet up and put a meal on the table the whole family loves",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "585.65 kcal",
+    "carbohydrateContent": "13.44 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "33.95 g",
+    "fiberContent": "4.79 g",
+    "proteinContent": "56.34 g",
+    "saturatedFatContent": "8.27 g",
+    "sodiumContent": "2289.7 mg",
+    "sugarContent": "7.6 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "6.51 g"
+  }
+}

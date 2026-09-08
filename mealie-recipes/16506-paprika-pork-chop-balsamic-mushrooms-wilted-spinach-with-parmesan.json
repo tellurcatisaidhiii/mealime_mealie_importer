@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Paprika Pork Chop, Balsamic Mushrooms & Wilted Spinach with Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/paprika-pork-chop-balsamic-mushrooms-wilted-spinach-parmesan/16506",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1958/presentation_a61ff882-4f6f-4e3f-9b39-3069a373d872.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb cremini mushrooms",
+    "1 small bunch green onions (scallions)",
+    "2 (5 oz) pkgs baby spinach",
+    "2 cloves garlic",
+    "¼ cup balsamic vinegar",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp pure maple syrup",
+    "4 tsp soy sauce",
+    "½ tsp salt",
+    "½ tsp thyme, dried",
+    "4 pork chops, boneless",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, oil, maple syrup, soy sauce, salt, and thyme to the bowl with the garlic; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms, add to the bowl, and toss to coat; transfer to the baking sheet and spread out in an even layer. Place in the oven and roast, stirring halfway through, until tender and caramelized, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chops are cooking, finely grate Parmesan and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic. Trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chops are done, wipe the skillet clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add garlic and green onions; cook, stirring constantly, until soft and fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Add Parmesan and salt, stir to combine, and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, mushrooms, and spinach between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Keeping it simple, because we can",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "604.69 kcal",
+    "carbohydrateContent": "23.77 g",
+    "cholesterolContent": "95.19 mg",
+    "fatContent": "39.14 g",
+    "fiberContent": "4.04 g",
+    "proteinContent": "44.78 g",
+    "saturatedFatContent": "11.05 g",
+    "sodiumContent": "199.92 mg",
+    "sugarContent": "11.46 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "5.04 g"
+  }
+}

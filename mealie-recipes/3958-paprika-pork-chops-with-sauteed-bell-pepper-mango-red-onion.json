@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Paprika Pork Chops with Sautéed Bell Pepper, Mango & Red Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/paprika-pork-chops-sauteed-bell-pepper-mango-red-onion/3958",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/571/presentation_fe34237f-84d3-422c-8d15-61601e2277f2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "2 mangoes",
+    "1 medium red onion",
+    "4 pork chops, bone-in",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Slice the quarters crosswise into small strips and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; cut lengthwise into thin wedges. Add to the bowl with the bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season with paprika, salt, and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet and sear until they develop a nice crust, 2 to 3 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 3 to 5 minutes. Once done, transfer the pork to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops cook, peel the mangoes, then slice off the flesh from the pit, starting with the flatter sides; discard the pit and large dice the flesh (cut into ¾-inch cubes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork chops have been transferred, add more coconut oil to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bell peppers and onion to the skillet; season with salt and pepper. Cook, stirring frequently, until the vegetables are just tender, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the mangoes to the skillet; stir to combine and continue cooking for an additional 1 to 2 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork chops and sauté between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.56 kcal",
+    "carbohydrateContent": "31.38 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "29.93 g",
+    "fiberContent": "4.67 g",
+    "proteinContent": "43.16 g",
+    "saturatedFatContent": "10.88 g",
+    "sodiumContent": "118.85 mg",
+    "sugarContent": "25.66 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "2.31 g"
+  }
+}

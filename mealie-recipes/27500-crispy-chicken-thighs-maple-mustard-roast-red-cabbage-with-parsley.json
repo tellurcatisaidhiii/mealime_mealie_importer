@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Chicken Thighs & Maple-Mustard Roast Red Cabbage with Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-chicken-thighs-maple-mustard-roast-red-cabbage-parsley/27500",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3110/presentation_55c3f0fd-e93a-4c40-8d1b-04d873b13524.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small head red cabbage",
+    "¼ cup extra virgin olive oil",
+    "¼ cup Dijon mustard",
+    "2 tbsp pure maple syrup",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 cloves garlic",
+    "¼ cup mayonnaise",
+    "2 tbsp Dijon mustard",
+    "½ tsp thyme, dried",
+    "2 lb chicken thighs, boneless skinless",
+    "1 cup panko bread crumbs",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cabbage; halve lengthwise, cut out the core, and slice crosswise into 1-inch thick wedges. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, Dijon, maple syrup, salt, and pepper in a small bowl. Stir to combine the glaze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread half of the glaze over the top side of the cabbage wedges. Carefully flip wedges and repeat with remaining glaze. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until cabbage is golden brown and tender, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Place half in the reserved bowl. (Set aside remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the parsley along with mayo, Dijon, and thyme, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, then season with salt and pepper on both sides. Transfer to a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread Dijon mayo over the top side of the chicken, then sprinkle with bread crumbs, pressing gently to adhere. Drizzle with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add baking dish to the oven and roast until chicken is golden and cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cabbage and chicken between plates; top with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.79 kcal",
+    "carbohydrateContent": "31.67 g",
+    "cholesterolContent": "222.32 mg",
+    "fatContent": "41.5 g",
+    "fiberContent": "5.14 g",
+    "proteinContent": "50.43 g",
+    "saturatedFatContent": "7.18 g",
+    "sodiumContent": "406.21 mg",
+    "sugarContent": "13.05 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "11.25 g"
+  }
+}

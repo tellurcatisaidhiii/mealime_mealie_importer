@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak & Vegetables with Chimichurri Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-vegetables-chimichurri-sauce/1727",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/83/presentation_27b4c530-e6bb-42a1-8d3f-9f474aeb7e8b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "2 red bell peppers",
+    "4 medium carrots",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "¼ tsp salt",
+    "2 tbsp virgin coconut oil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash zucchini, bell peppers, and carrots. Slice zucchini diagonally into rounds. Seed and cut peppers into 8 strips. Peel, halve crosswise, then halve or quarter carrots lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer vegetables to a large bowl. Drizzle with oil and season with Italian seasoning, salt, and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Place steak on grill/skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vegetables to grill/skillet and cook until tender and charred, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Peel and mince garlic. In a medium bowl, prepare sauce by whisking together parsley, garlic, oil, vinegar, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place steak and vegetables on a plate and drizzle with chimichurri sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "South American",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "742.31 kcal",
+    "carbohydrateContent": "14.33 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "62.18 g",
+    "fiberContent": "4.64 g",
+    "proteinContent": "34.24 g",
+    "saturatedFatContent": "23.84 g",
+    "sodiumContent": "147.78 mg",
+    "sugarContent": "7.99 g",
+    "transFatContent": "2.15 g",
+    "unsaturatedFatContent": "4.11 g"
+  }
+}

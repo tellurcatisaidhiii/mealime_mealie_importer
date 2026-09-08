@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Miso Butter Salmon with Rice & Cucumber-Apple Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-miso-butter-salmon-rice-cucumber-apple-salad/24821",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2788/presentation_56015504-d274-4976-bc1a-de7d5d68b1d4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp butter, unsalted",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "4 tsp miso paste, red",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "1 small pkg chives",
+    "1 English cucumber",
+    "2 Gala apples",
+    "¼ cup ranch dressing",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces, place in a small bowl, and set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add miso paste, salt, and pepper to the bowl with the butter. Using the back of a spoon, mash and combine the miso butter until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels and place, skin-side down, on a baking sheet pan. Spread ⅔ of the miso butter over the top-side of the salmon (reserve remaining miso butter for the rice)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until salmon is golden and cooked through, 10-12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chives into small pieces. Place in a medium bowl along with the dressing and salt, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then slice crosswise into thin pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples. Add to the bowl, stir to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add remaining miso butter to the pan. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon, salad, and rice between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This delightful miso glazed salmon will no doubt put a smile on your face! Served with a creamy-crunchy apple and cucumber salad",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "630.77 kcal",
+    "carbohydrateContent": "54.85 g",
+    "cholesterolContent": "103.69 mg",
+    "fatContent": "26.49 g",
+    "fiberContent": "4.13 g",
+    "proteinContent": "41.98 g",
+    "saturatedFatContent": "8.94 g",
+    "sodiumContent": "409.38 mg",
+    "sugarContent": "11.93 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "7.94 g"
+  }
+}

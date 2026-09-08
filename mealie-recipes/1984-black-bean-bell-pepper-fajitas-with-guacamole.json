@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean & Bell Pepper Fajitas with Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-bell-pepper-fajitas-guacamole/1984",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/223/presentation_4b607609-08a4-46b5-bec9-2127d3d4b410.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "juice of 1 lime",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 (15 oz) can black beans",
+    "8 small flour tortillas",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "2 limes",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Seed, slice into thin strips, and transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, thinly slice into half rings, and add onion to bowl with peppers. Peel and mince garlic; add ½ to bowl with vegetables and place the other ½ into a medium bowl for preparing guacamole."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve avocado and remove pit; scoop out the flesh into bowl with garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add ½ to bowl with avocado and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lime juice, salt, and pepper to avocado. Mash with a fork until smooth. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add peppers, onion, and garlic from bowl. Stirring frequently, cook until peppers are tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to skillet with vegetables. Season with chili powder, cumin, salt, and pepper. Stir to combine and cook until beans are heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a plate and top with fajita filling. Garnish with guacamole, remaining cilantro, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.17 kcal",
+    "carbohydrateContent": "85.1 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.88 g",
+    "fiberContent": "24.89 g",
+    "proteinContent": "19.51 g",
+    "saturatedFatContent": "9.24 g",
+    "sodiumContent": "904.17 mg",
+    "sugarContent": "11.01 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "3.52 g"
+  }
+}

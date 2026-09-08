@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Corn & Bean Tostadas with Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-corn-bean-tostadas-broccoli-slaw/6880",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/780/presentation_336ea8d1-4011-486e-b1b6-250ada94280b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 ears corn",
+    "2 tsp extra virgin olive oil",
+    "2 tomatoes",
+    "1 small bunch cilantro",
+    "1 (12 oz) pkg broccoli slaw",
+    "3 limes",
+    "12 small corn tortillas",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 (15 oz) cans pinto beans",
+    "¼ cup extra virgin olive oil",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp chili powder",
+    "½ tsp cumin",
+    "2 tbsp water",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the husks from the corn and brush with oil. Place on the top rack in the oven and cook for 6-8 minutes, flipping halfway through, until the corn begins to turn golden brown."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. Skip the broccoli slaw if it came pre-washed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the corn is done cooking, remove from oven and let cool for 5-6 minutes, until slightly warm to the touch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line two baking sheets with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle both sides of the tortillas with oil and sprinkle with salt; place in a single layer on two baking sheets. Bake for 10-15 minutes, flipping halfway through, until the tortillas are crispy and lightly browned on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While tortillas bake, drain and rinse the beans in a colander; add to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice two limes and add to the bowl with the beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, spices, and water to the bowl. Use a fork or potato masher to mash the mixture until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tortillas are done, remove from the oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stand corn upright on a cutting board and use a sharp knife to carefully cut kernels off of the cob."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble, top the tortillas with bean mixture, tomatoes, broccoli slaw, roasted corn, and cilantro. Garnish with lime wedges and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.31 kcal",
+    "carbohydrateContent": "88.47 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.79 g",
+    "fiberContent": "17.07 g",
+    "proteinContent": "20.28 g",
+    "saturatedFatContent": "3.78 g",
+    "sodiumContent": "358.95 mg",
+    "sugarContent": "11.26 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.27 g"
+  }
+}

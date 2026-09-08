@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Mushroom Alfredo over Zucchini Pasta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-mushroom-alfredo-over-zucchini-pasta/2657",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/304/presentation_69fb8904-1b1a-4f29-adef-8bec8bb5c98c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "½ lb white mushrooms",
+    "6 cloves garlic",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp butter, unsalted",
+    "4 oz Parmesan cheese",
+    "4 tbsp butter, unsalted",
+    "8 fl oz (1 cup) heavy cream",
+    "8 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash the zucchini and mushrooms. Trim the zucchini ends and using a julienne peeler (or regular peeler) peel into noodle-like sticks; transfer to a large bowl. Thinly slice the mushrooms; transfer to a small bowl. Peel and mince the garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in the sauté pan and swirl to coat bottom. Add chicken and cook until golden brown and cooked through, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 1 cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been removed, melt remaining butter in the sauté pan. Add the garlic and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sliced mushrooms and cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cream and bring to a simmer. Stir in the cheese, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchini noodles to the sauce and gently toss until well coated."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise on an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place fettuccine alfredo in a bowl or on a plate, top with chicken, and garnish with freshly ground pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.43 kcal",
+    "carbohydrateContent": "12.39 g",
+    "cholesterolContent": "222.25 mg",
+    "fatContent": "47.76 g",
+    "fiberContent": "2.77 g",
+    "proteinContent": "41.49 g",
+    "saturatedFatContent": "28.44 g",
+    "sodiumContent": "95.88 mg",
+    "sugarContent": "7.97 g",
+    "transFatContent": "1.56 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

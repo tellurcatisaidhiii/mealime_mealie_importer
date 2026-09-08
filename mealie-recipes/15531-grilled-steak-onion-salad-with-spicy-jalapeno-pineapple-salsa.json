@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak & Onion Salad with Spicy Jalapeño-Pineapple Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-onion-salad-spicy-jalapeno-pineapple-salsa/15531",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1814/presentation_c7fbfc90-06e6-45bd-b429-4a7b10a9e76a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "1 lime",
+    "2 heads butter (Boston) lettuce",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp honey",
+    "¼ tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut skin off pineapple; quarter, core, and slice into ½-inch thick planks. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion into half-moons; add to the bowl with the pineapple. Drizzle with oil and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add pineapple and onions. Grill, turning once, until charred and tender, about 4 minutes; remove to a plate. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the garlic. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl, then add oil, vinegar, honey, and salt; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the grilled pineapple to a cutting board and roughly chop. Add to the bowl with the dressing, stir to combine the salsa, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill pan to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on another plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil; add steak to the pan and cook until desired doneness, 2-5 minutes per side. Transfer to the plate with the onions and let rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear the lettuce into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lettuce between plates or bowls; top with steak, onions, and pineapple salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "The perfect balance of sweet and spicy",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.28 kcal",
+    "carbohydrateContent": "25.64 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "43.76 g",
+    "fiberContent": "3.83 g",
+    "proteinContent": "38.71 g",
+    "saturatedFatContent": "12.57 g",
+    "sodiumContent": "92.81 mg",
+    "sugarContent": "16.83 g",
+    "transFatContent": "1.39 g",
+    "unsaturatedFatContent": "3.47 g"
+  }
+}

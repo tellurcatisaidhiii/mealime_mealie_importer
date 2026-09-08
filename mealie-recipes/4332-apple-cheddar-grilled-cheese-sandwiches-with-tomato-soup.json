@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apple-Cheddar Grilled Cheese Sandwiches with Tomato Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apple-cheddar-grilled-cheese-sandwiches-tomato-soup/4332",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/642/presentation_56e8aee0-c1ae-45fe-94b7-8faa25656ce0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "1 tsp dried oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (8 oz) block cheddar cheese",
+    "2 (14.5 oz) cans diced tomatoes",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tbsp butter, unsalted",
+    "8 slices whole grain bread",
+    "¼ tsp salt",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section. Cut 2 of the quarters lengthwise into thin wedges and transfer to a small bowl. Medium dice the other 2 quarters and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the bowl with the apples."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the apples and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the apples, onion, and garlic to the saucepan; season with oregano, salt, and pepper. Cook, stirring frequently, until the apples and onion are softened, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 2 cups of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the diced tomatoes and broth to the saucepan; season with additional salt and pepper. Bring the mixture to a boil, then reduce the heat to a simmer and cook for 8 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to a nonstick skillet and heat over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bread slices on a clean, dry work surface. Divide the apple slices and cheese between 4 of the bread slices, then top with the remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once melted, spread the butter around the skillet, then season the bottom of the skillet with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sandwiches in the skillet and cook until golden brown and crispy on the first side, 3 to 4 minutes. Then, add more butter and salt, and carefully flip the sandwiches; cook until golden brown on the other side and the cheese has melted, 3 to 4 minutes. Once done, transfer to a cutting board. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a hand blender, purée the soup until smooth. Alternatively, use a potato masher to mash the tomatoes and apples (the soup will be chunkier)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the grilled cheese sandwiches in half diagonally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between small bowls and serve with the grilled cheese on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "610.38 kcal",
+    "carbohydrateContent": "53.21 g",
+    "cholesterolContent": "88.39 mg",
+    "fatContent": "34.42 g",
+    "fiberContent": "10.64 g",
+    "proteinContent": "26.63 g",
+    "saturatedFatContent": "19.08 g",
+    "sodiumContent": "719.35 mg",
+    "sugarContent": "19.01 g",
+    "transFatContent": "1.17 g",
+    "unsaturatedFatContent": "2.69 g"
+  }
+}

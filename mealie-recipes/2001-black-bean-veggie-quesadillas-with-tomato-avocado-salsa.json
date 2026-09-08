@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean & Veggie Quesadillas with Tomato & Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-veggie-quesadillas-tomato-avocado-salsa/2001",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/225/presentation_62aa6b6f-6a95-4798-9091-09f487ad2dc4.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "2 avocados",
+    "1 medium red onion",
+    "2 tsp extra virgin olive oil",
+    "juice of 1 lime",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 red bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "1 (15 oz) can black beans",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "1 (8 oz) block cheddar cheese",
+    "4 large (burrito size) flour tortillas",
+    "1 tbsp extra virgin olive oil",
+    "4 large flour tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes, jalapeños, and cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice and transfer tomatoes to a medium bowl. Seed, mince, and add ½ of the jalapeños to bowl (save the rest for the quesadilla filling). Halve and pit avocados; scoop out the flesh, medium dice, and add to bowl. Shave cilantro leaves off the stems; discard the stems, mince the leaves, and add ½ to bowl (save the rest for the quesadilla filling). Peel, small dice onion, and add ½ to bowl (save the rest for the quesadilla filling)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle ingredients in bowl with olive oil and lime juice; season with salt and pepper. Mix to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add remaining onion, jalapeño, and bell pepper. Stirring frequently, cook until vegetables have softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and remaining cilantro to skillet. Then season with chili powder, cumin, salt, and pepper. Stir and cook until beans are warmed through, 2-3 minutes. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 2 cups of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry skillet. Heat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface. Layer one half of each tortilla with ⅛ of the cheese, ¼ of the bean mixture, and another ⅛ of the cheese. Fold tortillas over to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat skillet with oil. Place 2 of the quesadillas in the skillet, straight edges next to each other. Cook until golden brown on both sides and cheese is melted, 2-3 minutes per side. Repeat with remaining 2 quesadillas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer to a cutting board and cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place quesadilla on a plate and serve with salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "844.62 kcal",
+    "carbohydrateContent": "71.68 g",
+    "cholesterolContent": "57.89 mg",
+    "fatContent": "51.84 g",
+    "fiberContent": "19.29 g",
+    "proteinContent": "28.64 g",
+    "saturatedFatContent": "16.04 g",
+    "sodiumContent": "1067.17 mg",
+    "sugarContent": "11.39 g",
+    "transFatContent": "1.45 g",
+    "unsaturatedFatContent": "5.4 g"
+  }
+}

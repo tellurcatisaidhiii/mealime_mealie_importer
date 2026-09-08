@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Beef & Cilantro-Lime Cauliflower Rice Burrito Bowl",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-beef-cilantro-lime-cauliflower-rice-burrito-bowl/11252",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1301/presentation_9642cc4e-92e8-4d92-96f1-9d41551c8a1a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch cilantro",
+    "2 limes",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "1 ½ lb lean ground beef",
+    "2 tsp cumin, ground",
+    "2 tsp chili powder",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "2 tbsp butter, unsalted",
+    "1 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add ground beef and spices. Cook, breaking apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Once the beef is done cooking, add the garlic and stir to combine. Transfer to a medium bowl and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add butter and swirl to coat the bottom. Add onion and cook, stirring often, until it begins to soften, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower and spices to the skillet with the onion. Continue to cook, stirring often, until cauliflower is lightly golden and cooked through, 6-8 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut one lime into wedges, reserving the other lime for the cauliflower rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower rice is done, juice remaining lime into the skillet. Add cilantro and beef; gently stir to combine and continue to cook until heated through, 2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve tomatoes. Halve and pit avocado; slice thinly while still in skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice mixture between bowls or plates and top with grated cheese, tomatoes, and avocado. Garnish with lime wedges and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.68 kcal",
+    "carbohydrateContent": "22.2 g",
+    "cholesterolContent": "160.08 mg",
+    "fatContent": "49.56 g",
+    "fiberContent": "9.3 g",
+    "proteinContent": "44.38 g",
+    "saturatedFatContent": "20.28 g",
+    "sodiumContent": "360.68 mg",
+    "sugarContent": "6.99 g",
+    "transFatContent": "2.03 g",
+    "unsaturatedFatContent": "2.6 g"
+  }
+}

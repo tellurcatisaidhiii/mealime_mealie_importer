@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Bowl with Kale Chips, Marinated Chickpeas & Tahini Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-bowl-kale-chips-marinated-chickpeas-tahini-dressing/19890",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2262/presentation_ad220f8b-e492-4c45-84f2-31d9bfa1e234.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 bunch kale",
+    "2 lemons",
+    "1 English cucumber",
+    "1 bunch radish",
+    "½ cup nutritional yeast flakes",
+    "4 tsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "¼ tsp salt",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "2 tsp pure maple syrup",
+    "1 tsp Dijon mustard",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "⅓ cup tahini",
+    "¼ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 375°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; chop or tear leaves into large bite-sized pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add nutritional yeast, oil, vinegar, and salt to the bowl with the kale; using your hands, toss the leaves well to coat. Transfer to a large baking sheet pan and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, tossing once, until the kale is crispy, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice one of the lemons into the reserved bowl. (Reserve remaining lemon for the dressing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the lemon juice along with oil, maple syrup, Dijon, and spices; stir to combine the marinade. Add chickpeas, stir to combine, and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the reserved lemon into the bowl with the garlic. Add tahini, water, maple syrup, Dijon, salt, and pepper; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into ¼-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa, kale chips, chickpeas, cucumber, and radish between bowls. Drizzle with lemon-tahini dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A quick and simple healthy dinner that packs perfectly as a next day lunch",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.68 kcal",
+    "carbohydrateContent": "84.24 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "29.5 g",
+    "fiberContent": "19.72 g",
+    "proteinContent": "31.85 g",
+    "saturatedFatContent": "3.89 g",
+    "sodiumContent": "383.51 mg",
+    "sugarContent": "10.9 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "9.36 g"
+  }
+}

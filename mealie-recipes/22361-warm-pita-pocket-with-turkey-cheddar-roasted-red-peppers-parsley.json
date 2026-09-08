@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Pita Pocket with Turkey, Cheddar, Roasted Red Peppers & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-pita-pocket-turkey-cheddar-roasted-red-peppers-parsley/22361",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2536/presentation_34321080-f7f1-458b-80e3-2a0bf9a2aa0e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 tsp mayonnaise",
+    "1 tsp Dijon mustard",
+    "⅛ tsp black pepper",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 (12 oz) jar roasted red bell peppers",
+    "8 oz oven roasted turkey breast, sliced",
+    "½ (8 oz) block cheddar cheese",
+    "2 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, Dijon, and pepper in a medium bowl. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the mayo mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat roasted peppers dry with paper towels, then roughly chop into small pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop turkey into small pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese. Add to the bowl and stir to combine the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pitas in half and carefully open the pockets. Divide filling between pockets, then place the filled pitas on a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, flipping once, until the outside of the pita is crisp and the filling is hot and bubbly, 6-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pita pockets between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "In just 20 minutes you can have this delicious pita pocket in your hands!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "313.12 kcal",
+    "carbohydrateContent": "22.78 g",
+    "cholesterolContent": "59.77 mg",
+    "fatContent": "16.48 g",
+    "fiberContent": "2.68 g",
+    "proteinContent": "18.7 g",
+    "saturatedFatContent": "6.76 g",
+    "sodiumContent": "1088.98 mg",
+    "sugarContent": "3.85 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "3.49 g"
+  }
+}

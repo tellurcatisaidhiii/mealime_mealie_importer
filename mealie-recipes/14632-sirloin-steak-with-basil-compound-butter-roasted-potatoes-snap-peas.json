@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sirloin Steak with Basil Compound Butter, Roasted Potatoes & Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sirloin-steak-basil-compound-butter-roasted-potatoes-snap-peas/14632",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1708/presentation_8e25fb81-d899-4da4-961c-a6b34453d168.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "⅓ cup butter, unsalted",
+    "1 lb new potatoes",
+    "1 lemon",
+    "1 small pkg fresh basil",
+    "2 (8 oz) pkg sugar snap peas",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tbsp butter, unsalted",
+    "2 tsp butter, unsalted",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a baking sheet pan with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces, place in a small bowl, and set aside to soften."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice potatoes crosswise into ¼-inch thick rounds. Transfer to the baking sheet, season with spices, and spread out in a single layer; dot potatoes with ⅓ of the butter. (Reserve remaining butter for later.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until the potatoes are fork-tender and golden, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest lemon into the bowl with the remaining butter. Cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the bowl. Mash the butter, garlic, and basil together with the back of a spoon until smooth. Set the compound butter aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat. Add more butter and swirl to coat the bottom. Add snap peas, salt, and pepper; stir-fry until the peas are fork-tender, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted potatoes, steak, and snap peas between plates. Top steak with compound butter and squeeze lemon over the peas. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Perfectly seared steak topped with garlic-basil-butter? It's a yes from us",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.14 kcal",
+    "carbohydrateContent": "28.22 g",
+    "cholesterolContent": "163.07 mg",
+    "fatContent": "45.54 g",
+    "fiberContent": "5.99 g",
+    "proteinContent": "41.67 g",
+    "saturatedFatContent": "23.93 g",
+    "sodiumContent": "102.23 mg",
+    "sugarContent": "6.2 g",
+    "transFatContent": "2.26 g",
+    "unsaturatedFatContent": "2.17 g"
+  }
+}

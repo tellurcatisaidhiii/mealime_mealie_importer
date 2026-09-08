@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple-Cinnamon Roasted Peach & Cashew Yogurt Bowl",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-cinnamon-roasted-peach-cashew-yogurt-bowl/7448",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/858/presentation_2066ad03-59f5-4471-a2fd-17e5907ad09f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "4 peaches",
+    "½ tsp cinnamon",
+    "3 tbsp pure maple syrup",
+    "2 tsp virgin coconut oil",
+    "1 cup cashews, roasted unsalted",
+    "⅛ tsp salt",
+    "4 cups plain Greek yogurt",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the center position. Line a baking sheet pan with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry, then halve the peaches. Twist to open, and remove pits. Slice each half into 4 wedges, and transfer to the baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle maple syrup and cinnamon over the peaches, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dot the peaches with coconut oil, and place in the oven (it doesn't have to be fully heated). Cook for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven, sprinkle cashews and salt over the peaches, and stir to combine. Return to the oven and bake for another 5 minutes, or until peaches begin to swell and juices are bubbling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide yogurt between bowls and top with warm peaches and cashews; drizzle pan juices over the top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "459.26 kcal",
+    "carbohydrateContent": "44.63 g",
+    "cholesterolContent": "12.25 mg",
+    "fatContent": "19.52 g",
+    "fiberContent": "3.45 g",
+    "proteinContent": "31.59 g",
+    "saturatedFatContent": "5.45 g",
+    "sodiumContent": "95.58 mg",
+    "sugarContent": "31.3 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.89 g"
+  }
+}

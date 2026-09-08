@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Soft Beef Tacos with Shredded Romaine, Cheddar & Spicy Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/soft-beef-tacos-shredded-romaine-cheddar-spicy-salsa/1698",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/211/presentation_5e9107ab-7422-4023-97c4-0604955749a9.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 head romaine lettuce",
+    "4 tomatoes",
+    "2 jalapeño peppers",
+    "1 small bunch green onions (scallions)",
+    "1 ½ lb lean ground beef",
+    "1 tbsp chili powder",
+    "2 tsp cumin",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "juice of 1 lime",
+    "⅛ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "16 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce, tomatoes, jalapeños, and green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef to the skillet and, breaking apart with a spoon, cook until beef is browned and crumbly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chili powder, cumin, salt, and pepper to skillet and stir to combine with the beef. Remove skillet from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Small dice the tomatoes. Seed and mince the jalapeños. Trim and discard root ends and chop green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the salsa by mixing together tomatoes, jalapeño, onions, lime juice, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 1 cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, fill tortillas with shredded lettuce, ground beef, and salsa. Sprinkle cheddar over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "761.82 kcal",
+    "carbohydrateContent": "57.98 g",
+    "cholesterolContent": "144.61 mg",
+    "fatContent": "39.17 g",
+    "fiberContent": "12.57 g",
+    "proteinContent": "47.97 g",
+    "saturatedFatContent": "15.83 g",
+    "sodiumContent": "363.37 mg",
+    "sugarContent": "7.25 g",
+    "transFatContent": "1.8 g",
+    "unsaturatedFatContent": "3.08 g"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Rosemary Lamb Chops with Balsamic Roasted Vegetables",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-rosemary-lamb-chops-balsamic-roasted-vegetables/23564",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2659/presentation_0aaf426e-c16a-4d9f-89b0-70b1a679f684.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "4 medium carrots",
+    "½ small pkg fresh rosemary",
+    "2 (10 oz) bags cauliflower florets",
+    "⅓ cup balsamic vinaigrette",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 lamb loin chops",
+    "½ tsp garlic powder",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into ½-inch thick rounds. Add to the baking sheet with the potatoes along with cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide rosemary leaves off the sprigs; discard sprigs and mince the leaves. Sprinkle half over the veggies, drizzle with vinaigrette, then season with salt and pepper. Toss to coat and spread out in an even layer. (Reserve remaining rosemary for the chops.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing veggies halfway through, until golden and fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the lamb chops dry with paper towels and place on a plate. Season both sides with reserved rosemary and spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, about 3 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and roasted veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Succulent lamb chops are the star of this show... just don't sleep on the roasted veggie medley!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "645.75 kcal",
+    "carbohydrateContent": "33.42 g",
+    "cholesterolContent": "130.64 mg",
+    "fatContent": "40.61 g",
+    "fiberContent": "7.86 g",
+    "proteinContent": "37.37 g",
+    "saturatedFatContent": "13.71 g",
+    "sodiumContent": "418.05 mg",
+    "sugarContent": "8.43 g",
+    "transFatContent": "1.14 g",
+    "unsaturatedFatContent": "2.98 g"
+  }
+}

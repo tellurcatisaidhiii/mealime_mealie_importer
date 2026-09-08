@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean Soup with Caper-Almond Pesto",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-soup-caper-almond-pesto/9054",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1042/presentation_e8c3d632-c512-48c8-8bbb-f22da416be77.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 (15 oz) cans cannellini (white kidney) beans",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "16 fl oz (2 cups) almond milk, unsweetened",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp thyme",
+    "½ tsp basil",
+    "½ tsp oregano",
+    "½ tsp parsley flakes",
+    "2 small pkgs fresh basil",
+    "¼ cup almonds, sliced",
+    "2 tbsp capers",
+    "¼ cup extra virgin olive oil",
+    "½ tsp garlic powder",
+    "⅛ tsp black pepper",
+    "basil, dried",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and roughly chop the onion; peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a blender, combine beans, onion, garlic, broth, almond milk, and spices. Blend on high until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour soup into a large pot, cover and place over medium heat. Cook, stirring occasionally, until warmed through and fragrant, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and pick basil leaves off the stems; roll up crosswise, and mince. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop the almonds and capers; add both to the bowl with the basil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil and spices to the bowl with the basil and capers. Stir to combine the pesto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls; drizzle with olive oil and top with pesto. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "544.92 kcal",
+    "carbohydrateContent": "66.12 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "21.57 g",
+    "fiberContent": "16.8 g",
+    "proteinContent": "26.58 g",
+    "saturatedFatContent": "2.96 g",
+    "sodiumContent": "688.91 mg",
+    "sugarContent": "12.86 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.22 g"
+  }
+}

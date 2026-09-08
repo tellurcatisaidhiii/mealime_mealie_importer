@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mango, Avocado & Arugula Salad with Cilantro-Lime Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mango-avocado-arugula-salad-cilantro-lime-dressing/1763",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/93/presentation_6378993a-8c42-4527-b457-b56b942c66af.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "juice of 2 limes",
+    "6 tbsp extra virgin olive oil",
+    "1 tsp honey",
+    "½ tsp cumin",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg baby arugula",
+    "2 avocados",
+    "2 mangoes",
+    "1 medium red onion",
+    "½ cup pine nuts",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together lime juice, olive oil, honey, cumin, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add to dressing and mix. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out and medium dice the flesh. Wash and peel mangoes; slice flesh away from pit and medium dice. Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of arugula on a plate and top with onion, avocado, and mango. Drizzle with dressing and sprinkle with pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "593.68 kcal",
+    "carbohydrateContent": "44.11 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "47.9 g",
+    "fiberContent": "11.81 g",
+    "proteinContent": "7.51 g",
+    "saturatedFatContent": "6.01 g",
+    "sodiumContent": "30.48 mg",
+    "sugarContent": "28.14 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "10 g"
+  }
+}

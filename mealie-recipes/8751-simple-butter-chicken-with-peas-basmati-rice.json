@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Simple Butter Chicken with Peas & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/simple-butter-chicken-peas-basmati-rice/8751",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/982/presentation_a5c0be13-1d49-4a71-9948-d4c6503c06e3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ⅓ cups basmati rice",
+    "1 tsp salt",
+    "2 ⅔ cup water",
+    "1 ½ lb chicken thighs, boneless skinless",
+    "2 tsp cumin",
+    "2 tsp coriander",
+    "2 tsp salt",
+    "1 ½ tsp cinnamon",
+    "1 tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "1 medium yellow onion",
+    "4 tsp butter, unsalted",
+    "2 (1 inch) pieces ginger root",
+    "2 cloves garlic",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 fl oz (½ cup) heavy cream",
+    "½ small bunch cilantro",
+    "1 cup frozen peas",
+    "4 fl oz heavy whipping cream",
+    "cinnamon, ground",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towel, cut into bite-sized (1-inch) pieces, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water for the rice is boiling, reduce the heat to low, stir, and cover. Cook until the liquid is absorbed, 15-18 minutes. Remove from the heat and let the rice stand, covered, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, mix spices in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the onions and cook, stirring often, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and mince or grate ginger. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ginger, garlic, and spices to the onions and cook, stirring constantly, until fragrant, 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, drain the diced tomatoes, pressing with the back of a spoon to extract as much liquid as possible; discard liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add additional butter, chicken, diced tomatoes, and cream to the skillet. Bring to a boil, then reduce heat to medium; cover and cook until chicken is cooked through, 7-9 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the frozen peas under running water. Add peas to the butter chicken, stir, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and butter chicken between bowls; garnish with cilantro and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.36 kcal",
+    "carbohydrateContent": "68.57 g",
+    "cholesterolContent": "221.28 mg",
+    "fatContent": "27.42 g",
+    "fiberContent": "8.29 g",
+    "proteinContent": "43.03 g",
+    "saturatedFatContent": "13.92 g",
+    "sodiumContent": "244.59 mg",
+    "sugarContent": "9.36 g",
+    "transFatContent": "0.74 g",
+    "unsaturatedFatContent": "2.76 g"
+  }
+}

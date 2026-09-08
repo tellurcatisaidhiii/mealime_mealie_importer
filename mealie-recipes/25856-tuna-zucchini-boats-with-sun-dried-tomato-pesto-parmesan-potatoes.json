@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Zucchini Boats with Sun-Dried Tomato Pesto, Parmesan & Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-zucchini-boats-sun-dried-tomato-pesto-parmesan-potatoes/25856",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2915/presentation_66675fe3-0e4e-4b58-aedd-21e3ed2979c4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "4 medium zucchini squash",
+    "2 sticks celery",
+    "4 tsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "4 (6 oz) cans chunk light tuna in water",
+    "½ cup Parmesan cheese, shredded",
+    "½ cup sun-dried tomato pesto",
+    "⅓ cup mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes. Transfer to a baking sheet pan, drizzle with oil, and season with spices; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring once, until potatoes are golden and fork-tender, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve zucchini lengthwise. Scrape out the soft flesh from the middle of each half, place in a medium bowl, and set aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange zucchini halves, cut-side up, on another baking sheet; drizzle with additional oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini boats to the oven and bake until starting to soften, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop reserved zucchini flesh and return to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and flake with a fork. Add to the bowl along with Parmesan, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pesto, mayo, salt, and pepper in a small bowl; stir to combine the sauce. Add half of the sauce to the bowl with the tuna and stir to combine the filling. (Set remaining sauce aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove zucchini boats from the oven and divide filling between them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return zucchini boats to the oven and continue to bake until flesh is tender and filling is warmed through, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini boats, potatoes, and remaining sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.06 kcal",
+    "carbohydrateContent": "36.89 g",
+    "cholesterolContent": "66.91 mg",
+    "fatContent": "39.73 g",
+    "fiberContent": "6.58 g",
+    "proteinContent": "36.3 g",
+    "saturatedFatContent": "8.58 g",
+    "sodiumContent": "789.68 mg",
+    "sugarContent": "8.65 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "11.06 g"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Eggplant Flatbread with Mozzarella, Basil & Lemony Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-eggplant-flatbread-mozzarella-basil-lemony-arugula/14716",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1716/presentation_1d6d8f8a-40ae-4125-b13a-e2cdce3e5e02.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggplants",
+    "1 lemon",
+    "1 (5 oz) pkg baby arugula",
+    "1 small pkg fresh basil",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 flatbreads or naan",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "1 (8 oz) can tomato sauce",
+    "½ tsp Italian seasoning",
+    "⅛ tsp onion powder",
+    "⅛ tsp garlic powder",
+    "⅛ tsp crushed red pepper",
+    "⅛ tsp salt",
+    "½ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut eggplants into ¾-inch cubes; transfer to a large baking sheet pan. Drizzle with oil and season with spices; toss to coat, then spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until eggplant is soft and browned, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, arrange flatbreads on another large baking sheet. Place in the oven and bake, flipping halfway through, until slightly crispy, about 8 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the flatbreads are toasting, juice lemon into a large bowl. Add oil, Dijon, honey, salt, and pepper; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tomato sauce and spices in a small bowl; whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the eggplant is done, prepare the flatbreads. Spread tomato sauce over each flatbread; top with mozzarella and eggplant."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return flatbreads to the oven and bake until warmed through and cheese is melted, about 5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add arugula to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice flatbreads, divide between plates, and sprinkle with basil. Serve with lemony arugula on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Eggplant has the wonderful ability to soak up it's counterparts flavors and bring them out in a subtly rich way, which is why we think it makes the perfect flatbread topping",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "679.07 kcal",
+    "carbohydrateContent": "77.73 g",
+    "cholesterolContent": "59.64 mg",
+    "fatContent": "33.39 g",
+    "fiberContent": "13.6 g",
+    "proteinContent": "21.73 g",
+    "saturatedFatContent": "14.09 g",
+    "sodiumContent": "628.65 mg",
+    "sugarContent": "13.95 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "2.86 g"
+  }
+}

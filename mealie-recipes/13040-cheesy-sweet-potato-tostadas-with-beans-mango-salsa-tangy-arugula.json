@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Sweet Potato \"Tostadas\" with Beans, Mango Salsa & Tangy Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-sweet-potato-tostadas-beans-mango-salsa-tangy-arugula/13040",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1515/presentation_02c8722b-0b07-410c-a2d6-54fb8db8e8fe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "3 lb sweet potatoes",
+    "2 jalapeño peppers",
+    "1 mango",
+    "1 red bell pepper",
+    "1 small bunch cilantro",
+    "2 limes",
+    "1 (5 oz) pkg baby arugula",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp chili powder",
+    "½ tsp cumin",
+    "2 cloves garlic",
+    "2 shallots",
+    "¼ tsp salt",
+    "2 (15 oz) cans black beans",
+    "⅛ tsp salt",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp pure maple syrup",
+    "¼ tsp black pepper",
+    "1 (4 oz) log goat cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the middle of the oven. Line a large baking sheet pan with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of sweet potatoes; peel and slice lengthwise into ½-inch thick pieces. Discard any small, outer slices, then place remaining slices on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle sweet potato slices with oil and season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sweet potatoes in the oven and broil, flipping halfway through, until fork-tender, 8-12 minutes. (Keep a close watch on the sweet potatoes to avoid burning.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and place in a medium bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallots. Add both to the bowl with the jalapeños."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mango and slice flesh away from the pit, starting with the flat sides. Small dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice bell pepper; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime (reserving the other for the salad) into the bowl; add salt and stir to combine the mango salsa. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Divide beans between sweet potato slices, spreading them out in an even layer; season with salt. Return sweet potatoes to the oven and broil until beans are heated through, about 2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince additional garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lime into the bowl with the garlic. Add oil, maple syrup, salt, and pepper; whisk to combine the dressing. Add arugula and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide sweet potato \"tostadas\" between plates; top with mango salsa and crumbled goat cheese. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Sweet potatoes make the perfect hearty base to cradle all your delicious tostada toppings",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.97 kcal",
+    "carbohydrateContent": "125.6 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "13.56 g",
+    "fiberContent": "27.82 g",
+    "proteinContent": "24.32 g",
+    "saturatedFatContent": "5.24 g",
+    "sodiumContent": "812.81 mg",
+    "sugarContent": "31.15 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "1.69 g"
+  }
+}

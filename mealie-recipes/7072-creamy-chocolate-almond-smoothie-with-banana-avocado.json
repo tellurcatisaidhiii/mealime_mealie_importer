@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Chocolate Almond Smoothie with Banana & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-chocolate-almond-smoothie-banana-avocado/7072",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/807/presentation_d1eb6cc9-2021-4183-9c4f-52f3a645d75c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "6 bananas",
+    "1 avocado",
+    "½ cup natural almond butter",
+    "¼ cup cocoa powder",
+    "24 fl oz (3 cups) almond milk, unsweetened",
+    "2 tsp pure maple syrup",
+    "½ tsp cinnamon",
+    "⅛ tsp salt",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, halve, and pit avocado; add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almond butter, cocoa powder, almond milk, maple syrup, cinnamon, salt, and 8 ice cubes to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "484.24 kcal",
+    "carbohydrateContent": "58.97 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "28.2 g",
+    "fiberContent": "13.86 g",
+    "proteinContent": "9.54 g",
+    "saturatedFatContent": "2.99 g",
+    "sodiumContent": "149.22 mg",
+    "sugarContent": "27.1 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "5.86 g"
+  }
+}

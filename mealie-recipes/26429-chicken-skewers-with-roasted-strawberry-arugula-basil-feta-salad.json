@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Skewers with Roasted Strawberry, Arugula, Basil & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-skewers-roasted-strawberry-arugula-basil-feta-salad/26429",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2995/presentation_da89d704-70fb-45be-a062-a52ea0a034a3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "2 lemons",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "2 tsp honey",
+    "⅛ tsp salt",
+    "¼ cup mayonnaise",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "½ cup pistachios, unsalted",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 375°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter strawberries lengthwise. Transfer to a baking dish, drizzle with honey, and season with salt. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until strawberries are soft, about 25 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest lemons into a medium bowl (reserve lemons for later use). Add mayo and spices to the bowl, then whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and cut into bite-sized pieces. Add to the bowl with the marinade and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread chicken onto skewers and place on a plate. (Alternatively, you can cook the chicken pieces directly on the grill pan without using skewers.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add the skewers and grill, turning occasionally, until chicken is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince shallot. Place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into the bowl with the shallot. Add oil, pepper, and salt, then whisk to combine the dressing. (Reserve remaining lemon for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems and roughly chop the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios. Add to the bowl along with arugula, cooled strawberries, and feta. Gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skewers and salad between plates. Squeeze reserved lemon over the skewers and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.94 kcal",
+    "carbohydrateContent": "22.98 g",
+    "cholesterolContent": "247.47 mg",
+    "fatContent": "41.12 g",
+    "fiberContent": "5.01 g",
+    "proteinContent": "54.35 g",
+    "saturatedFatContent": "10.38 g",
+    "sodiumContent": "519.55 mg",
+    "sugarContent": "13.02 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "11.85 g"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Shrimp Tostadas with Zucchini, Bell Pepper, Guacamole & Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-shrimp-tostadas-zucchini-bell-pepper-guacamole-salsa/25622",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2894/presentation_008f3888-62be-4035-9806-b3e612b3f6b6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "12 small corn tortillas",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "3 tbsp taco seasoning",
+    "1 cup shredded cheese, Mexican blend",
+    "2 tbsp extra virgin olive oil",
+    "1 cup guacamole",
+    "⅔ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange tortillas on a large baking sheet pan. Drizzle with oil on both sides, then season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas in the oven (it doesn't have to be fully heated) and bake until starting to crisp, 5-7 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; small dice. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve zucchini lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp and taco seasoning to the bowl with the veggies, then toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, flip tortillas and sprinkle with cheese. Return baking sheet to the oven and continue to bake until cheese is melted, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shrimp and veggies; cook, stirring occasionally, until shrimp are cooked through and veggies are tender, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tostadas between plates; top with shrimp, veggies, guacamole, and salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.85 kcal",
+    "carbohydrateContent": "54.93 g",
+    "cholesterolContent": "240.73 mg",
+    "fatContent": "32.21 g",
+    "fiberContent": "12.92 g",
+    "proteinContent": "38.14 g",
+    "saturatedFatContent": "8.41 g",
+    "sodiumContent": "2370.37 mg",
+    "sugarContent": "7.1 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "4.14 g"
+  }
+}

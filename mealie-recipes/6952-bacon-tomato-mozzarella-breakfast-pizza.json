@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon, Tomato & Mozzarella Breakfast Pizza",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-tomato-mozzarella-breakfast-pizza/6952",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/789/presentation_5c3360c4-ccd7-452c-9a0d-3adc6473d147.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "4 slices bacon",
+    "2 tomatoes",
+    "½ (8 oz) block mozzarella cheese",
+    "4 flatbreads or naan",
+    "4 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the bacon into bite-sized pieces. Add to the skillet and cook until crispy, 3-4 minutes. When done, use a slotted spoon to transfer bacon to a plate lined with paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flatbread on a baking sheet; arrange tomatoes, cheese, and bacon on the flatbread, leaving the center open for the egg."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently break an egg into the center of each flatbread. Bake until the eggs are set, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, transfer pizzas to plates and season with salt and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.81 kcal",
+    "carbohydrateContent": "57.15 g",
+    "cholesterolContent": "241.8 mg",
+    "fatContent": "36.29 g",
+    "fiberContent": "2.78 g",
+    "proteinContent": "26.54 g",
+    "saturatedFatContent": "17.45 g",
+    "sodiumContent": "856.73 mg",
+    "sugarContent": "4.84 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "3.9 g"
+  }
+}

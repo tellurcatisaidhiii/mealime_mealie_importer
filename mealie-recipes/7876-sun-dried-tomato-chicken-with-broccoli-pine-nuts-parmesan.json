@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sun-Dried Tomato Chicken with Broccoli, Pine Nuts & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sun-dried-tomato-chicken-broccoli-pine-nuts-parmesan/7876",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/878/presentation_2893a0c4-426d-4770-a26b-c03453682514.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "4 crowns broccoli",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "20 sun-dried tomatoes, oil-packed",
+    "2 tsp extra virgin olive oil",
+    "½ tsp crushed red pepper",
+    "4 oz Parmesan cheese",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap). Add salt, cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the broccoli and cut the florets into bite-sized pieces. Peel and small dice (or julienne) the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water comes to a boil, uncover, add broccoli florets and stems, and stir for a few seconds. Cook until crisp-tender, about 3 minutes. Once done, drain in a colander and then lay the broccoli on a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into 1-inch pieces. Season with spices and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat. When the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the skillet; cook, stirring occasionally, until the pieces are browned and cooked through, 4-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice sun-dried tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pot to medium heat and add oil, onion, garlic, tomatoes, and crushed red peppers. Cook, stirring frequently, until onions are translucent, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the broccoli and chicken to the pot and continue to cook, stirring continuously, until broccoli and chicken are heated through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide between plates and top with Parmesan cheese and pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Low-Carb \"Pastas\"",
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "561.75 kcal",
+    "carbohydrateContent": "21.18 g",
+    "cholesterolContent": "143.45 mg",
+    "fatContent": "29.51 g",
+    "fiberContent": "6.3 g",
+    "proteinContent": "55.79 g",
+    "saturatedFatContent": "7.66 g",
+    "sodiumContent": "176.84 mg",
+    "sugarContent": "6.75 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "5.13 g"
+  }
+}

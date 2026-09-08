@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Pineapple & Bell Pepper Quesadilla with Creamy Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-pineapple-bell-pepper-quesadilla-creamy-spinach-salad/21098",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2408/presentation_7641ccf1-d133-4b1b-9a88-cec1a93fa986.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "1 green bell pepper",
+    "1 lime",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yellow onion",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "¼ cup plain Greek yogurt",
+    "2 tsp pure maple syrup",
+    "2 tsp chili powder",
+    "½ (8 oz) block cheddar cheese",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and small dice the flesh. Divide pineapple between two medium bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper. Add to one of the bowls with the pineapple (set the other bowl of pineapple aside for the salad)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion; add to the bowl with the pineapple and bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pineapple, veggies, chicken, and spices; cook, stirring occasionally, until veggies have softened and chicken is cooked through, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into the bowl with the remaining pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince garlic. Add to the bowl along with yogurt, maple syrup, chili powder, and salt. Stir to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the quesadillas, lay tortillas on a flat surface and divide chicken and veggie filling between them, arranging on one half of each tortilla. Top with cheese and fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add spinach to the bowl with the pineapple and dressing. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates; serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "If sweet-and-savory combos are your thing, this chicken, cheese, and pineapple creation is just for you",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.4 kcal",
+    "carbohydrateContent": "57.86 g",
+    "cholesterolContent": "153.88 mg",
+    "fatContent": "28.06 g",
+    "fiberContent": "5.62 g",
+    "proteinContent": "54.24 g",
+    "saturatedFatContent": "8.86 g",
+    "sodiumContent": "723 mg",
+    "sugarContent": "19.09 g",
+    "transFatContent": "1.12 g",
+    "unsaturatedFatContent": "3.28 g"
+  }
+}

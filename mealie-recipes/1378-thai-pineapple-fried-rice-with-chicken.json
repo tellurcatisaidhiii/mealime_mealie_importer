@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Pineapple Fried Rice with Chicken",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-pineapple-fried-rice-chicken/1378",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/203/presentation_7acea631-05a7-4c36-b838-66a6b86b2ec8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "1 small pineapple",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 small bunch cilantro",
+    "1 lb chicken breasts, boneless skinless",
+    "⅛ tsp salt",
+    "about 2 tbsp virgin coconut oil",
+    "¼ tsp crushed red pepper",
+    "2 tbsp fish sauce",
+    "¼ cup cashews, roasted unsalted",
+    "4 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice skin from pineapple, core, and cut into bite-sized pieces. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Peel and mince garlic. Wash and dry cilantro. Shave cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces and season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and, stirring occasionally, cook until cooked through, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add onion, garlic, and crushed red pepper. Stirring frequently, cook until onion is softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice and fish sauce to skillet. Stir until well combined, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in chicken, pineapple, cashews, ½ of the cilantro (save the rest for garnishing), and soy sauce. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice in a bowl and garnish with remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.35 kcal",
+    "carbohydrateContent": "60.55 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "21.48 g",
+    "fiberContent": "3.75 g",
+    "proteinContent": "33.63 g",
+    "saturatedFatContent": "13.51 g",
+    "sodiumContent": "68.34 mg",
+    "sugarContent": "13.67 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.61 g"
+  }
+}

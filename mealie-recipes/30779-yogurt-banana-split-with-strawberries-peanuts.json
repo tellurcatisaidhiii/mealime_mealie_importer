@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Yogurt \"Banana Split\" with Strawberries & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/yogurt-banana-split-strawberries-peanuts/30779",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3449/presentation_15458c8b-e771-4077-a71f-0c44a0a17d89.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "½ cup peanuts, roasted unsalted",
+    "1 (16 oz) pkg strawberries",
+    "4 bananas",
+    "2 cups plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts. Place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and thinly slice strawberries. Add to the plate with the peanuts, keeping them separate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas and halve lengthwise. Divide between plates or bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use an ice cream scoop or measuring cup to portion yogurt over the bananas, then top with sliced strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, sprinkle \"banana splits\" with peanuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ice cream scoop (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "320.74 kcal",
+    "carbohydrateContent": "43.96 g",
+    "cholesterolContent": "6.12 mg",
+    "fatContent": "10.27 g",
+    "fiberContent": "6.87 g",
+    "proteinContent": "17.69 g",
+    "saturatedFatContent": "1.57 g",
+    "sodiumContent": "46.33 mg",
+    "sugarContent": "24.84 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.06 g"
+  }
+}

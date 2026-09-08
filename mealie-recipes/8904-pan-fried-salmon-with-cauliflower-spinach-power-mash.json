@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Salmon with Cauliflower & Spinach Power Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-salmon-cauliflower-spinach-power-mash/8904",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1025/presentation_ff3eff01-5012-4b03-b7a6-f287c6c0ecdf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small pkg fresh basil",
+    "2 (5 oz) pkgs baby spinach",
+    "1 lemon",
+    "1 medium yellow onion",
+    "2 tbsp butter, unsalted",
+    "2 cloves garlic",
+    "4 fl oz (½ cup) heavy cream",
+    "¼ cup butter, unsalted",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "4 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stems; roughly cut into bite-sized florets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add the cauliflower and cook until fork-tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and medium dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add onion and cook, stirring occasionally, until lightly browned, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic to the skillet with the onion; cook, stirring constantly, 1 minute more. Remove from heat and transfer the garlic and onion to a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems; add leaves to the blender along with cream, butter, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the spinach in a large colander in the sink. When the cauliflower is cooked, carefully empty into the colander to drain; add cauliflower and wilted spinach to blender. Blend on high, until smooth, about 1 minute. Set aside. Blend in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with paper towels and cut into fillets; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe out skillet and return to heat; add more butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salmon to the skillet, skin-side down, and reduce heat to medium. Cook 4 minutes and then flip, cooking an additional 3-4 minutes, until the fish is firm and cooked through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach mash between plates and top with butter; place salmon on the side and garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.44 kcal",
+    "carbohydrateContent": "15.05 g",
+    "cholesterolContent": "194.66 mg",
+    "fatContent": "51.09 g",
+    "fiberContent": "5.24 g",
+    "proteinContent": "43.24 g",
+    "saturatedFatContent": "27.74 g",
+    "sodiumContent": "196.4 mg",
+    "sugarContent": "5.46 g",
+    "transFatContent": "1.57 g",
+    "unsaturatedFatContent": "5.1 g"
+  }
+}

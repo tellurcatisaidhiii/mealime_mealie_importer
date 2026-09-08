@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Niçoise-Style Tuna Salad Sandwich with Eggs, Olives & Dressed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/nicoise-style-tuna-salad-sandwich-eggs-olives-dressed-greens/21428",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2433/presentation_c56f9223-1243-4a59-b299-442d78d381b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 heads butter (Boston) lettuce",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 (6 oz) cans chunk light tuna in water",
+    "4 hard-cooked eggs, peeled",
+    "⅔ cup Kalamata olives, pitted",
+    "2 tbsp capers",
+    "⅔ cup sun-dried tomato pesto",
+    "2 tbsp mayonnaise",
+    "4 whole grain buns or rolls",
+    "¼ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce, then separate the leaves; set aside one leaf per sandwich and chop or tear remaining leaves into bite-sized pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to the bowl with the lettuce, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, place in a medium bowl, and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop eggs and add to the bowl with the tuna."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince olives and capers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pesto and mayo to the bowl, then stir to combine the sandwich filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble sandwiches, layer reserved lettuce leaves and filling on the bottom half of each roll; close with the top half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and salad between plates. Drizzle salad with vinaigrette and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.27 kcal",
+    "carbohydrateContent": "29.19 g",
+    "cholesterolContent": "184.69 mg",
+    "fatContent": "39.68 g",
+    "fiberContent": "5.67 g",
+    "proteinContent": "29.09 g",
+    "saturatedFatContent": "6.03 g",
+    "sodiumContent": "1170 mg",
+    "sugarContent": "8.21 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "5.16 g"
+  }
+}

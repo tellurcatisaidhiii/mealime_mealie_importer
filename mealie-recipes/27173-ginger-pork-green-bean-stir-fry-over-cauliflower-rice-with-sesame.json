@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ginger Pork & Green Bean Stir-Fry over Cauliflower Rice with Sesame",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ginger-pork-green-bean-stir-fry-over-cauliflower-rice-sesame/27173",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3055/presentation_0a0e2bc1-92e5-4ed1-a19a-87d0fd44adcd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch green onions (scallions)",
+    "4 (1 inch) pieces ginger root",
+    "1 lb green beans",
+    "2 tbsp toasted sesame oil",
+    "½ tsp salt",
+    "1 ½ lb lean ground pork",
+    "⅛ tsp salt",
+    "2 tbsp soy sauce",
+    "2 tbsp chili-garlic sauce",
+    "2 tbsp sesame seeds",
+    "2 tsp pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cauliflower head into quarters; using a box grater, hold the stem end of the cauliflower and coarsely grate. (Alternatively, transfer cauliflower to the bowl of a food processor; pulse until rice-like in consistency.) Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise. Add half to the baking sheet with the cauliflower and place half in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Sprinkle half over the cauliflower and add half to the bowl with the green onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over the cauliflower and season with salt. Stir to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring cauliflower halfway through, until rice is tender and golden, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower is roasting, trim and halve green beans crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green beans and cook, stirring frequently, until starting to brown and soften, 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork and salt to the skillet. Cook, breaking the meat apart with a spoon, until the pork is browned and crumbly and green beans are tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add soy sauce, chili-garlic sauce, sesame seeds, and maple syrup to the bowl with the green onion and ginger. Stir to combine the stir-fry sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the green beans and pork are done, reduce heat to low. Add stir-fry sauce and cook, stirring constantly, until fragrant, about 30 seconds. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice and stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.23 kcal",
+    "carbohydrateContent": "24.76 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "44.83 g",
+    "fiberContent": "7.96 g",
+    "proteinContent": "38.09 g",
+    "saturatedFatContent": "11.07 g",
+    "sodiumContent": "175.79 mg",
+    "sugarContent": "10.13 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "10.71 g"
+  }
+}

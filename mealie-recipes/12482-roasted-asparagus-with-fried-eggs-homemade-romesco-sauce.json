@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Asparagus with Fried Eggs & Homemade Romesco Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-asparagus-fried-eggs-homemade-romesco-sauce/12482",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1463/presentation_b7f4d0bc-b453-49e1-bcb5-184f93365763.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 red bell peppers",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "8 eggs",
+    "2 cloves garlic",
+    "6 sun-dried tomatoes, oil-packed",
+    "¼ cup almonds",
+    "⅓ cup extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "½ tsp paprika",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and snap or cut off woody ends of the asparagus and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, seed, and thinly slice bell peppers; add to the baking sheet with the asparagus. Drizzle veggies with oil, season with salt and pepper, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven and roast until slightly charred and fork-tender, about 12 minutes. Remove from the oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and season with salt and pepper. Cook until the tops of the whites are set but yolks are still runny, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, peel and mince garlic; transfer to a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add roasted peppers, sun-dried tomatoes, almonds, oil, vinegar, and paprika to the blender. Blend until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide asparagus, eggs, and Romesco sauce between plates. Top with feta and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Spanish",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "571.35 kcal",
+    "carbohydrateContent": "13.77 g",
+    "cholesterolContent": "352.5 mg",
+    "fatContent": "49.52 g",
+    "fiberContent": "5.32 g",
+    "proteinContent": "20.57 g",
+    "saturatedFatContent": "11.57 g",
+    "sodiumContent": "403.12 mg",
+    "sugarContent": "7.3 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "6.29 g"
+  }
+}

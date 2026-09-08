@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey Mustard Lamb Chops with Mushrooms & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-mustard-lamb-chops-mushrooms-green-beans/6722",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/767/presentation_43830c33-bd08-4bc8-8f38-d991ece72b63.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 lb green beans",
+    "4 cloves garlic",
+    "¼ cup Dijon mustard",
+    "2 tbsp honey",
+    "2 tbsp white wine vinegar",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "12 lamb loin chops",
+    "4 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mushrooms and beans. Thinly slice the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic and place in a small bowl; add Dijon, honey, vinegar, salt, and pepper and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a separate bowl, toss lamb chops in half the honey mustard sauce. Reserve the remaining, untouched sauce for later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the lamb chops in the skillet; cook until they are nicely seared and cooked to your desired doneness, 3-4 minutes per side. Once done, transfer the chops to a plate and let them rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to the heat; add oil and swirl to coat the bottom. Add mushrooms and cook, stirring occasionally, until mushrooms soften, 4-5 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and discard the ends of the green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the skillet and continue to cook until beans are tender crisp, 2-3 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining, untouched sauce to the skillet with the veggies and cook until heated through, stirring frequently, 1 min more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lamb chops between plates, arrange veggies on the side drizzling with any sauce remaining in the pan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "783.68 kcal",
+    "carbohydrateContent": "24.01 g",
+    "cholesterolContent": "195.96 mg",
+    "fatContent": "53.08 g",
+    "fiberContent": "4.48 g",
+    "proteinContent": "53.83 g",
+    "saturatedFatContent": "26.11 g",
+    "sodiumContent": "156.75 mg",
+    "sugarContent": "14.67 g",
+    "transFatContent": "1.7 g",
+    "unsaturatedFatContent": "4.01 g"
+  }
+}

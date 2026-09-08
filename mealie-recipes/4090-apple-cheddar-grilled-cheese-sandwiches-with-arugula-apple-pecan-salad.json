@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apple-Cheddar Grilled Cheese Sandwiches with Arugula, Apple & Pecan Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apple-cheddar-grilled-cheese-sandwiches-arugula-apple-pecan-salad/4090",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/599/presentation_21675ed6-9bda-45ff-9298-890cd7638673.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "1 (5 oz) pkg baby arugula",
+    "1 (8 oz) block cheddar cheese",
+    "8 slices whole grain bread",
+    "2 tbsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ tbsp butter, unsalted",
+    "¼ cup pecans, dry roasted",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp apple cider vinegar",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section; cut each quarter lengthwise into thin wedges. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 2 cups of cheddar and transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the 8 bread slices on a flat surface and divide the mustard among them. Evenly top 4 of the slices with ½ of the apple (save the rest for the salad) and the grated cheddar; season with salt and pepper. Cover the sandwiches with the remaining bread slices, mustard-side-down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place 2 of the sandwiches in the skillet and cook until the bottom is golden brown, 2 to 4 minutes. Then, remove the sandwiches to a plate and add more butter to the skillet; return the sandwiches to the skillet, browned-side-up, and cook until golden brown on the other side and the cheese is melted, 2 to 4 minutes. Once done, transfer to a cutting board. Repeat the process with the remaining sandwiches."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sandwiches toast, roughly chop the pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the arugula, remaining apple slices, and pecans to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and whisk together extra virgin olive oil, apple cider vinegar, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the salad and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the sandwiches in half on the diagonal."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.75 kcal",
+    "carbohydrateContent": "45 g",
+    "cholesterolContent": "73.14 mg",
+    "fatContent": "43.27 g",
+    "fiberContent": "7.54 g",
+    "proteinContent": "23.84 g",
+    "saturatedFatContent": "17.02 g",
+    "sodiumContent": "669.11 mg",
+    "sugarContent": "14.95 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "4.79 g"
+  }
+}

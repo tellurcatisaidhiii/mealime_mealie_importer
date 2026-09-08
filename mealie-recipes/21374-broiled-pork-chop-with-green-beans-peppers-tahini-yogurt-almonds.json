@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Pork Chop with Green Beans, Peppers, Tahini Yogurt & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-pork-chop-green-beans-peppers-tahini-yogurt-almonds/21374",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2428/presentation_50179a76-86a3-4837-96b5-40fe3b286bc4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 pork chops, bone-in",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup plain Greek yogurt",
+    "¼ cup tahini",
+    "2 tbsp white wine vinegar",
+    "¼ tsp salt",
+    "½ cup almonds, sliced",
+    "1 lb green beans",
+    "2 orange bell peppers",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the broiler to high and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops on a broiler pan and season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pan in the oven. Broil, flipping halfway through, until chops are no longer pink in the center and are browned at the edges, 12-14 minutes. Remove from oven and let rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place yogurt, tahini, vinegar, and salt in a small bowl. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add almonds and cook, stirring frequently, until golden and toasted, 4-5 minutes. Transfer to a plate and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim green beans; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers, then slice lengthwise into thin strips. Add to the bowl with the green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to high heat, add oil, and swirl to coat the bottom. Add veggies, salt, and pepper; cook, stirring occasionally, until blistered and tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and tahini yogurt between plates; top yogurt with veggies and almonds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.83 kcal",
+    "carbohydrateContent": "19.86 g",
+    "cholesterolContent": "119.64 mg",
+    "fatContent": "41.27 g",
+    "fiberContent": "6.55 g",
+    "proteinContent": "54.73 g",
+    "saturatedFatContent": "7.11 g",
+    "sodiumContent": "161.66 mg",
+    "sugarContent": "9.37 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "7.55 g"
+  }
+}

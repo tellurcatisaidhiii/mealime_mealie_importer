@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Tuna Salad with Chickpeas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-tuna-salad-chickpeas/3597",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/485/presentation_b6d45bdf-e008-4820-9bb4-116e457b3dcf.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "2 sticks celery",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 medium red onion",
+    "½ cup Kalamata olives, pitted",
+    "4 tbsp capers",
+    "4 (6 oz) cans chunk light tuna, packed in water",
+    "6 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 (6 oz) cans chunk light tuna in water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; quarter the cucumber lengthwise, then slice crosswise into ¼-inch-thick pieces on an angle and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery; halve the celery lengthwise, then slice crosswise at an angle into ¼-inch-thick pieces and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives lengthwise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the capers to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Open the tuna cans and drain the liquid; add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the chickpeas to a clean towel or paper towels and pat dry; add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, Dijon, salt, and pepper to the bowl with the lemon juice; whisk together until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the salad and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the salad into a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "558.53 kcal",
+    "carbohydrateContent": "41.01 g",
+    "cholesterolContent": "43.2 mg",
+    "fatContent": "30.4 g",
+    "fiberContent": "11.32 g",
+    "proteinContent": "34.67 g",
+    "saturatedFatContent": "3.44 g",
+    "sodiumContent": "886.2 mg",
+    "sugarContent": "5.6 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.88 g"
+  }
+}

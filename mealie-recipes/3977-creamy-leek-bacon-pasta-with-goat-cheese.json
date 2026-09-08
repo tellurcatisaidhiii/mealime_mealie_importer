@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Leek & Bacon Pasta with Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-leek-bacon-pasta-goat-cheese/3977",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/576/presentation_ecc5a43b-93af-4dbe-bc09-8a8b205d4fc7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 leeks",
+    "6 slices bacon",
+    "2 tbsp salt",
+    "10 oz (about 3 cups) penne pasta",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bacon crosswise into ¼-inch-thick strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the saucepan comes to a boil, uncover the pan and season the water with salt, then add the pasta and stir for a few seconds. Cook the pasta, uncovered, for 11 to 12 minutes (or according to package directions). Drain the pasta in a colander, reserving 1 cup of the cooking water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bacon to the skillet; cook, stirring occasionally, until cooked through but not crispy, 2 to 4 minutes. Once done, transfer to a bowl, leaving the drippings in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bacon cooks, trim off and discard the ends of the leeks; thinly slice the leeks crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bacon has been transferred, add the leeks to the skillet and season with salt and pepper. Cook, stirring occasionally, until tender, 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 2 cups of Parmesan and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta, bacon, goat cheese, ¾ of the Parmesan (save the rest for garnishing) and reserved cooking water to the skillet; cook, stirring constantly, until the mixture is smooth and thoroughly combined, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta between bowls, sprinkle with the remaining Parmesan, and garnish with black pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.24 kcal",
+    "carbohydrateContent": "66.69 g",
+    "cholesterolContent": "50.35 mg",
+    "fatContent": "27.63 g",
+    "fiberContent": "3.94 g",
+    "proteinContent": "26.21 g",
+    "saturatedFatContent": "12.26 g",
+    "sodiumContent": "404.83 mg",
+    "sugarContent": "6.02 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.48 g"
+  }
+}

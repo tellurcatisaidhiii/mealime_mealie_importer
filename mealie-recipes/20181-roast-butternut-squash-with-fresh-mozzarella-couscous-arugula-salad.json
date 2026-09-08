@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roast Butternut Squash with Fresh Mozzarella & Couscous-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roast-butternut-squash-fresh-mozzarella-couscous-arugula-salad/20181",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2311/presentation_637edc77-5b3f-456b-ac24-14b425b6c1e2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 small butternut squash",
+    "2 orange bell peppers",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup whole wheat couscous",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 medium red onion",
+    "1 tsp thyme, dried",
+    "1 tsp rosemary, dried",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "¼ cup pine nuts",
+    "2 tbsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim butternut squash ends, halve crosswise, then cut each piece in half lengthwise; scoop out the seeds. Rub the inside of each squash piece with oil and season with salt and pepper; arrange pieces, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash is roasting, place couscous in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth into a large skillet, cover, and bring to a boil over high heat. Remove from heat, pour into the bowl with the couscous, and stir (reserve skillet for later use). Tightly cover the bowl with foil and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and thinly slice onion crosswise; trim, seed, and medium dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom; add veggies and spices. Cook, stirring occasionally, until soft, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, thinly slice mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the squash is done, remove from the oven and turn the pieces over, cut-side facing up. Change the oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide mozzarella between squash pieces and return to the oven; broil until mozzarella is golden and melted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked veggies, basil, arugula, pine nuts, and vinegar to the bowl with the couscous. Stir to combine the couscous salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide butternut squash and couscous salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A perfect meal to kick off the start of fall",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "578.86 kcal",
+    "carbohydrateContent": "72.32 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "24.76 g",
+    "fiberContent": "15.39 g",
+    "proteinContent": "26.03 g",
+    "saturatedFatContent": "8.92 g",
+    "sodiumContent": "421.81 mg",
+    "sugarContent": "11.98 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "4.31 g"
+  }
+}

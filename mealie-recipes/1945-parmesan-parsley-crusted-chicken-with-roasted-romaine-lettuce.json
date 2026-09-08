@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Parmesan & Parsley Crusted Chicken with Roasted Romaine Lettuce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/parmesan-parsley-crusted-chicken-roasted-romaine-lettuce/1945",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/214/presentation_5d5dce49-d68c-4f48-9e47-a4f8694921a1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb chicken breasts, boneless skinless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 oz Parmesan cheese",
+    "2 cloves garlic",
+    "½ cup panko bread crumbs",
+    "4 tbsp extra virgin olive oil",
+    "2 heads romaine lettuce",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup pine nuts",
+    "1 lemon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper. Place on a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan cheese. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine parsley, Parmesan, garlic, bread crumbs, and olive oil. Mix well and pat onto chicken fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven and bake while you prepare the romaine, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Quarter lengthwise. Place on sheet with chicken and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return sheet to the oven and roast until chicken is cooked through and romaine is browned at the edges, another 5-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut 1 lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken and romaine hearts on a plate. Garnish with lemon wedges and sprinkle romaine hearts with pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "463.15 kcal",
+    "carbohydrateContent": "19.67 g",
+    "cholesterolContent": "92.42 mg",
+    "fatContent": "27.59 g",
+    "fiberContent": "7.84 g",
+    "proteinContent": "37.19 g",
+    "saturatedFatContent": "5.51 g",
+    "sodiumContent": "140.59 mg",
+    "sugarContent": "5.05 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "5.56 g"
+  }
+}

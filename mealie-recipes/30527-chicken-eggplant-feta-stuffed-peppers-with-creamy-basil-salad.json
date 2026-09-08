@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Eggplant & Feta Stuffed Peppers with Creamy Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-eggplant-feta-stuffed-peppers-creamy-basil-salad/30527",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3429/presentation_7e612065-f7e1-44f5-b75b-338d6e54f0be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "2 eggplants",
+    "1 small pkg fresh basil",
+    "1 English cucumber",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp oregano, dried",
+    "¼ cup mayonnaise",
+    "4 tsp white wine vinegar",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (4 oz) pkgs crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise. Transfer to a baking sheet pan, drizzle with oil, and season with salt; arrange cut-side down. Place baking sheet in the oven and broil, flipping once, until peppers are lightly charred and tender, 6-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and small dice eggplants."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add eggplant, chicken, and spices; cook, breaking the meat apart with a spoon, until meat is crumbly and eggplant has softened, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; place half in a medium bowl. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, vinegar, salt, and pepper to the bowl with the basil. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the dressing, along with mixed greens and half of the feta. Toss to combine the salad. (Reserve remaining feta for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken and eggplant are done, add remaining feta to the skillet. Stir to combine the filling and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide peppers between plates, stuff with chicken filling, and top with reserved basil. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.16 kcal",
+    "carbohydrateContent": "30.59 g",
+    "cholesterolContent": "180.76 mg",
+    "fatContent": "45.96 g",
+    "fiberContent": "14.08 g",
+    "proteinContent": "39.88 g",
+    "saturatedFatContent": "15.23 g",
+    "sodiumContent": "658.22 mg",
+    "sugarContent": "15.9 g",
+    "transFatContent": "0.77 g",
+    "unsaturatedFatContent": "10.48 g"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea-Tomato Noodle Soup with Kale Caesar & Breadsticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-tomato-noodle-soup-kale-caesar-breadsticks/13259",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1565/presentation_0bdad8a3-7f21-4683-9f29-dc4480a444be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ medium red onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "6 oz penne pasta",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "2 flatbreads or naan",
+    "1 lemon",
+    "2 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "1 tsp soy sauce",
+    "⅛ tsp salt",
+    "1 bunch kale",
+    "1 (15 oz) can garbanzo beans (chickpeas)",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince onion and garlic. Place half the garlic in a large bowl and set aside for the salad dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and remaining garlic to the pot; cook, stirring occasionally, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, tomato sauce, pasta, and spices to the pot; stir to combine. Bring to a simmer, reduce heat to medium, cover, and cook until noodles are just tender, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut flatbreads into 1½-inch wide strips, place on a baking sheet pan, and drizzle with oil. Place in the oven (it doesn't have to be fully heated) and bake until crispy, 8-10 minutes. Remove from the oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the breadsticks are baking, wash, dry, and juice lemon into the bowl with the garlic. Add mayo, Dijon, soy sauce, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to the bowl with the dressing; toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Once the pasta is tender, add chickpeas to the pot and stir to combine. Continue to cook until heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ladle soup into bowls and serve with salad and breadsticks on the side. Top soup and salad with cheese and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A comforting meal to nourish your body and soul",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.86 kcal",
+    "carbohydrateContent": "88.29 g",
+    "cholesterolContent": "28 mg",
+    "fatContent": "28.24 g",
+    "fiberContent": "9.25 g",
+    "proteinContent": "24.89 g",
+    "saturatedFatContent": "8.33 g",
+    "sodiumContent": "453.52 mg",
+    "sugarContent": "8.34 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "6.12 g"
+  }
+}

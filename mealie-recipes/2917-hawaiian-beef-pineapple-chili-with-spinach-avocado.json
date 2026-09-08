@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hawaiian Beef & Pineapple Chili with Spinach & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hawaiian-beef-pineapple-chili-spinach-avocado/2917",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/365/presentation_9ad713ef-bf8e-4bd4-b547-a3a04127b951.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "2 avocados",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "2 tbsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add to the bowl of onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off and discard the skin of the pineapple; halve or quarter the pineapple lengthwise and cut off and discard the core from the pieces. Cut the flesh into bite-sized pieces and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and ground beef to the saucepan; cook, breaking apart the meat into smaller pieces, until the beef is browned and the onion is tender, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the beef with chili powder, cumin, salt, and pepper; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almost all of the pineapple (save a few pieces for garnishing) and diced tomatoes to the saucepan; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Increase the heat and bring the chili to a boil. Once boiling, reduce the heat to low, cover, and cook for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out the flesh and discard the skins. Medium dice the flesh and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir the spinach into the chili until it wilts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chili between four bowls (or two bowls and two lunch containers) and garnish with the remaining pineapple and avocado chunks. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.51 kcal",
+    "carbohydrateContent": "38.32 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "41.78 g",
+    "fiberContent": "15.16 g",
+    "proteinContent": "38.08 g",
+    "saturatedFatContent": "12.09 g",
+    "sodiumContent": "172.24 mg",
+    "sugarContent": "18.95 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "3.23 g"
+  }
+}

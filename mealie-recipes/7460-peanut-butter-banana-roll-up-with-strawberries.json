@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Butter Banana Roll-Up with Strawberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-butter-banana-roll-up-strawberries/7460",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/860/presentation_d0b1604a-de06-436c-b17c-91e8cd634234.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "½ cup natural peanut butter",
+    "4 large flour tortillas",
+    "4 bananas",
+    "½ (16 oz) pkg strawberries"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Lay tortillas on a flat surface. Using a spatula, spread peanut butter evenly over one side of each tortilla."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas and place one on the side of each tortilla. Roll the tortilla up around the banana and slice into pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rolls and strawberries onto plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "501.18 kcal",
+    "carbohydrateContent": "70.1 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.96 g",
+    "fiberContent": "8.25 g",
+    "proteinContent": "13.09 g",
+    "saturatedFatContent": "3.27 g",
+    "sodiumContent": "427.85 mg",
+    "sugarContent": "21.3 g",
+    "transFatContent": "0.76 g",
+    "unsaturatedFatContent": "6.2 g"
+  }
+}

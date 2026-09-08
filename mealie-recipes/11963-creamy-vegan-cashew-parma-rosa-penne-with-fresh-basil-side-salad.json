@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Vegan Cashew \"Parma Rosa\" Penne with Fresh Basil & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-vegan-cashew-parma-rosa-penne-fresh-basil-side-salad/11963",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1388/presentation_a4bced79-842a-439f-84cd-f7f4be4a51cd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz penne pasta",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 small pkg fresh basil",
+    "2 heads butter (Boston) lettuce",
+    "⅔ cup cashews, roasted unsalted",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp brown sugar",
+    "½ tsp salt",
+    "¼ tsp garlic powder",
+    "¼ tsp Italian seasoning",
+    "¼ tsp black pepper",
+    "2 (8 oz) cans tomato sauce",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup nutritional yeast flakes",
+    "4 tsp all-purpose flour",
+    "1 tsp salt",
+    "1 tsp Italian seasoning",
+    "½ tsp onion powder",
+    "½ tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cashews in a small bowl. Using a measuring cup, carefully remove 2 cups of boiling water from the pot and pour over the cashews; let sit for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, sugar, and spices in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber, then thinly slice crosswise. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain cashews and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, broth, nutritional yeast, flour, and spices to the blender and purée until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta, return to the pot, and set over medium heat. Add the sauce from the blender and stir to combine; cook, stirring occasionally, until warmed through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces and transfer to the bowl with the dressing; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide pasta between plates and top with basil. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.95 kcal",
+    "carbohydrateContent": "82.62 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.87 g",
+    "fiberContent": "9.55 g",
+    "proteinContent": "22.15 g",
+    "saturatedFatContent": "4.43 g",
+    "sodiumContent": "54.9 mg",
+    "sugarContent": "13.25 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "4.07 g"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlicky Spaghetti Parmesan Carbonara",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlicky-spaghetti-parmesan-carbonara/4719",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/703/presentation_393b3d4f-bcac-43ca-80d9-5351e1f3af9e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz spaghetti pasta",
+    "8 slices bacon",
+    "4 eggs",
+    "1 ½ fl oz heavy cream",
+    "3 oz Parmesan cheese",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ½ fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, season water with salt, cover and bring to a boil. Add pasta and stir for a few seconds. Cook, uncovered, until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While pasta is cooking, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the bacon into 1-inch pieces; add to the skillet and cook until crispy, 4-5 minutes. Once done, transfer to a plate lined with paper towels. Reserve 2 tbsp of bacon fat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, crack the eggs into a medium bowl; add 3 tbsp cream and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and transfer to the bowl with egg mixture. Season with salt and pepper; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When pasta is done, drain in a colander, reserving ½ cup of cooking liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the reserved bacon fat to empty pasta pot. Return pot to heat, reduce heat to low. Add garlic, stirring until fragrant, about 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pasta and bacon to pot. Remove pot from heat, add the egg mixture to pasta, stirring frequently. Stir just until the egg mixture begins to thicken, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If the sauce seems dry, add some of the reserved pasta water 1 tbsp at a time, until rich and creamy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Reserve a small amount for garnish and add the rest to the pot with the pasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between bowls and garnish with remaining parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.82 kcal",
+    "carbohydrateContent": "57.08 g",
+    "cholesterolContent": "230.38 mg",
+    "fatContent": "37.24 g",
+    "fiberContent": "2.9 g",
+    "proteinContent": "30.33 g",
+    "saturatedFatContent": "15.1 g",
+    "sodiumContent": "452.63 mg",
+    "sugarContent": "3.41 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "5.16 g"
+  }
+}

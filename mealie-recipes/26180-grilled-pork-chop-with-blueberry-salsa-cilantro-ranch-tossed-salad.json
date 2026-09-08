@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Chop with Blueberry Salsa & Cilantro-Ranch Tossed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-chop-blueberry-salsa-cilantro-ranch-tossed-salad/26180",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2947/presentation_6e76707b-6e88-4958-bc36-843d83155019.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 (6 oz) pkgs blueberries",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tbsp balsamic vinegar",
+    "2 tsp extra virgin olive oil",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (10 oz) bag shredded carrots",
+    "½ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the pork chops dry with paper towels and place on a plate. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add pork chops and grill until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop half of the blueberries. Place both chopped and remaining whole blueberries in a medium bowl along with vinegar, oil, honey, salt, and pepper. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon to reduce spice level. Mince and add to the bowl with the blueberries. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl and stir once more to combine the salsa; set aside. (Reserve remaining cilantro for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place remaining cilantro in another medium bowl along with mixed greens, carrots, and dressing. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops and salad between plates; top chops with blueberry salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.92 kcal",
+    "carbohydrateContent": "26.07 g",
+    "cholesterolContent": "93.43 mg",
+    "fatContent": "39.8 g",
+    "fiberContent": "5.48 g",
+    "proteinContent": "33.42 g",
+    "saturatedFatContent": "9.53 g",
+    "sodiumContent": "463.89 mg",
+    "sugarContent": "16.57 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "11.76 g"
+  }
+}

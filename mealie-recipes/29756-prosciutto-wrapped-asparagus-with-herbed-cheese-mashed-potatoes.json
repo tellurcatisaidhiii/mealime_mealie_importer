@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Prosciutto-Wrapped Asparagus with Herbed Cheese & Mashed Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/prosciutto-wrapped-asparagus-herbed-cheese-mashed-potatoes/29756",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3338/presentation_5a77ac24-6829-47da-b328-2c5c66afa0e0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium yellow potatoes",
+    "2 small bunches asparagus",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small pkg chives",
+    "2 tsp extra virgin olive oil",
+    "1 (8 oz) block cream cheese",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "12 slices prosciutto",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice potatoes; place in a large pot and cover with hot water (from the tap). Cover and bring to a boil over high heat; once boiling, reduce to a simmer and cook until soft, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, snap (or cut) off woody ends of the asparagus. Transfer to a large baking sheet pan, drizzle with oil, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until asparagus is just tender, 5-7 minutes, depending on the thickness of the spears. Remove baking sheet from oven and set aside to cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a box grater, coarsely grate cream cheese into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the cream cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces. Add to the bowl along with salt and pepper, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay prosciutto on a flat surface and spread each slice evenly with the cream cheese mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the asparagus is cool enough to handle, divide into 12 equal piles. Wrap each pile with a slice of the prepared prosciutto, gently pressing the cream cheese-side around the asparagus to secure. Arrange, seam-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until prosciutto is golden and asparagus is fork-tender, about 5 minutes. Remove from oven and let cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain in a colander and return to the pot. Add oil, salt, and pepper, then using a potato masher, mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mashed potatoes and prosciutto-wrapped asparagus between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "601.72 kcal",
+    "carbohydrateContent": "60.92 g",
+    "cholesterolContent": "87.14 mg",
+    "fatContent": "32.28 g",
+    "fiberContent": "10.93 g",
+    "proteinContent": "22.7 g",
+    "saturatedFatContent": "14.83 g",
+    "sodiumContent": "1021.05 mg",
+    "sugarContent": "9.82 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "1.8 g"
+  }
+}

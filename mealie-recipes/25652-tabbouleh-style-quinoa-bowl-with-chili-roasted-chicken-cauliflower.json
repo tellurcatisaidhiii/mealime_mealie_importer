@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tabbouleh-Style Quinoa Bowl with Chili Roasted Chicken & Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tabbouleh-style-quinoa-bowl-chili-roasted-chicken-cauliflower/25652",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2897/presentation_410185e9-2a4e-46ae-a3fb-802b4311b1ed.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "2 cup water",
+    "¼ tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "2 (10 oz) bags cauliflower florets",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 small pkg fresh mint",
+    "1 English cucumber",
+    "4 tomatoes",
+    "⅓ cup French vinaigrette",
+    "½ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa, water, and salt; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat chicken dry with paper towels and cut into bite-sized pieces. Transfer to a large baking sheet pan along with the cauliflower. Drizzle with oil and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until cauliflower is tender and chicken is cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken and cauliflower are cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, pick mint leaves off the stems; discard stems and mince the leaves. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl with the mint."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl along with the vinaigrette, salt, and pepper; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked quinoa to another large baking sheet. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled quinoa to the bowl with the veggies and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa salad, chicken, and cauliflower between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.56 kcal",
+    "carbohydrateContent": "43.98 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "30.59 g",
+    "fiberContent": "9.65 g",
+    "proteinContent": "55.51 g",
+    "saturatedFatContent": "4.83 g",
+    "sodiumContent": "476.33 mg",
+    "sugarContent": "10.11 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "4.67 g"
+  }
+}

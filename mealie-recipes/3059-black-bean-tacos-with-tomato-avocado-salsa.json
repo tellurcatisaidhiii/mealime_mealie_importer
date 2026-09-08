@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Tacos with Tomato & Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-tacos-tomato-avocado-salsa/3059",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/434/presentation_acb27267-f1c6-4847-a256-79cbf023a92e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 small bunch cilantro",
+    "2 avocados",
+    "2 limes",
+    "1 medium red onion",
+    "1 tbsp virgin coconut oil",
+    "2 (15 oz) cans black beans",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "16 small corn tortillas",
+    "½ tsp salt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and small dice the flesh. Add to the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add ½ of the cilantro to the bowl with the tomatoes and avocado and transfer the other ½ to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Transfer ½ of the onion to the bowl with the salsa ingredients and leave the rest on the cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is heated, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining onion to the skillet; cook, stirring occasionally, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, drain and rinse the black beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more coconut oil to the skillet, followed by the beans and remaining cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the bean mixture with chili powder, cumin, salt, and pepper; stir until fragrant, 15 to 30 seconds. Cook, stirring occasionally, until the beans are warmed through, 2 to 4 minutes. Mash some of the beans with a fork is desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in a damp towel and microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes; drizzle ½ of the lime juice over the beans and add the rest to the bowl with the salsa ingredients."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and pepper; mix together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the bean mixture into the tortillas and top with the salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.33 kcal",
+    "carbohydrateContent": "94.19 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.69 g",
+    "fiberContent": "28.95 g",
+    "proteinContent": "19.87 g",
+    "saturatedFatContent": "8.68 g",
+    "sodiumContent": "563 mg",
+    "sugarContent": "5.67 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "4.15 g"
+  }
+}

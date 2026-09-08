@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Edamame Pasta Salad with Peas, Bell Pepper, Tomato, Arugula & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/edamame-pasta-salad-peas-bell-pepper-tomato-arugula-feta/14929",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1763/presentation_e7a86f36-ef7d-4442-84b9-d4ada0901e00.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "2 yellow bell peppers",
+    "1 pint grape tomatoes",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg baby arugula",
+    "1 ½ cups edamame",
+    "1 ½ cups frozen peas",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "¼ cup red wine vinegar",
+    "4 tsp honey",
+    "4 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame and peas in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, honey, Dijon, salt, and pepper to the bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers crosswise; slice into thin strips and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve snap peas crosswise; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained edamame and peas to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and feta to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This pasta is perfect to prep for lunch and a great excuse to use some fresh summer produce",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "667.17 kcal",
+    "carbohydrateContent": "86 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "25.06 g",
+    "fiberContent": "11.72 g",
+    "proteinContent": "27.34 g",
+    "saturatedFatContent": "6.84 g",
+    "sodiumContent": "349.67 mg",
+    "sugarContent": "20.88 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.66 g"
+  }
+}

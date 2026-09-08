@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apple-Cranberry Tuna Salad Toasts with Creamy Walnut Romaine Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apple-cranberry-tuna-salad-toasts-creamy-walnut-romaine-salad/23684",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2670/presentation_16b797e9-c0cc-4e7f-a057-c42ba8b91a8d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 sticks celery",
+    "2 Granny Smith apples",
+    "2 hearts romaine hearts",
+    "½ cup plain Greek yogurt",
+    "¼ cup mayonnaise",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "¼ cup dried cranberries",
+    "2 (6 oz) cans chunk light tuna in water",
+    "½ cup walnuts",
+    "¼ cup ranch dressing",
+    "⅛ tsp salt",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, mayo, onion powder, and salt in a medium bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples. Add to the bowl along with the cranberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and flake into bite-sized pieces. Add to the bowl, stir to combine the tuna salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) lettuce into bite-sized pieces. Place in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts. Add to the bowl with the lettuce along with additional cranberries, dressing, and salt. Toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a large baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide toast between plates and top with tuna salad. Serve with romaine salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Lunch can't come soon enough with these delightful little creamy, crunchy tuna salad toasts on the menu!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "590.9 kcal",
+    "carbohydrateContent": "59.73 g",
+    "cholesterolContent": "36.21 mg",
+    "fatContent": "29.76 g",
+    "fiberContent": "9.61 g",
+    "proteinContent": "26.27 g",
+    "saturatedFatContent": "4.34 g",
+    "sodiumContent": "656.29 mg",
+    "sugarContent": "25.6 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "17.69 g"
+  }
+}

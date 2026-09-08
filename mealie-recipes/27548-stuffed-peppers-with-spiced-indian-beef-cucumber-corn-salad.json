@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Stuffed Peppers with Spiced Indian Beef & Cucumber-Corn Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/stuffed-peppers-spiced-indian-beef-cucumber-corn-salad/27548",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3114/presentation_daa27db5-fbf7-4bcc-8868-ded984c66acc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "2 jalapeño peppers",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 cloves garlic",
+    "4 tbsp tomato paste",
+    "2 tsp garam masala",
+    "2 tsp coriander, ground",
+    "1 ½ tsp salt",
+    "1 tsp turmeric, ground",
+    "1 tsp cumin, ground",
+    "½ tsp cayenne pepper",
+    "2 tsp honey",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "1 ½ lb lean ground beef",
+    "2 cups frozen corn",
+    "2 cups frozen peas",
+    "¾ cup water",
+    "2 tsp rice vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise. Transfer to a large baking sheet pan, drizzle with oil, and season with salt; arrange cut-side down. Place baking sheet in the oven and broil, flipping once, until peppers are lightly charred and tender, 6-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon to reduce spice level. Mince and divide between a small and medium bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Add both to the small bowl with the jalapeño, along with tomato paste and spices. Stir to combine the spice paste and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the medium bowl with the jalapeño. Add honey, cumin, and salt, then stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and mince onion. Add half to the medium bowl with the dressing and set aside for the salad. (Reserve remaining onion for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add reserved onion and salt; cook, stirring occasionally, until beginning to soften and brown, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef to the skillet and cook, breaking it apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and medium dice cucumber. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse corn under hot water (from the tap) to thaw. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and roughly chop the leaves. Add half to the bowl and stir to combine the salad; set aside. (Reserve remaining cilantro for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add spice paste to the skillet. Cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas, water, vinegar, and reserved cilantro to the skillet. Continue to cook, stirring occasionally, until peas are warmed through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stuff pepper halves with beef mixture, then divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.5 kcal",
+    "carbohydrateContent": "48.09 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "34.59 g",
+    "fiberContent": "10.65 g",
+    "proteinContent": "41.35 g",
+    "saturatedFatContent": "10.95 g",
+    "sodiumContent": "218.91 mg",
+    "sugarContent": "18.38 g",
+    "transFatContent": "1.47 g",
+    "unsaturatedFatContent": "2.07 g"
+  }
+}

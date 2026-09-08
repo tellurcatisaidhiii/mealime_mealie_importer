@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Salad with Tomato Wedges, Goat Cheese & Balsamic Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-salad-tomato-wedges-goat-cheese-balsamic-vinaigrette/23369",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2613/presentation_428ded0a-dec9-4c9b-9b70-5eb500e67092.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 hearts romaine hearts",
+    "2 tomatoes",
+    "1 shallot",
+    "1 (4 oz) log goat cheese",
+    "½ cup balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and chop or tear lettuce into bite-sized pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice tomatoes into wedges. Add to the bowl with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinaigrette to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with steak. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Steak seared to perfection and served over a bed of crisp greens with creamy goat cheese. Yes please!",
+  "recipeCategory": "Simple",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "570.1 kcal",
+    "carbohydrateContent": "9.41 g",
+    "cholesterolContent": "116.75 mg",
+    "fatContent": "40.53 g",
+    "fiberContent": "3.38 g",
+    "proteinContent": "43.3 g",
+    "saturatedFatContent": "15.18 g",
+    "sodiumContent": "485.15 mg",
+    "sugarContent": "5.54 g",
+    "transFatContent": "1.56 g",
+    "unsaturatedFatContent": "1.76 g"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Red Curry Fried Rice with Ground Pork, Carrots & Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-red-curry-fried-rice-ground-pork-carrots-snap-peas/25772",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2909/presentation_3a18da7d-766a-430a-9a90-60e8105fa39f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ tsp salt",
+    "1 ½ lb lean ground pork",
+    "1 (10 oz) bag shredded carrots",
+    "¼ cup Thai curry paste, red",
+    "1 (8 oz) pkg sugar snap peas",
+    "⅔ cup water",
+    "1 lime",
+    "4 tsp fish sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add pork, carrots, curry paste, and salt. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry snap peas. Cut crosswise into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add snap peas and water to the skillet. Cook, stirring occasionally, until the peas are just tender and sauce has thickened slightly, 1-2 minutes. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the snap peas are cooking, wash, dry, and cut lime into wedges. Set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add to the skillet along with fish sauce. Set over high heat and cook, stirring constantly, until warmed through, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fried rice between plates or bowls. Squeeze lime over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "618.65 kcal",
+    "carbohydrateContent": "54.2 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "27.81 g",
+    "fiberContent": "4.1 g",
+    "proteinContent": "36.5 g",
+    "saturatedFatContent": "8.51 g",
+    "sodiumContent": "596.3 mg",
+    "sugarContent": "6.09 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "3.69 g"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Dill Greek Stuffed Chicken",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-dill-greek-stuffed-chicken/10610",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1248/presentation_077e9d1d-8099-49e0-b7e3-0073df9d7ac4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lemons",
+    "1 small bunch fresh dill",
+    "2 medium zucchini squash",
+    "2 tomatoes",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 medium red onion",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard the stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with oil and whisk to combine the marinade. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini, halve lengthwise, and slice into thin half moons. Halve tomatoes and slice into half moons. Set aside on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and season with salt and pepper. Make 5 crosswise slits in each breast, being careful not to cut through completely."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a large sheet pan and stuff each slit with a slice of zucchini, tomato, and onion. Add remaining veggies to the sheet pan next to the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle chicken and vegetables with the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate mozzarella. Sprinkle cheeses over the chicken and vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake for 20-25 minutes, until chicken is cooked through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and vegetables between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "536.74 kcal",
+    "carbohydrateContent": "13.02 g",
+    "cholesterolContent": "171.73 mg",
+    "fatContent": "31.12 g",
+    "fiberContent": "2.5 g",
+    "proteinContent": "51.14 g",
+    "saturatedFatContent": "10.93 g",
+    "sodiumContent": "531.14 mg",
+    "sugarContent": "7.62 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "2.71 g"
+  }
+}

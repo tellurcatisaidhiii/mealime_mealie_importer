@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Pork Stir-Fry with Pineapple, Bok Choy & Coconut Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-pork-stir-fry-pineapple-bok-choy-coconut-rice/29282",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3301/presentation_09a22a9c-09f1-4a37-b76a-b5fa231bd79a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "8 baby bok choy",
+    "1 small pineapple",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "¼ cup soy sauce",
+    "¼ cup rice vinegar",
+    "2 tbsp cornstarch",
+    "4 tsp chili-garlic sauce",
+    "4 tsp brown sugar",
+    "1 tsp onion powder",
+    "2 tsp toasted sesame oil",
+    "¼ cup shredded unsweetened coconut"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and cut bok choy crosswise into 1-inch strips. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, wash, dry, and cut off skin from pineapple; quarter, core, and medium dice. Add to the bowl with the bok choy and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork dry with paper towels and cut into 1-inch cubes. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork and stir-fry until golden and almost cooked through, 4-5 minutes. Transfer to a plate. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place soy sauce, vinegar, cornstarch, chili-garlic sauce, sugar, and onion powder in a small bowl. Whisk to combine the stir-fry sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add bok choy and pineapple; stir-fry until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pork to the skillet along with the stir-fry sauce. Continue to stir-fry until pork is cooked through and sauce thickens slightly, 2-3 minutes more. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, fluff rice with a fork. Add coconut and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.17 kcal",
+    "carbohydrateContent": "69.08 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "30.09 g",
+    "fiberContent": "5.96 g",
+    "proteinContent": "40.04 g",
+    "saturatedFatContent": "10.53 g",
+    "sodiumContent": "275.34 mg",
+    "sugarContent": "19.64 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "6.3 g"
+  }
+}

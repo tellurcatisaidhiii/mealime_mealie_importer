@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Chicken Salad Lettuce Wraps with Apple, Raisins & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-chicken-salad-lettuce-wraps-apple-raisins-cilantro/18093",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2108/presentation_81fd93bb-9c6c-4b00-b210-a244f7794ed3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "2 Gala apples",
+    "1 small bunch cilantro",
+    "1 head butter (Boston) lettuce",
+    "1 shallot",
+    "⅔ cup plain Greek yogurt",
+    "½ cup mayonnaise",
+    "2 tbsp curry powder",
+    "½ tsp salt",
+    "½ cup raisins",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, mayo, curry powder, and salt to the bowl with the shallot; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add raisins to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, add to the bowl, and stir to combine the chicken salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This recipe really gives you the best of both worlds... it's packed with flavor, light but filling, and takes just 15 minutes to prep",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "576.46 kcal",
+    "carbohydrateContent": "34.37 g",
+    "cholesterolContent": "169.36 mg",
+    "fatContent": "32.17 g",
+    "fiberContent": "5.5 g",
+    "proteinContent": "42.63 g",
+    "saturatedFatContent": "5.91 g",
+    "sodiumContent": "568.04 mg",
+    "sugarContent": "23.48 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "14.32 g"
+  }
+}

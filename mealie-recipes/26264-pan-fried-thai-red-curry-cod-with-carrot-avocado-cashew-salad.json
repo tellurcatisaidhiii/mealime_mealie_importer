@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Thai Red Curry Cod with Carrot, Avocado & Cashew Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-thai-red-curry-cod-carrot-avocado-cashew-salad/26264",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2952/presentation_5e449a38-0d8b-49ff-8351-f1861b41d2d7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "¼ cup Thai curry paste, red",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp soy sauce",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb cod fillet",
+    "4 tsp toasted sesame oil",
+    "1 lime",
+    "1 English cucumber",
+    "2 avocados",
+    "4 tsp honey",
+    "½ cup cashews, roasted unsalted",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place curry paste, oil, soy sauce, salt, and pepper in a medium bowl. Stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the cod dry with paper towels and place on a plate. Drizzle with half of the spice paste, then turn to coat the fish. (Reserve bowl with remaining spice paste for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cod and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the remaining spice paste. Add honey and stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and small dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop cashews. Add to the bowl, along with the carrots, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cod and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This one has it all; spice, crunch, and big flavor",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "569.61 kcal",
+    "carbohydrateContent": "35.31 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "35.2 g",
+    "fiberContent": "10.25 g",
+    "proteinContent": "32.58 g",
+    "saturatedFatContent": "5.54 g",
+    "sodiumContent": "1002.63 mg",
+    "sugarContent": "12.24 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "8.37 g"
+  }
+}

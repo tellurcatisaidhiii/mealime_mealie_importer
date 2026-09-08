@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open-Faced Pesto Tofu Salad Sandwich with Tomato & Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-faced-pesto-tofu-salad-sandwich-tomato-mixed-greens/15049",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1771/presentation_955c6b89-427a-4494-8a88-5be3636e5aba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 small pkg fresh basil",
+    "4 tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "½ cup vegan mayonnaise",
+    "¼ cup nutritional yeast flakes",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ cup pine nuts",
+    "8 slices whole grain bread",
+    "2 tsp extra virgin olive oil",
+    "1 tsp red wine vinegar",
+    "⅛ tsp brown sugar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, nutritional yeast, and spices in a medium bowl; whisk to combine the creamy dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop pine nuts and add to the bowl with the creamy dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble tofu with your fingers into the bowl; using a fork, mash to combine the tofu salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a large baking sheet. Place in the oven and broil until bread is golden brown and toasted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, sugar, salt, and pepper in another medium bowl. Whisk to combine the vinaigrette."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the vinaigrette and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates; top with dressed greens, tofu salad, and tomato slices. Season tomatoes with salt and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Pesto is one of our favorite things to make in the summer, so you can bet this will be on our menu all summer long!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.87 kcal",
+    "carbohydrateContent": "42.96 g",
+    "cholesterolContent": "16.52 mg",
+    "fatContent": "43.14 g",
+    "fiberContent": "9.24 g",
+    "proteinContent": "32.26 g",
+    "saturatedFatContent": "4.58 g",
+    "sodiumContent": "485.23 mg",
+    "sugarContent": "7.85 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "20.63 g"
+  }
+}

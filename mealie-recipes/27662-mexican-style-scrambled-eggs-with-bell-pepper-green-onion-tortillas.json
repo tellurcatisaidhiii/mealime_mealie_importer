@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican-Style Scrambled Eggs with Bell Pepper, Green Onion & Tortillas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-style-scrambled-eggs-bell-pepper-green-onion-tortillas/27662",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3121/presentation_b7bd7ec7-7eec-44b1-bad5-85465f9861e0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "1 ½ tsp chili powder",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "12 eggs",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "8 small flour tortillas",
+    "2 tsp hot sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon to reduce spice level, then mince. Add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl. (Reserve the remainder for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, cilantro, and spices; cook, stirring occasionally, until softened, 2-3 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place eggs, salt, and pepper in the reserved bowl. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, pour the egg mixture into the skillet and scramble using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet or the microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide egg scramble and tortillas between plates; sprinkle eggs with reserved cilantro. Serve with hot sauce on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "recipeCuisine": "Mexican",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "433.87 kcal",
+    "carbohydrateContent": "36.77 g",
+    "cholesterolContent": "491.04 mg",
+    "fatContent": "21.41 g",
+    "fiberContent": "4.33 g",
+    "proteinContent": "22.75 g",
+    "saturatedFatContent": "5.73 g",
+    "sodiumContent": "654.67 mg",
+    "sugarContent": "6.48 g",
+    "transFatContent": "0.74 g",
+    "unsaturatedFatContent": "3.97 g"
+  }
+}

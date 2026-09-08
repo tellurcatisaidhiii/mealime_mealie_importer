@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Prosciutto, Spinach & Cheddar Breakfast Egg Muffins",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/prosciutto-spinach-cheddar-breakfast-egg-muffins/7084",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/809/presentation_e4bb8b0c-98ac-4725-893a-e3f2ae879e6d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tbsp butter, unsalted",
+    "8 slices prosciutto",
+    "1 (5 oz) pkg baby spinach",
+    "10 eggs",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F and position a rack near the bottom of the oven; grease 12 muffin cups with butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the prosciutto into ½-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and chop the spinach. Add to the skillet and wilt for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the prosciutto and spinach between the greased muffin tins."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season pepper; whisk together and pour on top of the prosciutto and spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the cheddar and add to the muffin tins."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake for 12-15 minutes, until eggs are no longer soft in the center. Remove from the oven and let cool for 1 minute. Use a spatula to wedge each egg muffin out of its cup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve warm or cool for breakfast on the go. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "muffin pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "392.92 kcal",
+    "carbohydrateContent": "3.65 g",
+    "cholesterolContent": "473.49 mg",
+    "fatContent": "29.54 g",
+    "fiberContent": "0.85 g",
+    "proteinContent": "28.74 g",
+    "saturatedFatContent": "14.16 g",
+    "sodiumContent": "887.79 mg",
+    "sugarContent": "1.64 g",
+    "transFatContent": "0.61 g",
+    "unsaturatedFatContent": "2.79 g"
+  }
+}

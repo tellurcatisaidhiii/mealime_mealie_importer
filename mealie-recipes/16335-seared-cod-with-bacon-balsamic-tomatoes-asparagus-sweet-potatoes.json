@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Cod with Bacon-Balsamic Tomatoes, Asparagus & Sweet Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-cod-bacon-balsamic-tomatoes-asparagus-sweet-potatoes/16335",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1916/presentation_d40597ef-0f3e-4fa6-9214-c9c5218cedcd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch asparagus",
+    "1 lb sweet potato",
+    "1 lemon",
+    "2 pints grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "8 slices bacon",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb cod fillet",
+    "½ tsp black pepper",
+    "¼ cup balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, transfer bacon to a paper towel-lined plate, leaving the drippings in the skillet. (Set skillet aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, snap or cut off woody ends of the asparagus; peel and small dice sweet potato. Transfer both to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; sprinkle over the veggies. Squeeze lemon over top, drizzle with oil, then season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until crisp-tender, about 15 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, return skillet (with bacon drippings) to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat fish dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add fish and pan-fry until golden brown and cooked through, about 5 minutes per side. Remove to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the fish is done, remove all but 2 tablespoons of drippings from the skillet. Return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add tomatoes and cook, stirring occasionally, until they start to burst, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar and half of the parsley (reserving the rest for garnish) to the skillet; continue to cook, crushing tomatoes with the back of a spoon to release their juices, until sauce is thickened, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish, sauce, and roasted veggies between plates. Top fish with bacon and sprinkle with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Date night at home? Just in the mood to treat yourself? We've got you!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.01 kcal",
+    "carbohydrateContent": "36.67 g",
+    "cholesterolContent": "116.91 mg",
+    "fatContent": "30.35 g",
+    "fiberContent": "7.03 g",
+    "proteinContent": "38.09 g",
+    "saturatedFatContent": "8.65 g",
+    "sodiumContent": "970.06 mg",
+    "sugarContent": "13.17 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "4.81 g"
+  }
+}

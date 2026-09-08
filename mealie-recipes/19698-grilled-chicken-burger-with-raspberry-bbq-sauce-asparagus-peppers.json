@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Burger with Raspberry BBQ Sauce, Asparagus & Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-burger-raspberry-bbq-sauce-asparagus-peppers/19698",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2250/presentation_49044b7f-ba57-4f74-82b1-b6a14faaa85b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 orange",
+    "2 (6 oz) pkgs raspberries",
+    "2 red bell peppers",
+    "2 small bunches asparagus",
+    "2 cloves garlic",
+    "¼ cup ketchup",
+    "4 tsp brown sugar",
+    "1 tsp Worcestershire sauce",
+    "½ tsp cumin, ground",
+    "¼ tsp chili powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice orange into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic; add to the blender with the orange juice along with raspberries, ketchup, sugar, Worcestershire, and spices. Blend on high until BBQ sauce is very smooth, about 1 minute; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; add chicken and grill until charred and cooked through, 3-4 minutes per side. Remove to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, trim, halve, seed, and slice bell peppers crosswise into 1-inch wide strips; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap (or cut) off woody ends of the asparagus; add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ½-inch thick wedges; add to the bowl. Drizzle veggies with oil, season with salt and pepper, then gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken is done, working in batches if necessary, add veggies to the pan; grill, flipping once, until tender, 2-3 minutes per side. Return to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the burgers, spread 1 tablespoon of BBQ sauce over the bottom half of each bun; top with chicken and another 1 tablespoon of the sauce. Close with the top half of each bun. (Reserve remaining sauce for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide burgers and grilled veggies between plates; serve with remaining sauce on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "563.12 kcal",
+    "carbohydrateContent": "52.64 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "18.37 g",
+    "fiberContent": "13.74 g",
+    "proteinContent": "49.09 g",
+    "saturatedFatContent": "2.97 g",
+    "sodiumContent": "441.84 mg",
+    "sugarContent": "25 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "3.32 g"
+  }
+}

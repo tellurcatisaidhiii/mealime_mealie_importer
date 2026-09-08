@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Orzo Pasta Skillet with Cottage Cheese, Zucchini, Snap Peas & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/orzo-pasta-skillet-cottage-cheese-zucchini-snap-peas-basil/30575",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3432/presentation_00dcdfbf-3a08-4ffa-96e8-cead4d0a4056.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "10 oz orzo pasta",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (8 oz) pkg sugar snap peas",
+    "4 medium zucchini squash",
+    "1 lemon",
+    "1 small pkg fresh basil",
+    "2 cups cottage cheese",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add orzo, broth, and spices to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to medium-low and cook, stirring occasionally, until liquid is mostly absorbed, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve snap peas. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini. Add to the bowl with the snap peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into the bowl. Cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add half to the bowl. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cottage cheese in a strainer and set strainer in a bowl to catch the excess liquid. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the broth is mostly absorbed, add snap peas, zucchini, lemon zest, and basil to the skillet, then stir to combine. Return to a simmer and cook until veggies are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add cottage cheese to the skillet. Continue to cook, stirring frequently, until thickened, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide orzo between plates or bowls, top with reserved basil, and drizzle with oil. Serve with lemon wedges for squeezing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.6 kcal",
+    "carbohydrateContent": "75.69 g",
+    "cholesterolContent": "19.31 mg",
+    "fatContent": "19.94 g",
+    "fiberContent": "6.75 g",
+    "proteinContent": "31.32 g",
+    "saturatedFatContent": "4.18 g",
+    "sodiumContent": "453.24 mg",
+    "sugarContent": "14.62 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "1.92 g"
+  }
+}

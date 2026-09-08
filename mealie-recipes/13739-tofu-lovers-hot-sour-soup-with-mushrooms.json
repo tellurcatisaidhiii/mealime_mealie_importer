@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu Lovers' Hot & Sour Soup with Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-lovers-hot-sour-soup-mushrooms/13739",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1603/presentation_a22ffd0b-98bf-4f8c-b424-3aad3fa03776.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 caps portobello mushrooms",
+    "1 lb white mushrooms",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "½ tsp salt",
+    "¼ cup cornstarch",
+    "2 tbsp toasted sesame oil",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "¼ cup rice vinegar",
+    "3 tbsp soy sauce",
+    "1 tbsp chili-garlic sauce",
+    "¼ cup water",
+    "4 eggs",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, transfer tofu planks to a plate; season with salt and coat with cornstarch on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tofu to the skillet and pan-fry, flipping once, until crispy and golden brown, 5-6 minutes per side. Remove to a clean plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince or grate the ginger. Transfer to a large pot along with broth, vinegar, soy sauce, oil, chili-garlic sauce, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove portobello mushroom stems and scrape out the gills. Cut mushroom caps in half and then crosswise into thin strips. Add to the pot with the broth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice white mushrooms and add to the pot; stir to combine and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, make a slurry by whisking water with cornstarch until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth comes to a boil, add the cornstarch slurry in a steady stream while stirring quickly. (Reserve bowl for later use.) Return soup to a boil, then cover and reduce heat to medium-low; let simmer until soup thickens slightly and mushrooms begin to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tofu into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk eggs and salt together in the reserved bowl. Slowly pour the egg mixture into the soup, while gently stirring, to separate into strands."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tofu to the soup and stir to combine; cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; stir half of the green onions into the soup (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and sprinkle with reserved green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "542.41 kcal",
+    "carbohydrateContent": "34.21 g",
+    "cholesterolContent": "163.68 mg",
+    "fatContent": "31.63 g",
+    "fiberContent": "3.64 g",
+    "proteinContent": "38.51 g",
+    "saturatedFatContent": "5.27 g",
+    "sodiumContent": "242.99 mg",
+    "sugarContent": "6.09 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "8.46 g"
+  }
+}

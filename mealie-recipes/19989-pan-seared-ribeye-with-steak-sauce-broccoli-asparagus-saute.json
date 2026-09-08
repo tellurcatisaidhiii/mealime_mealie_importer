@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan Seared Ribeye with Steak Sauce & Broccoli-Asparagus Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-ribeye-steak-sauce-broccoli-asparagus-saute/19989",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2300/presentation_7d3ecbf9-e8f7-4ced-92ab-e735fab349d2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "2 small bunches asparagus",
+    "1 lemon",
+    "1 ½ lb ribeye steak",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup ketchup",
+    "2 tbsp Dijon mustard",
+    "2 tbsp Worcestershire sauce",
+    "2 tbsp balsamic vinegar",
+    "2 tsp soy sauce",
+    "2 tsp honey",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the steak into portions, pat dry with paper towels, and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak and cook until desired doneness, 2-5 minutes per side. Remove to a clean plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, snap (or cut) off woody ends of the asparagus; cut spears into 2-inch pieces and add to the bowl with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add veggies, salt, and pepper; cook, stirring occasionally, until fork-tender, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place ketchup, Dijon, Worcestershire, vinegar, soy sauce, honey, and crushed red pepper in a small bowl; whisk to combine the steak sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, juice lemon into the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates; drizzle sauce over steaks and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Homemade steak sauce gives this ribeye a hint of tang and peppery kick with every bite!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "618.62 kcal",
+    "carbohydrateContent": "22.46 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "44.1 g",
+    "fiberContent": "5.33 g",
+    "proteinContent": "37.25 g",
+    "saturatedFatContent": "16.27 g",
+    "sodiumContent": "342.68 mg",
+    "sugarContent": "12.38 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "2.78 g"
+  }
+}

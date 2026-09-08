@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cherry Tomato & Garlic Shrimp Sauté with Cornmeal Drop Biscuits",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cherry-tomato-garlic-shrimp-saute-cornmeal-drop-biscuits/9633",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1131/presentation_01fcbb30-0f9f-4e6c-9432-a4bd50e83284.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cup all-purpose flour",
+    "½ cup polenta (cornmeal)",
+    "2 tsp baking powder",
+    "1 tsp brown sugar",
+    "½ tsp salt",
+    "½ cup butter, unsalted",
+    "8 fl oz (1 cup) whole milk",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 small bunch green onions (scallions)",
+    "2 pints grape tomatoes",
+    "1 lemon",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "4 cloves garlic",
+    "2 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine flour, cornmeal, baking powder, sugar, and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a box grater, coarsely grate cold butter into the bowl with the flour. Using two hands, combine the flour and butter by rubbing the mixture between your thumbs and fingers until it looks crumbly. Add the milk and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a scant ¼-cup measure, drop portions of batter onto a large baking sheet pan, spacing them 2-inches apart. Place in the oven and bake until lightly golden, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, if using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer shrimp to a plate and season with salt and pepper on both sides; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the green onions; cut crosswise into ¼-inch pieces. Halve tomatoes crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add green onions, tomatoes, garlic, salt, and pepper; cook, stirring often, until tomatoes have softened, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the skillet; continue to cook, stirring occasionally, until cooked through and opaque, 4-5 minutes. Juice lemon into the skillet and stir to combine; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shrimp and biscuits between bowls or plates and garnish with parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Skillets & Sautés",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.13 kcal",
+    "carbohydrateContent": "64.5 g",
+    "cholesterolContent": "297.78 mg",
+    "fatContent": "34.06 g",
+    "fiberContent": "4.81 g",
+    "proteinContent": "33.56 g",
+    "saturatedFatContent": "20.24 g",
+    "sodiumContent": "1258.43 mg",
+    "sugarContent": "9.31 g",
+    "transFatContent": "1.28 g",
+    "unsaturatedFatContent": "2.2 g"
+  }
+}

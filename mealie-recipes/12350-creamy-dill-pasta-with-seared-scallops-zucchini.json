@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Dill Pasta with Seared Scallops & Zucchini",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-dill-pasta-seared-scallops-zucchini/12350",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1449/presentation_910441ab-92ed-4424-a0a3-c23568c53a0e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz macaroni (elbow) pasta",
+    "4 medium zucchini squash",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ medium red onion",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 fl oz (½ cup) heavy cream",
+    "1 ½ lb sea scallops",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 small bunch fresh dill",
+    "4 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim zucchini. Halve zucchini lengthwise, then slice crosswise into half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add zucchini and salt; cook, stirring occasionally, until zucchini starts to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince onion. Add to the skillet with the zucchini and continue to cook, stirring often, until soft, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and cream to the skillet. Bring to a simmer and cook, stirring often, until sauce thickens slightly, 3 minutes more. Transfer zucchini and sauce to a medium bowl and cover with foil. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe skillet clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat scallops dry with paper towels and place on a plate; rub with oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add scallops in a single layer; cook until they develop a nice sear and are opaque throughout, 1½-2 minutes per side. Work in batches if necessary. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry dill. Shave leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pasta is done, drain and return to the pot. Add dill, zucchini, and sauce to the pot; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium heat to warm through, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and scallops between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Earthy and creamy- this pasta is perfect for any night of the week. Glass of wine optional.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.16 kcal",
+    "carbohydrateContent": "67.87 g",
+    "cholesterolContent": "81.58 mg",
+    "fatContent": "27.7 g",
+    "fiberContent": "4.65 g",
+    "proteinContent": "34.39 g",
+    "saturatedFatContent": "9.45 g",
+    "sodiumContent": "723.87 mg",
+    "sugarContent": "8.59 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

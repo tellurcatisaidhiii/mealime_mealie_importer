@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Beef Meatballs with Spinach Marinara Sauce & Polenta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-beef-meatballs-spinach-marinara-sauce-polenta/25802",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2911/presentation_7e46e793-fc45-4e3e-aacb-c10d4adbb721.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb lean ground beef",
+    "¼ cup panko bread crumbs",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 (5 oz) pkgs baby spinach",
+    "1 (24 oz) jar marinara sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place beef, bread crumbs, and spices in a medium bowl. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the beef mixture into rounded meatballs. Place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add meatballs and cook, stirring occasionally, until golden and almost cooked through, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the meatballs are cooking, medium dice polenta. Place in a large pot along with broth, salt, and pepper. Bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is simmering, reduce heat to medium. Using a potato masher, mash the polenta until smooth; continue to cook, stirring occasionally, until heated through, 2-3 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry spinach (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the meatballs are golden, add marinara sauce to the skillet, stir to combine, and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta between plates or bowls; top with meatballs and sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.57 kcal",
+    "carbohydrateContent": "59.74 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "32.86 g",
+    "fiberContent": "7.67 g",
+    "proteinContent": "41.81 g",
+    "saturatedFatContent": "10.66 g",
+    "sodiumContent": "1661.01 mg",
+    "sugarContent": "0.73 g",
+    "transFatContent": "1.5 g",
+    "unsaturatedFatContent": "2.2 g"
+  }
+}

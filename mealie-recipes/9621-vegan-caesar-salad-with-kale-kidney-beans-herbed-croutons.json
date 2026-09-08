@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan Caesar Salad with Kale, Kidney Beans & Herbed Croutons ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-caesar-salad-kale-kidney-beans-herbed-croutons/9621",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1130/presentation_0a3109db-9bf8-4542-b267-e5bd90eda98d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lemons",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 bunch kale",
+    "1 head romaine lettuce",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp garlic powder",
+    "2 whole grain buns or rolls",
+    "2 cloves garlic",
+    "1 cup cashews, roasted unsalted",
+    "½ cup water",
+    "¼ cup nutritional yeast flakes",
+    "1 tbsp capers",
+    "2 tsp soy sauce",
+    "1 tsp Dijon mustard",
+    "2 (15 oz) cans kidney beans"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate zest from the lemons into a large salad bowl. Add oil and spices, then whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Transfer to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut or tear the buns into bite-sized pieces and place in the bowl; toss to coat. Transfer croutons to a large baking sheet pan. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place croutons in the oven and cook, tossing halfway through, until golden and crisp, 12-15 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemons into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic; add to blender along with cashews, water, nutritional yeast, capers, soy sauce, Dijon, salt, and pepper. Blend until smooth; adding water, 1 tbsp at a time, if needed, to make a thick dressing; transfer to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to the bowl with the dressing. Using your hands, massage kale with the dressing until slightly softened."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine leaves into bite-sized pieces and transfer to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with croutons. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.61 kcal",
+    "carbohydrateContent": "64.07 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "32.99 g",
+    "fiberContent": "16.37 g",
+    "proteinContent": "26.67 g",
+    "saturatedFatContent": "5.57 g",
+    "sodiumContent": "421.7 mg",
+    "sugarContent": "11.95 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "5.28 g"
+  }
+}

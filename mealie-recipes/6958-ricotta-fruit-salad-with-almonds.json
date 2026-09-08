@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ricotta Fruit Salad with Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ricotta-fruit-salad-almonds/6958",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/790/presentation_fc75b61f-07c7-4231-be84-abc1479fad7f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "1 cup almonds, sliced",
+    "1 (15 oz) pkg ricotta cheese",
+    "4 fl oz (½ cup) whole milk",
+    "2 tbsp honey",
+    "½ lb red grapes",
+    "2 bananas",
+    "2 kiwifruit"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat. Add almonds and toast, stirring often, until golden brown, 2-3 minutes. Set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together ricotta, milk, and honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grapes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the bananas, halve lengthwise, and slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the ends and peel the kiwis; quarter lengthwise, then chop crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, transfer ricotta mixture to bowls; top with fruit and almonds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "482 kcal",
+    "carbohydrateContent": "47.3 g",
+    "cholesterolContent": "57.24 mg",
+    "fatContent": "26.73 g",
+    "fiberContent": "5.98 g",
+    "proteinContent": "18.62 g",
+    "saturatedFatContent": "10.3 g",
+    "sodiumContent": "105.19 mg",
+    "sugarContent": "32.67 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "3.47 g"
+  }
+}

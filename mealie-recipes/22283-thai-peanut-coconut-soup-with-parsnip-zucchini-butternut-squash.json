@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Peanut-Coconut Soup with Parsnip, Zucchini & Butternut Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-peanut-coconut-soup-parsnip-zucchini-butternut-squash/22283",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2526/presentation_adc1b10e-2469-49ba-89e7-94b6f072e080.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 medium parsnips",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "1 lime",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 cup peanut sauce",
+    "2 tsp chili-garlic sauce",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 cup frozen butternut squash, pieces"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place broth, coconut milk, peanut sauce, chili-garlic sauce, salt, and pepper in a large pot. Stir to combine the broth and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice parsnips. Add to the pot with the broth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice zucchini. Add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is boiling, reduce heat to low and add butternut squash. Continue to cook, stirring occasionally, until veggies are fork-tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, remove from heat. Add cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and serve with lime wedges for squeezing over. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "A rich and creamy peanut-coconut base filled with hearty vegetables- perfect for a cold day!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "595.86 kcal",
+    "carbohydrateContent": "63.77 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "34.32 g",
+    "fiberContent": "9.85 g",
+    "proteinContent": "18.79 g",
+    "saturatedFatContent": "20.52 g",
+    "sodiumContent": "1100.71 mg",
+    "sugarContent": "31.16 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "4.24 g"
+  }
+}

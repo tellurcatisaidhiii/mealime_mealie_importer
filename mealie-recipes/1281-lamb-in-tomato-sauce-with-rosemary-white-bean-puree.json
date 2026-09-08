@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lamb in Tomato Sauce with Rosemary White Bean Purée",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lamb-in-tomato-sauce-rosemary-white-bean-puree/1281",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/119/presentation_ac40fe25-68df-4754-b49d-b98ce7e15069.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "8 lamb loin chops",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp virgin coconut oil",
+    "1 small pkg fresh rosemary",
+    "6 cloves garlic",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "1 lemon",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season lamb with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add lamb and cook until browned, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash rosemary. Pick leaves off the stems. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer lamb to a plate and return pan to stove. Add more oil and ½ of the rosemary and garlic (save the rest for the mash). Cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, broth, salt, and pepper; bring to a boil. Reduce heat to a simmer and cook for 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return lamb to pan and cook with the sauce until it is fully cooked through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 2 tsp of lemon zest. Drain and rinse beans; place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add lemon zest and remaining rosemary and garlic. Stir and cook for about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and broth. Cook until heated through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with juice from the lemon and season with salt and pepper. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place lamb, tomato sauce, and bean mash on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "798 kcal",
+    "carbohydrateContent": "40.5 g",
+    "cholesterolContent": "130.64 mg",
+    "fatContent": "51.85 g",
+    "fiberContent": "12.45 g",
+    "proteinContent": "46.05 g",
+    "saturatedFatContent": "30.55 g",
+    "sodiumContent": "412.96 mg",
+    "sugarContent": "10.73 g",
+    "transFatContent": "1.15 g",
+    "unsaturatedFatContent": "3.29 g"
+  }
+}

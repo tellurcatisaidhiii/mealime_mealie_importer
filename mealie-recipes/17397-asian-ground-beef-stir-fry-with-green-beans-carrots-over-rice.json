@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Ground Beef Stir-Fry with Green Beans & Carrots over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-ground-beef-stir-fry-green-beans-carrots-over-rice/17397",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2066/presentation_ff492cd7-9f74-453b-b52d-0414a7a05d8e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "1 lb green beans",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "2 small bunches green onions (scallions)",
+    "4 cloves garlic",
+    "1 cup water",
+    "¼ cup soy sauce",
+    "2 tbsp cornstarch",
+    "2 tbsp rice vinegar",
+    "2 tsp chili-garlic sauce",
+    "4 tsp toasted sesame oil",
+    "1 ½ lb lean ground beef",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice cooks, trim and cut green beans into 1-inch pieces; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into thin rounds; add to the bowl with the green beans and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; place both in a small bowl. Add cold water (from the tap), soy sauce, cornstarch, vinegar, and chili-garlic sauce to the bowl; whisk to combine the stir-fry sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and cook, stirring often, until starting to soften, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, salt, and pepper to the skillet with the veggies. Continue to cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the stir-fry sauce, half of the green onions, and sesame seeds to the skillet (reserve remaining green onions for the rice). Continue to cook, stirring often, until sauce thickens slightly, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add reserved green onions and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and beef stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Kick it up with some chili-garlic sauce and enjoy!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.8 kcal",
+    "carbohydrateContent": "61.99 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "32.07 g",
+    "fiberContent": "7.45 g",
+    "proteinContent": "40.7 g",
+    "saturatedFatContent": "10.73 g",
+    "sodiumContent": "175.52 mg",
+    "sugarContent": "8.29 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "3.45 g"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Barbecue Tempeh with Couscous, Broccoli & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-barbecue-tempeh-couscous-broccoli-bell-pepper/27452",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3106/presentation_5ae78bdd-3518-4e27-8840-2db9e367aa95.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (8 oz) packages tempeh",
+    "⅔ cup barbecue sauce",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 (18 oz) bag broccoli florets",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Slice tempeh crosswise into thin strips and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add barbecue sauce to the bowl with the tempeh and gently stir to coat; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous and salt, then stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, garlic, broccoli, salt, and pepper; cook, stirring occasionally, until veggies are tender-crisp, 5-6 minutes. Transfer to a plate and cover with foil. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat, add more oil, and swirl to coat the bottom. Add tempeh in a single layer and cook, flipping once, until browned and warmed through, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous, tempeh, and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "611.47 kcal",
+    "carbohydrateContent": "75.38 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.36 g",
+    "fiberContent": "10.55 g",
+    "proteinContent": "35.71 g",
+    "saturatedFatContent": "4.6 g",
+    "sodiumContent": "569.42 mg",
+    "sugarContent": "20.13 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.34 g"
+  }
+}

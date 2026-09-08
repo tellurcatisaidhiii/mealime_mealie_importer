@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken with Lemon Dill-Artichoke Sauce, Roasted Potatoes & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-lemon-dill-artichoke-sauce-roasted-potatoes-broccoli/24689",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2774/presentation_f113f870-2e56-4703-80bb-660749d12aa8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "4 crowns broccoli",
+    "1 lemon",
+    "1 small bunch fresh dill",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "1 ½ tsp garlic powder",
+    "1 (6 oz) jar artichoke hearts, marinated"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes and divide between two baking sheet pans. Drizzle with oil, then season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast until the potatoes start to soften, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets and cut stems into smaller pieces. Place in a large bowl, drizzle with additional oil, then season with salt and pepper. Toss to coat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove chicken to a plate, loosely cover with aluminum foil, and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are starting to soften, remove from the oven. Add broccoli, toss to combine, and spread out in an even layer. Return baking sheets to the oven and continue to roast until the veggies are fork-tender, about 12 minutes. Remove from oven. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, zest and juice lemon into the reserved skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, cream, and garlic powder to the skillet with the lemon; stir to combine the sauce and bring to a boil over high heat. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until thickened, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is cooking, drain and roughly chop artichokes. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the artichokes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sauce has thickened, add artichokes and dill, then stir to combine. Continue to cook until warmed through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates. Spoon sauce over chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.53 kcal",
+    "carbohydrateContent": "37.02 g",
+    "cholesterolContent": "205.69 mg",
+    "fatContent": "38.08 g",
+    "fiberContent": "9.06 g",
+    "proteinContent": "48.73 g",
+    "saturatedFatContent": "16.33 g",
+    "sodiumContent": "276.67 mg",
+    "sugarContent": "6.83 g",
+    "transFatContent": "0.83 g",
+    "unsaturatedFatContent": "2.87 g"
+  }
+}

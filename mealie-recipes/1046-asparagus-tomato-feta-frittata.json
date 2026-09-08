@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus, Tomato & Feta Frittata",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-tomato-feta-frittata/1046",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/169/presentation_1ab1fe7f-b468-4ac5-8bf4-b3c7e70d03f3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "2 small bunches asparagus",
+    "2 tomatoes",
+    "12 eggs",
+    "½ cup water",
+    "1 tsp dill",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash asparagus and snap off woody ends. Cut diagonally into 2 inch pieces. Wash and medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together eggs, water, dill, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and cook until fragrant, 15-30 seconds. Add asparagus and cook until tender crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato and cook for another 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle feta over top. Place skillet in the oven under the broiler until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and place on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "364.44 kcal",
+    "carbohydrateContent": "10.39 g",
+    "cholesterolContent": "516.18 mg",
+    "fatContent": "25.71 g",
+    "fiberContent": "3.4 g",
+    "proteinContent": "24.03 g",
+    "saturatedFatContent": "9.36 g",
+    "sodiumContent": "453.48 mg",
+    "sugarContent": "5.64 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "3.53 g"
+  }
+}

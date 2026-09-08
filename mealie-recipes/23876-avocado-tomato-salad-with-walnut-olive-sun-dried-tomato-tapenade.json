@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Avocado Tomato Salad with Walnut, Olive & Sun-Dried Tomato Tapenade",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/avocado-tomato-salad-walnut-olive-sun-dried-tomato-tapenade/23876",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2683/presentation_6228b532-345b-4eb6-bc89-3d9e07ba9133.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "4 tsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup walnuts",
+    "¼ cup Kalamata olives, pitted",
+    "8 sun-dried tomatoes, oil-packed",
+    "4 tomatoes",
+    "2 avocados"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a small bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince walnuts, olives, and sun-dried tomatoes. Add all three to the bowl with the dressing and stir to combine the tapenade. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes lengthwise, then slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocados; using a spoon, scoop out the flesh and slice lengthwise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tomato and avocado slices between plates, then spoon tapenade over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A salty, crunchy snack made of whole foods to keep you full and energized!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "342.99 kcal",
+    "carbohydrateContent": "17.18 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.95 g",
+    "fiberContent": "9.43 g",
+    "proteinContent": "5.32 g",
+    "saturatedFatContent": "3.68 g",
+    "sodiumContent": "174.28 mg",
+    "sugarContent": "5.06 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "8.43 g"
+  }
+}

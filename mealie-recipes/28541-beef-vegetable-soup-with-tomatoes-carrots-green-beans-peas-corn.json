@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Vegetable Soup with Tomatoes, Carrots, Green Beans, Peas & Corn",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-vegetable-soup-tomatoes-carrots-green-beans-peas-corn/28541",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3219/presentation_b85f9016-8990-47ad-8fa7-a7b75efb22db.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "1 ½ lb lean ground beef",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "5 cups frozen mixed vegetables (carrots, corn, green beans, peas)",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 tsp Worcestershire sauce",
+    "1 ½ tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add onion and beef; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, frozen veggies, tomatoes, Worcestershire, and spices to the pot, then stir to combine the soup. Cover and bring to a boil over high heat. Once boiling, reduce heat to low and simmer until the veggies are soft, about 10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add half to the soup and stir to combine. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and sprinkle with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "637.81 kcal",
+    "carbohydrateContent": "43.86 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "30.17 g",
+    "fiberContent": "12.62 g",
+    "proteinContent": "50.37 g",
+    "saturatedFatContent": "10.91 g",
+    "sodiumContent": "437.56 mg",
+    "sugarContent": "7.8 g",
+    "transFatContent": "1.56 g",
+    "unsaturatedFatContent": "2.04 g"
+  }
+}

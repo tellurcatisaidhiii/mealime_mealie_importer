@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage, Apple & Sweet Potato Stuffing Bowl with Sweet Curry Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-apple-sweet-potato-stuffing-bowl-sweet-curry-sauce/19176",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2217/presentation_c87b2df5-0156-4a6a-8b94-7706afe6114f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "1 lb sweet potato",
+    "2 sticks celery",
+    "2 Gala apples",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "1 tsp sage, dried",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cinnamon, ground",
+    "2 tsp extra virgin olive oil",
+    "1 lb ground pork sausage",
+    "½ tsp sage, dried",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "⅔ cup plain Greek yogurt",
+    "2 tbsp water",
+    "2 tsp honey",
+    "2 tsp Dijon mustard",
+    "2 tsp curry powder",
+    "½ tsp garlic powder",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice carrots and sweet potatoes. Transfer both to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice celery; peel, halve, and medium dice onion. Add both to the baking sheet with the other veggies, drizzle with oil, and season with spices; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until fork-tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter, core, and medium dice apples."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add apple, sausage, and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausage and apple are cooking, place yogurt, water, honey, Dijon, and spices in a small bowl; whisk to combine the sauce. Add additional water, 1 tablespoon at a time, if needed, to reach a drizzling consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut bread into 1-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from oven and set oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle bread cubes over the veggies, return baking sheet to the oven, and broil until golden and toasted, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bread cubes are done, remove from the oven; add sausage mixture to the baking sheet and toss to combine the \"stuffing.\""
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffing between bowls, drizzle with sauce, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "It might be cold outside, but at least we can get cozy inside with hearty meals like this",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.04 kcal",
+    "carbohydrateContent": "65.72 g",
+    "cholesterolContent": "73.48 mg",
+    "fatContent": "37.31 g",
+    "fiberContent": "10.08 g",
+    "proteinContent": "26.77 g",
+    "saturatedFatContent": "11.12 g",
+    "sodiumContent": "1157.57 mg",
+    "sugarContent": "22.81 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "6.3 g"
+  }
+}

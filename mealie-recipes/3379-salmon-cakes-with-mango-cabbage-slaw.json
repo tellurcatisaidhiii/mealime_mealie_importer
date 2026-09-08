@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Cakes with Mango Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-cakes-mango-cabbage-slaw/3379",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/476/presentation_48dee004-c311-41f4-9016-5fedd3af022d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "2 mangoes",
+    "2 limes",
+    "1 small bunch cilantro",
+    "4 (7.5 oz) cans wild pink salmon, traditional style",
+    "2 eggs",
+    "4 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "1 cup panko bread crumbs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Transfer ½ of the cilantro to a medium bowl (that will be used to mix the salmon mixture) and the other ½ to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and add the salmon to the medium bowl with the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the eggs, mayonnaise, Dijon, bread crumbs, salt, and pepper to the salmon and cilantro; mix together until well combined. Form the mixture into 8 patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the root end of the cabbage; quarter the cabbage lengthwise, then thinly slice crosswise into shreds and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the salmon patties in the skillet; cook until golden brown, 3 to 5 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes, then slice off the flesh from the pit, starting with the flatter sides; discard the pit and small dice the flesh (cut into ¼-inch cubes). Add the mangoes to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salad with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place 2 salmon patties on a plate and add the mange cabbage slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.37 kcal",
+    "carbohydrateContent": "46.13 g",
+    "cholesterolContent": "267.64 mg",
+    "fatContent": "32.88 g",
+    "fiberContent": "6.73 g",
+    "proteinContent": "58.68 g",
+    "saturatedFatContent": "10.72 g",
+    "sodiumContent": "1012.43 mg",
+    "sugarContent": "27.74 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "10.72 g"
+  }
+}

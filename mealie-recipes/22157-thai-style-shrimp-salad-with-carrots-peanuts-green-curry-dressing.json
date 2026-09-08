@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai-Style Shrimp Salad with Carrots, Peanuts & Green Curry Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-style-shrimp-salad-carrots-peanuts-green-curry-dressing/22157",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2516/presentation_194e27e7-6d9f-485d-be1a-19dc4d1433e8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 small pkg fresh mint",
+    "2 limes",
+    "1 English cucumber",
+    "2 avocados",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tbsp Thai curry paste, green",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "4 tsp brown sugar",
+    "½ cup peanuts, roasted unsalted",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place curry paste, oil, and salt in a large bowl; whisk to combine. Add shrimp and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add shrimp and cook until opaque, 1-2 minutes per side. Remove from heat and set aside to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick mint leaves off the stems; discard stems and mince the leaves. Place in a clean large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl with the mint. Add additional curry paste, oil, sugar, and salt; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumber into thin rounds. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and carrots to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with shrimp. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Green curry paste is the secret ingredient in this bright and crunchy shrimp salad recipe",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.53 kcal",
+    "carbohydrateContent": "36.63 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "36.28 g",
+    "fiberContent": "13.5 g",
+    "proteinContent": "32.59 g",
+    "saturatedFatContent": "5.6 g",
+    "sodiumContent": "1778.5 mg",
+    "sugarContent": "12.24 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "8.16 g"
+  }
+}

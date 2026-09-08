@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Burgers with Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-burgers-mixed-greens/1799",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/140/presentation_cfddca2a-bf26-4fee-a1bb-71522c03dda8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "1 ½ lb salmon fillet",
+    "¼ cup panko bread crumbs",
+    "juice of ½ lemon",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tomatoes",
+    "3 tbsp extra virgin olive oil",
+    "¼ tsp Dijon mustard",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 whole grain buns or rolls",
+    "2 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry green onions. Trim and discard root ends, chop, and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice salmon and add to bowl with onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread crumbs, lemon juice, Dijon, salt, and pepper to bowl with salmon and onions. Mix well and shape into 4 patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add salmon patties and grill until cooked through, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry greens and tomatoes. Slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare salad dressing by whisking together lemon juice, olive oil, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns or rolls on the grill or skillet. Spread the inside with mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place a few greens and salmon patties on the bottom of the buns, top with tomato rounds, and close the burgers. Place remaining mixed greens on the side and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "601.73 kcal",
+    "carbohydrateContent": "27.16 g",
+    "cholesterolContent": "81.11 mg",
+    "fatContent": "35.03 g",
+    "fiberContent": "5.34 g",
+    "proteinContent": "44.66 g",
+    "saturatedFatContent": "10.87 g",
+    "sodiumContent": "342.28 mg",
+    "sugarContent": "7.56 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "8.97 g"
+  }
+}

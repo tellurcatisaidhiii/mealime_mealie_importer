@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Lentil Dal with a Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-lentil-dal-cucumber-salad/4586",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/679/presentation_7f8b7ec5-d64b-4bb0-815c-64b812d21765.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ cups brown lentils",
+    "4 tsp curry powder",
+    "24 fl oz chicken or vegetable broth",
+    "2 tsp salt",
+    "2 tsp garlic powder",
+    "2 small bunches cilantro",
+    "4 tomatoes",
+    "4 medium carrots",
+    "2 medium red onions",
+    "2 English cucumbers",
+    "1 lemon",
+    "2 red chili peppers",
+    "½ tsp Dijon mustard",
+    "1 tsp salt",
+    "½ cup plain Greek yogurt",
+    "2 tsp brown sugar",
+    "2 flatbreads or naan",
+    "1 ½ cups brown lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Add broth and spices; stir and bring to a boil. Lentils should be covered by about 1 inch of liquid; add water if needed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion. Add ¾ of the onion to the saucepan with the lentils. Put the other ¼ in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, and small dice the carrots. Small dice the tomatoes. Add both to the saucepan with the lentils."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When lentil mixture comes to a boil, stir, cover with a lid and turn to low heat. Simmer for about 20 minutes or until lentils are tender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the cucumber; halve the cucumber lengthwise, then thinly slice crosswise on an angle. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm the whole chili in the preheated skillet, 1 minute per side. Remove the stem and add chili to blender. Turn the skillet to medium low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and add the juice to the blender. Blend with onion, chili, mustard, sugar, salt, and yogurt. Transfer to the small bowl with the cucumber. Gently mix until evenly coated."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place naan bread in skillet, toasting both sides, about 1 minute per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Put aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once lentils are tender, give them a quick pulse with an immersion blender. Stir in half of the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, ladle the lentils into a bowl and garnish with the remaining cilantro. Serve with the toasted naan and cucumber salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.88 kcal",
+    "carbohydrateContent": "105.86 g",
+    "cholesterolContent": "20.14 mg",
+    "fatContent": "10.55 g",
+    "fiberContent": "16.91 g",
+    "proteinContent": "35.02 g",
+    "saturatedFatContent": "4.99 g",
+    "sodiumContent": "363.72 mg",
+    "sugarContent": "19.05 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "1.48 g"
+  }
+}

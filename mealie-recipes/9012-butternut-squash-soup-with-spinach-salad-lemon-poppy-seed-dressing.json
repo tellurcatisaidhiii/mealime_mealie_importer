@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Butternut Squash Soup with Spinach Salad & Lemon Poppy Seed Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/butternut-squash-soup-spinach-salad-lemon-poppy-seed-dressing/9012",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1037/presentation_f7b741be-f687-42d9-bd23-c9bafee6baed.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "2 small butternut squash",
+    "2 lemons",
+    "2 Gala apples",
+    "2 (5 oz) pkgs baby spinach",
+    "2 medium yellow onions",
+    "2 tbsp extra virgin olive oil",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 tsp cinnamon",
+    "1 tsp curry powder",
+    "1 tsp salt",
+    "¼ cup extra virgin olive oil",
+    "2 tsp honey",
+    "½ tsp Dijon mustard",
+    "½ tsp onion powder",
+    "½ tsp poppy seeds",
+    "¼ cup walnuts",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup dried cranberries",
+    "8 fl oz (1 cup) whole milk",
+    "¼ cup pumpkin seeds",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the carrots. Peel and small dice the onions. Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the carrots, onions, and ginger to the pot. Cook, stirring occasionally, until the veggies are tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the ends of each squash. Halve squashes lengthwise and scrape out the seeds; peel and small dice the squash. You should have about 8 cups of diced squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the squash, broth, and spices to the pot. Bring to a boil over high heat, then reduce to a simmer and cook until squash is fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice half of the lemons into a large bowl; add the oil, honey, Dijon, onion powder, and poppy seeds. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Core and medium dice apples."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the spinach, feta, walnuts, cranberries, and apples to the bowl with the dressing. Toss to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the squash is tender, juice remaining lemon into the pot. Add the milk. Stir to combine and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pureé the soup with an immersion (hand) blender or regular blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls and top with pumpkin seeds. Serve with the salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.72 kcal",
+    "carbohydrateContent": "78.14 g",
+    "cholesterolContent": "31.24 mg",
+    "fatContent": "39.84 g",
+    "fiberContent": "15.79 g",
+    "proteinContent": "22.3 g",
+    "saturatedFatContent": "10.1 g",
+    "sodiumContent": "491.9 mg",
+    "sugarContent": "36.77 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "7.88 g"
+  }
+}

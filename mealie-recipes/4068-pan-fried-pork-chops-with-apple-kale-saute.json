@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Pork Chops with Apple & Kale Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-pork-chops-apple-kale-saute/4068",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/596/presentation_adaf1f6f-11f1-4b1c-b19b-ed595d03ef4c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 Granny Smith apples",
+    "2 bunches kale",
+    "4 pork chops, bone-in",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 shallots",
+    "2 tsp apple cider vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section; cut each quarter lengthwise into 4 thin wedges and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet and sear until they develop a nice crust, 2 to 3 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 3 to 5 minutes. Once done, transfer the pork to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops cook, trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds and leave on cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork has been transferred, add the shallots to the skillet; cook, stirring frequently, until softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the apple slices to the skillet; cook, stirring occasionally, until they are lightly browned and just tender, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the apples cook, cut out and discard the stems from each kale leaf; chop leaves crosswise into 1-inch strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale and ½ cup of water to the skillet; cook, stirring frequently, until it is wilted, 3 to 4 minutes. Once done, remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the kale with apple cider vinegar and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork chops and sauté between plates. Add a dollop of mustard on the side for the pork if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "502.23 kcal",
+    "carbohydrateContent": "23.23 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "26.34 g",
+    "fiberContent": "4.34 g",
+    "proteinContent": "44.03 g",
+    "saturatedFatContent": "7.81 g",
+    "sodiumContent": "150.63 mg",
+    "sugarContent": "11.43 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "2.33 g"
+  }
+}

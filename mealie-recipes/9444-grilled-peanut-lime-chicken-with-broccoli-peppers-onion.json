@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Peanut-Lime Chicken with Broccoli, Peppers & Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-peanut-lime-chicken-broccoli-peppers-onion/9444",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1084/presentation_a8b8f692-2220-4623-a9e0-7fd5805ed024.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 limes",
+    "2 crowns broccoli",
+    "2 red bell peppers",
+    "1 small bunch cilantro",
+    "2 cloves garlic",
+    "⅓ cup extra virgin olive oil",
+    "¼ cup natural peanut butter",
+    "¼ cup soy sauce",
+    "2 tsp honey",
+    "1 tsp Worcestershire sauce",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "1 medium yellow onion"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice two limes into the bowl with the garlic. Add oil, peanut butter, soy sauce, honey, and Worcestershire; whisk to combine. Pour half of the marinade into a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Add the chicken to the large bowl with the marinade. Toss to coat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice the bell peppers into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill pan with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add the broccoli and bell peppers to the grill pan and cook, stirring occasionally, until veggies are crisp-tender, 5-6 minutes. Remove and set aside on a plate; cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and slice the onion into thick rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onions to the grill pan. Cook, flipping once, until the onions start to soften and grill marks appear, 5-6 minutes. Remove and add to the plate with the veggies. Cover with the foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill pan with additional oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add the chicken to the grill pan; cook, flipping once, until cooked through and golden, 5-6 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the remaining limes into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chicken and veggies between plates; garnish with cilantro and lime wedges and serve with the reserved marinade for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.24 kcal",
+    "carbohydrateContent": "23.46 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "43.01 g",
+    "fiberContent": "6.11 g",
+    "proteinContent": "47.59 g",
+    "saturatedFatContent": "6.26 g",
+    "sodiumContent": "135.06 mg",
+    "sugarContent": "9.7 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.56 g"
+  }
+}

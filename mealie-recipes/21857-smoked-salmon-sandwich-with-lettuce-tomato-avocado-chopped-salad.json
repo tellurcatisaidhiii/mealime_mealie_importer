@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon Sandwich with Lettuce, Tomato, Avocado & Chopped Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-sandwich-lettuce-tomato-avocado-chopped-salad/21857",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2490/presentation_fd0c1d86-4ce0-43a8-b775-bb7041bbdcb1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "1 English cucumber",
+    "1 head butter (Boston) lettuce",
+    "2 tomatoes",
+    "2 avocados",
+    "¼ cup mayonnaise",
+    "4 tsp apple cider vinegar",
+    "1 tsp dill, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "8 slices whole grain bread",
+    "3 tbsp mayonnaise",
+    "2 (4 oz) pkgs smoked salmon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, vinegar, and spices in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce leaves; set aside one leaf per sandwich. Chop or tear remaining leaves into bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to the bowl, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice tomatoes and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; cut crosswise while still in the skin, then scoop out with a spoon. Add to the plate with the tomato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the sandwiches, spread each bread slice with additional mayo. Layer half of the slices with the reserved lettuce, tomato, avocado, and smoked salmon; close with remaining slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.5 kcal",
+    "carbohydrateContent": "47.9 g",
+    "cholesterolContent": "28.98 mg",
+    "fatContent": "39.86 g",
+    "fiberContent": "14.78 g",
+    "proteinContent": "24.91 g",
+    "saturatedFatContent": "6.41 g",
+    "sodiumContent": "1528.54 mg",
+    "sugarContent": "8.67 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "14.94 g"
+  }
+}

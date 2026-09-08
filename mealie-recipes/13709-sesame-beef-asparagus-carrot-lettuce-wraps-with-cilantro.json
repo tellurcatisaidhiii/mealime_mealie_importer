@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Beef, Asparagus & Carrot Lettuce Wraps with Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-beef-asparagus-carrot-lettuce-wraps-cilantro/13709",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1601/presentation_e0bfc3bd-f9e4-40e4-a653-e4664095dc3f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch asparagus",
+    "2 (1 inch) pieces ginger root",
+    "4 medium carrots",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 head butter (Boston) lettuce",
+    "¼ cup soy sauce",
+    "3 tbsp toasted sesame oil",
+    "4 tsp rice vinegar",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp toasted sesame oil",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus and cut into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring a ½-inch of water to a boil over high heat. Add asparagus and cook, uncovered, until crisp-tender, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince or grate ginger; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, oil, and vinegar to the bowl with the ginger; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the asparagus is done, drain and add to the bowl with the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add steak and grill until desired doneness, 2-5 minutes per side. Transfer to a clean plate, cover loosely with aluminum foil, and set aside to rest for about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and trim carrots. Using a julienne (or regular) peeler, peel carrots into thin noodle-like sticks; add to bowl with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain and add to the bowl with the vegetables. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill with steak, vegetables, and cilantro; sprinkle with sesame seeds. Serve with lime wedges on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "These lettuce wraps give us maximal flavour with minimal cooking",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "556.51 kcal",
+    "carbohydrateContent": "13.45 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "38.88 g",
+    "fiberContent": "4.88 g",
+    "proteinContent": "41.44 g",
+    "saturatedFatContent": "11.99 g",
+    "sodiumContent": "134.01 mg",
+    "sugarContent": "4.97 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "7.86 g"
+  }
+}

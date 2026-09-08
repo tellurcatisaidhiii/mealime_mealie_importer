@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Flank Steak with Italian-Style Spicy Fennel, Orange & Olive Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/flank-steak-italian-style-spicy-fennel-orange-olive-salad/28064",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3152/presentation_660caa95-79c7-4555-9af5-38e96a2e6bdc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 oranges",
+    "4 fennel bulbs",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 anchovy fillets, packed in oil",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp red wine vinegar",
+    "½ tsp salt",
+    "¼ tsp oregano, dried",
+    "¼ tsp crushed red pepper",
+    "1 ½ lb flank steaks",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "½ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets. Place in a medium bowl along with oil, vinegar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place steak on a plate, season with salt and pepper on both sides, then drizzle with half of the dressing. Turn to coat and set aside to marinate, 15 minutes. (Reserve remaining dressing for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is marinating, peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the remaining dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from oranges; slice between the membranes to release segments. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done marinating, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add steak and cook until desired doneness, 2-4 minutes per side. Transfer to a clean plate and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off root end and stalks of the fennel, leaving only the white bulbs. Halve fennel bulbs lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the olives and orange segments."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick parsley leaves off the stems; discard stems. Add leaves to the bowl and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.15 kcal",
+    "carbohydrateContent": "29.9 g",
+    "cholesterolContent": "158.19 mg",
+    "fatContent": "40.18 g",
+    "fiberContent": "9.95 g",
+    "proteinContent": "54.99 g",
+    "saturatedFatContent": "10.31 g",
+    "sodiumContent": "1198.23 mg",
+    "sugarContent": "16.67 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.67 g"
+  }
+}

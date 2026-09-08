@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ginger-Lime Salmon Cake Lettuce Wraps with Spicy Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ginger-lime-salmon-cake-lettuce-wraps-spicy-mayo/9927",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1162/presentation_0ca70fed-b0ff-43dc-848a-13bd932293b0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 jalapeño pepper",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "1 avocado",
+    "2 medium carrots",
+    "1 head butter (Boston) lettuce",
+    "2 cloves garlic",
+    "2 (7.5 oz) cans wild pink salmon, traditional style",
+    "2 eggs",
+    "¼ cup mayonnaise",
+    "½ cup panko bread crumbs",
+    "¼ tsp salt",
+    "2 tbsp toasted sesame oil",
+    "2 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice the lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger; peel and mince garlic. Transfer both to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard the stems and mince the leaves and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle. Add half to the bowl; reserve the rest for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain salmon. Add to the bowl along with the eggs, mayonnaise, bread crumbs, and salt; mash with a fork to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼ cup measure, portion and form the salmon mixture into ½-inch thick patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, place patties in the skillet and cook until browned on the outside and warmed through, about 3 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocado; slice lengthwise and crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the carrots. Using a julienne (or regular) peeler, peel carrots into thin noodle-like sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl mix together chili-garlic sauce and mayonnaise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Divide carrots, salmon cakes, and avocado between leaves; top with spicy mayo and reserved green onion. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.71 kcal",
+    "carbohydrateContent": "20.23 g",
+    "cholesterolContent": "188.51 mg",
+    "fatContent": "45.15 g",
+    "fiberContent": "6.69 g",
+    "proteinContent": "31.77 g",
+    "saturatedFatContent": "7.46 g",
+    "sodiumContent": "594.57 mg",
+    "sugarContent": "4.68 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "18.96 g"
+  }
+}

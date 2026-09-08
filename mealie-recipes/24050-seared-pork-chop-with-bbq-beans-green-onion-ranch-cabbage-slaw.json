@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Pork Chop with BBQ Beans & Green Onion-Ranch Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-pork-chop-bbq-beans-green-onion-ranch-cabbage-slaw/24050",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2694/presentation_764e2988-9753-444b-8b5e-8e8e9582531d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 (24 oz) jar marinara sauce",
+    "¼ cup barbecue sauce",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "4 tsp extra virgin olive oil",
+    "1 small bunch green onions (scallions)",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "¼ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinara sauce, barbecue sauce, and spices to the pan with the beans. Stir to combine and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, reduce heat to low and cook, stirring occasionally, until beans are tender and sauce has thickened, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chops are cooking, wash, dry, trim, and cut green onions crosswise into thin pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded cabbage and dressing to the bowl with the green onion. Stir to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, beans, and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Come on a Southern-inspired journey with us, featuring a juicy and tender pork chop paired with smoky BBQ beans and a refreshing green onion-ranch cabbage slaw",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.5 kcal",
+    "carbohydrateContent": "58.2 g",
+    "cholesterolContent": "89.49 mg",
+    "fatContent": "34.4 g",
+    "fiberContent": "13.79 g",
+    "proteinContent": "45.85 g",
+    "saturatedFatContent": "8.67 g",
+    "sodiumContent": "1444.96 mg",
+    "sugarContent": "15.27 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "8.54 g"
+  }
+}

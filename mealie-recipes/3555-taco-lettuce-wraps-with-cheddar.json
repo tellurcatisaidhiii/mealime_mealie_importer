@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Taco Lettuce Wraps with Cheddar",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/taco-lettuce-wraps-cheddar/3555",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/483/presentation_e3b0c7a3-8b6c-4aa3-ac85-8cdc0ca21bf0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "2 heads butter (Boston) lettuce",
+    "1 medium yellow onion",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "1 tbsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "½ (8 oz) block cheddar cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce (skip the lettuce until the next step)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the lettuce; separate the leaves, then wash and dry them. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the grape tomatoes and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, chili powder, cumin, salt, and pepper to the onion; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet and; cook, breaking apart with a spoon, until browned and crumbly, 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate ½ cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, double up the lettuce leaves and fill with the ground beef mixture, tomatoes, cheddar, and green onions. Alternatively, combine all of the ingredients in a bowl to make a salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas",
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "563.09 kcal",
+    "carbohydrateContent": "11.25 g",
+    "cholesterolContent": "144.61 mg",
+    "fatContent": "39.33 g",
+    "fiberContent": "3.72 g",
+    "proteinContent": "41.41 g",
+    "saturatedFatContent": "18.29 g",
+    "sodiumContent": "309.47 mg",
+    "sugarContent": "4.63 g",
+    "transFatContent": "1.8 g",
+    "unsaturatedFatContent": "1.56 g"
+  }
+}

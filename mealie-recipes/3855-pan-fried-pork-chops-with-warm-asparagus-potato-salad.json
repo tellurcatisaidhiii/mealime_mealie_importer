@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Pork Chops with Warm Asparagus-Potato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-pork-chops-warm-asparagus-potato-salad/3855",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/546/presentation_2dda62f4-5e75-4dfb-8b68-b6be09ab8b66.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "4 medium red potatoes",
+    "1 small bunch green onions (scallions)",
+    "1 lemon",
+    "4 pork chops, bone-in",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "½ cup plain Greek yogurt",
+    "2 tbsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the potatoes lengthwise, then place in a small saucepan and cover with hot water (from the tap); bring to a boil. Once boiling, cook until the potatoes are tender (but not falling apart) when pierced with a knife, 12 to 18 minutes. Once done, take the potatoes out of the saucepan with a spoon and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 1-inch pieces at an angle and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet and sear until they develop a nice crust, 2 to 3 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 3 to 5 minutes. Once done, transfer the pork to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops cook, juice the lemon into a large salad bowl, then add yogurt, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork chops have been transferred, add the asparagus to the skillet. Cook, tossing frequently, until the asparagus is bright green and just tender, 4 to 6 minutes, lowering the heat if needed to keep it from burning. Once done, add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the asparagus cooks, trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked potatoes to the cutting board. Halve each half lengthwise, then cut crosswise into ¼-inch-thick pieces. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss the salad until it is thoroughly coated in the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork chops and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "614.11 kcal",
+    "carbohydrateContent": "43.05 g",
+    "cholesterolContent": "118.11 mg",
+    "fatContent": "26.71 g",
+    "fiberContent": "7.18 g",
+    "proteinContent": "51.43 g",
+    "saturatedFatContent": "7.91 g",
+    "sodiumContent": "169.55 mg",
+    "sugarContent": "6.96 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Chicken, Apple & Almond Salad in Lettuce Cups",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-chicken-apple-almond-salad-in-lettuce-cups/2934",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/375/presentation_e338b0e3-5edf-43ec-9f3d-7798f7379660.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 sticks celery",
+    "2 Granny Smith apples",
+    "1 small bunch green onions",
+    "1 lemon",
+    "2 heads butter (Boston) lettuce",
+    "⅔ cup mayonnaise",
+    "2 tsp Dijon mustard",
+    "¼ cup almonds, sliced",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the skillet and cook until browned and cooked through, 3 to 4 minutes per side. Transfer to a plate and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a large bowl, then add the mayonnaise, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the apples into 4 wedges lengthwise, core, and medium dice; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the celery; medium dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green onions; chop on an angle into ¼-inch pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the sliced almonds and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves and arrange into two-leaf stacks. Alternatively, you can chop the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has cooled, pull apart with your hands or medium dice; add to the bowl. Mix the salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon the chicken salad onto the leaf stacks and divide between four plates (or two plates and two lunch containers). Alternatively, arrange the chopped lettuce on plates and top with the salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "708.5 kcal",
+    "carbohydrateContent": "20.16 g",
+    "cholesterolContent": "189.58 mg",
+    "fatContent": "45.92 g",
+    "fiberContent": "5 g",
+    "proteinContent": "54.79 g",
+    "saturatedFatContent": "7.28 g",
+    "sodiumContent": "208.58 mg",
+    "sugarContent": "12.33 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "19.49 g"
+  }
+}

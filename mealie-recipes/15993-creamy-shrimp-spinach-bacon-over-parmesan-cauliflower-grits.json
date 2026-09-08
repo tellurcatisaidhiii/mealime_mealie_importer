@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Shrimp, Spinach & Bacon over Parmesan Cauliflower \"Grits\" ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-shrimp-spinach-bacon-over-parmesan-cauliflower-grits/15993",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1887/presentation_63dc8845-6088-4e92-bdde-4c9785e2a8ab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 (5 oz) pkg baby spinach",
+    "1 lemon",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "8 slices bacon",
+    "2 oz Parmesan cheese",
+    "2 cloves garlic",
+    "4 fl oz (½ cup) heavy whipping cream",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp cayenne pepper",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 3-4 minutes. Using a slotted spoon, transfer crispy bacon to a paper towel-lined plate (leaving the drippings in the skillet). Set skillet aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate cauliflower and place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add hot water (from the tap) to the pan with the cauliflower, filling it about halfway; cover and bring to a boil over medium-high heat. Once the water is boiling, reduce heat to medium and simmer until the cauliflower is tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet (with bacon drippings) to medium-low heat. Once the skillet is hot, add garlic and cook, stirring constantly, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream, shrimp, and spices to the skillet; cook, stirring occasionally, until the shrimp is just opaque, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower is done, drain in a strainer and return to the pan. Add Parmesan, butter, salt, and pepper. Using a potato masher, gently mash the cauliflower into a \"grits\" consistency; cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp is done, add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Juice lemon into the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower \"grits\" and creamy shrimp between bowls; top with bacon and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    }
+  ],
+  "description": "Inspired by southern comfort food with a few extra veggies for good measure",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "615.15 kcal",
+    "carbohydrateContent": "13.79 g",
+    "cholesterolContent": "317.15 mg",
+    "fatContent": "45.06 g",
+    "fiberContent": "3.91 g",
+    "proteinContent": "39.98 g",
+    "saturatedFatContent": "20.99 g",
+    "sodiumContent": "1419.21 mg",
+    "sugarContent": "4.95 g",
+    "transFatContent": "0.82 g",
+    "unsaturatedFatContent": "4.94 g"
+  }
+}

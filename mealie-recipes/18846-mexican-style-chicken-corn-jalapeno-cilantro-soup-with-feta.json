@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican-Style Chicken, Corn, Jalapeño & Cilantro Soup with Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-style-chicken-corn-jalapeno-cilantro-soup-feta/18846",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2193/presentation_304dd324-7d74-4354-aa35-6e06c01555b0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 sticks celery",
+    "1 orange bell pepper",
+    "2 jalapeño peppers",
+    "1 bunch radish",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp all-purpose flour",
+    "4 tsp chili powder",
+    "2 tsp cumin, ground",
+    "2 tsp coriander, ground",
+    "1 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "4 tsp apple cider vinegar",
+    "¼ tsp salt",
+    "1 cup frozen corn",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; trim, seed, and medium dice bell pepper. Add both to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Small dice and add to the bowl with the veggies. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and cook, stirring frequently, until softened, 3-4 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour and spices to the pot; continue to cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken, broth, and tomato sauce to the pot. Stir to combine, cover, and bring to a boil over high heat; once boiling, reduce heat to medium-low and simmer, stirring occasionally, until chicken is cooked through, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, halve, and thinly slice radishes crosswise; place in the reserved bowl. Drizzle with vinegar, sprinkle with salt, and stir to combine; set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, remove thighs to a plate using tongs (continue to simmer soup over low heat). Shred the chicken using two forks; use one fork to hold the chicken and the other fork to pull and shred the meat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return shredded chicken to the pot, along with cilantro, corn, and additional vinegar; stir to combine the soup and continue to simmer until warmed through, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls; top with pickled radish and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "A little salty with the perfect kick",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.3 kcal",
+    "carbohydrateContent": "32.53 g",
+    "cholesterolContent": "238.33 mg",
+    "fatContent": "25.48 g",
+    "fiberContent": "7.18 g",
+    "proteinContent": "58.99 g",
+    "saturatedFatContent": "8.36 g",
+    "sodiumContent": "631.72 mg",
+    "sugarContent": "11.43 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "3.97 g"
+  }
+}

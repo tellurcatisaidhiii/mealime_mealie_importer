@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Goat Cheese, Parmesan & Sun-Dried Tomato Stuffed Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-goat-cheese-parmesan-sun-dried-tomato-stuffed-mushrooms/23996",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2689/presentation_de56825f-01ac-4d89-bb61-171c92a18b65.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "2 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "4 sun-dried tomatoes, oil-packed",
+    "1 (4 oz) log goat cheese",
+    "⅓ cup Parmesan cheese, shredded",
+    "½ tsp Italian seasoning",
+    "¼ tsp crushed red pepper",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mushrooms; remove stems and set aside for the next step. Transfer mushroom caps to a baking sheet pan, drizzle with oil, and turn to coat. Arrange mushrooms, top-side down, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince mushroom stems. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the minced mushroom stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince sun-dried tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan and spices to the bowl. Mash with a fork or the back of a spoon to combine. Divide the filling between mushroom caps, gently pressing it into each cavity."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven; bake until tender and cheese filling is warm and golden on top, 15-20 minutes depending on size of the mushrooms. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide warm stuffed mushrooms between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These stuffed mushrooms are creamy bites of comforting goodness!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "167.48 kcal",
+    "carbohydrateContent": "6.53 g",
+    "cholesterolContent": "19.67 mg",
+    "fatContent": "11.34 g",
+    "fiberContent": "0.97 g",
+    "proteinContent": "11.85 g",
+    "saturatedFatContent": "6.12 g",
+    "sodiumContent": "276.37 mg",
+    "sugarContent": "2.48 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "0.57 g"
+  }
+}

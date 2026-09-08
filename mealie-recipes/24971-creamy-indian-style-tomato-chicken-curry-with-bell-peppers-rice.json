@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Indian-Style Tomato Chicken Curry with Bell Peppers & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-indian-style-tomato-chicken-curry-bell-peppers-rice/24971",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2802/presentation_49170863-9e97-4123-b2c3-db69163f4e70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "2 (1 inch) pieces ginger root",
+    "2 tbsp butter, unsalted",
+    "4 tsp curry powder",
+    "4 tsp garam masala",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 (24 oz) jar marinara sauce",
+    "4 fl oz (½ cup) heavy whipping cream",
+    "½ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, trim, seed, and medium dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and mince ginger. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom. Add bell pepper, ginger, and spices; cook, stirring occasionally, until peppers soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat chicken dry with paper towels and cut into small bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are soft, add chicken, marinara sauce, cream, and water to the pot; stir to combine the curry and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the curry is simmering, reduce heat to low and continue to cook, stirring occasionally, until chicken is cooked through, 8-10 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and curry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.21 kcal",
+    "carbohydrateContent": "61.82 g",
+    "cholesterolContent": "180.4 mg",
+    "fatContent": "25.24 g",
+    "fiberContent": "6.83 g",
+    "proteinContent": "46.75 g",
+    "saturatedFatContent": "11.99 g",
+    "sodiumContent": "810.6 mg",
+    "sugarContent": "5.01 g",
+    "transFatContent": "0.65 g",
+    "unsaturatedFatContent": "2.43 g"
+  }
+}

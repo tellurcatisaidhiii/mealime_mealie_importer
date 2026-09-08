@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Fajita Cauliflower Rice Bowl with Avocado & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-fajita-cauliflower-rice-bowl-avocado-cilantro/23930",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2686/presentation_08d86841-0859-477d-a046-39125e2019a4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 medium head cauliflower",
+    "1 small bunch cilantro",
+    "1 avocado",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp soy sauce",
+    "2 tbsp chili powder",
+    "1 tbsp cumin, ground",
+    "1 tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 medium red onions",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one of the limes into a large bowl. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, soy sauce, and spices to the bowl with the lime juice. Stir to combine the spice paste and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and place in the center of a large baking sheet pan; drizzle with half of the spice paste, turning the steak to coat on both sides (reserve remaining spice paste for the veggies)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Add to the bowl with the remaining spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onions crosswise into ½-inch thick half-moons. Add to the bowl, then toss veggies in the spice paste to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the baking sheet, arranging them in an even layer around the steak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, stirring veggies and flipping steak halfway through, until veggies are tender and steak is cooked to desired doneness, 13-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut cauliflower head into quarters; using a box grater, hold the stem end of the cauliflower and coarsely grate. (Alternatively, transfer cauliflower to the bowl of a food processor; pulse until rice-like in consistency.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cauliflower and salt; cook, stirring often, until cauliflower is lightly golden and cooked through, 5-7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower rice is cooking, shave cilantro leaves off the stems; discard stems and roughly chop the leaves. Add half to the cauliflower rice and stir to combine. (Set remaining cilantro aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and slice crosswise into thin half-moons. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer steak to the cutting board and thinly slice against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cauliflower rice, steak, veggies, and avocado between bowls; sprinkle with reserved cilantro. Serve with lime wedges for squeezing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.58 kcal",
+    "carbohydrateContent": "29.66 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "41.07 g",
+    "fiberContent": "11.3 g",
+    "proteinContent": "43.39 g",
+    "saturatedFatContent": "12.38 g",
+    "sodiumContent": "141.85 mg",
+    "sugarContent": "11.98 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "3.52 g"
+  }
+}

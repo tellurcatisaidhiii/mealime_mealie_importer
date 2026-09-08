@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Coconut-Red Lentil Soup with Veggies, Cilantro & Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-coconut-red-lentil-soup-veggies-cilantro-yogurt/14434",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1688/presentation_dea0c16c-2b1d-4640-8754-0d2872873e65.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "3 tbsp virgin coconut oil",
+    "3 tbsp curry powder",
+    "2 tsp salt",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 (14.5 oz) can diced tomatoes",
+    "1 ½ cup red lentils, dried",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies, garlic, curry powder, and salt to the pot; cook, stirring often, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, coconut milk, tomatoes, and lentils to the pot; stir to combine, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is boiling, reduce heat to medium-low; simmer, stirring occasionally, until lentils and veggies are tender, about 15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls, top with yogurt, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.71 kcal",
+    "carbohydrateContent": "73.58 g",
+    "cholesterolContent": "1.53 mg",
+    "fatContent": "35.5 g",
+    "fiberContent": "15.57 g",
+    "proteinContent": "32.57 g",
+    "saturatedFatContent": "27.72 g",
+    "sodiumContent": "213.94 mg",
+    "sugarContent": "15.17 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "2.06 g"
+  }
+}

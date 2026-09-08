@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Scallops with Carrot-Parsnip Mash & Arugula Asparagus Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-scallops-carrot-parsnip-mash-arugula-asparagus-salad/18069",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2107/presentation_2cc182b5-94d2-42b6-9163-2e524f6a90dd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium parsnips",
+    "4 medium carrots",
+    "2 small bunches asparagus",
+    "1 (5 oz) pkg baby arugula",
+    "4 tsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb sea scallops",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and medium dice parsnips and carrots; place both in a large pot and cover with hot water (from the tap). Cover and bring to a boil over high heat; once boiling, reduce to a simmer and cook until veggies are soft, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, honey, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus, then cut spears into ¼-inch thick pieces. Add to the bowl with the dressing, toss to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat scallops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add scallops to the skillet in a single layer and cook until they develop a nice sear and are opaque throughout, 1½-2 minutes per side. Once done, transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, drain in a colander and return to the pot. Add cream, salt, and pepper; using a potato masher, mash until semi-smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and almonds to the bowl with the dressing and asparagus; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide carrot-parsnip mash, scallops, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.38 kcal",
+    "carbohydrateContent": "39.44 g",
+    "cholesterolContent": "122.34 mg",
+    "fatContent": "38.12 g",
+    "fiberContent": "10.45 g",
+    "proteinContent": "28.41 g",
+    "saturatedFatContent": "15.89 g",
+    "sodiumContent": "754.58 mg",
+    "sugarContent": "13.92 g",
+    "transFatContent": "0.81 g",
+    "unsaturatedFatContent": "3.28 g"
+  }
+}

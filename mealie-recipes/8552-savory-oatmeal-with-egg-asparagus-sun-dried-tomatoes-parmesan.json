@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Savory Oatmeal with Egg, Asparagus, Sun-Dried Tomatoes & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/savory-oatmeal-egg-asparagus-sun-dried-tomatoes-parmesan/8552",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/963/presentation_dce0324f-5625-4cca-9f37-1a95d58431b2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 small bunch asparagus",
+    "⅛ tsp salt",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 cup oats, quick cooking",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp black pepper",
+    "4 eggs",
+    "1 oz Parmesan cheese",
+    "16 sun-dried tomatoes, oil-packed"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the asparagus. Snap or cut off woody ends, then cut into 3-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and broth to a medium saucepan, cover, and bring to a boil over high heat. Once boiling, stir in oats and reduce heat to medium-low. Cover and let simmer for 3-5 minutes or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add asparagus and season with salt and pepper. Cook, turning often, until crisp-tender, about 5 minutes. When done, transfer asparagus to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove, reduce heat to medium, and add more oil. Gently crack eggs into the skillet and season with salt and pepper. Cook until the tops of the whites are set but the yolks are still runny, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice sun-dried tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the oatmeal between bowls and top with asparagus and eggs. Garnish with Parmesan and sun-dried tomatoes. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "363.45 kcal",
+    "carbohydrateContent": "36.38 g",
+    "cholesterolContent": "168.5 mg",
+    "fatContent": "16.5 g",
+    "fiberContent": "6.11 g",
+    "proteinContent": "20.35 g",
+    "saturatedFatContent": "4.32 g",
+    "sodiumContent": "173.16 mg",
+    "sugarContent": "3.75 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "2.89 g"
+  }
+}

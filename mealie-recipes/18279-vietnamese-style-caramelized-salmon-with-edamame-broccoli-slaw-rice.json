@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vietnamese-Style Caramelized Salmon with Edamame, Broccoli Slaw & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vietnamese-style-caramelized-salmon-edamame-broccoli-slaw-rice/18279",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2121/presentation_2dccbc26-0223-4147-9de3-41024e0335c7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "2 small bunches green onions (scallions)",
+    "1 English cucumber",
+    "2 medium carrots",
+    "3 tbsp brown sugar",
+    "3 tbsp fish sauce",
+    "2 tbsp soy sauce",
+    "2 tbsp water",
+    "1 ½ lb salmon fillet",
+    "2 tsp toasted sesame oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 cup edamame, shelled",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp rice vinegar",
+    "2 tsp chili-garlic sauce",
+    "1 (12 oz) pkg broccoli slaw"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into the bowl with the ginger. Add sugar, fish sauce, soy sauce, and water; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut salmon into equal portions, pat dry with paper towels, and place on a plate; drizzle skin-side with oil, then sprinkle with salt and pepper on both sides. Pour sauce into a large ovenproof skillet, then place salmon, skin-side down, in the sauce. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until salmon is just opaque, about 5 minutes. Flip salmon and continue to broil until the skin is crispy, about 3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon cooks, place edamame in a colander and rinse under hot water (from the tap) to thaw. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, soy sauce, and chili-garlic sauce in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim green onions and cut crosswise into thin pieces; add half to the bowl with the dressing. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into ¼-inch thick pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl along with the broccoli slaw and edamame. Toss to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the salmon is done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet over medium-high heat and cook, stirring frequently, until sauce begins to thicken and caramelize, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, salmon, and slaw between bowls; spoon sauce over salmon and top with reserved green onion. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Salmon is one of our favorite things to dress up, one bite of this and you'll understand why!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Vietnamese",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.83 kcal",
+    "carbohydrateContent": "68.61 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "22.35 g",
+    "fiberContent": "7.9 g",
+    "proteinContent": "51.35 g",
+    "saturatedFatContent": "3.91 g",
+    "sodiumContent": "143.21 mg",
+    "sugarContent": "17.18 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "8.45 g"
+  }
+}

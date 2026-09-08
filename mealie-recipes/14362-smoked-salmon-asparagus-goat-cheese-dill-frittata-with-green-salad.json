@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon, Asparagus, Goat Cheese & Dill Frittata with Green Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-asparagus-goat-cheese-dill-frittata-green-salad/14362",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1682/presentation_a6762e98-9ab8-4f89-89b4-227ca913a4f9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch fresh dill",
+    "1 small bunch asparagus",
+    "1 small bunch green onions (scallions)",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "10 eggs",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (4 oz) pkgs smoked salmon",
+    "2 (4 oz) logs goat cheese",
+    "4 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "¼ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs, salt, and pepper to the bowl with the dill; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into bite-sized pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus. Slice crosswise into ½-inch pieces and place in another large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add asparagus, green onions, salt, and pepper to the skillet; cook, stirring often, until asparagus is crisp-tender, about 3 minutes. (Reserve bowl for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet with the veggies; gently stir to combine. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until the top is set, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the frittata is cooking, peel and mince garlic. Place in the reserved bowl along with oil, vinegar, Dijon, honey, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes. Trim and medium dice cucumber; add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop walnuts and add to the bowl along with the mixed greens; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut frittata into wedges and divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fluffy and delicate while rich with flavor, we think this frittata would make an excellent choice for Sunday brunch",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.9 kcal",
+    "carbohydrateContent": "15.36 g",
+    "cholesterolContent": "448.19 mg",
+    "fatContent": "40.98 g",
+    "fiberContent": "5.11 g",
+    "proteinContent": "39.49 g",
+    "saturatedFatContent": "14.27 g",
+    "sodiumContent": "1520.73 mg",
+    "sugarContent": "7.54 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "7.32 g"
+  }
+}

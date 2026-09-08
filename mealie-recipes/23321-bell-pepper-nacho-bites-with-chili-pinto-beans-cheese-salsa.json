@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bell Pepper \"Nacho\" Bites with Chili Pinto Beans, Cheese & Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bell-pepper-nacho-bites-chili-pinto-beans-cheese-salsa/23321",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2608/presentation_1274b499-a661-4eee-8a72-0f9e4d9adc8d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "3 green bell peppers",
+    "2 (15 oz) cans pinto beans",
+    "1 tsp chili powder",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "1 cup shredded cheese, Mexican blend",
+    "1 cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. Line a baking sheet pan with aluminum foil to make clean-up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and cut bell peppers lengthwise into quarters; remove and discard the seeds and white membrane. Slice each quarter crosswise into 3-4 pieces to make the \"chips.\""
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bell pepper chips, skin-side down, in a single layer on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Place in a medium bowl, add spices, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide seasoned beans between bell pepper chips, then top with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until beans are warmed through and cheese is melted, 3-5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the \"nachos\" between plates and top with salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This plant powered snack is just as fun to make as it is to eat!",
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Tex-Mex",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "299.56 kcal",
+    "carbohydrateContent": "38.78 g",
+    "cholesterolContent": "26.41 mg",
+    "fatContent": "9.56 g",
+    "fiberContent": "10.94 g",
+    "proteinContent": "18.06 g",
+    "saturatedFatContent": "5.01 g",
+    "sodiumContent": "1189.13 mg",
+    "sugarContent": "3.23 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "0.7 g"
+  }
+}

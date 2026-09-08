@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Masala Roasted Carrot, Lentil & Feta Tacos with Tomato-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/masala-roasted-carrot-lentil-feta-tacos-tomato-cucumber-salad/24833",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2789/presentation_980adbdb-e951-4052-9f40-990df5e0baf0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (15 oz) cans lentils",
+    "1 (10 oz) bag shredded carrots",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp garam masala",
+    "1 tsp coriander, ground",
+    "1 tsp salt",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 English cucumber",
+    "4 tomatoes",
+    "½ tsp salt",
+    "¼ tsp coriander, ground",
+    "12 small flour tortillas",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse lentils, then transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots to the baking sheet with the lentils. Drizzle with oil and season with spices; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until carrots and lentils are warmed through, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into a medium bowl. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes. Add to the bowl along with salt and coriander, then stir to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates, then fill with warm lentil-carrot mixture and feta. Serve with salad on the side and lime wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Re-invigorate your taco game with something different! This veggie goodness won't disappoint",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "615.05 kcal",
+    "carbohydrateContent": "87.84 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "20.17 g",
+    "fiberContent": "17.19 g",
+    "proteinContent": "25.47 g",
+    "saturatedFatContent": "6.7 g",
+    "sodiumContent": "1199.68 mg",
+    "sugarContent": "15.57 g",
+    "transFatContent": "1.34 g",
+    "unsaturatedFatContent": "2.53 g"
+  }
+}

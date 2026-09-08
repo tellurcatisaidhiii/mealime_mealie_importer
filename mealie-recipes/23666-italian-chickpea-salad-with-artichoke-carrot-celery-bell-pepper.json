@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Chickpea Salad with Artichoke, Carrot, Celery & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-chickpea-salad-artichoke-carrot-celery-bell-pepper/23666",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2668/presentation_c737095d-ddcd-4c83-85c6-fec13461225a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 red bell pepper",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "1 tsp brown sugar",
+    "1 tsp Italian seasoning",
+    "½ tsp onion powder",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (6 oz) jar artichoke hearts, marinated"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, sugar, and spices in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and mince artichokes. Add to the bowl, along with the chickpeas, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chickpea salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Mamma Mia! Impossible to resist this snackable chickpea delight",
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Italian",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "348.35 kcal",
+    "carbohydrateContent": "39.44 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "17.59 g",
+    "fiberContent": "11.67 g",
+    "proteinContent": "10.82 g",
+    "saturatedFatContent": "2.23 g",
+    "sodiumContent": "392.25 mg",
+    "sugarContent": "5.01 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

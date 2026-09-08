@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta Skillet with Cabbage, Carrot, Bacon, Walnuts, Sage & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pasta-skillet-cabbage-carrot-bacon-walnuts-sage-parmesan/22205",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2522/presentation_c9ce9e25-c3b4-47a9-8a98-92328cfae329.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "1 small head red cabbage",
+    "2 medium carrots",
+    "½ small pkg fresh sage",
+    "8 slices bacon",
+    "2 shallots",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "2 tbsp apple cider vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve a ½-cup cooking water before draining and set aside.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve cabbage lengthwise, cut out the core, and slice crosswise into thin (shred-like) strips. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots. Add to the bowl with the cabbage and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove bacon to a paper towel-lined plate. (Reserve skillet with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bacon is cooking, using a clean cutting board, peel and mince shallots and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet (with drippings) to medium heat, add oil, and swirl to coat the bottom. Add cabbage, carrot, shallot, and garlic; cook, stirring occasionally, until cabbage is tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick sage leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cabbage is done, add pasta, reserved pasta water, Parmesan, sage, vinegar, salt, and pepper to the skillet. Continue to cook, stirring occasionally, until water has evaporated and Parmesan has melted, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls; top with crispy bacon and walnuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.17 kcal",
+    "carbohydrateContent": "72.95 g",
+    "cholesterolContent": "46.6 mg",
+    "fatContent": "33.98 g",
+    "fiberContent": "8.1 g",
+    "proteinContent": "25.38 g",
+    "saturatedFatContent": "10.9 g",
+    "sodiumContent": "438.12 mg",
+    "sugarContent": "10.95 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "7.49 g"
+  }
+}

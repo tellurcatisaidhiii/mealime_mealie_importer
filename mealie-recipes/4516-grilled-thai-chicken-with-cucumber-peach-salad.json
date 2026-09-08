@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Thai Chicken with Cucumber Peach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-thai-chicken-cucumber-peach-salad/4516",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/664/presentation_8859dcb4-2346-4cba-a48b-a313b0cf7a56.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 peaches",
+    "1 small pkg fresh mint",
+    "2 English cucumbers",
+    "2 limes",
+    "1 (1 inch) piece ginger root",
+    "2 tbsp fish sauce",
+    "2 tbsp pure maple syrup",
+    "1 tsp chili-garlic sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tbsp virgin coconut oil",
+    "⅛ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp water",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the limes, juice the limes; add both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate the fresh ginger and add to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add fish sauce, maple syrup, chili-garlic sauce, salt, and pepper to the medium bowl. Whisk the dressing together and pour half of it into a salad bowl and put to the side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the medium bowl containing half the sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and cook until browned and cooked through (about 4-6 minutes per side). Discard any remaining marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the remaining dressing (in the salad bowl) add salt, water, and olive oil and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the peaches lengthwise (around the pit) and twist the quarters to separate, then remove the pit; cut each quarter lengthwise into thin wedges and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends of the cucumber, halve lengthwise, and thinly slice into half rounds, and add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the mint leaves off the stems; discard the stems and tear the leaves into small pieces. Roughly chop the peanuts. Add everything to salad bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "596.93 kcal",
+    "carbohydrateContent": "34.4 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "29.4 g",
+    "fiberContent": "6.71 g",
+    "proteinContent": "52.48 g",
+    "saturatedFatContent": "7.95 g",
+    "sodiumContent": "226.81 mg",
+    "sugarContent": "23.11 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "4.94 g"
+  }
+}

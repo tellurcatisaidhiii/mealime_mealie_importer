@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Chicken Wrap with Goat Cheese, Cranberries & Lemony Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-chicken-wrap-goat-cheese-cranberries-lemony-arugula/15085",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1775/presentation_a580b6fc-b791-4626-a5a0-00f2047d9ce3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 bunch radish",
+    "2 (5 oz) pkgs baby arugula",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "½ tsp pure maple syrup",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp black pepper",
+    "1 (4 oz) log goat cheese",
+    "¼ cup dried cranberries",
+    "1 medium red onion",
+    "¼ cup balsamic vinegar",
+    "1 tsp brown sugar",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl; add oil, Dijon, maple syrup, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and sauté, stirring occasionally, until cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, crumble goat cheese into a small bowl and add cranberries; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, halve, and slice onion into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, use a slotted spoon to transfer it to a plate (leaving cooking juices in the skillet)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat. Add the onion and cook, stirring occasionally, until softened, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, trim off and discard tops and root ends of radishes; cut into matchsticks and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar and sugar to the skillet with the onion; continue to cook, stirring constantly, until the vinegar is reduced, 1-2 minutes. Return chicken to the skillet (along with any accumulated juices), stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl with the dressing and radish; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide balsamic chicken between them; top with a small amount of salad and sprinkle with the goat cheese-cranberry mixture. Roll tightly to close and cut in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide wraps and remaining salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Raising the bar for boring chicken wraps because, it's time",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.9 kcal",
+    "carbohydrateContent": "50.67 g",
+    "cholesterolContent": "137.17 mg",
+    "fatContent": "24.47 g",
+    "fiberContent": "4.54 g",
+    "proteinContent": "51.21 g",
+    "saturatedFatContent": "7.46 g",
+    "sodiumContent": "653.59 mg",
+    "sugarContent": "15.69 g",
+    "transFatContent": "0.98 g",
+    "unsaturatedFatContent": "3.04 g"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Shrimp, Mushroom & Tomato Stuffed Peppers with Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-shrimp-mushroom-tomato-stuffed-peppers-mixed-greens/18183",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2114/presentation_7ff90659-1024-4018-8165-4a16408ef658.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 orange bell peppers",
+    "1 lb cremini mushrooms",
+    "2 tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (8 oz) block mozzarella cheese",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "¼ tsp black pepper",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise. Transfer to a large baking sheet pan, drizzle with oil, season with salt and pepper, then arrange cut-side down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil, flipping once, until peppers are lightly charred and tender, 6-8 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice mushrooms and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry, then roughly chop into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add shrimp, mushrooms, onion, garlic, and spices. Cook, stirring occasionally, until veggies are tender and shrimp is cooked through, about 5 minutes. Remove from heat. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, medium dice tomatoes and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese; add half to the bowl with the tomato (reserving the rest for topping the peppers)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp and veggies are done, add tomato and cheese to the skillet; stir to combine the filling. (Reserve bowl for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide shrimp filling between pepper halves and top with reserved cheese. Return baking sheet to the oven and broil until cheese is golden, 2-3 minutes; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, honey, salt, and pepper in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and pumpkin seeds to the bowl with the dressing; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide peppers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "When there's cheesy shrimp on the menu you can bet everyone will be home for dinner",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.98 kcal",
+    "carbohydrateContent": "26.73 g",
+    "cholesterolContent": "259.15 mg",
+    "fatContent": "36.15 g",
+    "fiberContent": "5.1 g",
+    "proteinContent": "45.97 g",
+    "saturatedFatContent": "11.19 g",
+    "sodiumContent": "1347.24 mg",
+    "sugarContent": "13.6 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "5.5 g"
+  }
+}

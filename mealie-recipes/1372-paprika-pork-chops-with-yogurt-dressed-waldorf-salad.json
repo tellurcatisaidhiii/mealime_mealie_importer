@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Paprika Pork Chops with Yogurt-Dressed Waldorf Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/paprika-pork-chops-yogurt-dressed-waldorf-salad/1372",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/157/presentation_105dc27d-ca4d-4336-91d9-e55706b4aaed.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ lemon",
+    "½ cup plain Greek yogurt",
+    "2 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 Gala apples",
+    "4 sticks celery",
+    "½ cup raisins",
+    "½ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops in a small baking dish. Rub both sides with paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until cooked through, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together lemon juice, yogurt, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry apples and celery. Core and medium dice apples. Medium dice celery. Add to bowl with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add raisins to bowl. Roughly chop walnuts and add to bowl. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining piece of lemon into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pork chops and salad on a plate and garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "562.71 kcal",
+    "carbohydrateContent": "47.85 g",
+    "cholesterolContent": "87.08 mg",
+    "fatContent": "27.64 g",
+    "fiberContent": "6.87 g",
+    "proteinContent": "37.16 g",
+    "saturatedFatContent": "7.3 g",
+    "sodiumContent": "167.16 mg",
+    "sugarContent": "34.8 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "9.05 g"
+  }
+}

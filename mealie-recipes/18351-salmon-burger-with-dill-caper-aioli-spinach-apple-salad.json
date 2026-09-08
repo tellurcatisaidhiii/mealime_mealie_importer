@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Burger with Dill, Caper Aioli & Spinach-Apple Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-burger-dill-caper-aioli-spinach-apple-salad/18351",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2126/presentation_666bddee-d856-4ba0-ae33-cbc5e71b373b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 sticks celery",
+    "2 Gala apples",
+    "1 (5 oz) pkg baby spinach",
+    "2 (7.5 oz) cans wild pink salmon, traditional style",
+    "2 eggs",
+    "⅔ cup panko bread crumbs",
+    "2 tbsp mayonnaise",
+    "1 tsp dill, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp capers",
+    "¼ cup mayonnaise",
+    "4 tsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "¼ tsp black pepper",
+    "¼ cup dried cranberries",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain salmon, place in a medium bowl, and flake with a fork; add eggs, bread crumbs, mayo, and spices. Stir to combine the salmon mixture, form into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; mince capers. Place both in a small bowl, add mayo, and stir to combine the aioli; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add salmon patties and cook until browned and warmed through, about 5 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, honey, salt, and pepper in a clean medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery crosswise; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples; add to the bowl along with spinach and cranberries. Toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the burgers, spread the bottom half of each bun with aioli; layer with a salmon patty and the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.34 kcal",
+    "carbohydrateContent": "51.22 g",
+    "cholesterolContent": "183.94 mg",
+    "fatContent": "36.21 g",
+    "fiberContent": "7.81 g",
+    "proteinContent": "36.47 g",
+    "saturatedFatContent": "6.17 g",
+    "sodiumContent": "822.49 mg",
+    "sugarContent": "23.6 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "14.01 g"
+  }
+}

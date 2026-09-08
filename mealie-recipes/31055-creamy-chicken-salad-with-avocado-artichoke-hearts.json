@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Chicken Salad with Avocado & Artichoke Hearts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-chicken-salad-avocado-artichoke-hearts/31055",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3477/presentation_cfbcc071-58d4-4a02-af7e-27c5db2a5cde.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 lb chicken breasts, boneless skinless",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lemon",
+    "3 tbsp mayonnaise",
+    "4 tsp Dijon mustard",
+    "1 tsp oregano, dried",
+    "½ tsp garlic powder",
+    "¼ tsp salt",
+    "¼ tsp crushed red pepper",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 avocado"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken, salt, and pepper; cook stirring occasionally, until golden and cooked through, 3-4 minutes. Remove to a plate and set aside to cool, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, zest and juice lemon into a medium bowl. Add mayo, Dijon, and spices, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain artichoke hearts. Using a clean cutting board, roughly chop artichokes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and medium dice. Add to the bowl, along with the cooled chicken, and stir to combine the chicken salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "351.01 kcal",
+    "carbohydrateContent": "12.38 g",
+    "cholesterolContent": "89.63 mg",
+    "fatContent": "21.67 g",
+    "fiberContent": "6.81 g",
+    "proteinContent": "28.56 g",
+    "saturatedFatContent": "3.46 g",
+    "sodiumContent": "235.49 mg",
+    "sugarContent": "1.44 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.62 g"
+  }
+}

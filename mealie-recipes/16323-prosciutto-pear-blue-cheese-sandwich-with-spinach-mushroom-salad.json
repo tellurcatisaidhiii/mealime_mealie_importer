@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Prosciutto, Pear & Blue Cheese Sandwich with Spinach-Mushroom Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/prosciutto-pear-blue-cheese-sandwich-spinach-mushroom-salad/16323",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1915/presentation_2b06ea58-fde3-4af7-b29d-53ac1ab8ebee.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "½ lb white mushrooms",
+    "2 pears",
+    "1 (5 oz) pkg baby spinach",
+    "4 tsp extra virgin olive oil",
+    "2 tsp balsamic vinegar",
+    "1 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 slices whole grain bread",
+    "2 shallots",
+    "3 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "16 slices prosciutto",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, Dijon, honey, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and add to the bowl with the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread slices on a large baking sheet pan, place in the oven, and broil until toasted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and thinly slice shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice pears."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo and Dijon over half of the toasted bread slices. Layer a small handful of spinach, shallot, pear, prosciutto, and blue cheese over top (reserving remaining spinach for the salad). Close with remaining toast slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining spinach to the bowl with the dressing and mushrooms; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This sandwich is a low-key gourmet moment. We want more of these in 2022 because when it's something this simple, why not?",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.41 kcal",
+    "carbohydrateContent": "51.58 g",
+    "cholesterolContent": "67.8 mg",
+    "fatContent": "31.12 g",
+    "fiberContent": "8.57 g",
+    "proteinContent": "31.78 g",
+    "saturatedFatContent": "10.82 g",
+    "sodiumContent": "1389.01 mg",
+    "sugarContent": "18.08 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "6.84 g"
+  }
+}

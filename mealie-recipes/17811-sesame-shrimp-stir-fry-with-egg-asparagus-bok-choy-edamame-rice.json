@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Shrimp Stir-Fry with Egg, Asparagus, Bok Choy, Edamame & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-shrimp-stir-fry-egg-asparagus-bok-choy-edamame-rice/17811",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2093/presentation_6881f0bc-1c30-41d6-a0d0-e77fa0a2d7b7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 small bunch green onions (scallions)",
+    "2 small bunches asparagus",
+    "6 baby bok choy",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 eggs",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 tbsp toasted sesame oil",
+    "1 cup edamame, shelled",
+    "3 tbsp soy sauce",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus; cut into 1-inch pieces and add to the bowl with the green onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim bok choy and cut crosswise into 1-inch strips; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place eggs, salt, and pepper in another medium bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Pour eggs into the skillet; scramble using a combination of stirring and folding. Cook until eggs are no longer runny, 2-3 minutes. Remove eggs to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add ginger and cook, stirring constantly, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp, veggies, and edamame to the skillet; cook, stirring occasionally, until veggies are tender and shrimp are cooked through, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return eggs to the skillet. Add soy sauce and sesame seeds; stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and shrimp stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.88 kcal",
+    "carbohydrateContent": "54.91 g",
+    "cholesterolContent": "378 mg",
+    "fatContent": "23.31 g",
+    "fiberContent": "8.29 g",
+    "proteinContent": "44.44 g",
+    "saturatedFatContent": "4.33 g",
+    "sodiumContent": "1150.37 mg",
+    "sugarContent": "6.09 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "8.56 g"
+  }
+}

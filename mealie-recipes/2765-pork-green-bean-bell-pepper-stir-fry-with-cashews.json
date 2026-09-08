@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork, Green Bean & Bell Pepper Stir Fry with Cashews",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-green-bean-bell-pepper-stir-fry-cashews/2765",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/316/presentation_7a127222-e013-4f02-b800-ac5f63f1470f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb green beans",
+    "2 red bell peppers",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp soy sauce",
+    "1 tbsp rice vinegar",
+    "1 tsp honey",
+    "4 pork chops, boneless",
+    "1 tbsp virgin coconut oil",
+    "½ cup cashews, roasted unsalted",
+    "crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green beans and trim ends; transfer to a bowl. Once the water in the saucepan is boiling, add the beans and cook until bright green and tender-crisp, 3-4 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and slice the bell peppers lengthwise into strips; transfer to a medium bowl. Peel and mince the garlic; add to bowl. Peel and mince or grate the ginger; add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green onions, trim ends, and thinly slice on a angle; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the sauce by whisking together soy sauce, vinegar, and honey. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the pork chops crosswise into bite-sized strips; transfer to a small bowl. Add soy sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to the skillet and swirl to coat bottom. Add the pork and stir-fry until browned, 1-2 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil to the skillet, then add the peppers, garlic, ginger, and green beans. Stir fry until the pepper is tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pork to the skillet and pour in the sauce. Stir-fry until well combined, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the cashews."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place stir fry in a bowl and garnish with sliced green onions and chopped cashews. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "549.29 kcal",
+    "carbohydrateContent": "26.35 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "34.39 g",
+    "fiberContent": "7.28 g",
+    "proteinContent": "39.09 g",
+    "saturatedFatContent": "14.08 g",
+    "sodiumContent": "139.96 mg",
+    "sugarContent": "11.11 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "4.76 g"
+  }
+}

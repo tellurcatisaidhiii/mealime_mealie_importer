@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Thai-Style Peanut Chicken with Green Beans, Mushrooms & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-thai-style-peanut-chicken-green-beans-mushrooms-rice/24206",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2707/presentation_8ecffcac-2832-4eaa-8e96-4c82c5a56c8d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 lb green beans",
+    "1 lb cremini mushrooms",
+    "2 cloves garlic",
+    "¼ cup natural peanut butter",
+    "4 tsp water",
+    "4 tsp soy sauce",
+    "4 tsp pure maple syrup",
+    "2 tsp chili-garlic sauce",
+    "1 tsp toasted sesame oil",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Add both to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut butter, water, soy sauce, maple syrup, chili-garlic sauce, and oil to the bowl. Whisk to combine the peanut sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into 1-inch pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green beans into 1-inch pieces. Add to the baking sheet with the onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms and add to the baking sheet. Drizzle veggies with additional oil, then season with salt and pepper; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place in a medium bowl; season with salt and pepper, then add half of the peanut sauce. Stir to coat, then add the chicken to the baking sheet, nestling it into the veggies. (Set remaining peanut sauce aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, stirring veggies halfway through, until veggies are tender and chicken is cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, chicken, and veggies between plates. Spoon reserved sauce over the chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.6 kcal",
+    "carbohydrateContent": "63.3 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "24.07 g",
+    "fiberContent": "6.84 g",
+    "proteinContent": "58.01 g",
+    "saturatedFatContent": "4.63 g",
+    "sodiumContent": "239.65 mg",
+    "sugarContent": "11.58 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "7.42 g"
+  }
+}

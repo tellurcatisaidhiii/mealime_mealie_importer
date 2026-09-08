@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "English Muffin with Cream Cheese, Blueberries & Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/english-muffin-cream-cheese-blueberries-honey/26078",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2936/presentation_262eaf99-84a1-4a6c-bf43-b765d80e0c1f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "4 English muffins",
+    "2 (6 oz) pkgs blueberries",
+    "⅔ (8 oz) block cream cheese",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the English muffins.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split muffins and arrange on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry blueberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cream cheese between muffin halves and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide muffin halves between plates, top with blueberries, and drizzle with honey. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "343.39 kcal",
+    "carbohydrateContent": "47.71 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "14.36 g",
+    "fiberContent": "4.22 g",
+    "proteinContent": "8.48 g",
+    "saturatedFatContent": "8.13 g",
+    "sodiumContent": "383.43 mg",
+    "sugarContent": "17.96 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "0.99 g"
+  }
+}

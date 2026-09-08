@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops with Sautéed Apples & Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-sauteed-apples-brussels-sprouts/4137",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/606/presentation_5f54b07f-ebc6-4dec-8546-86e1bddedd5a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb Brussels sprouts",
+    "2 Gala apples",
+    "2 shallots",
+    "4 pork chops, bone-in",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "1 tbsp apple cider vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and small dice the shallots (cut into ¼-inch pieces). Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet and sear until they develop a nice crust, 2 to 3 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 3 to 5 minutes. Once done, transfer the pork to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops cook, trim off and discard the stems ends of the Brussels sprouts, then remove the outer layer of leaves; quarter the sprouts lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pork has been transferred, add the shallots to the skillet; cook, stirring frequently, until softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the Brussels sprouts to the skillet; cook until they have a nice sear on one side, 4 to 6 minutes. Then, give them a stir and continue cooking until they are browned all over and tender on the inside, another 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the Brussels sprouts cook, quarter the apples lengthwise, then cut out the core and stem from each section; large dice the apples (cut into ¾-inch cubes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In the last few minutes of cooking time, add the apples to the Brussels sprouts; cook, stirring occasionally, until the apples are softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the sprouts and apples with apple cider vinegar and season with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork chops and the sautéed Brussels sprouts and apples between plates. Add a dollop of Dijon to the side for dipping the pork if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "535.63 kcal",
+    "carbohydrateContent": "30.45 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "26.29 g",
+    "fiberContent": "9.2 g",
+    "proteinContent": "47.14 g",
+    "saturatedFatContent": "7.84 g",
+    "sodiumContent": "158.81 mg",
+    "sugarContent": "14.32 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

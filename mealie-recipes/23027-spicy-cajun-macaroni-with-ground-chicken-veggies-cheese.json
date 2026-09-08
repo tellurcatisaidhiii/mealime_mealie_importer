@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Cajun Macaroni with Ground Chicken, Veggies & Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-cajun-macaroni-ground-chicken-veggies-cheese/23027",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2586/presentation_31d48f2f-d382-4eee-ad52-428a5ab8f197.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "1 (10 oz) bag shredded carrots",
+    "4 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "3 tbsp Cajun seasoning",
+    "½ tsp salt",
+    "2 cup water",
+    "2 (8 oz) cans tomato sauce",
+    "10 oz macaroni (elbow) pasta",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion. Add to the bowl with the other veggies along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies, chicken, Cajun seasoning, and salt. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, tomato sauce, and pasta to the pot. Stir to combine, cover, and bring to a boil. Once boiling, reduce heat to medium-low and simmer (while covered) until pasta is tender and the liquid is mostly absorbed, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, add parsley, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and sprinkle with cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Spice it up with this Cajun chicken macaroni, perfect for a crowd",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Cajun",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.28 kcal",
+    "carbohydrateContent": "72.9 g",
+    "cholesterolContent": "131.34 mg",
+    "fatContent": "22.6 g",
+    "fiberContent": "8.2 g",
+    "proteinContent": "44.28 g",
+    "saturatedFatContent": "6.91 g",
+    "sodiumContent": "2344.3 mg",
+    "sugarContent": "12.29 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "3.61 g"
+  }
+}

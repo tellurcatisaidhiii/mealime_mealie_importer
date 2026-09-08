@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Almond Dusted Sole with Balsamic-Parmesan Asparagus & Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/almond-dusted-sole-balsamic-parmesan-asparagus-tomatoes/17058",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2003/presentation_e6171603-f3d3-4603-8419-804ccde8019a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 pint grape tomatoes",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tbsp butter, unsalted",
+    "4 tsp balsamic vinegar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup almond meal/flour",
+    "1 ½ lb sole fillets",
+    "⅓ cup butter, unsalted",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil for easier cleanup (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus and transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes to the baking sheet with the asparagus and spread veggies out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces and sprinkle over the veggies; drizzle with vinegar, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until fork-tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are roasting, zest lemon into a medium bowl. (Reserve lemon for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almond meal, salt, and pepper to the bowl with the lemon zest; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working one by one, dredge fish fillets in the almond meal mixture, pressing lightly to adhere to both sides. Transfer fish to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the fish and pan-fry until golden brown and cooked through, 2-3 minutes per side. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven and sprinkle with Parmesan and half of the parsley; toss to combine. (Reserve the rest of the parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fish and veggies between plates. Juice reserved lemon over fish and sprinkle with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "She is beauty, she is grace",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.5 kcal",
+    "carbohydrateContent": "15.46 g",
+    "cholesterolContent": "148.07 mg",
+    "fatContent": "43.43 g",
+    "fiberContent": "6.44 g",
+    "proteinContent": "35.43 g",
+    "saturatedFatContent": "18.92 g",
+    "sodiumContent": "527.78 mg",
+    "sugarContent": "6.6 g",
+    "transFatContent": "1.05 g",
+    "unsaturatedFatContent": "4.73 g"
+  }
+}

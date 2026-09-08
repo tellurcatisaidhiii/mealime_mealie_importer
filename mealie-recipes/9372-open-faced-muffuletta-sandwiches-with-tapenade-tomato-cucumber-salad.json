@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open-Faced Muffuletta Sandwiches with Tapenade & Tomato Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-faced-muffuletta-sandwiches-tapenade-tomato-cucumber-salad/9372",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1076/presentation_dd66d004-739b-49ca-9913-9e886efd5397.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 yellow bell pepper",
+    "½ cup Kalamata olives, pitted",
+    "12 sun-dried tomatoes, oil-packed",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "⅛ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "4 tsp red wine vinegar",
+    "1 tsp pure maple syrup",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "¼ cup mayonnaise",
+    "2 tsp red wine vinegar",
+    "8 slices whole grain bread",
+    "16 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave leaves off the stems of the parsley; discard the stems and mince the leaves. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop the olives and sun-dried tomatoes; add to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the olives along with oil and spices. Stir to combine the tapenade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, oil, maple syrup, salt, and pepper to a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the ends of the cucumber; slice crosswise into thin rounds. Add to the salad bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and add to the salad bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice the bell pepper into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl combine mayonnaise and vinegar; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over the bread and layer with cheese, prosciutto, bell pepper, and tapenade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "622.84 kcal",
+    "carbohydrateContent": "43.88 g",
+    "cholesterolContent": "71.31 mg",
+    "fatContent": "37.99 g",
+    "fiberContent": "7.05 g",
+    "proteinContent": "30.89 g",
+    "saturatedFatContent": "9.9 g",
+    "sodiumContent": "1867.91 mg",
+    "sugarContent": "12.41 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "8.45 g"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Eggless Salad Sandwich with Spring Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-eggless-salad-sandwich-spring-salad/4654",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/687/presentation_f336608d-8cd6-4743-b986-a30ee4b283a2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "½ small bunch green onions (scallions)",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 pint grape tomatoes",
+    "2 cloves garlic",
+    "4 tsp Dijon mustard",
+    "4 tsp pure maple syrup",
+    "4 tsp balsamic vinegar",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 avocado",
+    "2 tbsp Dijon mustard",
+    "2 tsp curry powder",
+    "2 tsp turmeric",
+    "⅛ tsp cayenne pepper",
+    "¼ cup nutritional yeast flakes",
+    "½ tsp black pepper",
+    "1 (12 oz) pkg extra firm tofu",
+    "8 slices whole grain bread",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spring mix if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press (or press) the garlic into a medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the mustard, maple syrup, olive oil, balsamic, salt, and pepper to the bowl with the garlic. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the leaves off parsley stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces and set both aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado, scoop flesh out into a medium bowl, and mash with a fork  Add Dijon, curry powder, turmeric powder, cayenne, nutritional yeast, salt, and pepper. Mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tofu. Transfer to paper towels and gently pat dry. Using your hands, crumble tofu into the bowl with the avocado mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add parsley and green onion to bowl with the tofu and avocado, stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Assemble the sandwiches by arranging several leaves of the spring mix on half the bread slices and topping with equal portions of the tofu salad and a second slice of bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mix remaining spring mix with the dressing and tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a sandwich on each plate with the salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "540.86 kcal",
+    "carbohydrateContent": "50.08 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "29.88 g",
+    "fiberContent": "12.81 g",
+    "proteinContent": "23.96 g",
+    "saturatedFatContent": "4.05 g",
+    "sodiumContent": "328.56 mg",
+    "sugarContent": "11.15 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.18 g"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Sausage with Fennel, Apple, Celery, Walnut & Parmesan Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-sausage-fennel-apple-celery-walnut-parmesan-salad/27788",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3130/presentation_b9bc948a-91e7-4294-9897-25349acaaf3d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "½ cup walnuts",
+    "2 tsp extra virgin olive oil",
+    "4 pork sausages",
+    "1 lemon",
+    "2 fennel bulbs",
+    "4 sticks celery",
+    "2 Granny Smith apples",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "4 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add walnuts and cook, stirring frequently, until lightly toasted, 2-3 minutes. Transfer to a small bowl. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add oil, and swirl to coat the bottom. Add sausages and cook, turning occasionally, until cooked through, 12-15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl. Add oil, Dijon, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and stalks of the fennel, leaving only the white bulbs. Halve fennel bulbs lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick parsley leaves off the stems; discard stems. Add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a peeler, shave Parmesan into curls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausages and salad between plates; top salad with walnuts and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.03 kcal",
+    "carbohydrateContent": "32.84 g",
+    "cholesterolContent": "90.9 mg",
+    "fatContent": "49.5 g",
+    "fiberContent": "8.05 g",
+    "proteinContent": "29.91 g",
+    "saturatedFatContent": "14.04 g",
+    "sodiumContent": "785.48 mg",
+    "sugarContent": "21.47 g",
+    "transFatContent": "0.25 g",
+    "unsaturatedFatContent": "10.74 g"
+  }
+}

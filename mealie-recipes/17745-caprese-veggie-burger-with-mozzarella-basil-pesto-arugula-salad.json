@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caprese Veggie Burger with Mozzarella, Basil Pesto & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caprese-veggie-burger-mozzarella-basil-pesto-arugula-salad/17745",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2089/presentation_f439358a-3bbb-4aca-a6d7-5b4f8cabe0aa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "4 veggie burger patties, plant-based",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 tomatoes",
+    "1 (5 oz) pkg baby arugula",
+    "4 whole grain buns or rolls",
+    "3 tbsp basil pesto",
+    "3 tbsp italian salad dressing",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, flipping once, until golden brown and cooked through, 8-10 minutes (or cook patties according to package instructions). Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the patties are cooking, slice mozzarella into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the arugula. (Skip this step if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bottom half of each bun on a flat surface, then top with burger patties, mozzarella, tomato, and pesto. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide caprese burgers and arugula between plates. Drizzle dressing over the arugula, sprinkle with pine nuts, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "Easy, breezy, Caprese!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.89 kcal",
+    "carbohydrateContent": "35.38 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "43.42 g",
+    "fiberContent": "7.78 g",
+    "proteinContent": "41.03 g",
+    "saturatedFatContent": "17.76 g",
+    "sodiumContent": "1126.39 mg",
+    "sugarContent": "10.53 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "6.64 g"
+  }
+}

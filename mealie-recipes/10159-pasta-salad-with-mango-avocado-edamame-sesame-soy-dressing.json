@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta Salad with Mango, Avocado, Edamame & Sesame-Soy Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pasta-salad-mango-avocado-edamame-sesame-soy-dressing/10159",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1178/presentation_f77744eb-d311-4154-857b-7bf5e061261d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tbsp salt",
+    "10 oz macaroni (elbow) pasta",
+    "1 mango",
+    "1 avocado",
+    "4 medium carrots",
+    "1 small head red cabbage",
+    "1 small bunch green onions (scallions)",
+    "2 cups edamame",
+    "¼ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "4 tsp rice vinegar",
+    "1 tsp brown sugar",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine soy sauce, oil, vinegar, and sugar in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mango and slice the flesh away from the pit, starting with the flat sides. Small dice and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice lengthwise and crosswise while still in the skin and scoop out with a spoon. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a box grater, coarsely grate the carrots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise and cut out the core; thinly slice crosswise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions; cut crosswise into ¼-inch pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts and add to the bowl along with the edamame."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once pasta is done, drain and rinse under cool water. Add pasta to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.11 kcal",
+    "carbohydrateContent": "98.8 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "24.75 g",
+    "fiberContent": "17.26 g",
+    "proteinContent": "26.93 g",
+    "saturatedFatContent": "3.58 g",
+    "sodiumContent": "101.27 mg",
+    "sugarContent": "25.94 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "7.07 g"
+  }
+}

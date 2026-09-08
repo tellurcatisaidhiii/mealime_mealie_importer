@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek-Style Spaghetti Squash Toss with Chickpeas & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-style-spaghetti-squash-toss-chickpeas-feta/4175",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/614/presentation_992248b1-8e18-495d-9282-f90488f1512c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "1 (5 oz) pkg baby spinach",
+    "1 pint grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ cup Kalamata olives, pitted",
+    "1 medium red onion",
+    "1 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 500°F and place the rack in the center position. Line a baking sheet with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the squash lengthwise and scrape out the seeds; Rub each half with olive oil and season with salt and freshly ground pepper. Place halves, cut side down, on a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the squash in the oven (it doesn't have to be fully heated) and roast until tender so a knife can easily pierce though the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas in a colander, then set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes crosswise and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the olives lengthwise and add to the bowl with the tomatoes and parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and oregano to the skillet; stir until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas, spinach, tomatoes, parsley, and olives to the skillet; season with salt and pepper and stir to combine. Cook, stirring frequently, until the mixture is heated through and the spinach is wilted, 2-3 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the squash from the oven; allow squash to cool slightly, about 5 minutes. Using a fork, scrape up the squash flesh to make spaghetti-like strings (use an oven mitt or towel to hold it with your other hand)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the squash to the vegetable mixture and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the squash and vegetable mixture between plates or bowls and top with the feta cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "573.88 kcal",
+    "carbohydrateContent": "83.4 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "22.19 g",
+    "fiberContent": "20.22 g",
+    "proteinContent": "19.87 g",
+    "saturatedFatContent": "5.76 g",
+    "sodiumContent": "981.8 mg",
+    "sugarContent": "22.25 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "3.03 g"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy \"French Onion\" Chicken Thighs with Mushrooms, Thyme & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-french-onion-chicken-thighs-mushrooms-thyme-parsley/16179",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1904/presentation_4df8b8f7-55e0-4da4-8073-121894eeb1be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "1 lb white mushrooms",
+    "1 small pkg fresh thyme",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 medium yellow onions",
+    "¼ cup butter, unsalted",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp Worcestershire sauce",
+    "⅔ (8 oz) block mozzarella cheese",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add chicken to the skillet and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a plate and loosely cover with aluminum foil. (Reserve skillet with drippings.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onions into half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Add more butter and swirl to coat the bottom. Add onion and salt; cook, stirring occasionally, until soft and caramelized, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onions cook, peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard the stems and add leaves to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onions are done, add garlic, mushrooms, thyme, half of the parsley (reserving the rest for garnish), broth, and Worcestershire to the skillet; stir to combine. Bring to a boil, then reduce heat to a simmer and cook, stirring occasionally, until liquid is reduced by half, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice mozzarella. Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, nestle chicken into the mushrooms; top chicken with mozzarella and Parmesan. Place skillet in the oven and broil until cheese is melted and bubbly, 3-4 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and chicken between bowls or plates. Top with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "With this comforting dish on the menu we might be okay with fall coming so soon after all",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.62 kcal",
+    "carbohydrateContent": "14.91 g",
+    "cholesterolContent": "299.13 mg",
+    "fatContent": "40.04 g",
+    "fiberContent": "3.64 g",
+    "proteinContent": "64.62 g",
+    "saturatedFatContent": "21.13 g",
+    "sodiumContent": "506.13 mg",
+    "sugarContent": "5.52 g",
+    "transFatContent": "1.06 g",
+    "unsaturatedFatContent": "3.49 g"
+  }
+}

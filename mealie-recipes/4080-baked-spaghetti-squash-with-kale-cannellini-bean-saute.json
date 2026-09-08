@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Spaghetti Squash with Kale & Cannellini Bean Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-spaghetti-squash-kale-cannellini-bean-saute/4080",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/598/presentation_d60255d0-ce15-4f29-ba19-0407b112ad21.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "2 bunches kale",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "4 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 500°F and place the rack in the center position. Line a baking sheet with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the squash lengthwise and scrape out the seeds; Rub each half with olive oil and season with salt and freshly ground pepper. Place halves, cut side down, on a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the squash in the oven (it doesn't have to be fully heated) and roast until tender so a knife can easily pierce though the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the cannellini beans in a colander, then set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the stems from each kale leaf; chop the leaves crosswise into 1-inch strips. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and crushed red pepper to the skillet and stir until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale and ¼ cup of water to the skillet; cook, stirring constantly, until the kale is wilted, 2-3 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans to the skillet and season the mixture with salt and pepper. Cook, stirring frequently, until the beans are just heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the squash from the oven; allow squash to cool slightly, about 5 minutes. Using a fork, scrape up the squash flesh to make spaghetti-like strings (use an oven mitt or towel to hold it with your other hand)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 1 cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the bean and kale mixture between the squash halves. Alternatively, spoon out the squash and divide between plates, then top with the bean and kale mixture. Sprinkle with the Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\"",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "511.71 kcal",
+    "carbohydrateContent": "82.08 g",
+    "cholesterolContent": "4.82 mg",
+    "fatContent": "15.73 g",
+    "fiberContent": "18.64 g",
+    "proteinContent": "20.39 g",
+    "saturatedFatContent": "3.29 g",
+    "sodiumContent": "435.21 mg",
+    "sugarContent": "23.21 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.54 g"
+  }
+}

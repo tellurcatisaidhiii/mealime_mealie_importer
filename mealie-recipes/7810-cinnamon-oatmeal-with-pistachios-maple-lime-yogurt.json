@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cinnamon Oatmeal with Pistachios & Maple-Lime Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cinnamon-oatmeal-pistachios-maple-lime-yogurt/7810",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/874/presentation_98db7b33-4c05-4782-a96c-38c6c3c78f10.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "1 lime",
+    "2 cup oats, quick cooking",
+    "1 tsp cinnamon",
+    "4 tsp pure maple syrup",
+    "1 cup plain Greek yogurt",
+    "4 fl oz (½ cup) whole milk",
+    "½ cup pistachios, unsalted",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and water to a medium saucepan, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the lime; zest and juice it into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, stir in oats, cinnamon, and maple syrup; reduce heat to medium-low. Cover and let simmer for 3-5 minutes or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt and maple syrup to the bowl with the lime zest and juice; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the oats are done, stir in milk."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oats between bowls and top with lime yogurt and pistachios. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "335.55 kcal",
+    "carbohydrateContent": "46.19 g",
+    "cholesterolContent": "6.11 mg",
+    "fatContent": "10.81 g",
+    "fiberContent": "6.04 g",
+    "proteinContent": "15.87 g",
+    "saturatedFatContent": "1.94 g",
+    "sodiumContent": "40.49 mg",
+    "sugarContent": "13.37 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "3.08 g"
+  }
+}

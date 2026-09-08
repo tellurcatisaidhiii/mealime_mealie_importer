@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Stuffed Portobellos with Blue Cheese & Apple-Pecan Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-stuffed-portobellos-blue-cheese-apple-pecan-salad/27746",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3126/presentation_89dc654e-e106-401b-9a34-e2a49b8a31f2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 caps portobello mushrooms",
+    "6 sticks celery",
+    "2 Granny Smith apples",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "½ tsp thyme, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "2 (4 oz) pkgs crumbled blue cheese",
+    "¼ cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems from portobello mushrooms and carefully scrape out the gills. Transfer to a baking sheet pan, rub with oil, then season with salt and pepper on both sides; arrange cap-side up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven and broil until starting to soften, about 6 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, place additional oil, vinegar, Dijon, salt, and pepper in a medium bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using tongs, carefully flip the mushrooms, cap-side down. Fill with chicken mixture and top with blue cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to broil until the mushrooms are soft and cheese is melted, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice celery crosswise. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans, add to the bowl, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed mushrooms and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.89 kcal",
+    "carbohydrateContent": "23.76 g",
+    "cholesterolContent": "163.71 mg",
+    "fatContent": "46.17 g",
+    "fiberContent": "6.25 g",
+    "proteinContent": "43.52 g",
+    "saturatedFatContent": "16.26 g",
+    "sodiumContent": "151.01 mg",
+    "sugarContent": "15.07 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "5.76 g"
+  }
+}

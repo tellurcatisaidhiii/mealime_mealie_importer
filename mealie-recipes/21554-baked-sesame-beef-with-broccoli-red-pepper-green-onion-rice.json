@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Sesame Beef with Broccoli, Red Pepper, Green Onion & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-sesame-beef-broccoli-red-pepper-green-onion-rice/21554",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2440/presentation_9dfc504c-3249-427b-94a3-598867ade35d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 small bunch green onions (scallions)",
+    "2 red bell peppers",
+    "1 (18 oz) bag broccoli florets",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ cup stir-fry sauce",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and cut green onions in half crosswise. Chop the white and pale green parts into 1-inch pieces and transfer to a large baking sheet pan. Thinly slice the dark green parts and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; halve crosswise, then slice into thin strips. Add bell pepper and broccoli to the baking sheet with the green onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and cut into 1-inch pieces. Add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies and steak with stir-fry sauce and oil, then season with salt and pepper. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are tender and steak is cooked through, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, steak, veggies, and sauce between plates. Sprinkle with reserved green onions and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Perfect for when you want to shut your brain off after a long day, and still put together a great dinner",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.52 kcal",
+    "carbohydrateContent": "63.24 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "30.8 g",
+    "fiberContent": "6.13 g",
+    "proteinContent": "44.38 g",
+    "saturatedFatContent": "10.79 g",
+    "sodiumContent": "487.05 mg",
+    "sugarContent": "15.32 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "3.95 g"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salt & Pepper Chicken Wings with Cucumber, Tomato & Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salt-pepper-chicken-wings-cucumber-tomato-avocado-salad/2809",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/320/presentation_98a53e7a-db6a-421d-b0c3-ff5eed501782.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "3 tsp black pepper",
+    "2 lb chicken wings, split with tips removed",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "2 tbsp toasted sesame oil",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 medium red onion",
+    "2 avocados",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, mix together salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken wings to the bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the wings to a baking sheet and spread out in a single layer. Place in the oven and, turning halfway through cooking time, bake until crispy, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green onions, trim ends, and thinly slice on an angle. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together the minced garlic, green onions, and sesame oil. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the tomatoes and cucumber. Halve the tomatoes and transfer to a medium bowl. Medium dice the cucumber and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the onion and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out the flesh with a spoon, medium dice, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and season with salt and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken wings are cooked, add the sesame oil mixture over top and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve the wings on a plate with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "663.19 kcal",
+    "carbohydrateContent": "20.76 g",
+    "cholesterolContent": "156.49 mg",
+    "fatContent": "54.23 g",
+    "fiberContent": "10.14 g",
+    "proteinContent": "28.91 g",
+    "saturatedFatContent": "10.82 g",
+    "sodiumContent": "137.77 mg",
+    "sugarContent": "5.57 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "10.31 g"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato & Lentil Stew with Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-lentil-stew-crusty-bread/1385",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/221/presentation_9f02b204-0c0e-4346-9752-2c71d108c2ac.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "about 2 tbsp virgin coconut oil",
+    "1 ½ cups brown lentils",
+    "1 ½ lb sweet potatoes",
+    "2 tomatoes",
+    "1 tsp cumin",
+    "1 tsp turmeric",
+    "1 tsp curry powder",
+    "1 tsp coriander",
+    "½ tsp salt",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "4 slices whole grain bread",
+    "1 ½ cups brown lentils, dried",
+    "2 (1 inch) pieces ginger root",
+    "coriander, ground",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pot with oil. Add onion and, stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash potatoes and tomatoes. Peel and large dice the potatoes. Medium dice the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, ginger, cumin, turmeric, curry, coriander, and salt to pot. Stir for about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potatoes, tomatoes, lentils, and broth. Bring to a simmer and cook until potatoes and lentils are tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, add stew to a bowl and have with bread on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.98 kcal",
+    "carbohydrateContent": "103.41 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "10.13 g",
+    "fiberContent": "16.71 g",
+    "proteinContent": "28.32 g",
+    "saturatedFatContent": "6.66 g",
+    "sodiumContent": "288.14 mg",
+    "sugarContent": "13.14 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.31 g"
+  }
+}

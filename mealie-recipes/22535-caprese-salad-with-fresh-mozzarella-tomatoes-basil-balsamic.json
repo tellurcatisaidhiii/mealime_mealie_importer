@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caprese Salad with Fresh Mozzarella, Tomatoes, Basil & Balsamic",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caprese-salad-fresh-mozzarella-tomatoes-basil-balsamic/22535",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2552/presentation_9affd8df-a087-498d-932b-1d054bfdaa24.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "4 tsp extra virgin olive oil",
+    "2 tsp balsamic vinegar",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 pints grape tomatoes",
+    "½ small pkg fresh basil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice cheese. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons. Add to the bowl, then stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Caprese salad, just as simple and delicious as you remember",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "239.62 kcal",
+    "carbohydrateContent": "7.39 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "17.56 g",
+    "fiberContent": "1.79 g",
+    "proteinContent": "13.97 g",
+    "saturatedFatContent": "8.14 g",
+    "sodiumContent": "363.92 mg",
+    "sugarContent": "4.72 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "1.05 g"
+  }
+}

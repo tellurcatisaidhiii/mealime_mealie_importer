@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Cauliflower Fried 'Rice' with Carrots & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-cauliflower-fried-rice-carrots-peas/2454",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/277/presentation_f55acb99-973b-4fb8-b710-0fec49acd65c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "2 medium carrots",
+    "1 small bunch green onions (scallions)",
+    "1 cup frozen peas",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp toasted sesame oil",
+    "2 tbsp toasted sesame oil",
+    "2 eggs",
+    "4 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves. Rice (grate) using a hand grater or in a food processor."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash carrots and green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends, peel, and small dice carrots; transfer to a medium bowl. Trim ends and slice green onions on the diagonal into ¼ inch pieces; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out peas and add to bowl with carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and mince ginger. Transfer both to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube chicken into bite-sized pieces. Season with salt and freshly ground pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and stir-fry until browned, 3-4 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more oil to skillet followed by garlic and ginger. Stir fry until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots and peas; stir-fry until tender-crisp, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower rice, mix well, and stir-fry until tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Move all the ingredients to one side of the skillet and pour eggs on the other side. Scramble eggs and mix with everything else."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to skillet and add soy sauce and green onions; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve in a bowl and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "466.73 kcal",
+    "carbohydrateContent": "27.23 g",
+    "cholesterolContent": "206.01 mg",
+    "fatContent": "18.17 g",
+    "fiberContent": "9.27 g",
+    "proteinContent": "50.98 g",
+    "saturatedFatContent": "3.57 g",
+    "sodiumContent": "259.65 mg",
+    "sugarContent": "9.61 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "5.74 g"
+  }
+}

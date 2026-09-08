@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rotisserie Chicken Pasta with Kale, Tomato, Lemon & Italian Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rotisserie-chicken-pasta-kale-tomato-lemon-italian-dressing/25454",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2878/presentation_fe4768e7-c50f-4b09-8497-fdf588d800c8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "1 lemon",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh basil",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "⅓ cup Italian salad dressing",
+    "½ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until almost done, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add to the bowl with the lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is almost done, add kale to the pot and stir for a few seconds. Continue to cook until kale is tender and pasta reaches desired doneness, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta and kale. Return to the pot along with the lemon, tomato, basil, chicken, dressing, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set pot over medium heat and cook, stirring often, until tomatoes and chicken are warmed through, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.14 kcal",
+    "carbohydrateContent": "69.12 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "15.32 g",
+    "fiberContent": "5.41 g",
+    "proteinContent": "49.01 g",
+    "saturatedFatContent": "3.02 g",
+    "sodiumContent": "728.54 mg",
+    "sugarContent": "8.39 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.24 g"
+  }
+}

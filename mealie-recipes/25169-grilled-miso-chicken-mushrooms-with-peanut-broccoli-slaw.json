@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Miso Chicken & Mushrooms with Peanut-Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-miso-chicken-mushrooms-peanut-broccoli-slaw/25169",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2822/presentation_d7d0f529-7e6d-4120-ba31-7fb2598547ea.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "¼ cup toasted sesame oil",
+    "¼ cup miso paste, white",
+    "2 tbsp soy sauce",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "1 lb cremini mushrooms",
+    "1 small bunch green onions (scallions)",
+    "1 (12 oz) pkg broccoli slaw",
+    "⅓ cup peanut sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, miso paste, soy sauce, and pepper in a large bowl. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and add to the bowl with the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mushrooms. Add to the bowl, then stir to coat the chicken and mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add chicken and mushrooms. Grill, turning occasionally, until the chicken is cooked through and mushrooms are tender, 6-8 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and cut green onions crosswise into thin pieces. Place in a medium bowl along with broccoli slaw and peanut sauce. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, mushrooms, and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.15 kcal",
+    "carbohydrateContent": "21.49 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "28.85 g",
+    "fiberContent": "4.52 g",
+    "proteinContent": "54.8 g",
+    "saturatedFatContent": "5.46 g",
+    "sodiumContent": "1169.76 mg",
+    "sugarContent": "9.18 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "9.84 g"
+  }
+}

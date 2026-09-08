@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican Spiced Salmon with Walnut Guacamole & Bell Pepper-Corn Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-spiced-salmon-walnut-guacamole-bell-pepper-corn-saute/21014",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2403/presentation_d9306cc4-2c5d-4884-8602-33f88f549d66.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 avocados",
+    "1 ½ lb salmon fillet",
+    "4 tsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "1 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cumin, ground",
+    "2 cups frozen corn",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "2 cloves garlic",
+    "¼ tsp salt",
+    "¼ tsp chili powder",
+    "¼ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the bell pepper and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat fish dry with paper towels and transfer to a baking sheet pan. Drizzle both sides with oil, arrange skin-side down, then season top side with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until salmon is just opaque, about 5 minutes. Flip salmon and continue to broil until the skin is crispy, 3-4 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, cilantro, corn, salt, and pepper; cook, stirring occasionally, until veggies are tender, about 5 minutes. Remove from heat. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, peel and mince shallot and garlic. Place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the shallot and garlic. (Cut remaining lime into wedges and set aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop the flesh into the bowl. Add spices and mash with a fork or potato masher until guacamole is smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts, add to the bowl with the guacamole, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salmon and veggies between plates; top salmon with guacamole and serve with lime wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Cooking for a date for the first time or cooking for your loved one of many years, this is a great little flavor bomb that will easily impress",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.31 kcal",
+    "carbohydrateContent": "36.03 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "39.25 g",
+    "fiberContent": "12.56 g",
+    "proteinContent": "44 g",
+    "saturatedFatContent": "6.08 g",
+    "sodiumContent": "105.06 mg",
+    "sugarContent": "8.72 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "9.56 g"
+  }
+}

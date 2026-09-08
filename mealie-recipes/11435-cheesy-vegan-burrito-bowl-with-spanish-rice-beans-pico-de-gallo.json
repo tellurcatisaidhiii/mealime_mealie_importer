@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Vegan Burrito Bowl with Spanish Rice, Beans & Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-vegan-burrito-bowl-spanish-rice-beans-pico-de-gallo/11435",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe_variant/thumbnail/11435/presentation_77ad0283-362e-4441-b9f7-1aebafdfc4df.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ⅓ cups basmati rice",
+    "1 tsp chili powder",
+    "½ tsp cumin",
+    "3 cup water",
+    "1 cup frozen corn",
+    "1 (8 oz) can tomato sauce",
+    "1 tsp salt",
+    "1 lime",
+    "1 jalapeño pepper",
+    "2 tomatoes",
+    "1 small bunch cilantro",
+    "1 avocado",
+    "½ tsp salt",
+    "4 fl oz (½ cup) almond milk, unsweetened",
+    "¼ cup nutritional yeast flakes",
+    "2 tsp arrowroot starch/powder",
+    "2 tsp Dijon mustard",
+    "⅛ tsp onion powder",
+    "⅛ tsp garlic powder",
+    "2 (15 oz) cans black beans",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Place half in a medium bowl and set aside for the pico de gallo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add rice, onion, and spices; cook, stirring constantly, until onions are soft and rice is golden and toasted (you should hear a slight sizzle and pop from the rice), about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, water, corn, tomato sauce, and salt to the pot and bring to a boil over high heat. Once the liquid comes to a boil, stir, cover, and reduce the heat to low. Cook the rice until liquid is fully absorbed, 18-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely mince and add to the bowl with the onion. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Shave cilantro leaves off the stems; discard the stems and mince the leaves. Add to the bowl along with salt, and stir to combine the pico de gallo. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine almond milk, oil, nutritional yeast, arrowroot starch, Dijon, onion powder, and garlic powder; whisk until smooth. Place the saucepan over medium heat and cook, whisking constantly, until the sauce becomes thick and stretchy, about 3 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add beans to the pot and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and bean mixture between bowls or plates. Top with pico de gallo, avocado, and cheesy sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.25 kcal",
+    "carbohydrateContent": "109.65 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "19.34 g",
+    "fiberContent": "23.52 g",
+    "proteinContent": "23.49 g",
+    "saturatedFatContent": "2.73 g",
+    "sodiumContent": "551.98 mg",
+    "sugarContent": "7.35 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.06 g"
+  }
+}

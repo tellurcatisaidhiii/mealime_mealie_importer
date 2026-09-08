@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Chicken Breast with Lemony Mushroom & Herb Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-chicken-breast-lemony-mushroom-herb-rice/3726",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/494/presentation_e410fc55-9491-4ae8-ade6-7a1d2bebc805.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 shallots",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, trim off and discard the ends of the shallots; peel and mince the shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shallots and garlic to the pan; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the shallots and garlic cook, thinly slice the mushrooms lengthwise from cap to stem."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the mushrooms to the pan and season with salt and pepper; cook, stirring frequently, until the mushrooms are tender and the liquid has evaporated, 5 to 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken breasts dry with paper towels and place on a plate; generously season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the chicken breasts in the skillet; cook until the chicken is golden brown and cooked through (check doneness with a thermometer or cut into the chicken with a knife), 6 to 8 minutes per side. Once done, transfer the chicken to plate and tent with foil to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the mushrooms are tender, add the rice and broth to the pan; stir and scrape up any browned bits from the bottom. Bring the mixture to a boil, then reduce the heat to low, cover, and simmer for 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken and rice cook, zest and juice the lemon; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the bowl with the lemon zest and juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the rice is cooked, add the lemon zest, juice, parsley, and olive oil; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "558.57 kcal",
+    "carbohydrateContent": "48.25 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "19.31 g",
+    "fiberContent": "2.4 g",
+    "proteinContent": "47.87 g",
+    "saturatedFatContent": "3.18 g",
+    "sodiumContent": "134.69 mg",
+    "sugarContent": "3.72 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.46 g"
+  }
+}

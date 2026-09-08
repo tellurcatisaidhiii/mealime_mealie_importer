@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Dip with Feta & Bell Pepper \"Chips\"",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-dip-feta-bell-pepper-chips/23351",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2611/presentation_6960c942-0d54-4a70-8e57-20fcb02de508.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 jalapeño pepper",
+    "1 lime",
+    "½ small bunch cilantro",
+    "3 red bell peppers",
+    "2 shallots",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 (15 oz) cans black beans",
+    "¼ cup water",
+    "1 tsp cumin, ground",
+    "½ tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots and garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon to reduce spice level. Mince and add to the bowl with the shallot and garlic. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shallot, garlic, and jalapeño; cook, stirring occasionally, until softened, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Add to the blender along with water and spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sautéed veggies are soft, add to the blender. Blend on high until semi-smooth, adding more water, 1-2 tablespoons at a time, if needed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the blender and process once more until just combined. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut bell peppers lengthwise into quarters; remove and discard the seeds and white membrane. Slice each quarter crosswise into 3-4 pieces to make the \"chips.\""
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide black bean dip between plates and sprinkle with feta. Serve with bell pepper \"chips\" on the side."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This black bean dip is not only easy to whip up, but a great source of protein and fiber as well!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "310.13 kcal",
+    "carbohydrateContent": "45.01 g",
+    "cholesterolContent": "12.57 mg",
+    "fatContent": "8.91 g",
+    "fiberContent": "16.6 g",
+    "proteinContent": "14.51 g",
+    "saturatedFatContent": "2.93 g",
+    "sodiumContent": "638.17 mg",
+    "sugarContent": "6.39 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "1.33 g"
+  }
+}

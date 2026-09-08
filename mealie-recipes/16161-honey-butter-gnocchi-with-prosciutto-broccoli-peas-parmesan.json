@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey-Butter Gnocchi with Prosciutto, Broccoli, Peas & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-butter-gnocchi-prosciutto-broccoli-peas-parmesan/16161",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1902/presentation_3ae945b0-bd6b-4c4b-8bf8-7160501be0fe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "12 slices prosciutto",
+    "4 cloves garlic",
+    "2 crowns broccoli",
+    "¼ cup butter, unsalted",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "2 oz Parmesan cheese",
+    "2 (16 oz) pkg potato gnocchi",
+    "1 ½ cups frozen peas",
+    "⅔ cup water",
+    "1 lemon",
+    "2 tbsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, working in batches if necessary, add the prosciutto and cook until crispy, about 1 minute per side. Remove prosciutto to a plate and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry broccoli. Separate into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Add butter, garlic, broccoli, salt, and red pepper; cook, stirring occasionally, until broccoli is bright green and tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan, place in a small bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi, peas, and hot water (from the tap) to the skillet; continue to cook, stirring occasionally, until the water reduces and gnocchi are soft, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the gnocchi is cooking, crumble or chop prosciutto into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon into the skillet. Add honey and stir to combine; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi and vegetables between bowls. Top with crispy prosciutto and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "What sweet and salty dreams are made of (and cheesy)",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.14 kcal",
+    "carbohydrateContent": "63.89 g",
+    "cholesterolContent": "107.7 mg",
+    "fatContent": "35.31 g",
+    "fiberContent": "7.12 g",
+    "proteinContent": "26.35 g",
+    "saturatedFatContent": "20.83 g",
+    "sodiumContent": "1544.15 mg",
+    "sugarContent": "16.93 g",
+    "transFatContent": "1.13 g",
+    "unsaturatedFatContent": "1.34 g"
+  }
+}

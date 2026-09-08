@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ribeye Steak with Roasted Mushroom & Sun-Dried Tomato Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ribeye-steak-roasted-mushroom-sun-dried-tomato-arugula-salad/23105",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2592/presentation_69692b6e-ac62-4453-8b1f-0cbe647f1771.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 lemon",
+    "1 small pkg fresh basil",
+    "2 (5 oz) pkgs baby arugula",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp balsamic vinegar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "¼ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "2 tsp extra virgin olive oil",
+    "1 shallot",
+    "8 sun-dried tomatoes, oil-packed",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the baking sheet with the mushrooms. Drizzle with oil and vinegar, then season with salt and pepper. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring once, until mushrooms are browned and tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lemon into a large bowl. Add additional oil, Dijon, honey, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the steak dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add steak and grill until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and slice shallot crosswise into thin half-moons. Roughly chop sun-dried tomatoes. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl with the shallot and sun-dried tomato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the mushrooms are tender, remove from oven and top with the Parmesan mixture. Return to the oven and continue to roast until Parmesan has melted, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice steak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the Parmesan has melted, remove mushrooms from oven. Add to the bowl with the dressing, along with the arugula, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with steak. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694 kcal",
+    "carbohydrateContent": "16.55 g",
+    "cholesterolContent": "125.3 mg",
+    "fatContent": "52.99 g",
+    "fiberContent": "2.87 g",
+    "proteinContent": "42.16 g",
+    "saturatedFatContent": "19.31 g",
+    "sodiumContent": "131.28 mg",
+    "sugarContent": "8.64 g",
+    "transFatContent": "2.23 g",
+    "unsaturatedFatContent": "3.59 g"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Tuscan Shrimp with Bacon, Tomatoes, Spinach & Zucchini Noodles",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-tuscan-shrimp-bacon-tomatoes-spinach-zucchini-noodles/15001",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1768/presentation_2012744c-2133-48f8-9e8c-2a32334adfb6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 pint grape tomatoes",
+    "2 (5 oz) pkgs baby spinach",
+    "1 small pkg fresh basil",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 slices bacon",
+    "1 tsp Italian seasoning",
+    "½ tsp crushed red pepper",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 oz Parmesan cheese",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove to a paper towel-lined plate, leaving the drippings in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim zucchini and use a julienne (or regular) peeler to make noodles. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with bacon drippings) to medium heat; add tomatoes and spices to the skillet. Cook, stirring occasionally, until tomatoes soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and shrimp to the skillet; cook until shrimp are opaque, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini noodles, Parmesan (reserving a small handful for garnish), and cream to the skillet; stir to combine. Cook, stirring occasionally, until the sauce is melted and combined, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add half the to skillet (reserving the rest for garnish) and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shrimp, veggies, and sauce between bowls. Top with bacon and remaining Parmesan and basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Packed with rich flavors thanks to the creamy sauce loaded with garlic, if you were tempted to eat it straight from the pan we wouldn’t blame you",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "607.86 kcal",
+    "carbohydrateContent": "14.5 g",
+    "cholesterolContent": "333.6 mg",
+    "fatContent": "43.03 g",
+    "fiberContent": "3.8 g",
+    "proteinContent": "42.38 g",
+    "saturatedFatContent": "22.69 g",
+    "sodiumContent": "1239.8 mg",
+    "sugarContent": "6.94 g",
+    "transFatContent": "1.03 g",
+    "unsaturatedFatContent": "3.61 g"
+  }
+}

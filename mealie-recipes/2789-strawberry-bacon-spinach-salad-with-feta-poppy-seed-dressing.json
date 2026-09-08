@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry, Bacon & Spinach Salad with Feta & Poppy Seed Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-bacon-spinach-salad-feta-poppy-seed-dressing/2789",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/319/presentation_303f116d-de23-445a-a1d6-a173e467e7df.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "12 slices bacon",
+    "2 (5 oz) pkg baby spinach",
+    "1 (16 oz) pkg strawberries",
+    "½ cup mayonnaise",
+    "2 tbsp apple cider vinegar",
+    "2 tsp honey",
+    "1 tsp poppy seeds",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup almonds, sliced",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bacon in batches to the skillet and cook until crispy, 3-5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach. Wash the strawberries, trim the tops, and thinly slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the dressing by whisking together mayo, vinegar, honey, poppy seeds, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bacon is cooked, crumble or chop into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange a bed of spinach on a plate, top with the strawberries, bacon, feta, and almonds, and drizzle with the dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "728.6 kcal",
+    "carbohydrateContent": "18.88 g",
+    "cholesterolContent": "98.55 mg",
+    "fatContent": "65.42 g",
+    "fiberContent": "4.81 g",
+    "proteinContent": "19.12 g",
+    "saturatedFatContent": "19.28 g",
+    "sodiumContent": "933.73 mg",
+    "sugarContent": "11.83 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "19.45 g"
+  }
+}

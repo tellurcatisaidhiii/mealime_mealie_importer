@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Asian Pork Meatballs with Rice & Cucumber-Tomato-Carrot Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-asian-pork-meatballs-rice-cucumber-tomato-carrot-salad/15747",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1866/presentation_63e67d03-208c-4c19-842c-9d5c16630489.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "¼ tsp salt",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "2 tomatoes",
+    "2 medium carrots",
+    "2 cloves garlic",
+    "1 ½ lb lean ground pork",
+    "4 tsp fish sauce",
+    "¼ tsp crushed red pepper",
+    "1 tsp toasted sesame oil",
+    "2 tbsp toasted sesame oil",
+    "4 tsp rice vinegar",
+    "2 tsp fish sauce",
+    "1 tsp brown sugar",
+    "¼ tsp black pepper",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add both to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and mince green onions. Add half to the bowl with the lime juice (place remaining green onion in another medium bowl and set aside for the salad)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork, fish sauce, and crushed red pepper to the bowl with the lime juice. Mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, using a scant ¼-cup measure, form the pork mixture into 16 short, sausage-like shapes, approximately 3-inches long; place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add meatballs to the pan and grill, rotating every 2-3 minutes, until browned and cooked through, 10-12 minutes. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add oil, vinegar, fish sauce, sugar, pepper, and salt to the bowl with the remaining green onion. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice cucumber; medium dice tomatoes. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, meatballs, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.11 kcal",
+    "carbohydrateContent": "53.31 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "36.75 g",
+    "fiberContent": "3.97 g",
+    "proteinContent": "38.91 g",
+    "saturatedFatContent": "9.92 g",
+    "sodiumContent": "187.62 mg",
+    "sugarContent": "6.91 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "7.24 g"
+  }
+}

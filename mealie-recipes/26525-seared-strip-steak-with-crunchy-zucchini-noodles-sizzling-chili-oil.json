@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Strip Steak with Crunchy Zucchini Noodles & Sizzling Chili Oil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-strip-steak-crunchy-zucchini-noodles-sizzling-chili-oil/26525",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3007/presentation_0b44da52-4585-4700-813a-3233860f96e5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "6 medium zucchini squash",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 (1 inch) pieces ginger root",
+    "2 cloves garlic",
+    "⅓ cup toasted sesame oil",
+    "2 tsp crushed red pepper",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim zucchini; use a julienne (or regular) peeler to make noodles. Place in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, 5 minutes. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, peel, and mince ginger. Peel and mince garlic. Place both in a small bowl along with oil, crushed red pepper, and salt. Stir to combine the chili oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Once hot, add chili oil and cook until sizzling and fragrant, about 30 seconds. Remove from heat and immediately drizzle over the zucchini noodles. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and zucchini noodles between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.7 kcal",
+    "carbohydrateContent": "11.49 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "49.23 g",
+    "fiberContent": "3.42 g",
+    "proteinContent": "39.85 g",
+    "saturatedFatContent": "13.56 g",
+    "sodiumContent": "100.52 mg",
+    "sugarContent": "7.57 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "12.07 g"
+  }
+}

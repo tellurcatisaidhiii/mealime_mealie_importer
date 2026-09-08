@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean Pasta Salad with Tomato, Cucumber, Avocado & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-pasta-salad-tomato-cucumber-avocado-pine-nuts/18882",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2195/presentation_0e23c380-a42a-4520-8cfe-41bf6fa647cc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "1 lemon",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 avocado",
+    "1 shallot",
+    "¼ cup mayonnaise",
+    "1 tsp basil, dried",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain pasta and rinse under cold water to cool; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo and spices to the bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter tomatoes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans, then add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked pasta and pine nuts to the bowl, then stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Perfect for an uncomplicated lunch on the go!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.57 kcal",
+    "carbohydrateContent": "94.91 g",
+    "cholesterolContent": "9.14 mg",
+    "fatContent": "27.19 g",
+    "fiberContent": "15.35 g",
+    "proteinContent": "23.56 g",
+    "saturatedFatContent": "3.79 g",
+    "sodiumContent": "322.55 mg",
+    "sugarContent": "11.81 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "10.96 g"
+  }
+}

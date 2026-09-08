@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Taco Rice Bowl with Pico de Gallo & Avocado Slices",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-taco-rice-bowl-pico-de-gallo-avocado-slices/4438",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/659/presentation_7bf7d2dc-1391-4549-b43a-3f87783f81d1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp chili powder",
+    "2 tsp cumin",
+    "1 tsp oregano",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb ground turkey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the grape tomatoes and transfer to a medium salad bowl (that will hold the pico de gallo salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion into ¼-inch pieces. Transfer one ½ of the diced onion to the salad bowl and the other ½ to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and mix together chili powder, cumin, oregano, garlic powder, onion powder, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the remaining onion; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground turkey to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the spice mixture to the onion and turkey; stir until fragrant and well combined into the mixture, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the pico de gallo with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the pit from the avocado with a knife or spoon; thinly slice the flesh crosswise (without piercing the skin) and scoop out. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the rice, ground turkey, pico de gallo, and avocado slices in bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582.84 kcal",
+    "carbohydrateContent": "52.17 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "25.22 g",
+    "fiberContent": "7.76 g",
+    "proteinContent": "40.12 g",
+    "saturatedFatContent": "7.7 g",
+    "sodiumContent": "122.2 mg",
+    "sugarContent": "4.15 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "5.24 g"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato-White Bean Soup with Orzo, Kale & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-white-bean-soup-orzo-kale-parmesan/27980",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3146/presentation_930d9eb5-d715-4d64-bcf6-f291ce526161.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow onions",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "4 cloves garlic",
+    "½ tsp crushed red pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "1 bunch kale",
+    "6 oz orzo pasta",
+    "3 oz Parmesan cheese",
+    "2 tsp balsamic vinegar",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and salt; cook, stirring occasionally, until onion is soft, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onions are soft, add garlic and crushed red pepper to the pot. Cook, stirring occasionally, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, tomatoes, and broth to the pot. Bring the soup to a boil over medium-high heat. Once boiling, reduce heat to medium and simmer until slightly thickened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is slightly thickened, add orzo. Continue to cook, stirring occasionally, until pasta is almost tender, 5-6 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is cooking, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the orzo is almost done, add kale to the pot in handfuls, waiting for it to wilt slightly before adding the next handful. Cook, stirring occasionally, until the kale and orzo are tender, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar and half of the Parmesan to the soup, then stir to combine. (Reserve remaining Parmesan for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with reserved Parmesan and drizzle with oil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "643.83 kcal",
+    "carbohydrateContent": "83.32 g",
+    "cholesterolContent": "14.46 mg",
+    "fatContent": "21.84 g",
+    "fiberContent": "14.61 g",
+    "proteinContent": "33.63 g",
+    "saturatedFatContent": "6 g",
+    "sodiumContent": "412.19 mg",
+    "sugarContent": "15.63 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "2.35 g"
+  }
+}

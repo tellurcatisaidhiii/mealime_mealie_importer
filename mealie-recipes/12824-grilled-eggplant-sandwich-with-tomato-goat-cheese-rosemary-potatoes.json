@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Eggplant Sandwich with Tomato, Goat Cheese & Rosemary Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-eggplant-sandwich-tomato-goat-cheese-rosemary-potatoes/12824",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1495/presentation_06acc57b-e3b6-4c6b-91d1-8dc8a291d219.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "1 eggplant",
+    "4 tomatoes",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp rosemary",
+    "½ tsp salt",
+    "2 tsp balsamic vinegar",
+    "2 (4 oz) logs goat cheese",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "4 whole grain buns or rolls",
+    "rosemary, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a large baking sheet pan with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice potatoes into thin wedges and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the potatoes, along with oil, rosemary, and salt; toss to combine and spread out in a single layer on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place potatoes in the oven and bake, tossing once, until tender and golden, 25-30 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, halve, and cut eggplant into ¼-inch-thick slices. Transfer to the bowl used for the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, and salt to the bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add eggplant and grill until tender, flipping once, 3-4 minutes per side. Work in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place goat cheese, oil, and Italian seasoning in a small bowl. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If desired, place buns, cut-side down, on the grill pan to toast, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread buns evenly with goat cheese. Top the bottom halves with eggplant and tomato, closing with the top half of the bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and potato wedges between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "609.66 kcal",
+    "carbohydrateContent": "66.26 g",
+    "cholesterolContent": "25.99 mg",
+    "fatContent": "30.18 g",
+    "fiberContent": "14.83 g",
+    "proteinContent": "22.39 g",
+    "saturatedFatContent": "10.96 g",
+    "sodiumContent": "456.53 mg",
+    "sugarContent": "13.83 g",
+    "transFatContent": "0.78 g",
+    "unsaturatedFatContent": "3.23 g"
+  }
+}

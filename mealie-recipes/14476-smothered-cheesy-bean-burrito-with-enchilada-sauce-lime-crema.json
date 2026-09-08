@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smothered Cheesy Bean Burrito with Enchilada Sauce & Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smothered-cheesy-bean-burrito-enchilada-sauce-lime-crema/14476",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1693/presentation_cacf579c-b853-45e7-9aee-1e2391a41563.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp extra virgin olive oil",
+    "⅔ (8 oz) block cheddar cheese",
+    "2 (15 oz) cans pinto beans",
+    "½ tsp oregano, dried",
+    "¼ tsp cumin, ground",
+    "¼ tsp garlic powder",
+    "¼ tsp salt",
+    "4 large flour tortillas",
+    "½ medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp all-purpose flour",
+    "4 tsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "⅛ tsp cinnamon, ground",
+    "2 (8 oz) cans tomato sauce",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 lime",
+    "1 head butter (Boston) lettuce",
+    "2 tomatoes",
+    "1 small bunch green onions (scallions)",
+    "½ cup plain Greek yogurt",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F. Coat a large baking dish with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese. Place half in a small bowl and set aside for burrito topping. (Reserve remaining cheese for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Transfer to a medium bowl along with the reserved cheese and spices; stir to combine the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide filling down the center of each one. Roll tortillas tightly to close and transfer to the baking dish, seam-side down. (The burritos should not be touching.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until burritos are slightly crispy and heated through, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, peel and mince onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add onion to the pan and cook, stirring often, until it begins to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour and spices to the pan with the onion; continue to cook, stirring constantly, until fragrant, 30-60 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly whisk tomato sauce and broth into the pan. Bring to a boil, then reduce heat and simmer, stirring occasionally, until slightly thickened, 3-4 minutes. Remove enchilada sauce from heat, cover, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking dish from the oven; pour enchilada sauce over the burritos and top with remaining cheese. Return to the oven and continue to bake until sauce is bubbly and cheese is melted, about 10 minutes. Remove from oven. (Reserve bowl for the lime crema.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the reserved bowl; add yogurt and salt. Whisk to combine the lime crema and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stack lettuce leaves, one on top of the other; halve lengthwise, then slice crosswise into thin (shred-like) strips. Transfer to a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Trim green onions and cut crosswise into ¼-inch pieces; add both to the plate with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burritos and sauce between plates. Drizzle burritos with lime crema; top with lettuce, tomato, and green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Doused in a red enchilada sauce and gooey cheese, these burritos are an easy favorite (we recommend making extras)",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "668.93 kcal",
+    "carbohydrateContent": "78.02 g",
+    "cholesterolContent": "40.12 mg",
+    "fatContent": "27.78 g",
+    "fiberContent": "13.62 g",
+    "proteinContent": "31.45 g",
+    "saturatedFatContent": "9.97 g",
+    "sodiumContent": "996.53 mg",
+    "sugarContent": "12.13 g",
+    "transFatContent": "1.23 g",
+    "unsaturatedFatContent": "3.21 g"
+  }
+}

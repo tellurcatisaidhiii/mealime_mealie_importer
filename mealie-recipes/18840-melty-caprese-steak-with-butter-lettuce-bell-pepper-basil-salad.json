@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Melty Caprese Steak with Butter Lettuce, Bell Pepper & Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/melty-caprese-steak-butter-lettuce-bell-pepper-basil-salad/18840",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2192/presentation_b8307a6b-668c-42d5-99d0-a59bfe503305.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 yellow bell peppers",
+    "2 tomatoes",
+    "1 small pkg fresh basil",
+    "2 heads butter (Boston) lettuce",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, and spices to the bowl with the garlic; whisk to combine the dressing. Pour half into a large baking dish, then set the bowl aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut steak into portions, pat dry with paper towels, and add to the baking dish; turn to coat and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, using a clean cutting board, trim, seed, and medium dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add bell pepper, salt, and pepper. Cook, stirring occasionally, until fork-tender, 3-4 minutes. Remove to a plate, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are done, return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice tomatoes and mozzarella crosswise into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, remove skillet from heat; top with tomatoes and mozzarella. Cover with a lid and let sit until cheese starts to melt, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cheese melts, pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons. Add half to the bowl with the dressing. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce leaves into bite-sized pieces; add to the bowl, along with the cooked peppers, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and steaks between plates. Top steaks with reserved basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Calling all Caprese lovers! Give your every day steak a facelift with a little Italian inspiration",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "669.27 kcal",
+    "carbohydrateContent": "11.54 g",
+    "cholesterolContent": "148.59 mg",
+    "fatContent": "47.32 g",
+    "fiberContent": "2.45 g",
+    "proteinContent": "51.23 g",
+    "saturatedFatContent": "18.78 g",
+    "sodiumContent": "441.78 mg",
+    "sugarContent": "6.94 g",
+    "transFatContent": "1.68 g",
+    "unsaturatedFatContent": "2.96 g"
+  }
+}

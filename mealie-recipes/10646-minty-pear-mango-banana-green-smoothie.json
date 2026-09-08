@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Minty Pear, Mango & Banana Green Smoothie",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/minty-pear-mango-banana-green-smoothie/10646",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1251/presentation_bbc6b02c-cf24-4497-9c4f-5e4a62450e83.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "1 English cucumber",
+    "2 pears",
+    "1 lime",
+    "1 small pkg fresh mint",
+    "2 bananas",
+    "1 (5 oz) pkg baby spinach",
+    "1 cup water",
+    "2 tbsp pure maple syrup",
+    "1 ½ cups edamame",
+    "1 cup frozen mangoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop cucumber; transfer to a blender along with cold water and maple syrup. Blend until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Core and roughly chop pears; add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and add leaves to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the bananas, break into chunks and add to the blender along with the spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add 8 ice cubes, edamame, and mango to the blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "247.46 kcal",
+    "carbohydrateContent": "49.75 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "3.75 g",
+    "fiberContent": "9.97 g",
+    "proteinContent": "9.28 g",
+    "saturatedFatContent": "0.45 g",
+    "sodiumContent": "37.45 mg",
+    "sugarContent": "29.71 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.49 g"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony Arugula & Egg Wrap with Zesty Aioli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-arugula-egg-wrap-zesty-aioli/7196",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/826/presentation_34f67753-c775-4daa-91de-a19f4564d60d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby arugula",
+    "1 lemon",
+    "¼ cup mayonnaise",
+    "½ tsp garlic powder",
+    "¼ tsp paprika",
+    "4 tsp extra virgin olive oil",
+    "4 tsp pure maple syrup",
+    "2 tsp Dijon mustard",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "6 eggs",
+    "½ tsp salt",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the arugula. (Skip this step if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and zest the lemon into a small bowl, then juice the lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayonnaise, garlic powder, and paprika to the small bowl with the lemon zest; stir to make the aioli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, maple syrup, Dijon, salt, and pepper to the large bowl with the lemon juice; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with salt and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the arugula to the bowl with the dressing and toss to thoroughly coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and top with scrambled eggs and arugula salad. Tightly roll to close and serve with aioli. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "497.4 kcal",
+    "carbohydrateContent": "39.8 g",
+    "cholesterolContent": "254.66 mg",
+    "fatContent": "31.33 g",
+    "fiberContent": "2.25 g",
+    "proteinContent": "14.59 g",
+    "saturatedFatContent": "6.2 g",
+    "sodiumContent": "561.15 mg",
+    "sugarContent": "8.33 g",
+    "transFatContent": "0.85 g",
+    "unsaturatedFatContent": "9.7 g"
+  }
+}

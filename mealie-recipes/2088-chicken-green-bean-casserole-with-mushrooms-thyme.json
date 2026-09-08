@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Green Bean Casserole with Mushrooms & Thyme",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-green-bean-casserole-mushrooms-thyme/2088",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/220/presentation_9474ba9d-3e16-44f4-aacc-ba20813175ba.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 lb green beans",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "½ lb white mushrooms",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp butter, unsalted",
+    "2 oz Parmesan cheese",
+    "½ cup panko bread crumbs",
+    "1 small pkg fresh thyme",
+    "2 tbsp all-purpose flour",
+    "1 cup plain Greek yogurt",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans and trim ends. Add to boiling water. Cook until bright green and tender-crisp, 2-3 minutes. Drain in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic. Wash and slice mushrooms. Transfer everything to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in skillet. Add chicken and cook until no longer pink, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt more butter in skillet. Add onion, garlic, and mushrooms. Stirring occasionally, cook until vegetables are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan. In a small bowl, mix together bread crumbs and Parmesan. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash thyme and slide leaves off the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour over top vegetables; stir and cook for about 1 minute. Add thyme, chicken, yogurt, salt, and pepper to skillet. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer mixture to a large baking dish, add green beans, and stir to combine. Sprinkle with parmesan mixture over top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and cook for 10 minutes. Then broil for 1-2 minutes until topping is slightly browned."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve in a bowl and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "565.59 kcal",
+    "carbohydrateContent": "33.71 g",
+    "cholesterolContent": "241.36 mg",
+    "fatContent": "20.37 g",
+    "fiberContent": "8.7 g",
+    "proteinContent": "64.09 g",
+    "saturatedFatContent": "8.87 g",
+    "sodiumContent": "312.34 mg",
+    "sugarContent": "12.32 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "3.01 g"
+  }
+}

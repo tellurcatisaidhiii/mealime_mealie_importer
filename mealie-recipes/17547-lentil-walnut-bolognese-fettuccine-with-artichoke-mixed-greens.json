@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil-Walnut \"Bolognese\" Fettuccine with Artichoke Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-walnut-bolognese-fettuccine-artichoke-mixed-greens/17547",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2075/presentation_7d47aa6f-17e5-434e-b054-4b621c066660.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 tsp basil, dried",
+    "1 tsp oregano, dried",
+    "2 (8 oz) cans tomato sauce",
+    "1 ½ cup water",
+    "½ cup brown lentils, dried",
+    "¼ cup walnuts",
+    "10 oz fettuccine pasta",
+    "2 cloves garlic",
+    "2 tbsp mayonnaise",
+    "4 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (6 oz) jars artichoke hearts, marinated"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; trim and small dice celery. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes; add to the bowl with the carrot and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until starting to soften, 4-5 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, water, lentils, and walnuts to the pot; stir to combine the bolognese. Bring to a boil over high heat, then reduce heat to medium-low and simmer, stirring occasionally, until lentils are soft, about 18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bolognese is cooking, fill another large pot about halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain pasta in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in the reserved bowl. Add mayo, vinegar, Dijon, maple syrup, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are soft, use a potato masher to mash the bolognese until semi-smooth, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained pasta and half of the parsley to the pot with the bolognese, then toss to combine; remove from heat. (Reserve remaining parsley for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and salad between plates; top pasta with remaining parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Bolognese may just be the 8th wonder of the world, and vegetarians need not miss out...",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "619.41 kcal",
+    "carbohydrateContent": "95.06 g",
+    "cholesterolContent": "4.57 mg",
+    "fatContent": "19.08 g",
+    "fiberContent": "13.95 g",
+    "proteinContent": "21.64 g",
+    "saturatedFatContent": "2.67 g",
+    "sodiumContent": "253.31 mg",
+    "sugarContent": "14.15 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "7.83 g"
+  }
+}

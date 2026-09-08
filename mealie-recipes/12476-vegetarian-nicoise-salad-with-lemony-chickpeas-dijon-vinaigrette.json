@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetarian Niçoise Salad with Lemony Chickpeas & Dijon Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetarian-nicoise-salad-lemony-chickpeas-dijon-vinaigrette/12476",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1462/presentation_dda84110-e188-4a38-9599-ab315cb163e2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "2 lemons",
+    "1 pint grape tomatoes",
+    "1 lb green beans",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "1 tsp salt",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ tsp turmeric",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "¼ tsp black pepper",
+    "⅔ cup Kalamata olives, pitted",
+    "1 ½ cups edamame",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes and transfer to a large pot. Cover with hot water (from the tap), season with salt, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into the bowl with the chickpeas; add turmeric and salt. Stir to combine and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, reduce heat to medium and cook until the potatoes are almost tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, peel and mince garlic; place in a large bowl along with oil, vinegar, Dijon, maple syrup, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and thinly slice olives; transfer both to the bowl with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve the green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are almost done, add green beans and edamame; continue to cook, until veggies are fork-tender, about 6 minutes. Drain and rinse with cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer green beans, edamame, potatoes, and marinated chickpeas to the bowl with the dressing. Add mixed greens and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.83 kcal",
+    "carbohydrateContent": "71.25 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "24.3 g",
+    "fiberContent": "19.32 g",
+    "proteinContent": "22.02 g",
+    "saturatedFatContent": "2.22 g",
+    "sodiumContent": "710.06 mg",
+    "sugarContent": "12.04 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.96 g"
+  }
+}

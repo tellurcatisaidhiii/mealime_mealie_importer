@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roman Egg Drop Soup (Stracciatella) with Olive, Tomato & Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roman-egg-drop-soup-stracciatella-olive-tomato-avocado-salad/14302",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1677/presentation_6beed9ea-1dcb-42f3-896f-2eb4e8d85530.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg fresh basil",
+    "1 lemon",
+    "2 (5 oz) pkgs baby spinach",
+    "2 avocados",
+    "4 tomatoes",
+    "¼ cup Kalamata olives, pitted",
+    "8 sun-dried tomatoes, oil-packed",
+    "2 tsp extra virgin olive oil",
+    "1 tsp red wine vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp nutmeg, ground",
+    "4 oz Parmesan cheese",
+    "8 eggs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince olives and sun-dried tomatoes; transfer both to a small bowl along with oil, vinegar, salt, and pepper. Stir to combine the tapenade and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth into a large pot, add spices, and bring to a boil over medium heat. Once boiling, reduce to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan; add to the bowl with the basil (setting a small handful aside for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs to the bowl and whisk until well blended; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the simmering broth in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly pour the egg mixture into the soup, while gently stirring, to separate into ribbons. Simmer until the egg is cooked through, 2-3 minutes; cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocados. Slice thinly while still in skin and scoop out with a spoon. Thinly slice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange avocado and tomato slices on plates and spoon tapenade over top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and top with reserved Parmesan. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Grated parmesean forms small, light clouds in the base of this traditional Italian soup. Whisked eggs are poured in to form quickly cooked ribbons that give the soup a wonderfully delicate texture.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.3 kcal",
+    "carbohydrateContent": "26.8 g",
+    "cholesterolContent": "346.64 mg",
+    "fatContent": "39.62 g",
+    "fiberContent": "10.4 g",
+    "proteinContent": "36.89 g",
+    "saturatedFatContent": "11 g",
+    "sodiumContent": "505.5 mg",
+    "sugarContent": "6.56 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "4.91 g"
+  }
+}

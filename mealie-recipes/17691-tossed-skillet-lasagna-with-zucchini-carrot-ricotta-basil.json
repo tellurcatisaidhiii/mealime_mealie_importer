@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tossed Skillet Lasagna with Zucchini, Carrot, Ricotta & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tossed-skillet-lasagna-zucchini-carrot-ricotta-basil/17691",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2085/presentation_7520bfb3-7115-4efc-a886-3efdbc331fbf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 medium carrots",
+    "2 tomatoes",
+    "1 small pkg fresh basil",
+    "8 no-boil lasagna noodles",
+    "1 tsp salt",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "½ tsp black pepper",
+    "1 (8 oz) block mozzarella cheese",
+    "2 (8 oz) cans tomato sauce",
+    "1 (15 oz) pkg ricotta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Break lasagna noodles into thirds. Once the water in the pot is boiling, uncover, add salt and broken noodles, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Once done, drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the noodles are cooking, trim the zucchini and carrots. Run the peeler along the zucchini and carrots to make long, noodle-like strips. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes; add to the bowl with the zucchini and carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, garlic, and spices to the skillet; cook, stirring occasionally, until veggies are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add lasagna noodles, half of the basil, and tomato sauce to the skillet; stir to combine and continue to cook until heated through, about 2 minutes. Remove lasagna from heat. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top lasagna with dollops of ricotta and sprinkle with mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and bake until the mozzarella is melted and golden, 7-8 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lasagna between plates or bowls and top with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This short-cut version of veggie lasagna might cut corners on time, but it's every bit just as delicious",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.28 kcal",
+    "carbohydrateContent": "60.24 g",
+    "cholesterolContent": "99.02 mg",
+    "fatContent": "33.05 g",
+    "fiberContent": "7.22 g",
+    "proteinContent": "36 g",
+    "saturatedFatContent": "17.31 g",
+    "sodiumContent": "502.11 mg",
+    "sugarContent": "16.07 g",
+    "transFatContent": "0.73 g",
+    "unsaturatedFatContent": "2.05 g"
+  }
+}

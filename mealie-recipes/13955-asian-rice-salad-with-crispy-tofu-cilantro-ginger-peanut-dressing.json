@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Rice Salad with Crispy Tofu, Cilantro & Ginger-Peanut Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-rice-salad-crispy-tofu-cilantro-ginger-peanut-dressing/13955",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1618/presentation_8c01d7d2-8fb2-4a33-9877-2404e4dbd550.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 (1 inch) pieces ginger root",
+    "2 red bell peppers",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 small bunch green onions (scallions)",
+    "2 medium carrots",
+    "1 small bunch cilantro",
+    "3 tbsp natural peanut butter",
+    "3 tbsp rice vinegar",
+    "3 tbsp soy sauce",
+    "2 tbsp water",
+    "2 tbsp toasted sesame oil",
+    "2 tsp chili-garlic sauce",
+    "¼ cup cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and spread it out on a baking sheet pan to cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; transfer to a small bowl. Add peanut butter, vinegar, soy sauce, water, oil, and chili-garlic sauce; whisk to combine the dressing, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, large dice the tofu. Gently toss in a medium bowl with cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tofu and cook, turning every few minutes, until golden brown and crispy on all sides, about 10 minutes. Remove to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tofu is cooking, trim, seed, and medium dice bell peppers. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut sugar snap peas crosswise into ¼-inch pieces and add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer cooled rice to the bowl with the veggies and gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice salad between bowls. Top with crispy tofu and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.75 kcal",
+    "carbohydrateContent": "66.09 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.78 g",
+    "fiberContent": "7.52 g",
+    "proteinContent": "27.67 g",
+    "saturatedFatContent": "3.9 g",
+    "sodiumContent": "58.05 mg",
+    "sugarContent": "8.81 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "8.9 g"
+  }
+}

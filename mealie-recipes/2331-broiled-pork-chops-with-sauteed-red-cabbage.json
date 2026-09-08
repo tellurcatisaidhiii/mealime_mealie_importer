@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Pork Chops with Sautéed Red Cabbage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-pork-chops-sauteed-red-cabbage/2331",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/262/presentation_eaff4c50-0d6d-44d4-a807-8198796d165e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 pork chops, bone-in",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 Gala apples",
+    "1 small head red cabbage",
+    "1 medium red onion",
+    "2 tbsp virgin coconut oil",
+    "4 tbsp water",
+    "4 tbsp apple cider vinegar",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat oven on broiler setting and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops on a broiler pan (or baking dish if you don’t have a broiler pan) and season both sides with chili powder, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place dish in the oven and broil, flipping halfway through cooking time, until chops are cooked through and browned at the edges, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and cut apples into thin bite-sized pieces. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash cabbage, quarter, and cut off core. Thinly slice crosswise into shreds and add to bowl with apples."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add onion and cook, stirring frequently, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cabbage, apple, water, vinegar, salt, and pepper to skillet; stir to combine. Cook, stirring occasionally, until cabbage is tender-crisp, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve pork chops with cabbage on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "German",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "541.88 kcal",
+    "carbohydrateContent": "26.34 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "29.62 g",
+    "fiberContent": "5.97 g",
+    "proteinContent": "43.47 g",
+    "saturatedFatContent": "10.82 g",
+    "sodiumContent": "154.28 mg",
+    "sugarContent": "16.16 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Rosemary Chicken Thighs with Creamy Mushrooms & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-rosemary-chicken-thighs-creamy-mushrooms-peas/13226",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1532/presentation_4f165ffe-198c-4a09-b9ba-d03ad479db49.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp butter, unsalted",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tsp butter, unsalted",
+    "1 cup frozen peas",
+    "8 fl oz (1 cup) heavy cream",
+    "1 tsp rosemary",
+    "2 oz Parmesan cheese",
+    "8 fl oz heavy whipping cream",
+    "rosemary, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice mushrooms; transfer to a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Working in batches if necessary, add chicken in a single layer and cook until golden brown, about 2 minutes per side. Transfer to a clean plate, and loosely cover with aluminum foil (the chicken will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken browns, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat, add more butter, and swirl to coat the bottom. Add onion and garlic to the skillet; cook, stirring occasionally, until onion begins to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms to the skillet and cook until golden brown and tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms cook, place peas in a colander and run under hot water (from the tap) to thaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas, cream, and spices to the skillet; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet (overlapping the chicken thighs slightly, if necessary), along with any accumulated juices. Cover and simmer until chicken is cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, add Parmesan to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates, spooning skillet sauce on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "It's hard to be upset with cold weather when you get to stay inside and eat things like this",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.22 kcal",
+    "carbohydrateContent": "15.18 g",
+    "cholesterolContent": "319.81 mg",
+    "fatContent": "41.2 g",
+    "fiberContent": "2.95 g",
+    "proteinContent": "55.99 g",
+    "saturatedFatContent": "22.29 g",
+    "sodiumContent": "284.18 mg",
+    "sugarContent": "6.59 g",
+    "transFatContent": "1.15 g",
+    "unsaturatedFatContent": "3.38 g"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops & Sweet Potato Mash with Citrus Baby Greens Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-sweet-potato-mash-citrus-baby-greens-salad/2185",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/249/presentation_7c8bd8ab-db3a-4e12-a851-cdc5e8aa7781.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "4 pork chops, boneless",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 oranges",
+    "¼ cup dried cranberries",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp white wine vinegar",
+    "¼ tsp Dijon mustard",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and medium dice sweet potatoes (without peeling). Place in a medium saucepan, cover with water, and bring to a boil. Cook until tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat broiler and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops in a baking dish. Rub with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and broil until pork is cooked through, 7-9 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry greens. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice off top and bottom from oranges, then cut off the skin and white pith from the sides so you can see the orange flesh. Cut in between the membranes to release the segments and add to bowl with greens."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cranberries to bowl with greens and orange."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare salad dressing by whisking together olive oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain potatoes and return to saucepan. Add broth, olive oil, garlic, salt, and pepper; mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve pork with mash and salad on the side. Drizzle dressing over salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.36 kcal",
+    "carbohydrateContent": "50.81 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "35.53 g",
+    "fiberContent": "7.94 g",
+    "proteinContent": "35.88 g",
+    "saturatedFatContent": "8.79 g",
+    "sodiumContent": "243.12 mg",
+    "sugarContent": "18.59 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "4.87 g"
+  }
+}

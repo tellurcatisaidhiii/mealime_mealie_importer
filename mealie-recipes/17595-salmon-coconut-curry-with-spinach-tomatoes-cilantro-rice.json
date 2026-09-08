@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Coconut Curry with Spinach, Tomatoes, Cilantro & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-coconut-curry-spinach-tomatoes-cilantro-rice/17595",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2079/presentation_4ce960e7-b067-48d6-a665-97241e6a7c43.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 small bunch cilantro",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "2 (5 oz) pkgs baby spinach",
+    "1 pint grape tomatoes",
+    "4 cloves garlic",
+    "1 ½ lb salmon fillet",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 tsp curry powder",
+    "½ tsp turmeric, ground",
+    "1 (13.5 fl oz) can coconut milk",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tsp chili-garlic sauce",
+    "2 tsp fish sauce",
+    "2 tsp brown sugar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Place in a medium bowl (reserving a small handful for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add both to the bowl with the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on the cutting board. Holding the tail end firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin). Discard the skin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut salmon into 1-inch pieces, season with salt and pepper, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add ginger, garlic, cilantro, curry powder, and turmeric; cook, stirring constantly, until fragrant, about 1 minute. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut milk, broth, chili-garlic sauce, fish sauce, sugar, salt, and pepper to the skillet; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the skillet, add salmon, and stir to combine the curry. Bring to a simmer; once simmering, reduce heat to low and cook, stirring occasionally, until the salmon is cooked through and flakey, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon is cooking, using a clean cutting board, roughly chop spinach; halve tomatoes. Place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and tomatoes to the skillet in handfuls, waiting for the veggies to wilt slightly before adding the next handful. Continue to cook until heated through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and salmon curry between bowls. Top with reserved cilantro and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.36 kcal",
+    "carbohydrateContent": "55.79 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "33.51 g",
+    "fiberContent": "5.16 g",
+    "proteinContent": "46.63 g",
+    "saturatedFatContent": "20.29 g",
+    "sodiumContent": "183 mg",
+    "sugarContent": "9.67 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.23 g"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chocolate Nutty Granola with Banana & Greek Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chocolate-nutty-granola-banana-greek-yogurt/6934",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/786/presentation_a8b4b60f-6db2-42ac-a5eb-107b975a4ecd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 cup oats, quick cooking",
+    "½ cup almonds",
+    "½ cup walnuts",
+    "¼ cup virgin coconut oil",
+    "4 tsp pure maple syrup",
+    "½ tsp salt",
+    "4 tsp cocoa powder",
+    "2 tsp cinnamon",
+    "2 bananas",
+    "2 cups plain Greek yogurt",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oats to a large mixing bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop nuts and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt coconut oil in a medium saucepan. Add maple syrup, salt, cocoa powder, and cinnamon; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour oil mixture over oats and nuts and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread out on a baking sheet lined with parchment paper and bake for 6-8 minutes, stirring halfway through cooking. Watch carefully as the nuts can burn easily."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the bananas and slice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon yogurt into bowls and top with granola and bananas. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "531.27 kcal",
+    "carbohydrateContent": "43.86 g",
+    "cholesterolContent": "6.12 mg",
+    "fatContent": "33.17 g",
+    "fiberContent": "8.05 g",
+    "proteinContent": "21.27 g",
+    "saturatedFatContent": "13.93 g",
+    "sodiumContent": "47.37 mg",
+    "sugarContent": "16.58 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "8.89 g"
+  }
+}

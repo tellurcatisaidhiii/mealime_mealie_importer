@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sautéed Chicken Thighs with Brussels Sprouts & Peanut Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sauteed-chicken-thighs-brussels-sprouts-peanut-sauce/4097",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/600/presentation_b2632f30-f7a2-4562-93ea-545020fda0b8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb brussels sprouts",
+    "1 lime",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "2 shallots",
+    "2 cloves garlic",
+    "4 tbsp natural peanut butter",
+    "3 tbsp water",
+    "2 tbsp soy sauce",
+    "2 tsp honey",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the outer layer of leaves from the Brussels sprouts, then trim off and discard the stem ends; quarter the sprouts lengthwise and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the chicken thighs in the skillet; sear on both sides until golden brown, 2 to 3 minutes per side. Then, reduce the heat to medium and continue to cook until they are cooked through, 3 to 5 minutes total. Once done, transfer to a plate and cover with foil to keep warm. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, trim off and discard the ends of the shallots; peel and mince the shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add the shallots to the skillet and cook, stirring frequently, until softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the Brussels sprouts to the skillet; cook, stirring frequently, until lightly browned and tender, 4 to 6 minutes. Once done, remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sprouts cook, juice the lime and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lime juice and garlic, add peanut butter, water, soy sauce, honey, and crushed red pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken thighs and Brussels sprouts between dishes; drizzle with the peanut sauce or serve the sauce on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557 kcal",
+    "carbohydrateContent": "31.23 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "24.96 g",
+    "fiberContent": "10.65 g",
+    "proteinContent": "57.37 g",
+    "saturatedFatContent": "9.65 g",
+    "sodiumContent": "276.86 mg",
+    "sugarContent": "9.92 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.18 g"
+  }
+}

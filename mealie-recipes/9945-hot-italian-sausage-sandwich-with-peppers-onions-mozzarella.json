@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hot Italian Sausage Sandwich with Peppers, Onions & Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hot-italian-sausage-sandwich-peppers-onions-mozzarella/9945",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1163/presentation_b83fa146-3e3d-4768-a03e-bcd059f35754.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 pork sausages",
+    "2 red bell peppers",
+    "1 green bell pepper",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp Italian seasoning",
+    "1 (8 oz) can tomato sauce",
+    "¼ tsp Italian seasoning",
+    "⅛ tsp crushed red pepper",
+    "⅛ tsp salt",
+    "⅔ (8 oz) block mozzarella cheese",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sausages on a large baking sheet pan and place in the oven (it doesn't have to be fully heated); bake for 8-10 minutes while you prepare the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Seed and slice into thin strips; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and thinly slice onion into half rings; transfer both to the bowl with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and Italian seasoning to the bowl with the veggies; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet pan from the oven, flip sausages, and push them to one side. Add veggie mixture to the pan and return to the oven; continue to bake until veggies are tender and sausages are cooked through, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pour tomato sauce into the bowl used for the veggies. Add spices and stir to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages and veggies are done, remove from the oven; set oven temperature to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split the rolls in half and place on another large baking sheet pan, cut-side facing up. Place in the oven and broil until lightly toasted, 1-2 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slice sausages in half crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set the tops of the rolls aside, leaving the bottoms on the baking sheet pan. Sprinkle the bottoms with half of the cheese. Divide veggies, sauce, and sausages between the rolls and top with remaining cheese. Place in the oven and broil to melt the cheese, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Close sandwiches and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "619.68 kcal",
+    "carbohydrateContent": "29.69 g",
+    "cholesterolContent": "106.33 mg",
+    "fatContent": "40.72 g",
+    "fiberContent": "6.06 g",
+    "proteinContent": "33.57 g",
+    "saturatedFatContent": "14.33 g",
+    "sodiumContent": "1133.02 mg",
+    "sugarContent": "11.09 g",
+    "transFatContent": "0.67 g",
+    "unsaturatedFatContent": "5.24 g"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Orange Glazed Pork Chops with Almond Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/orange-glazed-pork-chops-almond-green-beans/2197",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/252/presentation_41b5abc7-384d-46c5-8a4f-05b28d76225f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 oranges",
+    "4 cloves garlic",
+    "2 tbsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 small pkg fresh rosemary",
+    "4 pork chops, bone-in",
+    "1 tsp extra virgin olive oil",
+    "2 lb green beans",
+    "1 tbsp salt",
+    "juice of 1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup almonds, sliced",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Halve oranges. Grate zest from 1 orange into a large bowl, then juice it into the same bowl. Cut other orange into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add ½ of the garlic (save the rest for the beans), honey, salt, and pepper to bowl and mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat broiler and place rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash rosemary and add to bowl with marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork chops to marinade and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place orange wedges in marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lightly coat a baking dish with olive oil. Place pork chops and orange wedges in dish, leaving rosemary in the marinade. Spoon ½ of the marinade over top the pork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place dish in the oven and broil until pork is golden on top, 7-9 minutes. Then flip pork and orange wedges, spoon remaining marinade over top pork, and add rosemary sprigs to the dish. Return to oven and broil until pork is cooked through, 7-9 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash green beans and trim ends."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and green beans to boiling water. Cook until bright green and tender-crisp, 2-3 minutes. Drain in a colander and rinse under cold water. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining garlic, lemon juice, olive oil, almonds, salt, and pepper to green beans; toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve pork, orange wedges, and green beans on a plate and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "618.27 kcal",
+    "carbohydrateContent": "37.01 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "32.95 g",
+    "fiberContent": "9.58 g",
+    "proteinContent": "47.26 g",
+    "saturatedFatContent": "6.25 g",
+    "sodiumContent": "129.8 mg",
+    "sugarContent": "22.93 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "3.71 g"
+  }
+}

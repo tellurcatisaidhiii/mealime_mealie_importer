@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Currywurst\" Sausage Wrap with Red Cabbage, Bell Pepper & Apple Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/currywurst-sausage-wrap-red-cabbage-bell-pepper-apple-slaw/19284",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2222/presentation_5bfd1369-0198-46fb-8586-5cdde2500fbd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small head red cabbage",
+    "2 Granny Smith apples",
+    "2 yellow bell peppers",
+    "2 tsp extra virgin olive oil",
+    "4 pork sausages",
+    "¼ cup ketchup",
+    "2 tbsp water",
+    "2 tsp Worcestershire sauce",
+    "2 tsp apple cider vinegar",
+    "2 tsp curry powder",
+    "1 tsp garlic powder",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "⅛ tsp cayenne pepper",
+    "¼ cup plain Greek yogurt",
+    "4 tsp mayonnaise",
+    "½ tsp garlic powder",
+    "¼ tsp black pepper",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil; add sausages and cook, turning occasionally, until cooked through, 12-15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausages are cooking, place ketchup, water, Worcestershire, vinegar, and spices in a small bowl. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl; add yogurt, mayo, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter cabbage lengthwise, then cut out and discard the core; slice crosswise into thin (shred-like) strips and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, seed, and slice bell peppers into thin strips; add to the bowl and toss to combine the slaw. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages are done, transfer to a cutting board and slice crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and top each with a small portion of slaw; arrange sausage slices on top and drizzle with sauce. Roll tightly to close. (Reserve remaining slaw for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut wraps in half and divide between plates; serve with remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.36 kcal",
+    "carbohydrateContent": "66.57 g",
+    "cholesterolContent": "80.25 mg",
+    "fatContent": "36.83 g",
+    "fiberContent": "7.83 g",
+    "proteinContent": "27.72 g",
+    "saturatedFatContent": "10.39 g",
+    "sodiumContent": "1331.91 mg",
+    "sugarContent": "25.24 g",
+    "transFatContent": "0.88 g",
+    "unsaturatedFatContent": "6.89 g"
+  }
+}

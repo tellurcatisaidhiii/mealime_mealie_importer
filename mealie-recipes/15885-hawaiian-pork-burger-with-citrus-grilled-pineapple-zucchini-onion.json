@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hawaiian Pork Burger with Citrus Grilled Pineapple, Zucchini & Onion ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hawaiian-pork-burger-citrus-grilled-pineapple-zucchini-onion/15885",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1879/presentation_758c5f80-fdc2-42f2-8f1e-00b64090ea29.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 small pineapple",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "2 cloves garlic",
+    "1 ½ lb lean ground pork",
+    "¼ cup panko bread crumbs",
+    "2 tsp soy sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 whole grain buns or rolls",
+    "2 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and cut crosswise into 1-inch rounds. Peel, halve, and cut onion lengthwise into 1-inch wide wedges; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple, halve, and remove the core. Cut a portion of the pineapple into 8 thin slices to place on top of the burgers; set aside for serving. Large dice remaining pineapple and add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lime into the bowl with the veggies and pineapple (set lime aside for later); drizzle with oil, season with salt, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread veggies and pineapple onto skewers and place on a plate; alternatively, you can cook the veggies and pineapple directly on the grill pan. (Reserve the bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add skewers and cook, turning occasionally, until the veggies are charred and tender, 4-5 minutes. Return to the plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic and ginger; place both in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork, bread crumbs, soy sauce, salt, and pepper to the bowl with the garlic and ginger; use your hands to thoroughly combine. Form into 4 equal-sized patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the skewers are done, coat the grill with oil. Place burger patties on the grill and cook, undisturbed, for 5 minutes; flip patties, and grill an additional 3-4 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the burgers are cooking, cut reserved lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns on the grill (if desired)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over the bottom half of each bun; top with a pork burger and two slices of pineapple. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and skewers between plates. Squeeze lime over the skewers and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Spring is in the air? Either way we are ready to break out the grill",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.02 kcal",
+    "carbohydrateContent": "45.1 g",
+    "cholesterolContent": "120.23 mg",
+    "fatContent": "41.93 g",
+    "fiberContent": "6.43 g",
+    "proteinContent": "39.4 g",
+    "saturatedFatContent": "10.73 g",
+    "sodiumContent": "374.04 mg",
+    "sugarContent": "20.04 g",
+    "transFatContent": "0.61 g",
+    "unsaturatedFatContent": "8.6 g"
+  }
+}

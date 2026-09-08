@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Oven Roasted Chicken with Carrots, Cauliflower Rice & Green Harissa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/oven-roasted-chicken-carrots-cauliflower-rice-green-harissa/7144",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/819/presentation_e4b6871f-171d-4b27-9a37-30c824afeb45.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 lemons",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "2 medium carrots",
+    "¼ cup extra virgin olive oil",
+    "2 tsp cumin",
+    "2 tsp coriander",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 cloves garlic",
+    "⅓ cup extra virgin olive oil",
+    "1 tsp coriander",
+    "1 tsp cumin",
+    "¼ tsp salt",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stems. Using a box grater or food processor, coarsely grate the cauliflower and transfer to a baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl whisk together oil and spices to make a smooth paste. Add half of the spice paste to the baking dish with the cauliflower and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat dry the chicken breasts with paper towels and place in the bowl with the remaining spice paste; turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line a baking sheet with parchment paper and place the chicken on top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the lemons; add to a small bowl and set aside. Cut the lemons into wedges and add to the pan with the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken on the upper rack of the oven and the cauliflower rice on the rack below. Bake until the cauliflower rice has softened and the chicken is golden brown and cooked through, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken and cauliflower cook, quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeños with a spoon. Finely mince and add to the bowl with the lemon zest. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and finely mince the leaves. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the harissa, add cilantro, garlic, olive oil, and spices to the bowl with the jalapeno and zest; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots; then using the peeler, run it along the carrot to make long, noodle-like strips; add carrot strips to a large bowl with 2 tbsp of the harissa; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, slice into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, crisp carrots, and cauliflower rice between plates. Drizzle remaining harissa over the chicken and serve with warm lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.7 kcal",
+    "carbohydrateContent": "14.94 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "39.94 g",
+    "fiberContent": "5.35 g",
+    "proteinContent": "42.48 g",
+    "saturatedFatContent": "5.94 g",
+    "sodiumContent": "156.03 mg",
+    "sugarContent": "5.51 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "4.51 g"
+  }
+}

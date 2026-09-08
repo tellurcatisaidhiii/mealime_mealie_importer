@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Cashew Zucchini Noodles with Vegan Sausage, Artichoke & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-cashew-zucchini-noodles-vegan-sausage-artichoke-spinach/16638",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1969/presentation_57911450-cec4-45cd-81bf-d42e537cfa70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cup water",
+    "1 cup cashews, roasted unsalted",
+    "2 tsp extra virgin olive oil",
+    "4 pre-cooked vegan sausage",
+    "8 medium zucchini squash",
+    "2 (5 oz) pkgs baby spinach",
+    "1 lemon",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup nutritional yeast flakes",
+    "4 tsp all-purpose flour",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp onion powder",
+    "½ tsp paprika"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Boil water in a kettle. (If you do not have a kettle, boil water in a small saucepan, starting with hot water from the tap.) In a small heat-safe bowl, pour boiling water over cashews and set aside to soak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sausages and cook, turning occasionally, until warmed through, about 5 minutes (or cook sausages according to package instructions). Remove to a plate and cover with foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausages are cooking, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and use a julienne (or regular) peeler to make noodles; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichoke hearts; add to the bowl with the zucchini and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add garlic and cook, stirring occasionally, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini, artichokes, and spinach to the skillet in handfuls, waiting for the veggies to wilt slightly before adding the next handful. Cook, stirring occasionally, until veggies are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain cashews and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the blender with the cashews. Add broth, nutritional yeast, flour, and spices to the blender; purée on high until the sauce is smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut sausages crosswise into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce and sausage to the skillet; stir to combine with the veggies. Continue to cook, stirring often, until warmed through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies, sauce, and sausage between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "You don't need to be vegetarian or vegan to appreciate the wonderful creaminess and rich flavors of this dish",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.35 kcal",
+    "carbohydrateContent": "47.94 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "40.92 g",
+    "fiberContent": "14.55 g",
+    "proteinContent": "39.41 g",
+    "saturatedFatContent": "7.21 g",
+    "sodiumContent": "1151.8 mg",
+    "sugarContent": "12.81 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "13.03 g"
+  }
+}

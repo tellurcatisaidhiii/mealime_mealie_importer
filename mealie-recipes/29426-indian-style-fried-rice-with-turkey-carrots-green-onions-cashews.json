@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian-Style Fried Rice with Turkey, Carrots, Green Onions & Cashews",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-style-fried-rice-turkey-carrots-green-onions-cashews/29426",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3313/presentation_6b206dc9-9ec3-4ed4-b7da-782c96992e40.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "4 medium carrots",
+    "2 red bell peppers",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "2 tbsp neutral vegetable oil",
+    "1 ½ lb ground turkey",
+    "2 tbsp curry powder",
+    "2 tsp cumin, ground",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ cup cashews, roasted unsalted",
+    "1 cup frozen peas",
+    "4 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, peel, trim, and small dice carrots. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and cut green onions crosswise into thin pieces. Add half to the bowl and set aside. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add turkey and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop cashews."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add veggies to the skillet. Continue to cook, stirring occasionally, until softened, 4-5 minutes. Remove from heat, add peas, and stir to combine; cover and set aside until the rice is done."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add to the skillet. Return skillet to medium-high heat and continue to stir-fry until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fried rice between plates or bowls; top with cashews, chili-garlic sauce, and reserved green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.79 kcal",
+    "carbohydrateContent": "63.31 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "26.36 g",
+    "fiberContent": "8.09 g",
+    "proteinContent": "45.11 g",
+    "saturatedFatContent": "5.68 g",
+    "sodiumContent": "230.55 mg",
+    "sugarContent": "9.17 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "7.86 g"
+  }
+}

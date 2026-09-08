@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetarian Cobb Salad with Chickpeas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetarian-cobb-salad-chickpeas/3122",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/350/presentation_79ab638a-db3e-4c73-88cf-39671f2c379c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 eggs",
+    "1 pint grape tomatoes",
+    "1 head romaine lettuce",
+    "2 avocados",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "1 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggs in a small saucepan and cover with cold water by about 1 inch. Cover with a lid and bring to a rolling boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the lettuce and remove any blemished leaves; quarter the lettuce lengthwise, then chop crosswise into 1-inch pieces and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, remove the pan from the heat and let the eggs sit, covered, for 6 minutes. Once done, drain and run the eggs under cold water for 1-2 minutes to stop the cooking process."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and medium dice the flesh. Transfer the avocado to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; set aside in the colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and whisk together olive oil, red wine vinegar, Dijon mustard, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and roughly chop the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the lettuce on a plate, top with the tomatoes, avocado, chickpeas, and eggs, and drizzle with the dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.54 kcal",
+    "carbohydrateContent": "47.21 g",
+    "cholesterolContent": "245.52 mg",
+    "fatContent": "45.47 g",
+    "fiberContent": "18.81 g",
+    "proteinContent": "21.88 g",
+    "saturatedFatContent": "7.35 g",
+    "sodiumContent": "387.47 mg",
+    "sugarContent": "6.65 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.78 g"
+  }
+}

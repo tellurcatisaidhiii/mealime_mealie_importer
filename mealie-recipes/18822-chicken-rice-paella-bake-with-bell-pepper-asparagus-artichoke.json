@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken-Rice \"Paella\" Bake with Bell Pepper, Asparagus & Artichoke",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-rice-paella-bake-bell-pepper-asparagus-artichoke/18822",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2190/presentation_06a79b1f-147e-4ff6-8d97-8c32280120d9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 yellow bell peppers",
+    "2 small bunches asparagus",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "4 tsp paprika",
+    "2 tsp oregano, dried",
+    "½ tsp coriander, ground",
+    "⅛ tsp cayenne pepper",
+    "2 (6 oz) jars artichoke hearts, marinated"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers. Snap (or cut) off woody ends of the asparagus; cut spears into 1-inch pieces. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion; peel and mince garlic. Add both to the bowl with the bell pepper and asparagus; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add chicken and cook until golden, about 2 minutes per side. Once golden, transfer to a clean plate (the chicken will not be cooked all the way through). Reserve skillet with juices for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a strainer or colander, rinse the rice under cold, running water, then drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add more oil, and swirl to coat the bottom. Add veggies and rice; cook, stirring occasionally, until veggies start to soften, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, add broth, tomato sauce, and spices to the skillet; stir to combine and bring to a boil. Once boiling, return chicken (and any accumulated juices) to the skillet and nestle into the veggies and rice; cover the skillet with an ovenproof lid or aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and bake until rice has fully absorbed liquid and chicken is cooked through, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and roughly chop artichoke hearts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken and rice are done, add artichokes and half of the parsley to the skillet; stir to combine the \"paella.\" (Reserve remaining parsley for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide paella between plates or bowls; sprinkle with reserved parsley and squeeze lemon over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Boring chicken? We don't know her. Spice things up with this delicious paella inspired chicken dish!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Spanish",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.04 kcal",
+    "carbohydrateContent": "66.23 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "20.88 g",
+    "fiberContent": "10.66 g",
+    "proteinContent": "57.91 g",
+    "saturatedFatContent": "4.32 g",
+    "sodiumContent": "441.1 mg",
+    "sugarContent": "11.95 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "3.84 g"
+  }
+}

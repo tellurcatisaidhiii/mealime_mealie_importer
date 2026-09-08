@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Citrus Marinated Chicken over Quinoa Salad with Berries & Oranges",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/citrus-marinated-chicken-over-quinoa-salad-berries-oranges/15327",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1796/presentation_5944f686-b3be-4c00-b8ad-d7c76e5b7263.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 oranges",
+    "1 lime",
+    "2 lemons",
+    "2 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "1 (16 oz) pkg strawberries",
+    "2 (6 oz) pkgs blueberries",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 cloves garlic",
+    "2 tbsp soy sauce",
+    "4 tsp extra virgin olive oil",
+    "½ tsp cumin, ground",
+    "½ tsp oregano, dried",
+    "½ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest oranges into a medium bowl (set oranges aside for later use). Juice lime into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lime juice, along with soy sauce, oil, and spices. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Place chicken in the bowl with the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a large bowl; add oil, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and cut celery and green onions crosswise into ¼-inch pieces; add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice strawberries; add to the bowl along with the blueberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove peel from the zested oranges; halve lengthwise, then slice crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl, stir to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and marinade to the skillet; pan-fry until the chicken is golden and cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, transfer the cooked quinoa to a baking sheet pan. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled quinoa to the bowl with the salad and gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa salad and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This summer salad delivers an irresistible amount of goodness in each bite",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.93 kcal",
+    "carbohydrateContent": "70.78 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "22.58 g",
+    "fiberContent": "10.75 g",
+    "proteinContent": "50.9 g",
+    "saturatedFatContent": "3.49 g",
+    "sodiumContent": "148.98 mg",
+    "sugarContent": "30.62 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "4.14 g"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pineapple-Salmon Teriyaki Stir-Fry with Broccoli & Green Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pineapple-salmon-teriyaki-stir-fry-broccoli-green-onion/9480",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1086/presentation_c6f8bce0-12e8-49d1-9e37-9a0ec66d2c68.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cups jasmine rice",
+    "3 cup water",
+    "½ tsp salt",
+    "1 small pineapple",
+    "2 (1 inch) pieces ginger root",
+    "2 crowns broccoli",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "⅓ cup soy sauce",
+    "2 tbsp honey",
+    "¼ cup rice vinegar",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tsp virgin coconut oil",
+    "¼ cup water",
+    "4 tsp cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut skin off pineapple, core, and medium dice (cut into ¾-inch cubes). Add a 1 cup diced pineapple to a blender; set remaining pineapple aside in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the garlic and ginger; add to the blender along with soy sauce, honey, vinegar, and pepper. Blend on high until smooth. Set teriyaki sauce aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on a cutting board. Holding the tail end firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin); discard the skin. If you don’t have a tail end, start at one corner of the fillet and work your way in until the knife is between the skin and flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salmon to the skillet; cook, stirring occasionally, until almost cooked through, 2-3 minutes. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to the stove over medium heat. Add more oil to melt. Add broccoli and cook, stirring often, until slightly softened, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, make a slurry by whisking water with cornstarch until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add diced pineapple and teriyaki sauce to the skillet. Increase heat to high and add the cornstarch slurry in a steady stream while stirring quickly. Cook, stirring often, until sauce thickens, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salmon back to the skillet; gently stir to combine and heat through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and salmon stir-fry between bowls. Garnish with green onion and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.07 kcal",
+    "carbohydrateContent": "92.56 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "15.87 g",
+    "fiberContent": "5.85 g",
+    "proteinContent": "47.7 g",
+    "saturatedFatContent": "6.34 g",
+    "sodiumContent": "118.69 mg",
+    "sugarContent": "22.58 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.78 g"
+  }
+}

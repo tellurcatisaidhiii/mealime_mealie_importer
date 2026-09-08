@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Rice Noodle Salad with Grilled Chicken, Jalapeños & Fresh Herbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-rice-noodle-salad-grilled-chicken-jalapenos-fresh-herbs/10766",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1263/presentation_521836fb-e671-47fa-9c37-552c78a9b802.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 jalapeño pepper",
+    "2 limes",
+    "2 medium carrots",
+    "1 English cucumber",
+    "1 small head red cabbage",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "2 cloves garlic",
+    "¼ cup soy sauce",
+    "3 tbsp brown sugar",
+    "2 tbsp fish sauce",
+    "2 tsp toasted sesame oil",
+    "10 oz flat rice (pad thai) noodles",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the jalapeño into rounds; remove seeds and add to the bowl with the garlic. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl. Add soy sauce, sugar, fish sauce, and oil; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, remove from heat and add rice noodles. Soak for 10 minutes, or according to package directions, then drain in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the chicken thighs dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add chicken and grill, flipping once, until golden and cooked through, 8-10 minutes. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and julienne or coarsely grate the carrots. Transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve the cucumber lengthwise, then slice crosswise into ¼-inch-thick pieces at an angle. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the cabbage lengthwise and cut out the core; thinly slice crosswise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems. Pick mint leaves off the stems. Roughly chop leaves and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into strips. Add to the bowl along with the noodles and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodle salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.47 kcal",
+    "carbohydrateContent": "88.51 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "13.88 g",
+    "fiberContent": "7.3 g",
+    "proteinContent": "54.47 g",
+    "saturatedFatContent": "3.2 g",
+    "sodiumContent": "422.2 mg",
+    "sugarContent": "19.59 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.95 g"
+  }
+}

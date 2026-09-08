@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Oregano Salmon with Greek Spinach-Rice (Spanakorizo) &  Tzatziki",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-oregano-salmon-greek-spinach-rice-spanakorizo-tzatziki/13439",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1582/presentation_9b21e3c5-97e9-4c9f-8596-8c1859135ba1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 English cucumber",
+    "1 small bunch fresh dill",
+    "2 (5 oz) pkgs baby spinach",
+    "1 lemon",
+    "½ tsp salt",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 cup basmati rice",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "1 tsp oregano, dried",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "⅛ tsp salt",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter the cucumber lengthwise; thinly slice crosswise. Transfer to a colander and sprinkle with salt. Place the colander in a bowl to catch the excess moisture and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add onion and garlic; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the spinach. Add spinach to the pan in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer, rinse rice under cold, running water, then drain and add to the saucepan with the spinach. Add half the dill (reserving the rest for the tzatziki), broth, salt, and pepper; stir to combine, then scrape down the edges of the pan to submerge the rice. Bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, cover the saucepan, and reduce heat to low. Cook rice until tender and liquid is mostly absorbed, 15-18 minutes (the rice should resemble a saucy risotto). Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, place the salmon, skin-side down, on a baking sheet pan. Rub with oil and season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, and slice lemon into thin half-moons. Arrange lemon slices over the salmon, place in the oven, and bake until flakey and cooked through, about 12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince additional garlic. Add to the bowl with the reserved dill, along with yogurt, pepper, and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use paper towels or a clean cloth to squeeze excess moisture out of the sliced cucumber. Add cucumber to the yogurt mixture and stir to combine the tzatziki; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. When the spinach-rice is done, add half of the Parmesan to the pan and stir to combine. Set remaining Parmesan aside for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach-rice, salmon, and tzatziki between plates. Sprinkle remaining Parmesan over the spinach-rice and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    }
+  ],
+  "description": "Aromatic dill paired with bright citrus - this dish is bursting with flavor from every angle",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.55 kcal",
+    "carbohydrateContent": "53.11 g",
+    "cholesterolContent": "89.25 mg",
+    "fatContent": "25.09 g",
+    "fiberContent": "4.02 g",
+    "proteinContent": "58.59 g",
+    "saturatedFatContent": "6.33 g",
+    "sodiumContent": "223.94 mg",
+    "sugarContent": "5.78 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "4.93 g"
+  }
+}

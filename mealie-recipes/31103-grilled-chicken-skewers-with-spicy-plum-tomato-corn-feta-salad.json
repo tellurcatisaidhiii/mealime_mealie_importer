@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Skewers with Spicy Plum, Tomato, Corn & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-skewers-spicy-plum-tomato-corn-feta-salad/31103",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3482/presentation_96fcedc0-03c4-4889-9fc7-526bd3e3dc12.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 small bunch green onions (scallions)",
+    "4 plums",
+    "1 pint grape tomatoes",
+    "1 small bunch cilantro",
+    "¼ cup mayonnaise",
+    "1 tsp garlic powder",
+    "1 tsp cumin, ground",
+    "½ tsp crushed red pepper",
+    "½ tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tsp extra virgin olive oil",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "2 cups frozen corn",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest one of the limes into a medium bowl (reserve zested lime for later use). Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo and spices to the bowl with the lime zest, then whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and cut into bite-sized pieces. Add to the bowl with the marinade and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, thread chicken onto skewers and place on a plate. (Alternatively, you can cook the chicken pieces directly on the pan without using skewers.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Working in batches if necessary, add skewers and grill, turning occasionally, until chicken is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice reserved lime into a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and cut green onions crosswise into thin pieces. Add to the bowl with the lime juice along with oil, honey, salt, and crushed red pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in the colander and rinse under hot water (from the tap) to defrost. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve plums lengthwise (around the pit); twist halves to separate, then remove and discard pits. Cut each half into ¼-inch thick slices. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and add the leaves to the bowl along with feta. Gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide skewers and salad between plates. Serve with lime wedges for squeezing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.14 kcal",
+    "carbohydrateContent": "35.35 g",
+    "cholesterolContent": "247.47 mg",
+    "fatContent": "40.47 g",
+    "fiberContent": "4.9 g",
+    "proteinContent": "53.24 g",
+    "saturatedFatContent": "10.41 g",
+    "sodiumContent": "526.83 mg",
+    "sugarContent": "16.56 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "10.48 g"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Chicken with Cranberry-Orange Relish, Mixed Greens & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-chicken-cranberry-orange-relish-mixed-greens-feta/26096",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2939/presentation_58eb4964-86c0-46ba-8917-33123dfc845c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp all-purpose flour",
+    "½ tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "2 oranges",
+    "1 small bunch green onions (scallions)",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "½ cup water",
+    "¼ cup dried cranberries",
+    "½ tsp coriander, ground",
+    "1 (10 oz) bag shredded carrots",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "⅓ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Sprinkle both sides with flour and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove chicken to a plate. (Reserve skillet with cooking juices for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and separate oranges into segments; cut segments crosswise into bite-sized pieces. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the orange and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, return skillet (with cooking juices) to medium heat. Add orange, green onion, water, cranberries, coriander, and salt. Cook, stirring occasionally, until orange softens and relish has slightly thickened, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mixed greens, carrots, feta, and vinaigrette in a medium bowl. Gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates; top chicken with orange relish. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Our sweet 'n' tangy relish transforms chicken into something magical",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "550.3 kcal",
+    "carbohydrateContent": "27.99 g",
+    "cholesterolContent": "149.31 mg",
+    "fatContent": "28.52 g",
+    "fiberContent": "5.55 g",
+    "proteinContent": "45 g",
+    "saturatedFatContent": "6.96 g",
+    "sodiumContent": "605.24 mg",
+    "sugarContent": "16.5 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "1.83 g"
+  }
+}

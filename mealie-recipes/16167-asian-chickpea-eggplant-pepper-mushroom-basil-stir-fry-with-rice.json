@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Chickpea, Eggplant, Pepper, Mushroom & Basil Stir-Fry with Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-chickpea-eggplant-pepper-mushroom-basil-stir-fry-rice/16167",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1903/presentation_d94c21d7-0ddc-42da-96f9-09eacdfa1aba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 eggplants",
+    "2 red bell peppers",
+    "4 caps portobello mushrooms",
+    "2 (1 inch) pieces ginger root",
+    "1 small pkg fresh basil",
+    "2 tbsp toasted sesame oil",
+    "1 medium red onion",
+    "4 tsp toasted sesame oil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "⅓ cup soy sauce",
+    "¼ cup water",
+    "2 tbsp natural peanut butter",
+    "4 tsp pure maple syrup",
+    "1 tbsp cornstarch",
+    "2 tsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "1 tsp chili-garlic sauce",
+    "½ tsp black pepper",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and quarter the eggplants lengthwise, then cut crosswise into ¼-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add eggplant and cook, stirring occasionally, until golden brown, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and medium dice onion; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips. Remove stems from mushrooms, halve, and cut crosswise into thin strips. Add both to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the eggplant is done, remove to a plate and set aside. Return skillet to medium-high heat, add more oil, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion, bell pepper, and mushrooms to the skillet. Cook, stirring occasionally, until the veggies are almost fork-tender, 5-6 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, drain and rinse the chickpeas in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; place in the reserved bowl along with soy sauce, water, peanut butter, maple syrup, cornstarch, vinegar, oil, chili-garlic sauce, and pepper. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas to the skillet and continue to cook, stirring occasionally, until the veggies are tender and chickpeas are warmed through, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce, half of the basil (reserving the rest for garnish), and the cooked eggplant to the skillet. Continue to cook, stirring frequently, until the sauce is thickened and veggies are coated, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates; sprinkle with sesame seeds and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A quick and easy vegan stir-fry option for all of our eggplant lovers",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.96 kcal",
+    "carbohydrateContent": "103.36 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "24.94 g",
+    "fiberContent": "22.68 g",
+    "proteinContent": "23.03 g",
+    "saturatedFatContent": "3.38 g",
+    "sodiumContent": "294.14 mg",
+    "sugarContent": "17.87 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "9.65 g"
+  }
+}

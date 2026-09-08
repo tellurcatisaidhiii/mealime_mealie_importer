@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Antipasti\" Salad with Prosciutto, Marinated Chickpeas & Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/antipasti-salad-prosciutto-marinated-chickpeas-mozzarella/16293",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1913/presentation_4f7d48d5-02e2-4015-bbd5-b37e1842572a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 pint grape tomatoes",
+    "1 yellow bell pepper",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "⅓ cup extra virgin olive oil",
+    "¼ cup white wine vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp honey",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp oregano, dried",
+    "½ tsp onion powder",
+    "1 shallot",
+    "4 sun-dried tomatoes, oil-packed",
+    "¼ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "⅔ (8 oz) block mozzarella cheese",
+    "8 slices prosciutto",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "⅔ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a small bowl along with oil, vinegar, Dijon, honey, and spices. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot into thin half-moons; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim celery and cut crosswise into thin pieces; add to the bowl with the shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince sun-dried tomatoes; add to the bowl along with the chickpeas, half the dressing (reserving the rest for serving), salt, and crushed red pepper. Stir to combine and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve tomatoes and place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the plate with the tomatoes, keeping them separate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice mozzarella and add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut or tear each slice of prosciutto into 3 pieces; roll each piece and add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add artichokes and olives to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mixed greens between plates or bowls. Place a scoop of marinated chickpeas in the center of the greens, then surround with tomatoes, bell pepper, mozzarella, prosciutto, artichokes, and olives. Drizzle with reserved dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Dreaming of a trip to Italy? Might as well do it while eating this beautiful antipasti inspired salad",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.46 kcal",
+    "carbohydrateContent": "52.78 g",
+    "cholesterolContent": "49.77 mg",
+    "fatContent": "43.91 g",
+    "fiberContent": "15.01 g",
+    "proteinContent": "29.2 g",
+    "saturatedFatContent": "9.8 g",
+    "sodiumContent": "1629.55 mg",
+    "sugarContent": "10.95 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "4.08 g"
+  }
+}

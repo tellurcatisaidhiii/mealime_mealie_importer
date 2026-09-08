@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Quinoa Bowl with Kale, Pickled Radish & Lemon-Tahini Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-quinoa-bowl-kale-pickled-radish-lemon-tahini-sauce/15843",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1875/presentation_431fc287-50c1-49eb-a8f0-5df00f1383e6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 bunch radish",
+    "1 lemon",
+    "2 medium carrots",
+    "1 bunch kale",
+    "4 tsp apple cider vinegar",
+    "1 tsp brown sugar",
+    "¼ tsp salt",
+    "2 cloves garlic",
+    "¼ cup tahini",
+    "¼ cup water",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "¼ cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, sugar, and salt in a small bowl; whisk to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the bowl with the pickling liquid, toss to combine, and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in another small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the bowl with the garlic; add tahini, water, oil, and salt. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken to the skillet and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel, trim, and coarsely grate carrots; transfer to a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and add to the plate with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa between bowls; top with chicken, carrots, kale, pickled radish, and pistachios. Drizzle with lemon-tahini sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Pickled radish adds a nice little 'pop' and and a healthy 'kick' to this dish that we can't resist",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "627.37 kcal",
+    "carbohydrateContent": "45.78 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "26.68 g",
+    "fiberContent": "7.85 g",
+    "proteinContent": "53.11 g",
+    "saturatedFatContent": "4.06 g",
+    "sodiumContent": "196.75 mg",
+    "sugarContent": "7.83 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "7.81 g"
+  }
+}

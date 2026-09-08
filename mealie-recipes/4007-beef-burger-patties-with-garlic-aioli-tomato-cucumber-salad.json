@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Burger Patties with Garlic Aioli & Tomato-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-burger-patties-garlic-aioli-tomato-cucumber-salad/4007",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/580/presentation_62c3d03d-3a1c-455d-b639-107f80e52238.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "1 English cucumber",
+    "1 lemon",
+    "2 shallots",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "6 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the tomatoes lengthwise and cut out and discard the stem ends; cut the quarters crosswise into ½-inch-thick chunks and transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; quarter the cucumber lengthwise, then slice crosswise into ½-inch-thick pieces and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine and mix together the ground beef, salt, and pepper. Form the mixture into 4 equal-sized patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the burger patties in the skillet and cook until desired doneness, 2 to 5 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon; add ½ of the juice to the salad bowl and transfer the other ½ to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and season with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the small bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lemon juice and garlic, add mayonnaise, salt, and pepper; mix together until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates; place the burger patties on the side and serve with the garlic aioli. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.45 kcal",
+    "carbohydrateContent": "12.09 g",
+    "cholesterolContent": "129.18 mg",
+    "fatContent": "52.8 g",
+    "fiberContent": "3.02 g",
+    "proteinContent": "33.98 g",
+    "saturatedFatContent": "16.36 g",
+    "sodiumContent": "168.68 mg",
+    "sugarContent": "6.29 g",
+    "transFatContent": "1.56 g",
+    "unsaturatedFatContent": "11.16 g"
+  }
+}

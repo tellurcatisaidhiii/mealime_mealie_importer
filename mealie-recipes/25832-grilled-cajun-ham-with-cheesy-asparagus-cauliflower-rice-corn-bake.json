@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Cajun Ham with Cheesy Asparagus, Cauliflower Rice & Corn Bake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-cajun-ham-cheesy-asparagus-cauliflower-rice-corn-bake/25832",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2913/presentation_a482d25e-ccb5-41f9-a4a3-0d72bef58b5c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "2 cups frozen corn",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp Cajun seasoning",
+    "16 oz ham steak, boneless",
+    "2 tsp Cajun seasoning",
+    "4 tsp extra virgin olive oil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ⅓ cups shredded cheese, Italian blend",
+    "1 ⅓ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and snap (or cut) off woody ends of the asparagus; cut spears into bite-sized pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add riced cauliflower and corn to the baking sheet with the asparagus; drizzle with oil and sprinkle with Cajun seasoning. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until veggies are starting to soften, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, remove from the oven and stir. Return baking sheet to the oven and continue to roast until veggies are tender and golden, 8-10 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, cut ham into portions. Sprinkle both sides with additional Cajun seasoning."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Working in batches if necessary, add ham steaks and grill, flipping once, until charred and warmed through, about 5 minutes. Remove to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the ham is cooking, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven. Add parsley, cheese, and salsa to the baking sheet, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the cauliflower rice bake and ham steaks between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.76 kcal",
+    "carbohydrateContent": "41.32 g",
+    "cholesterolContent": "75.12 mg",
+    "fatContent": "28.52 g",
+    "fiberContent": "10.56 g",
+    "proteinContent": "41.52 g",
+    "saturatedFatContent": "8.3 g",
+    "sodiumContent": "4034.91 mg",
+    "sugarContent": "8.16 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "2.79 g"
+  }
+}

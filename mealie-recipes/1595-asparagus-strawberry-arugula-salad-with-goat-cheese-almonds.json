@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus, Strawberry & Arugula Salad with Goat Cheese & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-strawberry-arugula-salad-goat-cheese-almonds/1595",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/63/presentation_c252c3ea-5ac0-4d0e-a990-1211550e7261.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 cloves garlic",
+    "juice of 1 lemon",
+    "6 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "4 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "1 (5 oz) pkg baby arugula",
+    "1 (16 oz) pkg strawberries",
+    "1 (4 oz) log goat cheese",
+    "½ cup almonds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash asparagus, snap off woody ends, and cut diagonally into 5 cm pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, vinegar, honey, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add asparagus and, stirring occasionally, cook until tender and bright green, 5-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Wash, trim stem ends, and thinly slice strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, combine and toss arugula, strawberries, and asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "489.71 kcal",
+    "carbohydrateContent": "26.53 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "39.61 g",
+    "fiberContent": "7.71 g",
+    "proteinContent": "13.52 g",
+    "saturatedFatContent": "8.21 g",
+    "sodiumContent": "119.5 mg",
+    "sugarContent": "16.12 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "5.22 g"
+  }
+}

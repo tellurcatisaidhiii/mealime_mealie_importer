@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Sautéed Kale with Roasted Beet & Orange Slices",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-sauteed-kale-roasted-beet-orange-slices/2909",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/362/presentation_5e740880-1742-4866-afca-69675c18f355.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 medium beets",
+    "2 bunches kale",
+    "2 oranges",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp black pepper",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends and peel the beets; slice crosswise into ⅛-inch-thick rounds. Transfer to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice one orange into rounds and add to the beets. Juice the other into a bowl and set aside for later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the beet and orange slices with olive oil and sprinkle with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sheet in the oven and roast until the beet slices are tender, 15 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold the kale leaves in half lengthwise and slice off the stems. Roughly chop the leaves and transfer to a medium bowl. Cut the stems into 1-inch pieces and transfer to a separate bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the chicken with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the skillet and cook until it is browned and cooked through, 2 to 4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add more olive oil to the skillet. Then add the kale stems and season with a little salt; cook until they begin to soften, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic to the skillet and stir with the kale stems until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale leaves and pour in the orange juice. Season with more salt and pepper. Stir well and cook until the leaves wilt, 2 to 3 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chicken, beet and orange slices, and the kale sauté between four plates (or two plates and two lunch containers). Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "427.05 kcal",
+    "carbohydrateContent": "24.9 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "24.03 g",
+    "fiberContent": "5.68 g",
+    "proteinContent": "30.34 g",
+    "saturatedFatContent": "3.55 g",
+    "sodiumContent": "151.36 mg",
+    "sugarContent": "12.56 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "2.96 g"
+  }
+}

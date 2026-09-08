@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey Mustard Chicken Tenders with Broccoli Orange Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-mustard-chicken-tenders-broccoli-orange-slaw/1475",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/42/presentation_45924929-898f-4ee5-a9f9-a766ffe8da50.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "about 1 tsp extra virgin olive oil",
+    "2 oz Parmesan cheese",
+    "1 cup panko bread crumbs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp paprika",
+    "4 tbsp Dijon mustard",
+    "3 tbsp honey",
+    "1 tbsp extra virgin olive oil",
+    "2 lb boneless skinless chicken breasts",
+    "4 cloves garlic",
+    "4 tbsp honey",
+    "1 lemon",
+    "3 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 oranges",
+    "2 lb chicken breasts, boneless skinless"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Using a paper towel, lightly coat a large baking dish with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan. In a medium bowl, mix together Parmesan, bread crumbs, salt, pepper, and paprika."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together Dijon, honey, and oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Cut each fillet into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One by one, dip chicken strips in mustard mixture, then coat in bread crumb mixture, and place in baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake, turning over halfway through, until tenders are golden brown, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare sauce by mixing together ½ of the garlic (save the rest for the slaw), Dijon, and honey. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, prepare dressing by whisking together remaining garlic, lemon juice, oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to bowl with dressing. Wash, peel, and medium dice oranges. Add to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken tenders and broccoli slaw on a plate and have honey mustard sauce on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "717.66 kcal",
+    "carbohydrateContent": "58.46 g",
+    "cholesterolContent": "175.2 mg",
+    "fatContent": "26.41 g",
+    "fiberContent": "5.29 g",
+    "proteinContent": "63.02 g",
+    "saturatedFatContent": "5.89 g",
+    "sodiumContent": "238.59 mg",
+    "sugarContent": "39.87 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "3.39 g"
+  }
+}

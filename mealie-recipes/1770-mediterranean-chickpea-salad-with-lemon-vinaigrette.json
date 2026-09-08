@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Chickpea Salad with Lemon Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-chickpea-salad-lemon-vinaigrette/1770",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/101/presentation_530fa443-5978-49e4-92ce-c1353afb090c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "juice of 1 lemon",
+    "6 tbsp extra virgin olive oil",
+    "½ tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 medium red onion",
+    "4 tomatoes",
+    "1 English cucumber",
+    "2 yellow bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry. Add to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, medium dice, and add onion to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes, cucumber, and bell peppers. Medium dice tomatoes and cucumber and add to bowl with chickpeas. Seed, medium dice, and add peppers to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad in a bowl or on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "504.17 kcal",
+    "carbohydrateContent": "46.07 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "30.72 g",
+    "fiberContent": "11.85 g",
+    "proteinContent": "16.05 g",
+    "saturatedFatContent": "7.45 g",
+    "sodiumContent": "547.78 mg",
+    "sugarContent": "10.93 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.72 g"
+  }
+}

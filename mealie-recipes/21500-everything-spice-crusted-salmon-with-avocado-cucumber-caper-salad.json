@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Everything Spice\" Crusted Salmon with Avocado, Cucumber & Caper Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/everything-spice-crusted-salmon-avocado-cucumber-caper-salad/21500",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2438/presentation_27b521d5-d7ed-41e1-8a46-7ab6b9beeee4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 English cucumbers",
+    "2 avocados",
+    "1 small bunch fresh dill",
+    "4 tsp sesame seeds",
+    "2 tsp poppy seeds",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tbsp Dijon mustard",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tbsp capers",
+    "1 medium red onion"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place seeds and spices in a small bowl; stir to combine the \"everything spice\" mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon dry with paper towels and place, skin-side down, on the baking sheet. Spread with Dijon, then sprinkle evenly with the spice mixture, pressing gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place fish in the oven (it doesn't have to be fully heated) and bake until cooked through, 8-10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, capers, and salt in a large bowl; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion crosswise into half-moons. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumbers crosswise into thin rounds. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; cut crosswise while still in the skin, then scoop out with a spoon into the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salmon and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Everything bagels have met their match with this flaky crusted salmon fillet",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "628.4 kcal",
+    "carbohydrateContent": "19.33 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "44.15 g",
+    "fiberContent": "10.27 g",
+    "proteinContent": "41.8 g",
+    "saturatedFatContent": "6.96 g",
+    "sodiumContent": "97.81 mg",
+    "sugarContent": "4.83 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "8.31 g"
+  }
+}

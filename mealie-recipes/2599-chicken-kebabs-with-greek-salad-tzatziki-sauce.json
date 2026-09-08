@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Kebabs with Greek Salad & Tzatziki Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-kebabs-greek-salad-tzatziki-sauce/2599",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/296/presentation_2d8d9881-5baf-4078-9a79-26ec47eb84cc.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "juice of ½ lemon",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "1 tsp oregano",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "1 head romaine lettuce",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk together the minced garlic, lemon juice, olive oil, vinegar, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube the chicken and transfer to a medium bowl. Pour half of the dressing over top (save the rest for the salad) and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread the chicken onto 4 skewers. Alternatively, you can cook the chicken pieces directly on the grill/skillet without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the grill or skillet and cook, turning occasionally, until cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely dice ¼ of the cucumber. Peel and mince the remaining garlic. In a small bowl, prepare the tzatziki sauce by mixing together the cucumber, garlic, lemon juice, yogurt, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the lettuce lengthwise, then chop crosswise into 1 inch strips; transfer to a salad bowl. Quarter the remaining cucumber lengthwise, then cut crosswise into chunks; add to the bowl. Halve the tomatoes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the olives, feta, and reserved dressing to the salad and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and add a chicken skewer on top. Serve with tzatziki sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "540.83 kcal",
+    "carbohydrateContent": "18.27 g",
+    "cholesterolContent": "110.99 mg",
+    "fatContent": "35.36 g",
+    "fiberContent": "5.45 g",
+    "proteinContent": "39.25 g",
+    "saturatedFatContent": "7.9 g",
+    "sodiumContent": "641.35 mg",
+    "sugarContent": "8.48 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.18 g"
+  }
+}

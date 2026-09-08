@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mushroom Toasts with Goat Cheese, Balsamic & Thyme",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mushroom-toasts-goat-cheese-balsamic-thyme/8922",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1027/presentation_503256f0-444e-4bfd-b6f9-eb9e86d04d6d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 shallots",
+    "1 lb white mushrooms",
+    "2 cloves garlic",
+    "¼ cup butter, unsalted",
+    "½ small pkg fresh thyme",
+    "2 tsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 slices whole grain bread",
+    "2 (4 oz) logs goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallots into rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the mushrooms and shallot; cook, stirring occasionally, until mushrooms begin to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high; position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry thyme. Slide leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, vinegar, salt, and pepper to the skillet and cook, stirring often, until fragrant, 1-2 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread slices on top of a large baking sheet pan. Place in the oven and broil, flipping halfway through, 2-3 minutes, or until toasted. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread goat cheese over toast and top with warm mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toasts between dishes and garnish with thyme. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "457.17 kcal",
+    "carbohydrateContent": "35.3 g",
+    "cholesterolContent": "56.93 mg",
+    "fatContent": "26.29 g",
+    "fiberContent": "5.98 g",
+    "proteinContent": "22.73 g",
+    "saturatedFatContent": "16.17 g",
+    "sodiumContent": "509.57 mg",
+    "sugarContent": "6.57 g",
+    "transFatContent": "0.89 g",
+    "unsaturatedFatContent": "1.95 g"
+  }
+}

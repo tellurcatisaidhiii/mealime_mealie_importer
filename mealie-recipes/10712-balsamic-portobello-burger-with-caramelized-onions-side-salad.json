@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Portobello Burger with Caramelized Onions & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-portobello-burger-caramelized-onions-side-salad/10712",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1257/presentation_5cae0011-b074-41cb-848c-ffb613d71225.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow onions",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 caps portobello mushrooms",
+    "1 head romaine lettuce",
+    "2 tomatoes",
+    "1 English cucumber",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp balsamic vinegar",
+    "2 tsp Italian seasoning",
+    "¼ cup mayonnaise",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "½ tsp garlic powder",
+    "⅔ (8 oz) block mozzarella cheese",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice the onions into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add onions and salt; cook, stirring occasionally, until soft and caramelized, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl along with oil, vinegar, and Italian seasoning. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove mushroom stems and carefully scrape out the gills. Add to the bowl with the marinade and turn to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, combine mayo, oil, Dijon, garlic powder, and salt in a small bowl. Whisk to combine the aioli and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add mushrooms and cook until soft, 3-5 minutes per side. (Reserve bowl with leftover marinade for the next step.) When mushrooms are cooked, slice the cheese, place on top of mushroom caps, and reduce heat to low. Cover and let cook until cheese melts, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add oil, vinegar, honey, Dijon, and salt to the bowl with leftover marinade. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves. Set aside 1 large leaf per burger; chop or tear remaining leaves into bite-sized pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice one tomato and add to the salad bowl. Thinly slice remaining tomato and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice the cucumber; add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired. Spread aioli on bottom half of each bun; layer with reserved lettuce, tomato, mushrooms, and caramelized onions. Close with the top half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and salad between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.37 kcal",
+    "carbohydrateContent": "43.81 g",
+    "cholesterolContent": "39.02 mg",
+    "fatContent": "46.41 g",
+    "fiberContent": "10.19 g",
+    "proteinContent": "19.98 g",
+    "saturatedFatContent": "10.63 g",
+    "sodiumContent": "504.04 mg",
+    "sugarContent": "18.32 g",
+    "transFatContent": "0.66 g",
+    "unsaturatedFatContent": "10.65 g"
+  }
+}

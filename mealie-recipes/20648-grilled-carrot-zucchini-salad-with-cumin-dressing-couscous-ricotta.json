@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Carrot-Zucchini Salad with Cumin Dressing, Couscous & Ricotta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-carrot-zucchini-salad-cumin-dressing-couscous-ricotta/20648",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2376/presentation_8c0a3fbc-aeed-42fc-9407-4a0b0c1b6394.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "4 medium carrots",
+    "2 medium zucchini squash",
+    "1 orange",
+    "1 small pkg fresh mint",
+    "1 avocado",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "1 tsp cumin, ground",
+    "¼ cup pistachios, unsalted",
+    "1 (15 oz) pkg ricotta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter carrots lengthwise, then halve crosswise; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and quarter lengthwise, then halve crosswise; add to the bowl with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, drizzle veggies with oil, season with spices, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add the veggies and grill, turning occasionally, until lightly charred and fork-tender, 6-8 minutes. Transfer to a plate and let cool, 5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice orange into the reserved bowl; add oil, Dijon, honey, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios and add to the bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl, along with the grilled veggies, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous and grilled veggie salad between plates or bowls; top with ricotta and drizzle with remaining dressing from the bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "If you're tired of the same old salad, we recommend giving this warmly spiced hearty veggie salad a try. We promise that creamy ricotta will have you coming back for more!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.73 kcal",
+    "carbohydrateContent": "61.06 g",
+    "cholesterolContent": "54.19 mg",
+    "fatContent": "37.87 g",
+    "fiberContent": "13.87 g",
+    "proteinContent": "25.26 g",
+    "saturatedFatContent": "12.3 g",
+    "sodiumContent": "188.89 mg",
+    "sugarContent": "13.35 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "4.07 g"
+  }
+}

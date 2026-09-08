@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon & Cheddar Tortilla Egg Roll with Chives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-cheddar-tortilla-egg-roll-chives/9180",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1057/presentation_d8f6d1c3-a58a-4c8e-ad30-32f8becbab79.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "4 slices bacon",
+    "½ (8 oz) block cheddar cheese",
+    "1 small pkg chives",
+    "6 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 large flour tortilla",
+    "3 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium-high heat; add bacon and cook until crispy, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with salt and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, remove and set aside on a paper towel-lined plate. Transfer the bacon fat to a small bowl and set aside, leaving about ½ tsp of fat in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat; pour one-quarter of the egg mixture (about ⅓ cup) into the skillet and swirl to make an omelet the size of a tortilla. Let cook, undisturbed, for 30 seconds. Before the egg fully sets, place a tortilla on top and press down gently with a spatula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the egg is cooked, after about 1 minute, flip the tortilla. Working quickly, sprinkle one-quarter of the cheese, chives, and bacon over the egg; let cook 30-60 seconds more. Transfer to a plate and roll tortilla tightly to close. Cover with aluminum foil until ready to serve."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add another ½ tsp bacon fat to the skillet per omelet and repeat with remaining egg mixture, tortillas, cheese, chives, and bacon. (Discard any leftover bacon fat)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, slice rolls in half and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "515.25 kcal",
+    "carbohydrateContent": "33.31 g",
+    "cholesterolContent": "292.94 mg",
+    "fatContent": "31.19 g",
+    "fiberContent": "1.62 g",
+    "proteinContent": "23.84 g",
+    "saturatedFatContent": "12.3 g",
+    "sodiumContent": "887.43 mg",
+    "sugarContent": "3.53 g",
+    "transFatContent": "1.15 g",
+    "unsaturatedFatContent": "4.38 g"
+  }
+}

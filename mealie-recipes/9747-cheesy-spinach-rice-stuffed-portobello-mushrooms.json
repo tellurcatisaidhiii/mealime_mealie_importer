@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Spinach & Rice Stuffed Portobello Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-spinach-rice-stuffed-portobello-mushrooms/9747",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1142/presentation_acd7390e-7576-4d9a-8b43-3a1205b99760.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "8 caps portobello mushrooms",
+    "4 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 (5 oz) pkgs baby spinach",
+    "4 oz Parmesan cheese",
+    "1 ⅓ cups plain Greek yogurt",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅔ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 375°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook rice until the liquid is fully absorbed, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry mushrooms; remove stems and carefully scrape out gills, making sure not to damage the rim of the mushrooms. Place on a baking sheet and rub with oil; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic to the skillet and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach. (Skip if it came pre-washed.) Add to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan, yogurt, salt, and pepper to the skillet and stir to combine; remove from the heat. When the rice is done, add to skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill mushroom caps with equal portions of the rice mixture. Place in the oven and bake for 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from oven and top mushrooms with mozzarella. Bake for another 5 minutes, until cheese is golden and melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mushrooms between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "620.56 kcal",
+    "carbohydrateContent": "53.32 g",
+    "cholesterolContent": "53.25 mg",
+    "fatContent": "29.45 g",
+    "fiberContent": "4.45 g",
+    "proteinContent": "38.41 g",
+    "saturatedFatContent": "11.76 g",
+    "sodiumContent": "378.83 mg",
+    "sugarContent": "8.01 g",
+    "transFatContent": "0.43 g",
+    "unsaturatedFatContent": "2.22 g"
+  }
+}

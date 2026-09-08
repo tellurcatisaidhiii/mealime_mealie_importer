@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Avocado Toast with Marinated Mozzarella, Basil & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-avocado-toast-marinated-mozzarella-basil-side-salad/14470",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1692/presentation_5cd5057b-9390-49cf-8847-5ac7da36471c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 red bell pepper",
+    "1 head butter (Boston) lettuce",
+    "½ small pkg fresh basil",
+    "2 avocados",
+    "6 sun-dried tomatoes, oil-packed",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "¼ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 cloves garlic",
+    "4 tsp red wine vinegar",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (6 oz) jar artichoke hearts, marinated",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp black pepper",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince the sun-dried tomatoes and place in a small bowl. Add oil and spices; stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut mozzarella into ½-inch cubes and add to the bowl with the marinade; gently toss to coat the cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl along with oil, vinegar, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and mince bell pepper; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince artichokes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce leaves into bite-sized pieces and add to the bowl. Toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; place in another small bowl along with oil, salt, and pepper. Stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice buns in half and place, cut-side up, on a large baking sheet pan. Drizzle with garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place buns in the oven and toast until golden, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice thinly while still in skin, then scoop out with a spoon. Arrange avocado slices on top of the garlic toast."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide garlic-avocado toast and salad between plates; spoon marinated mozzarella over the toasts and garnish with basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Give your avocado toast a little glow-up",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.14 kcal",
+    "carbohydrateContent": "37.22 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "52.65 g",
+    "fiberContent": "12.73 g",
+    "proteinContent": "22.36 g",
+    "saturatedFatContent": "13.21 g",
+    "sodiumContent": "661.88 mg",
+    "sugarContent": "9.63 g",
+    "transFatContent": "0.7 g",
+    "unsaturatedFatContent": "5.82 g"
+  }
+}

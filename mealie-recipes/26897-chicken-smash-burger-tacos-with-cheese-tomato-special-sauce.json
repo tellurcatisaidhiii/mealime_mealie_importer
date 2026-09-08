@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken \"Smash Burger\" Tacos with Cheese, Tomato & Special Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-smash-burger-tacos-cheese-tomato-special-sauce/26897",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3033/presentation_7965f067-56ea-41f3-9f43-f390388a20ab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "¼ cup mayonnaise",
+    "4 tsp ketchup",
+    "2 tsp Dijon mustard",
+    "⅛ tsp cayenne pepper",
+    "2 tbsp red wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "1 lb ground chicken",
+    "2 tsp Worcestershire sauce",
+    "2 tsp garlic powder",
+    "1 tsp paprika",
+    "½ tsp oregano, dried",
+    "½ tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "12 small corn tortillas",
+    "½ (8 oz) block mozzarella cheese",
+    "4 tomatoes",
+    "1 head romaine lettuce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, ketchup, Dijon, and cayenne in a small bowl. Stir to combine the special sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, oil, salt, and pepper in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice shallots crosswise into thin rounds. Add to the bowl with the dressing, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in another medium bowl along with oil, Worcestershire, and spices. Mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange tortillas on a flat surface, then divide the chicken mixture between them (about 1 ½ tablespoons per tortilla). Using your hands, spread the chicken mixture over the surface of each tortilla in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat two large skillets over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillets heat up, coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillets are hot, add oil and swirl to coat the bottom. Working in batches if necessary, add tacos, meat-side down. Cook, pressing down once with the bottom of a spatula halfway through cooking, until the chicken is cooked through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Flip tacos, chicken-side up, and sprinkle with cheese. Continue to cook until cheese has melted, 1 minute more. Transfer to a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and medium dice tomatoes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tacos between plates. Top each with a small handful of salad and drizzle with special sauce. Serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.95 kcal",
+    "carbohydrateContent": "49.61 g",
+    "cholesterolContent": "152.89 mg",
+    "fatContent": "40 g",
+    "fiberContent": "10.51 g",
+    "proteinContent": "40.95 g",
+    "saturatedFatContent": "10.49 g",
+    "sodiumContent": "423.58 mg",
+    "sugarContent": "8.92 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "11.23 g"
+  }
+}

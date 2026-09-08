@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus Frittata with Blue Cheese & Pecans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-frittata-blue-cheese-pecans/6922",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/784/presentation_7ad0a1a8-797c-4107-974f-6976b50266bd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 small bunches asparagus",
+    "2 tbsp butter, unsalted",
+    "12 eggs",
+    "¼ cup water",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "1 cup pecans, dry roasted",
+    "1 cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and snap or cut off the woody ends of the asparagus; cut into 2-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat an ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When skillet is hot, add butter and swirl to coat bottom. Add the onion and garlic; cook, stirring frequently, until softened and lightly browned, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, whisk together eggs, water, salt, pepper, and half the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more butter to the skillet, followed by the asparagus. Cook, stirring occasionally, for 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread out the asparagus evenly in the skillet. Reduce heat to medium-low and pour in the egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle with the remaining cheese. Place skillet in the oven until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and place on a plate; sprinkle with pecans. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.89 kcal",
+    "carbohydrateContent": "13.25 g",
+    "cholesterolContent": "543.17 mg",
+    "fatContent": "52.96 g",
+    "fiberContent": "5.68 g",
+    "proteinContent": "28.43 g",
+    "saturatedFatContent": "18.59 g",
+    "sodiumContent": "193.69 mg",
+    "sugarContent": "5.19 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "8.92 g"
+  }
+}

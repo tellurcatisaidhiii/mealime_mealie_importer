@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Deviled Egg\" Pasta Salad with Cucumber, Bell Pepper, Celery & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/deviled-egg-pasta-salad-cucumber-bell-pepper-celery-parsley/15783",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1871/presentation_9e5a8995-e653-4633-9296-d21a6b84defc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "6 eggs",
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "2 sticks celery",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 shallots",
+    "⅔ cup mayonnaise",
+    "2 tbsp Dijon mustard",
+    "2 tbsp apple cider vinegar",
+    "1 tsp salt",
+    "½ tsp paprika",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with hot water (from the tap) and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain and add ice or run under cold water to cool; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain pasta and rinse under cold water to cool completely; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the eggs have cooled, peel and halve lengthwise. Using a spoon, separate the yolks from the whites and place the yolks in a small bowl. Roughly chop the egg whites and add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently mash the yolks with a fork. Add mayo, Dijon, vinegar, and spices to the bowl; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta and dressing to the bowl with the veggies; stir to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.72 kcal",
+    "carbohydrateContent": "65.37 g",
+    "cholesterolContent": "269.88 mg",
+    "fatContent": "38.46 g",
+    "fiberContent": "6.07 g",
+    "proteinContent": "20.38 g",
+    "saturatedFatContent": "7.21 g",
+    "sodiumContent": "212.15 mg",
+    "sugarContent": "8.22 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "19.03 g"
+  }
+}

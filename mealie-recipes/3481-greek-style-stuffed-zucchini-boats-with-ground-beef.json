@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek-Style Stuffed Zucchini Boats with Ground Beef",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-style-stuffed-zucchini-boats-ground-beef/3481",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/481/presentation_2e94cd37-2ea5-4429-bfc3-97b28881ca29.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 tomatoes",
+    "1 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 medium yellow onion",
+    "1 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "1 tsp oregano",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the center position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the zucchini lengthwise, then scrape out and discard the soft flesh from the middle of each half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the zucchini halves cut-side-up on a baking sheet; rub with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the zucchini halves in the oven and bake while you prepare the filling, 15 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tomatoes into ¼-inch cubes and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the ends of the onion and remove the outer layer; cut into ¼-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and oregano to the skillet; cook until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet and increase the heat to high; season with salt and pepper. Cook the beef, breaking apart with a spoon, until browned and crumbly, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef cooks, halve the olives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the baking sheet from the oven, change the setting to broil, and place the rack about 6 inches from the top heat source."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tomatoes and olives to the skillet and cook the mixture for an additional 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the beef filling between the zucchini halves, then sprinkle with feta overtop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the zucchini to the oven and broil until the cheese melts and is lightly browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the zucchini boats on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.97 kcal",
+    "carbohydrateContent": "14.45 g",
+    "cholesterolContent": "140.81 mg",
+    "fatContent": "41.65 g",
+    "fiberContent": "3.45 g",
+    "proteinContent": "39.03 g",
+    "saturatedFatContent": "14.77 g",
+    "sodiumContent": "681.2 mg",
+    "sugarContent": "8.87 g",
+    "transFatContent": "1.77 g",
+    "unsaturatedFatContent": "1.62 g"
+  }
+}

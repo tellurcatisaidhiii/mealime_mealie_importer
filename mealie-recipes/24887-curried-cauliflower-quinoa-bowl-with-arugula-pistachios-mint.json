@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Cauliflower Quinoa Bowl with Arugula, Pistachios & Mint",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-cauliflower-quinoa-bowl-arugula-pistachios-mint/24887",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2794/presentation_fc7956ee-bb0f-450a-94b2-366e19ec3034.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp curry powder",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium head cauliflower",
+    "1 small pkg fresh mint",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby arugula",
+    "⅔ cup plain Greek yogurt",
+    "¼ cup tahini",
+    "3 tbsp water",
+    "2 tbsp apple cider vinegar",
+    "½ tsp garlic powder",
+    "1 cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil and spices in a medium bowl. Stir to combine the spice oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate cauliflower into bite-sized florets and cut stems into smaller pieces. Add to the bowl with the spice oil and stir to coat. Transfer to a baking sheet pan and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until cauliflower is fork-tender, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower is roasting, pick mint leaves off the stems; discard stems and mince the leaves. Place half of the mint in a small bowl. (Reserve remaining mint for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, tahini, water, vinegar, additional garlic powder, and salt to the bowl with the mint. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa, cauliflower, arugula, and cucumber between bowls. Drizzle with sauce, then top with pistachios and reserved mint. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Aromatic, light, and fresh, we'll be having this curried cauliflower bowl all summer long",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.36 kcal",
+    "carbohydrateContent": "56.69 g",
+    "cholesterolContent": "2.04 mg",
+    "fatContent": "33.35 g",
+    "fiberContent": "13.12 g",
+    "proteinContent": "26.61 g",
+    "saturatedFatContent": "4.65 g",
+    "sodiumContent": "133.69 mg",
+    "sugarContent": "11.56 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "10.26 g"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bell Pepper & Feta Frittata with Swiss Chard, Apricot & Pine Nut Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bell-pepper-feta-frittata-swiss-chard-apricot-pine-nut-salad/27974",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3145/presentation_dfe32075-3505-4951-bbba-c6040e3755c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "12 eggs",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 anchovy fillets, packed in oil",
+    "1 tbsp red wine vinegar",
+    "¼ tsp salt",
+    "¼ tsp crushed red pepper",
+    "1 bunch Swiss chard",
+    "2 tsp smoked paprika",
+    "2 tsp red wine vinegar",
+    "8 dried apricots",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; slice lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add peppers and salt; cook, stirring occasionally, until tender and starting to brown, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, crack eggs into a medium bowl, then add salt and pepper. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta to the bowl with the egg. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets. Place in another medium bowl along with oil, vinegar, salt, and crushed red pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry chard; fold leaves in half lengthwise and slice off the stems. Cut leaves crosswise into thin (shred-like) strips and thinly slice the stems, keeping them separate. Add leaves to the bowl with the dressing and set aside. Reserve stems for the next step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are tender, add chard stems and smoked paprika to the skillet. Cook, stirring occasionally, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar and continue to cook, stirring occasionally, until absorbed, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but top is still runny, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until top of the frittata is just set, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice apricots. Add to the bowl with the Swiss chard, along with pine nuts, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut frittata into wedges and divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.02 kcal",
+    "carbohydrateContent": "20.57 g",
+    "cholesterolContent": "517.88 mg",
+    "fatContent": "44.74 g",
+    "fiberContent": "5.57 g",
+    "proteinContent": "26.67 g",
+    "saturatedFatContent": "11.2 g",
+    "sodiumContent": "709.19 mg",
+    "sugarContent": "12.59 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "10.18 g"
+  }
+}

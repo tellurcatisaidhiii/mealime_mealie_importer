@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sun-Dried Tomato Spaghetti Alfredo with Spinach & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sun-dried-tomato-spaghetti-alfredo-spinach-mushrooms/22751",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2569/presentation_d6665cf3-39f9-43e7-afb3-6eec6b34a1ec.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "4 tsp extra virgin olive oil",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (16oz) bag frozen chopped spinach",
+    "1 (16 oz) jar Alfredo sauce",
+    "⅔ cup sun-dried tomato pesto",
+    "¼ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add mushrooms, salt, and pepper; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach, Alfredo sauce, pesto, and water to the skillet; cook, stirring often, until heated through, about 5 minutes. Reduce heat to low and allow to simmer gently until the pasta is finished cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander and add to the skillet with the sauce. Toss to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This delicious spinach & mushroom spaghetti with sun-dried tomatoes is cozy, veggie-filled and so simple to make!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.23 kcal",
+    "carbohydrateContent": "66.63 g",
+    "cholesterolContent": "52.21 mg",
+    "fatContent": "37.64 g",
+    "fiberContent": "7.68 g",
+    "proteinContent": "22.72 g",
+    "saturatedFatContent": "14.56 g",
+    "sodiumContent": "956.38 mg",
+    "sugarContent": "7.06 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.21 g"
+  }
+}

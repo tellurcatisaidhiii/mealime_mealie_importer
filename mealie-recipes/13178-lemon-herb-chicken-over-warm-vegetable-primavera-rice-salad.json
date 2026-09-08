@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Herb Chicken over Warm Vegetable Primavera Rice Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-herb-chicken-over-warm-vegetable-primavera-rice-salad/13178",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1528/presentation_5044ca3c-a3ad-40d3-8806-770367b3f481.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "¼ tsp salt",
+    "2 medium zucchini squash",
+    "1 small bunch asparagus",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small pkg chives",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cups frozen peas",
+    "4 cloves garlic",
+    "⅛ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini. Snap or cut off woody ends of the asparagus and cut into 1-inch pieces. Transfer both to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, salt, and pepper; cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest lemon into a medium bowl, then set lemon aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas to the skillet. Continue to cook, stirring occasionally, until peas are warm and veggies are tender-crisp, 2 minutes more. Return veggies to the bowl and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Chop chives into small pieces. Add both to the bowl with the lemon zest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl along with salt, and stir to combine the herb mix. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels, then cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add chicken, half of the herb mix (reserving the rest for the rice salad), salt, and pepper. Sauté, stirring occasionally, until chicken is cooked through, 5-7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, transfer cooked rice and remaining herb mix to the bowl with the veggies. Juice lemon into the bowl, drizzle with oil, and stir to combine the rice salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide warm rice salad and chicken between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A warm medley of vegetables, rice, and herbs topped with tender chicken and finished with a bright citrus dressing",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.68 kcal",
+    "carbohydrateContent": "56.23 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "22.36 g",
+    "fiberContent": "6.7 g",
+    "proteinContent": "51 g",
+    "saturatedFatContent": "3.66 g",
+    "sodiumContent": "208.03 mg",
+    "sugarContent": "7.74 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.93 g"
+  }
+}

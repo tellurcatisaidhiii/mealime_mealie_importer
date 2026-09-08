@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Sesame Soba Noodles with Kale, Green Onion & Soft-Boiled Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-sesame-soba-noodles-kale-green-onion-soft-boiled-eggs/20942",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2398/presentation_990f34db-c73a-4e76-81d5-c37bc0a41cde.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 eggs",
+    "2 bunches kale",
+    "10 oz soba (buckwheat) noodles",
+    "1 small bunch green onions (scallions)",
+    "½ cup tahini",
+    "½ cup water",
+    "¼ cup soy sauce",
+    "2 tbsp chili-garlic sauce",
+    "2 tsp toasted sesame oil",
+    "¼ cup sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 4 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water heats up, wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Stack leaves on top of one another, then cut crosswise into thin (shred-like) ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, uncover, add kale, and stir. Cook until bright green and wilted, about 15 seconds. Transfer kale to a colander using a slotted spoon. (Reserve pot of water for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return water to a boil. Once the water is boiling, add noodles and cook according to package directions, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim green onions; cut crosswise into thin pieces and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tahini, water, soy sauce, chili-garlic sauce, and oil in a large bowl. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the noodles are done, drain in the colander over the kale. Rinse thoroughly under cold water and set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add noodles, kale, and half of the green onions to the bowl with the sauce; toss to combine. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the noodles and kale between plates or bowls. Top with remaining green onions, sesame seeds, and eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nothing a comforting bowl of noodles can't fix",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "626.83 kcal",
+    "carbohydrateContent": "72.9 g",
+    "cholesterolContent": "163.68 mg",
+    "fatContent": "29.83 g",
+    "fiberContent": "6.74 g",
+    "proteinContent": "27.58 g",
+    "saturatedFatContent": "5.04 g",
+    "sodiumContent": "702.5 mg",
+    "sugarContent": "2.62 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "11.87 g"
+  }
+}

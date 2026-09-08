@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Wrap with Feta, Dates, Lettuce, Parsley & Curried Carrot Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-wrap-feta-dates-lettuce-parsley-curried-carrot-salad/24659",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2771/presentation_42f76182-73a5-41ec-a7f9-7390c56745c0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "6 medium carrots",
+    "1 head butter (Boston) lettuce",
+    "½ cup plain Greek yogurt",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp curry powder",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp cinnamon, ground",
+    "1 medium red onion",
+    "¼ cup medjool dates, pitted",
+    "3 tbsp apple cider vinegar",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lemon juice along with yogurt, oil, Dijon, and spices. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and spices; cook, stirring occasionally, until golden and cooked through, 4-5 minutes. Using a slotted spoon, remove chicken to a plate; set aside. (Reserve skillet with cooking juices for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel, trim, and coarsely grate carrots. Add to the bowl with the dressing, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium heat. Add onion and cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, roughly chop dates."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onion is soft, add vinegar to the skillet. Continue to cook, stirring constantly, until vinegar is reduced, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet, along with any accumulated juices, then add the dates and feta. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface, then divide chicken-feta mixture and lettuce between them. Top with a small portion of carrot salad and roll tightly to close. (Reserve remaining salad for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut wraps in half and divide between plates. Serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.59 kcal",
+    "carbohydrateContent": "58.65 g",
+    "cholesterolContent": "150.84 mg",
+    "fatContent": "26.96 g",
+    "fiberContent": "6.8 g",
+    "proteinContent": "53.08 g",
+    "saturatedFatContent": "7.92 g",
+    "sodiumContent": "849.13 mg",
+    "sugarContent": "19.64 g",
+    "transFatContent": "1.09 g",
+    "unsaturatedFatContent": "3.22 g"
+  }
+}

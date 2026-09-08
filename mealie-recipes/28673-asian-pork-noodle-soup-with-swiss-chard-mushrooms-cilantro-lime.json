@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Pork Noodle Soup with Swiss Chard, Mushrooms, Cilantro & Lime",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-pork-noodle-soup-swiss-chard-mushrooms-cilantro-lime/28673",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3226/presentation_bf856402-ef67-4550-83eb-20f596a2d52f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 lb cremini mushrooms",
+    "1 bunch Swiss chard",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "1 lime",
+    "4 cloves garlic",
+    "4 tsp neutral vegetable oil",
+    "1 ½ lb lean ground pork",
+    "½ tsp crushed red pepper",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "4 cup water",
+    "3 tbsp soy sauce",
+    "3 tbsp fish sauce",
+    "6 oz flat rice (pad thai) noodles"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms. Add to the bowl with the ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, fold chard leaves in half lengthwise and slice off the stems. Cut leaves into bite-sized pieces and thinly slice the stems, keeping them separate. Place leaves in another medium bowl, reserving stems for the next step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add ginger, garlic, mushrooms, chard stems, pork, and spices. Cook, breaking the meat apart with a spoon, until the pork is cooked through and chard stems are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, water, soy sauce, and fish sauce to the pot. Stir to combine, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is boiling, uncover, add rice noodles, and stir to combine the soup. Reduce heat to medium and simmer, stirring occasionally, until noodles are almost soft, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl with the chard leaves. (Reserve remaining cilantro for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add half to the bowl. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the noodles are almost soft, add chard leaves, cilantro, and green onions to the pot in handfuls, waiting for the leaves to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Continue to cook until noodles and chard leaves are tender, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the pot, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls, then top with reserved cilantro and green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.09 kcal",
+    "carbohydrateContent": "52.92 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "34.18 g",
+    "fiberContent": "4.38 g",
+    "proteinContent": "45.56 g",
+    "saturatedFatContent": "9.62 g",
+    "sodiumContent": "472.42 mg",
+    "sugarContent": "4.92 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "5.93 g"
+  }
+}

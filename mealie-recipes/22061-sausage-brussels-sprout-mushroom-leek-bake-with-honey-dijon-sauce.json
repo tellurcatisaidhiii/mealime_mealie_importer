@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage, Brussels Sprout, Mushroom & Leek Bake with Honey-Dijon Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-brussels-sprout-mushroom-leek-bake-honey-dijon-sauce/22061",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2506/presentation_1cc407ee-3dd7-4c02-8d3c-f6de50949295.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb Brussels sprouts",
+    "1 lb cremini mushrooms",
+    "2 leeks",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 pork sausages",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp Dijon mustard",
+    "2 tbsp apple cider vinegar",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts lengthwise. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms and add to the baking sheet with the Brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces and add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt and pepper; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausages to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring veggies and flipping sausages halfway through, until veggies are tender and sausages are nearly cooked through, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, Dijon, vinegar, honey, salt, and pepper in a small bowl. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies and sausages are nearly done, change the oven to broil on high. Broil until sausages are browned and cooked through, about 3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausages and veggies between plates; drizzle with sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Sheet pan dinners are the ultimate cheat code, and this one is no exception",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "593.62 kcal",
+    "carbohydrateContent": "28.16 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "44 g",
+    "fiberContent": "6.2 g",
+    "proteinContent": "25.44 g",
+    "saturatedFatContent": "10.84 g",
+    "sodiumContent": "727.51 mg",
+    "sugarContent": "12.18 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "5.6 g"
+  }
+}

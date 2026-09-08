@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic & Sage Chicken Thighs with Maple Roasted Acorn Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-sage-chicken-thighs-maple-roasted-acorn-squash/2466",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/278/presentation_938f6af7-1880-46a6-9e67-74cb90146156.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "1 tsp sage",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "1 lemon",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp butter, unsalted",
+    "2 tbsp pure maple syrup",
+    "¼ tsp chili powder",
+    "½ tsp salt",
+    "2 acorn squash",
+    "1 tsp extra virgin olive oil",
+    "sage, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and position rack in the centre."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, mix together the minced garlic, olive oil, sage, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and thinly slice lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and lemon slices to bowl; toss to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a saucepan over medium heat. Add butter, maple syrup, chill powder, salt, and pepper. Simmer for 2-3 minutes while you prepare the squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and halve squash lengthwise. Scoop out the seeds and cut crosswise into ¼ inch thick slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lightly coat a baking sheet with olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add squash slices to baking sheet and pour butter-maple mixture over top. Toss to coat and arrange slices in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken and lemon slices on top of squash. Place in the oven and roast until squash is tender and chicken is cooked though, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve chicken thighs with squash on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "602.57 kcal",
+    "carbohydrateContent": "40.31 g",
+    "cholesterolContent": "228.66 mg",
+    "fatContent": "29.28 g",
+    "fiberContent": "9.78 g",
+    "proteinContent": "47.37 g",
+    "saturatedFatContent": "8.17 g",
+    "sodiumContent": "227.93 mg",
+    "sugarContent": "9.15 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "3.95 g"
+  }
+}

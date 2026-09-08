@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Glazed Salmon with Sugar Snap Pea, Carrot & Quinoa Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-glazed-salmon-sugar-snap-pea-carrot-quinoa-salad/1497",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/130/presentation_e9a048ac-1bd4-49e2-a2cb-adf3d14db7e9.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ½ lb salmon fillets",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp soy sauce",
+    "2 tbsp pure maple syrup",
+    "2 tsp Dijon mustard",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 medium carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, uncovered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place salmon fillets in a baking dish and season with salt and pepper. Place in the oven and broil for 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine soy sauce, maple syrup, Dijon, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Take salmon out of the oven and spoon sauce over top. Return to oven and cook until salmon is opaque, another 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In large bowl, prepare dressing by whisking together garlic, oil, vinegar, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash peas and carrots. Halve the peas and add to bowl with dressing. Peel, coarsely grate, and add the carrots to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa and fluff with a fork. Add to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place quinoa salad on a plate and add salmon on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "612.83 kcal",
+    "carbohydrateContent": "48.26 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "24.22 g",
+    "fiberContent": "7.04 g",
+    "proteinContent": "49.72 g",
+    "saturatedFatContent": "4.17 g",
+    "sodiumContent": "145.98 mg",
+    "sugarContent": "14.87 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.23 g"
+  }
+}

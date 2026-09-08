@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa, Orange & Blueberry Breakfast Salad with Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-orange-blueberry-breakfast-salad-almonds/8582",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/967/presentation_373a1e97-7840-4d54-ada1-1868a676a1c0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT23M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "2 cup water",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "2 tsp pure maple syrup",
+    "1 tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 oranges",
+    "1 (6 oz) pkg blueberries",
+    "1 (5 oz) pkg baby spinach",
+    "½ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, combine oil, vinegar, maple syrup, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter oranges; peel and slice the quarters into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the quinoa and spinach between plates or bowls; top with orange wedges, blueberries, and sliced almonds. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "425.07 kcal",
+    "carbohydrateContent": "48.77 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.46 g",
+    "fiberContent": "7.9 g",
+    "proteinContent": "10.51 g",
+    "saturatedFatContent": "2.68 g",
+    "sodiumContent": "33.91 mg",
+    "sugarContent": "16.84 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.42 g"
+  }
+}

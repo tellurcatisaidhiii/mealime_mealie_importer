@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Cod with Peppers, Olives, Capers & Lemony Pine Nut-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-cod-peppers-olives-capers-lemony-pine-nut-arugula-salad/23309",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2607/presentation_114dee93-e2ae-4c42-a850-a047d03164e3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 orange bell peppers",
+    "2 lemons",
+    "1 (5 oz) pkg baby arugula",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ cup Kalamata olives, pitted",
+    "2 tbsp capers",
+    "2 tsp red wine vinegar",
+    "1 ½ lb cod fillet",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "½ cup pine nuts",
+    "3 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Transfer to a large baking sheet pan, drizzle with oil, then season with salt and pepper. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until peppers are charred in spots, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve olives lengthwise. Place in a small bowl along with capers and vinegar; stir to combine and set aside until the peppers are ready."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are charred, remove from oven. Reduce temperature to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon olive mixture over the peppers and stir to combine; spread back out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the cod dry with paper towels and arrange on top of the peppers. Drizzle with additional oil, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and bake until fish flakes easily with a fork, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice one of the lemons into a medium bowl. Cut remaining lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the lemon juice along with additional oil, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and pine nuts to the bowl with the dressing, then toss to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a peeler, shave the Parmesan into curls. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and roughly chop the leaves. When the fish is done, remove from oven and top with parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide peppers, fish, and salad between plates. Top the salad with Parmesan and serve with lemon wedges for squeezing over the fish. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Simple, fresh ingredients come together to make this beautiful Mediterranean inspired meal",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "565.73 kcal",
+    "carbohydrateContent": "17.11 g",
+    "cholesterolContent": "94.4 mg",
+    "fatContent": "39.29 g",
+    "fiberContent": "4.05 g",
+    "proteinContent": "38.85 g",
+    "saturatedFatContent": "6.78 g",
+    "sodiumContent": "828.67 mg",
+    "sugarContent": "8.42 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "8.03 g"
+  }
+}

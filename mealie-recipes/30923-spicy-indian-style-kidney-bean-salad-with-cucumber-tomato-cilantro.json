@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Indian-Style Kidney Bean Salad with Cucumber, Tomato & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-indian-style-kidney-bean-salad-cucumber-tomato-cilantro/30923",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3466/presentation_15cbc5d4-521e-448e-81b0-23b0c21a84cc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 jalapeño peppers",
+    "1 English cucumber",
+    "2 tomatoes",
+    "½ small bunch cilantro",
+    "2 (15 oz) cans kidney beans",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp pure maple syrup",
+    "4 tsp sesame seeds",
+    "2 tsp garam masala",
+    "1 tsp salt",
+    "½ tsp cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the lime juice along with oil, maple syrup, sesame seeds, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon to reduce spice level. Mince and add to the bowl with the dressing. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl along with the beans. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide bean salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Indian",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "304.13 kcal",
+    "carbohydrateContent": "42.99 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "10.8 g",
+    "fiberContent": "10.09 g",
+    "proteinContent": "13.13 g",
+    "saturatedFatContent": "1.53 g",
+    "sodiumContent": "290.75 mg",
+    "sugarContent": "13.27 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.89 g"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Keto Ricotta Breakfast Porridge",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/keto-ricotta-breakfast-porridge/7054",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/804/presentation_a398f3ea-2124-4a3b-8a82-a7c84ab81b82.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "½ cup butter, unsalted",
+    "½ tsp cinnamon",
+    "4 fl oz (½ cup) heavy cream",
+    "1 (15 oz) pkg ricotta cheese",
+    "¼ cup pecans, dry roasted",
+    "⅛ tsp cinnamon",
+    "4 fl oz heavy whipping cream",
+    "¼ cup pecan halves",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cinnamon and cream and cook, stirring occasionally, until cream is warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from heat and stir in ricotta cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, transfer to a bowl and sprinkle with cinnamon and pecans."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "543.73 kcal",
+    "carbohydrateContent": "5.34 g",
+    "cholesterolContent": "156.83 mg",
+    "fatContent": "53.26 g",
+    "fiberContent": "0.87 g",
+    "proteinContent": "13.49 g",
+    "saturatedFatContent": "30.88 g",
+    "sodiumContent": "103.83 mg",
+    "sugarContent": "3.35 g",
+    "transFatContent": "1.75 g",
+    "unsaturatedFatContent": "3.11 g"
+  }
+}

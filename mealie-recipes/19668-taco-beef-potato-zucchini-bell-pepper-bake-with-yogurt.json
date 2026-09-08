@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Taco Beef, Potato, Zucchini & Bell Pepper Bake with Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/taco-beef-potato-zucchini-bell-pepper-bake-yogurt/19668",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2248/presentation_01845cb9-d3dc-43d1-960e-dcb6b88847a3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "2 yellow bell peppers",
+    "1 ½ lb new potatoes",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "3 tbsp taco seasoning",
+    "1 ½ lb lean ground beef",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "½ cup water",
+    "1 cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice zucchini; trim, seed, and medium dice bell peppers. Add both to the baking sheet with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and add to the baking sheet. Drizzle veggies with oil and sprinkle with taco seasoning; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies are tender 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add beef and spices; cook, breaking the meat apart with a spoon, until almost cooked through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water to the skillet with the beef; continue to cook, stirring occasionally, until sauce has thickened and beef is cooked through, 2-3 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted veggies between plates or bowls; top with beef and a dollop yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Veggies baked in the oven, beef done on the skillet- this is the perfect stress free meal for when you just can't be bothered with anything else",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "668.02 kcal",
+    "carbohydrateContent": "46.33 g",
+    "cholesterolContent": "118.73 mg",
+    "fatContent": "33.26 g",
+    "fiberContent": "7.92 g",
+    "proteinContent": "43.43 g",
+    "saturatedFatContent": "10.9 g",
+    "sodiumContent": "1160.74 mg",
+    "sugarContent": "12.17 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "1.64 g"
+  }
+}

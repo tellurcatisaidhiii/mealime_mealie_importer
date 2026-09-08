@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Buffalo Chicken Lettuce Wraps with Celery Sticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/buffalo-chicken-lettuce-wraps-celery-sticks/3108",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/439/presentation_f4bdfd1e-dbdb-4053-8143-9f8b16339d25.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 avocados",
+    "1 small bunch green onions (scallions)",
+    "4 sticks celery",
+    "1 head butter (Boston) lettuce",
+    "4 tsp chili powder",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "½ tsp salt",
+    "½ tsp pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tbsp virgin coconut oil",
+    "black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine and mix together the spices. Transfer ½ tsp of the mixture to a small bowl for garnishing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the chicken thighs into ¼-inch strips. Add the chicken to the spice mixture and mix thoroughly with your hands."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken to the skillet; cook, stirring occasionally, until golden brown and cooked through, 7 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, halve the tomatoes and transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces. Place the onions next to the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; thinly slice the flesh crosswise (without piercing the skin) and scoop out. Place the avocado slices next to the tomatoes and onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the lettuce; separate the leaves and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery sticks; cut the sticks crosswise into thirds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, scoop the chicken into the lettuce leaves, then top with the tomatoes, green onions, and avocado slices. Garnish with the remaining spice mix and serve with the celery sticks on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.98 kcal",
+    "carbohydrateContent": "17.81 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "38.45 g",
+    "fiberContent": "10.48 g",
+    "proteinContent": "49.09 g",
+    "saturatedFatContent": "16.54 g",
+    "sodiumContent": "265.34 mg",
+    "sugarContent": "4.28 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "4.58 g"
+  }
+}

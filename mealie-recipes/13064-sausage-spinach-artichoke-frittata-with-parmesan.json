@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage, Spinach & Artichoke Frittata with Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-spinach-artichoke-frittata-parmesan/13064",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1517/presentation_51d221ec-6574-43fa-bb1e-12afb1738f18.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 tsp extra virgin olive oil",
+    "2 (5 oz) pkgs baby spinach",
+    "4 cloves garlic",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "12 eggs",
+    "4 pork sausages",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "3 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until soft, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry spinach (skip if it came pre-washed). Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Add garlic and spices, stir to combine, and remove from heat. Transfer spinach mixture to a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs, salt, and pepper in a large bowl; whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, use the tip of a knife to slice down the length of each sausage. Peel off the casings and discard."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add sausage meat and cook, breaking apart with a spoon, until browned and cooked through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add artichokes and spinach mixture (leaving any juices in the bowl) to the skillet with the sausage; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to medium-low and pour in the egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, about 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle Parmesan over the frittata. Place skillet in the oven and broil until the top is set, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges, place on plates, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Equally delicious at breakfast, lunch, and dinner",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.19 kcal",
+    "carbohydrateContent": "14.15 g",
+    "cholesterolContent": "581.94 mg",
+    "fatContent": "48.94 g",
+    "fiberContent": "5.29 g",
+    "proteinContent": "45.98 g",
+    "saturatedFatContent": "16.68 g",
+    "sodiumContent": "1084.68 mg",
+    "sugarContent": "2.69 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "6.73 g"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Everything Spice\" Fried Egg Bowl with Spinach, Smoked Salmon & Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/everything-spice-fried-egg-bowl-spinach-smoked-salmon-toast/19440",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2234/presentation_5e7eb812-ade2-4df6-b339-249d18bb869f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 shallots",
+    "2 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "4 tsp sesame seeds",
+    "2 tsp poppy seeds",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 English cucumber",
+    "2 pints grape tomatoes",
+    "1 lemon",
+    "1 small bunch fresh dill",
+    "1 (5 oz) pkg baby spinach",
+    "2 (4 oz) logs goat cheese",
+    "½ tsp crushed red pepper",
+    "4 tsp extra virgin olive oil",
+    "8 eggs",
+    "4 whole grain buns or rolls",
+    "2 (4 oz) pkgs smoked salmon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the shallot and cook, stirring often, until softened, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, seeds, salt, and pepper to the skillet with the shallot. Continue to cook, stirring often, until the shallot and garlic become golden, 2-3 minutes more. Transfer \"everything spice\" to a small bowl to keep the garlic from overcooking. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumber into thin rounds; place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the plate with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into another small bowl. Slice lemon into wedges, add to the plate with the veggies, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lemon zest along with goat cheese and crushed red pepper; mash with the back of a spoon to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve rolls and toast if desired; spread with lemon-dill goat cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide spinach between bowls. Top with cucumber, tomatoes, lemon wedges, eggs, and smoked salmon; sprinkle with \"everything spice.\" Serve with goat cheese rolls on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "There's no way you won't have a good day after starting out with this  fully loaded fried egg bowl",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.55 kcal",
+    "carbohydrateContent": "33.09 g",
+    "cholesterolContent": "366.35 mg",
+    "fatContent": "38.81 g",
+    "fiberContent": "7.64 g",
+    "proteinContent": "41.85 g",
+    "saturatedFatContent": "13.88 g",
+    "sodiumContent": "1711.14 mg",
+    "sugarContent": "11.59 g",
+    "transFatContent": "0.81 g",
+    "unsaturatedFatContent": "6.13 g"
+  }
+}

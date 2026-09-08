@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Scallop Bisque with Carrots, Celery, Tomatoes, Parsley & Crispy Bacon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/scallop-bisque-carrots-celery-tomatoes-parsley-crispy-bacon/17583",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2078/presentation_0366c372-7500-4511-a4b8-3f1e849a3843.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "4 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "8 slices bacon",
+    "1 ½ lb sea scallops",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp all-purpose flour",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cayenne pepper",
+    "¼ tsp paprika"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; trim and small dice celery. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; add to the bowl with the carrot and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add half of the parsley to the bowl with the veggies (reserve remaining parsley for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until crispy, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the scallops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a slotted spoon, remove the bacon to a clean, paper towel-lined plate. (Reserve pot with drippings for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot with drippings to medium-high heat. Add scallops in a single layer; cook until golden brown and opaque throughout, 1½-2 minutes per side. Once done, add to the plate with the bacon. (Reserve pot with drippings for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot with drippings to medium heat. Add the veggies and cook, stirring occasionally, until softened, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add flour to the pot with the veggies and cook, stirring frequently, for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly add broth to the pot, while stirring constantly, and bring to a simmer. Once simmering, cook, stirring occasionally, until thickened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop scallops into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, cream, and spices to the pot; stir to combine the soup and remove from heat. Purée with an immersion or regular blender (return soup to the pot)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls; top with scallops, bacon, and reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Creamy and decadent, this seafood bisque is perfect for a special occasion or a night when you just feel like treating yourself",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.33 kcal",
+    "carbohydrateContent": "31.96 g",
+    "cholesterolContent": "159.3 mg",
+    "fatContent": "47.55 g",
+    "fiberContent": "7.56 g",
+    "proteinContent": "37.5 g",
+    "saturatedFatContent": "21.98 g",
+    "sodiumContent": "1240.16 mg",
+    "sugarContent": "12.71 g",
+    "transFatContent": "0.92 g",
+    "unsaturatedFatContent": "5.35 g"
+  }
+}

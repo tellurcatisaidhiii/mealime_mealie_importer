@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon, Snap Pea & Asparagus Broth with Minted Ricotta Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-snap-pea-asparagus-broth-minted-ricotta-toast/19458",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2235/presentation_c95725a1-3681-4ae3-a700-a9dd8baac2f1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (8 oz) pkg sugar snap peas",
+    "2 small bunches asparagus",
+    "1 lemon",
+    "1 small pkg fresh mint",
+    "1 medium yellow onion",
+    "8 slices bacon",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "1 ½ tsp thyme, dried",
+    "1 ½ tsp salt",
+    "½ tsp black pepper",
+    "1 (15 oz) pkg ricotta cheese",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve snap peas crosswise. Snap (or cut) off woody ends of the asparagus; cut spears into 1-inch pieces. Add both to the bowl with the onion and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, add veggies to the pot and cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and spices to the pot; stir to combine the soup and bring to a boil. Once boiling, reduce heat to low and simmer, stirring occasionally, until veggies are tender, about 5 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Place in the reserved bowl along with ricotta, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired; spread with half of the minted ricotta (reserve remaining minted ricotta for the soup)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add the remaining minted ricotta, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls; serve with lemon wedges and toast on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "We're calling it elevated comfort food",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "668.96 kcal",
+    "carbohydrateContent": "41.25 g",
+    "cholesterolContent": "91.15 mg",
+    "fatContent": "40.64 g",
+    "fiberContent": "8.59 g",
+    "proteinContent": "39.44 g",
+    "saturatedFatContent": "17.52 g",
+    "sodiumContent": "766.52 mg",
+    "sugarContent": "13.35 g",
+    "transFatContent": "0.59 g",
+    "unsaturatedFatContent": "5.36 g"
+  }
+}

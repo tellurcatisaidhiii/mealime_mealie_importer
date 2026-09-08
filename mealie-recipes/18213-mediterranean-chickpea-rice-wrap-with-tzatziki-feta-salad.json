@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Chickpea-Rice Wrap with Tzatziki, Feta & Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-chickpea-rice-wrap-tzatziki-feta-salad/18213",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2117/presentation_065065e7-674c-4b65-ac8c-bc9dece854c6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ cup basmati rice",
+    "1 cup water",
+    "1 tsp cumin, ground",
+    "¾ tsp salt",
+    "½ tsp turmeric, ground",
+    "2 tomatoes",
+    "1 English cucumber",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 cloves garlic",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "¼ cup italian salad dressing",
+    "4 large flour tortillas",
+    "1 cup tzatziki sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and add to the pan with the chickpeas. Add water and spices; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook until liquid is fully absorbed, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes; trim and medium dice cucumber. Place both in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. When the chickpea-rice mixture is done, remove from heat, add the garlic, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens, feta, and dressing to the bowl with the tomato and cucumber; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the wraps, place tortillas on a flat surface and spread each with an even layer of tzatziki. Divide warm chickpea-rice mixture between tortillas, top with a small portion of salad (reserving the rest for serving), and roll tightly to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut wraps in half and divide between plates. Serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "You can never have enough good wrap recipes in your pocket! They're perfect for a quick lunch on the go and about as uncomplicated as you can get.",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "648.7 kcal",
+    "carbohydrateContent": "91.52 g",
+    "cholesterolContent": "29.43 mg",
+    "fatContent": "21.33 g",
+    "fiberContent": "12.18 g",
+    "proteinContent": "24.71 g",
+    "saturatedFatContent": "7.19 g",
+    "sodiumContent": "1309.92 mg",
+    "sugarContent": "11.12 g",
+    "transFatContent": "1.07 g",
+    "unsaturatedFatContent": "4.49 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Chicken & Bread Salad (Fattoush) with Feta Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-chicken-bread-salad-fattoush-feta-dressing/12518",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1467/presentation_74093957-5541-404e-8f65-5e74267bb063.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 whole grain pitas",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp Italian seasoning",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt",
+    "2 tbsp water",
+    "4 tsp red wine vinegar",
+    "2 tsp brown sugar",
+    "1 tsp Dijon mustard",
+    "½ tsp onion powder",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 English cucumbers",
+    "1 bunch radish",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh mint",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Arrange racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Arrange chicken cutlets on a  large baking sheet pan; drizzle with oil and season both sides with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the bottom rack of the oven (it doesn't have to be fully heated) and bake, flipping once, until cooked through, 15-18 minutes. Remove from the oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, holding a knife parallel to a clean cutting board, cut each pita in half horizontally to separate the two sides; cut or tear the bread into bite-sized pieces, place on a second, large baking sheet pan, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over the pita and sprinkle with Italian seasoning and salt. Gently toss to combine, then spread back out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pita chips on the top rack of the oven and bake, tossing halfway through, until chips are crisp, 6-8 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, water, vinegar, sugar, Dijon, and spices to the bowl with the garlic; whisk until smooth. Add feta and stir to combine the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and thinly slice cucumbers. Trim and thinly slice radishes. Transfer both to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; shave parsley leaves off the stems. Discard stems and mince the leaves. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Add to the bowl along with the pita chips and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Spoon dressing on top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.21 kcal",
+    "carbohydrateContent": "57.08 g",
+    "cholesterolContent": "152.38 mg",
+    "fatContent": "25.78 g",
+    "fiberContent": "10.69 g",
+    "proteinContent": "58.46 g",
+    "saturatedFatContent": "7.44 g",
+    "sodiumContent": "687.81 mg",
+    "sugarContent": "13.53 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.18 g"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Blue Cheese Burger with Cherry-Cranberry Sauce & Lemony Kale",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/blue-cheese-burger-cherry-cranberry-sauce-lemony-kale/12950",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1507/presentation_ce53a40e-bf65-44d9-9a6c-5b8bf962f2aa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cup frozen cherries",
+    "¼ cup dried cranberries",
+    "4 tsp red wine vinegar",
+    "1 tsp brown sugar",
+    "½ tsp rosemary, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 lemon",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "1 bunch kale",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "4 whole grain buns or rolls",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place cherries, cranberries, vinegar, sugar, and spices in a medium saucepan. Bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, gently crush the fruit with the back of a spoon to release juices. Reduce heat to a simmer and continue cooking, stirring occasionally, until thickened, about 15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon into the bowl with the garlic. Add oil, Dijon, honey, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to the bowl. Use your hands to massage the dressing into the kale until slightly softened; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Form the ground beef into 4 equal-sized patties, place on a plate, and season with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, place patties in the pan and cook, undisturbed, for 5 minutes; flip patties and cook an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If desired, place buns, cut-side down, on the grill pan to toast, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of a bun on each plate, then top with burgers, blue cheese, and cherry sauce. Close with the top half of the bun and serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Talk about different in a good way, this burger is it. Rich earthy flavors balanced with a hint of sweet tartness create a lip smacking good experience.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.91 kcal",
+    "carbohydrateContent": "40.08 g",
+    "cholesterolContent": "136.85 mg",
+    "fatContent": "40.52 g",
+    "fiberContent": "5.47 g",
+    "proteinContent": "45.5 g",
+    "saturatedFatContent": "16.09 g",
+    "sodiumContent": "336.45 mg",
+    "sugarContent": "18.14 g",
+    "transFatContent": "2.02 g",
+    "unsaturatedFatContent": "2.69 g"
+  }
+}

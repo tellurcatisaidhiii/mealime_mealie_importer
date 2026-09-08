@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Noodle Salad with Broccoli Slaw & Creamy Peanut Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-noodle-salad-broccoli-slaw-creamy-peanut-sauce/1030",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/37/presentation_52ded5ce-2176-460e-bf91-d8e81ebd528d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) spaghetti pasta",
+    "2 cloves garlic",
+    "4 tbsp warm water",
+    "8 tbsp natural peanut butter",
+    "2 tbsp rice vinegar",
+    "2 tbsp soy sauce",
+    "1 tbsp honey",
+    "1 tbsp toasted sesame oil",
+    "¼ tsp crushed red pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "1 small bunch cilantro",
+    "1 lime",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, prepare sauce by whisking together garlic, water, peanut butter, vinegar, soy sauce, honey, oil, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss broccoli slaw into a large bowl. Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and cut lime into wedges. Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta in a colander and rinse under cold water. Shake to drain excess liquid, then add to bowl with broccoli slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour peanut sauce over top and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place noodles in a bowl and garnish with peanuts and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fried Rice & Noodles",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.86 kcal",
+    "carbohydrateContent": "85.98 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.54 g",
+    "fiberContent": "9.36 g",
+    "proteinContent": "27.15 g",
+    "saturatedFatContent": "4.45 g",
+    "sodiumContent": "41.94 mg",
+    "sugarContent": "10.51 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "9.03 g"
+  }
+}

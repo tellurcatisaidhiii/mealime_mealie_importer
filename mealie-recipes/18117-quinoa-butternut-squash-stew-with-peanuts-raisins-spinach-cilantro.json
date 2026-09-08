@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa-Butternut Squash Stew with Peanuts, Raisins, Spinach & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-butternut-squash-stew-peanuts-raisins-spinach-cilantro/18117",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2109/presentation_2b3d0f02-2c72-4f80-900e-55819060bdee.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small butternut squash",
+    "1 red bell pepper",
+    "1 (5 oz) pkg baby spinach",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "3 cup water",
+    "1 cup quinoa",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "¼ tsp cayenne pepper",
+    "½ cup natural peanut butter",
+    "½ cup water",
+    "¼ cup raisins",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel squash; halve lengthwise, scrape out seeds, and small dice. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl with the squash and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and garlic; cook, stirring occasionally, until softened, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add squash, bell pepper, tomatoes, water, quinoa, and spices to the pot. Stir to combine the stew and bring to a boil over high heat; once boiling, reduce heat to low, cover, and cook until squash and quinoa are tender, about 20 minutes. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop spinach and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the quinoa is tender, add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut butter, additional water, raisins, and half of the cilantro to the stew. Stir to combine and continue to cook until warmed through, about 3 minutes. (Reserve remaining cilantro for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop peanuts. Slice lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide stew between bowls; top with reserved cilantro and peanuts. Serve with lime wedges for squeezing over and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This vegetarian stew is made with a whole lot of love, you can thank us later",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.42 kcal",
+    "carbohydrateContent": "71.58 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "29.17 g",
+    "fiberContent": "17.42 g",
+    "proteinContent": "21.32 g",
+    "saturatedFatContent": "4.07 g",
+    "sodiumContent": "71.68 mg",
+    "sugarContent": "20.41 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "8.38 g"
+  }
+}

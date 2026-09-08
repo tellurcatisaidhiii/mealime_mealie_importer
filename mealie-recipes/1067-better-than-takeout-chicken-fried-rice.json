@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Better Than Takeout Chicken Fried Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/better-than-takeout-chicken-fried-rice/1067",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/103/presentation_e990aa87-4720-4120-af58-69737977bff7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "4 medium carrots",
+    "1 small bunch green onions (scallions)",
+    "2 cups frozen peas",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp toasted sesame oil",
+    "2 eggs",
+    "4 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and small dice onion. Wash and dry carrots and green onions. Peel and small dice the carrots. Trim root ends and chop the onions. Measure out peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and, stirring occasionally, cook until cooked through, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove, increase heat to medium-high, and add more oil. Add garlic, yellow onion, carrots, and peas to skillet. Stir fry until tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Move vegetables to one side of the skillet and pour eggs on the other side. Scramble eggs until cooked and mix with vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice, chicken, and soy sauce to vegetables. Stir until well combined and heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from heat and sprinkle with green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place fried rice in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.45 kcal",
+    "carbohydrateContent": "58 g",
+    "cholesterolContent": "206.01 mg",
+    "fatContent": "21.28 g",
+    "fiberContent": "6.66 g",
+    "proteinContent": "50.75 g",
+    "saturatedFatContent": "3.79 g",
+    "sodiumContent": "230.99 mg",
+    "sugarContent": "8.22 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "7.25 g"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Walnut Crusted Salmon with Greek-Style Kale, Dill & Feta Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/walnut-crusted-salmon-greek-style-kale-dill-feta-saute/25430",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2876/presentation_36b73fd2-d458-4b64-96f9-1540cc81015d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 lemons",
+    "1 small bunch fresh dill",
+    "2 bunches kale",
+    "1 small bunch green onions (scallions)",
+    "½ cup walnuts",
+    "⅓ cup panko bread crumbs",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "1 ½ lb salmon fillet",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "3 tbsp mayonnaise",
+    "2 tbsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ tsp crushed red pepper",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince walnuts. Place in a small bowl along with bread crumbs, oil, and salt; stir to combine the coating."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with paper towels and place, skin-side down, on the baking sheet; season the top side with salt and pepper. Spread the fish with mayo, then sprinkle evenly with the coating, pressing gently to adhere. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until salmon is cooked through, 10-12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice one lemon into the reserved bowl. Cut remaining lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lemon juice and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and thinly slice green onions crosswise. Add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add kale and green onions to the skillet in handfuls, waiting for kale to wilt slightly before adding the next handful. Cook, stirring frequently, until the kale is tender, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lemon juice, dill, feta, crushed red pepper, and salt to the skillet with the kale. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon and kale between plates, then squeeze lemon over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.85 kcal",
+    "carbohydrateContent": "19.4 g",
+    "cholesterolContent": "108.54 mg",
+    "fatContent": "47.52 g",
+    "fiberContent": "3.67 g",
+    "proteinContent": "47.03 g",
+    "saturatedFatContent": "10.55 g",
+    "sodiumContent": "445.49 mg",
+    "sugarContent": "4.39 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "16.15 g"
+  }
+}

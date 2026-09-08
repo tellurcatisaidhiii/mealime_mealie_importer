@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato \"Patatas Bravas\" with Spinach, Beans & Garlic Aioli ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-patatas-bravas-spinach-beans-garlic-aioli/12446",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1459/presentation_852f4cc3-51f5-4f57-ac64-2d4e8e032198.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "1 lime",
+    "2 tomatoes",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "¼ cup nutritional yeast flakes",
+    "4 tsp extra virgin olive oil",
+    "1 tsp paprika",
+    "½ tsp cumin",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅓ cup mayonnaise",
+    "½ medium red onion",
+    "4 tsp apple cider vinegar",
+    "2 tsp chili-garlic sauce",
+    "½ tsp paprika",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and large dice sweet potatoes. Transfer to a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add half to the baking sheet with the sweet potatoes, along with nutritional yeast, oil, and spices; toss to combine, then spread out in an even layer. Place remaining garlic in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sweet potatoes in the oven and bake, flipping halfway through, until fork-tender, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into the bowl with the garlic; add mayo and whisk to combine the aioli. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add tomatoes, onion, vinegar, chili-garlic sauce, paprika, and salt; cook, stirring frequently, until tomatoes have softened and reduced, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the pot and stir to combine. Continue to cook until heated through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sweet potatoes and veggie-bean sauté between bowls. Drizzle with aioli and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Spanish",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.71 kcal",
+    "carbohydrateContent": "85.59 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "28.39 g",
+    "fiberContent": "18.36 g",
+    "proteinContent": "20.54 g",
+    "saturatedFatContent": "4.34 g",
+    "sodiumContent": "484.19 mg",
+    "sugarContent": "17.85 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "11.09 g"
+  }
+}

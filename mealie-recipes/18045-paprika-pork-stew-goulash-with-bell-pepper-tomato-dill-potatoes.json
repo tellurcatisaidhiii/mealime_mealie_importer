@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Paprika Pork Stew (Goulash) with Bell Pepper, Tomato & Dill Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/paprika-pork-stew-goulash-bell-pepper-tomato-dill-potatoes/18045",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2104/presentation_7ccdd8c9-be5a-4770-9ab5-72d614aae0ae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "4 medium carrots",
+    "1 yellow bell pepper",
+    "1 small bunch fresh dill",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 tbsp paprika",
+    "1 tsp thyme, dried",
+    "¼ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place potatoes in a large pot, cover with hot water (from the tap), and bring to a boil. Once boiling, reduce heat to medium and simmer until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and return to the pot; cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onion; peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots; add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell pepper; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, pat the pork chops dry with paper towels, then cut into 2-inch cubes; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add pork and cook, stirring occasionally, until golden brown, 3-4 minutes (the pork will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the pot with the pork and continue to cook, stirring occasionally, until veggies soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and spices to the pot; stir to combine and bring the stew to a boil. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until veggies are tender and pork is cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, shave dill leaves off the stems; discard stems and mince the leaves. Add half to the pot with the potatoes along with oil and salt; lightly crush with a fork or potato masher and cover to keep warm. (Reserve remaining dill for the stew.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the stew is done, add reserved dill to the pot, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide potatoes and pork stew between plates or bowls; top with yogurt and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Don't miss this one because you're going to want to have made this like, yesterday",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "East European",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.98 kcal",
+    "carbohydrateContent": "49.08 g",
+    "cholesterolContent": "87.08 mg",
+    "fatContent": "31.83 g",
+    "fiberContent": "12.07 g",
+    "proteinContent": "40.42 g",
+    "saturatedFatContent": "8.26 g",
+    "sodiumContent": "230.32 mg",
+    "sugarContent": "14.51 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "4.83 g"
+  }
+}

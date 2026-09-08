@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Chili-Style Soup with White Beans, Peppers & Bread Crumbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-chili-style-soup-white-beans-peppers-bread-crumbs/27470",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3108/presentation_30dbb9e0-a301-4202-a49f-f1959ace3d19.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "2 red bell peppers",
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "4 tsp chili powder",
+    "1 ½ tsp garlic powder",
+    "1 ½ tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 tsp hot sauce",
+    "⅔ cup panko bread crumbs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice celery. Add to the bowl with the bell peppers and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add turkey and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add veggies to the pot; cook, stirring occasionally, until softened, 3-4 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, broth, tomatoes, and hot sauce to the pot; stir to combine the soup, then bring to a boil over high heat. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until beans are tender, about 10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is cooking, preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, shave parsley leaves off the stems; discard stems and mince the leaves. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bread crumbs and cook, stirring frequently, until golden brown, 3-4 minutes. Transfer toasted bread crumbs to the bowl with the parsley and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and top with parsley bread crumbs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "642.35 kcal",
+    "carbohydrateContent": "56.57 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "24.68 g",
+    "fiberContent": "16.05 g",
+    "proteinContent": "54.34 g",
+    "saturatedFatContent": "5.42 g",
+    "sodiumContent": "707.42 mg",
+    "sugarContent": "15.87 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "5.8 g"
+  }
+}

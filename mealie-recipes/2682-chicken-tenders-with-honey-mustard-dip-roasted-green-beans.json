@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Tenders with Honey Mustard Dip & Roasted Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-tenders-honey-mustard-dip-roasted-green-beans/2682",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/311/presentation_f31a7240-9fac-408b-a4b0-54d47e02aa18.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 eggs",
+    "1 cup almond meal/flour",
+    "½ cup shredded unsweetened coconut",
+    "1 tsp garlic powder",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "1 tbsp extra virgin olive oil",
+    "2 lb green beans",
+    "6 cloves garlic",
+    "½ cup mayonnaise",
+    "3 tbsp Dijon mustard",
+    "2 tbsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F and position rack in the centre. Line a baking sheet with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk the eggs in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a different medium bowl, mix together the almond meal, shredded coconut, garlic powder, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dip the chicken strips into the egg, then transfer to the dry mixture and turn to coat. Shake off excess and place on the baking sheet. Drizzle with olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until the crust is golden brown and the chicken is cooked through, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green beans and trim ends. Add to the boiling water and cook until bright green, 3-4 minutes. Drain in a colander and rinse under cold water to prevent further cooking. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In small bowl, prepare the dip by whisking together ⅓ of the minced garlic (save the rest for the green beans), mayonnaise, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the saucepan dry and return to the stove over medium heat. Add oil and swirl to coat bottom. Add the remaining minced garlic and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the green beans and season with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken tenders on a plate, arrange the green beans on the side, and serve with the honey mustard dip. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "795.86 kcal",
+    "carbohydrateContent": "36.02 g",
+    "cholesterolContent": "182.59 mg",
+    "fatContent": "58.11 g",
+    "fiberContent": "11.15 g",
+    "proteinContent": "39.68 g",
+    "saturatedFatContent": "13.4 g",
+    "sodiumContent": "167.89 mg",
+    "sugarContent": "18.92 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "18.11 g"
+  }
+}

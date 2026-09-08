@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Salmon with Avocado-Corn Salsa & Dressed Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-salmon-avocado-corn-salsa-dressed-arugula/26132",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2942/presentation_3b3266ed-52c9-4b0f-84ea-9fd0fe10344a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb salmon fillet",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 cups frozen corn",
+    "2 avocados",
+    "1 cup salsa",
+    "1 (5 oz) pkg baby arugula",
+    "¼ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat salmon dry with paper towels. Place on a plate and season the top side with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add salmon, skin-side down, and cook, flipping once, until skin is crispy and flesh is opaque, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place corn in a colander and rinse under hot water (from the tap) to defrost. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocados; using a spoon, scoop out the flesh and small dice. Add to the bowl with the corn, along with the salsa, and stir to combine; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon, salsa, and arugula between plates; drizzle arugula with vinaigrette. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "617.68 kcal",
+    "carbohydrateContent": "31.78 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "37.47 g",
+    "fiberContent": "10.84 g",
+    "proteinContent": "43.42 g",
+    "saturatedFatContent": "5.53 g",
+    "sodiumContent": "978.4 mg",
+    "sugarContent": "3.09 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6.06 g"
+  }
+}

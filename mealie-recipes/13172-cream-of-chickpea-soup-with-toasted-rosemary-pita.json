@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cream of Chickpea Soup with Toasted Rosemary Pita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cream-chickpea-soup-toasted-rosemary-pita/13172",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1527/presentation_b54330fa-0d5c-4db3-8521-951aadb738e2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "4 sticks celery",
+    "2 medium zucchini squash",
+    "1 medium yellow onion",
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "4 whole grain pitas",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp rosemary",
+    "4 tsp extra virgin olive oil",
+    "rosemary, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel, trim, and small dice carrots. Transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and mince garlic. Place half in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies, remaining garlic, and spices to the pot. Cook, stirring occasionally, until veggies are soft, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas; transfer to a blender, along with broth, and blend until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpea mixture, additional broth, and zucchini to the pot, stir to combine, and bring soup to a simmer. Cook, stirring occasionally, until veggies are tender, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on a baking sheet pan, drizzle with oil, and sprinkle with reserved garlic, salt, and rosemary. Place in the oven and broil until golden and toasted, 2-3 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pitas into quarters."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and drizzle with oil. Serve with pita on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "The perfect bowl of warm and nourishing soup for a cold day",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.27 kcal",
+    "carbohydrateContent": "81.13 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.97 g",
+    "fiberContent": "16.59 g",
+    "proteinContent": "22.86 g",
+    "saturatedFatContent": "3.01 g",
+    "sodiumContent": "712.72 mg",
+    "sugarContent": "8.5 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.87 g"
+  }
+}

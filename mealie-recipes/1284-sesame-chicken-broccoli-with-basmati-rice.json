@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Chicken & Broccoli with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-chicken-broccoli-basmati-rice/1284",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/55/presentation_5ee76ab6-f9bb-4e02-992e-9a3caecac445.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "2 eggs",
+    "2 tbsp cornstarch",
+    "1 lb chicken breasts, boneless skinless",
+    "4 crowns broccoli",
+    "1 small bunch green onions",
+    "2 cloves garlic",
+    "4 tbsp honey",
+    "4 tbsp soy sauce",
+    "2 tsp toasted sesame oil",
+    "2 tbsp sesame seeds",
+    "about 2 tbsp virgin coconut oil",
+    "about 1 tbsp virgin coconut oil",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together eggs and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Add to egg mixture and toss to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and cut broccoli into same-size florets. Cut remaining stalks into smaller pieces. Wash, trim root ends, and chop green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare sauce by whisking together garlic, honey, soy sauce, oil, and seeds. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until golden brown, 2-3 minutes per side. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add broccoli and, stirring frequently, cook until tender and bright green, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to skillet, pour in sauce, and add onions. Stir and cook until sauce thickens, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice in a bowl and top with stir fry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.58 kcal",
+    "carbohydrateContent": "73.11 g",
+    "cholesterolContent": "164.62 mg",
+    "fatContent": "19.02 g",
+    "fiberContent": "5.97 g",
+    "proteinContent": "38.55 g",
+    "saturatedFatContent": "10.82 g",
+    "sodiumContent": "147.22 mg",
+    "sugarContent": "21.35 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.35 g"
+  }
+}

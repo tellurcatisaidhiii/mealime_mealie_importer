@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mushroom & Olive Stuffed Pizza Burgers with Lemon-Artichoke Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mushroom-olive-stuffed-pizza-burgers-lemon-artichoke-salad/12284",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1443/presentation_e5edf1c2-6bd7-4881-911c-938d63c97980.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "½ lb cremini mushrooms",
+    "2 tomatoes",
+    "1 head romaine lettuce",
+    "2 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (6 oz) jar artichoke hearts, marinated",
+    "¼ cup Kalamata olives, pitted",
+    "1 ½ lb lean ground beef",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "¼ tsp basil, dried",
+    "2 tsp extra virgin olive oil",
+    "½ (8 oz) block mozzarella cheese",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the garlic. Add oil, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichoke hearts. Add to the bowl with the dressing, toss to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince olives and mushrooms; place both in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to the bowl with the olives; mix with your hands until well to combined. Form into four, 1-inch thick patties, and place on a plate. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut tomatoes into thick slices and season both sides with salt and basil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add tomatoes and grill until lightly charred, about 1 minute per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place burger patties on the pan and grill, undisturbed, for 5 minutes. Flip patties and top with cheese and grilled tomatoes; continue to grill until cooked through, 5 minutes more. Transfer to the plate used for the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear romaine leaves into bite-sized pieces; add to the bowl with the artichokes and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If desired, place buns, cut-side down, on the grill pan to toast, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Assemble pizza burgers and divide between plates. Serve with salad on the side and enjoy."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.26 kcal",
+    "carbohydrateContent": "33.9 g",
+    "cholesterolContent": "138.08 mg",
+    "fatContent": "42.38 g",
+    "fiberContent": "9.13 g",
+    "proteinContent": "48.47 g",
+    "saturatedFatContent": "14.7 g",
+    "sodiumContent": "736.56 mg",
+    "sugarContent": "9.7 g",
+    "transFatContent": "1.98 g",
+    "unsaturatedFatContent": "2.9 g"
+  }
+}

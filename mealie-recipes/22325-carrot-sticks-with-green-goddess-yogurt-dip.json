@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Carrot Sticks with Green Goddess Yogurt Dip",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/carrot-sticks-green-goddess-yogurt-dip/22325",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2531/presentation_b4a382e1-3bf0-4688-864d-21b3a5190265.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 lemon",
+    "½ small pkg chives",
+    "½ small bunch cilantro",
+    "6 medium carrots",
+    "1 cup plain Greek yogurt",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp capers",
+    "1 ½ tsp parsley flakes",
+    "1 ½ tsp dill, dried",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop chives. Add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and add leaves to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, oil, capers, and spices to the blender. Blend on high until smooth, adding water, 1 teaspoon at a time, if needed, to reach a drizzling consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and quarter carrots lengthwise, then cut crosswise into 3-inch long sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide carrots and dip between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Cool, creamy, and herbaceous... take your carrots and ranch snack to the next level with a green goddess dip!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "175.97 kcal",
+    "carbohydrateContent": "13.53 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "10.9 g",
+    "fiberContent": "3.3 g",
+    "proteinContent": "7.81 g",
+    "saturatedFatContent": "1.55 g",
+    "sodiumContent": "92.84 mg",
+    "sugarContent": "6.96 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "1.23 g"
+  }
+}

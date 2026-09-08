@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chili-Rubbed Pork Chops with Apple Salsa & Sweet Potato Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chili-rubbed-pork-chops-apple-salsa-sweet-potato-mash/3012",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/426/presentation_de1b0fea-6c8f-494f-8ff6-079f15601ffd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 Granny Smith apples",
+    "2 jalapeño peppers",
+    "1 lime",
+    "1 small bunch green onions (scallions)",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "4 pork chops, boneless",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the sweet potatoes into ½-inch cubes; transfer to a small saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water to the saucepan, covering the potatoes, and bring to a boil. Cook until they are tender when pierced with a fork, 14 to 16 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and mix together chili powder, cumin, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the pork chops dry with paper towels, then place on a plate; rub both sides with the spice mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet; cook until browned and cooked through, 3 to 5 minutes per side. Once done, transfer to a plate and let them rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops cook, core and small dice the apples into ¼-inch cubes; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeños lengthwise, then remove and discard the seeds and white membranes; finely dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green onions; chop the onions into ¼-inch pieces. Add ¾ of the onions to the apple and pepper mixture and transfer the rest to a small bowl (for garnishing the sweet potato mash)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the potatoes are tender, scoop out ½ cup of the water and set aside, then drain the potatoes in a colander and return them back to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the reserved cooking water, coconut oil, salt, and pepper to the potatoes; mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and add to the bowl with the apple and jalapeño."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, honey, salt, and pepper to the apple salsa; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the pork chops and sweet potato mash on a plate. Spoon the salsa overtop the pork and sprinkle the mash with the remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.3 kcal",
+    "carbohydrateContent": "52.99 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "33.04 g",
+    "fiberContent": "8.95 g",
+    "proteinContent": "34.51 g",
+    "saturatedFatContent": "15.83 g",
+    "sodiumContent": "220 mg",
+    "sugarContent": "19.19 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "3.74 g"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Chicken Asparagus Bake with Sun-Dried Tomatoes & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-chicken-asparagus-bake-sun-dried-tomatoes-olives/19164",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2216/presentation_a717d805-c530-42a1-9a12-c9edad2444fa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "12 sun-dried tomatoes, oil-packed",
+    "½ cup Kalamata olives, pitted",
+    "1 (8 oz) block cream cheese",
+    "2 oz Parmesan cheese",
+    "1 lemon",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and snap (or cut) off woody ends of the asparagus; place in a large baking dish, arranging the spears in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season both sides with spices and arrange on top of the asparagus in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince garlic; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince sun-dried tomatoes and olives; add both to the bowl with the garlic, along with cream cheese, and mash with the back of a spoon to combine. Spread over the top side of the chicken cutlets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and sprinkle over the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon over the chicken, then drizzle with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven and bake until the asparagus is tender and chicken is cooked through, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, change oven setting to broil on high; continue to cook until topping is golden, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide asparagus and chicken between plates; drizzle with sauce from the dish and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "When a quick and easy meal is in order, look no further.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "595.91 kcal",
+    "carbohydrateContent": "13.14 g",
+    "cholesterolContent": "191.13 mg",
+    "fatContent": "38.5 g",
+    "fiberContent": "3.25 g",
+    "proteinContent": "50.1 g",
+    "saturatedFatContent": "15.62 g",
+    "sodiumContent": "570.71 mg",
+    "sugarContent": "6.08 g",
+    "transFatContent": "0.77 g",
+    "unsaturatedFatContent": "2.38 g"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Carrot Salad with Walnuts, Raisins & Lemon-Poppy Seed Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/carrot-salad-walnuts-raisins-lemon-poppy-seed-dressing/22355",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2535/presentation_e9f35924-8e89-4ff0-bd4a-d3526acda6f3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT8M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp pure maple syrup",
+    "1 tsp poppy seeds",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 cup walnuts",
+    "½ cup raisins",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, maple syrup, poppy seeds, salt, and pepper to the bowl with the lemon juice. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts. Add to the bowl with the dressing along with the raisins and carrots; stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "326.94 kcal",
+    "carbohydrateContent": "28.99 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.75 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "5.21 g",
+    "saturatedFatContent": "2.55 g",
+    "sodiumContent": "52.45 mg",
+    "sugarContent": "18.08 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "12.81 g"
+  }
+}

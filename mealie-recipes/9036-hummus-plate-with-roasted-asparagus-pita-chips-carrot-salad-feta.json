@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hummus Plate with Roasted Asparagus, Pita Chips, Carrot Salad & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hummus-plate-roasted-asparagus-pita-chips-carrot-salad-feta/9036",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1040/presentation_fe883aed-d28d-41f3-a9cc-95fc2293e903.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 lemons",
+    "2 medium carrots",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 whole grain pitas",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp thyme",
+    "½ tsp basil",
+    "½ tsp oregano",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 cloves garlic",
+    "⅓ cup water",
+    "2 tbsp tahini",
+    "¼ tsp cumin",
+    "¼ tsp paprika",
+    "1 tsp pure maple syrup",
+    "¼ tsp salt",
+    "⅛ tsp cinnamon",
+    "⅛ tsp cayenne pepper",
+    "1 tsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "basil, dried",
+    "cinnamon, ground",
+    "cumin, ground",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F and position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus, then cut in half crosswise. Transfer to a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pitas on a flat surface. Holding a knife parallel to the cutting board, cut each pita in half horizontally to separate the two sides; cut or tear the bread into 2-inch pieces and place on a separate baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate zest from the lemons and transfer to a small bowl. Add oil and spices to the bowl and whisk to combine the herb oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon the herb oil over the asparagus and pita. Toss the asparagus and pita with your hands, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the asparagus on the upper rack of the oven and the pita on the rack below. Bake, tossing halfway through, until the asparagus is cooked through and pita chips are crisp, 6-8 minutes. Remove from the oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse the beans. Measure out a ½ cup of beans and set aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the garlic. Add garlic and remaining beans to a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice 1 lemon into the blender. Add water, oil, tahini, and spices, then blend on high for several minutes until smooth. Add more water, one tbsp at a time, if needed, to reach desired consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lemon into a medium bowl. Add maple syrup and spices to the bowl and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim carrot; using a box grater, coarsely grate the carrot and place in the bowl with the lemon dressing. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim cucumber and slice crosswise into ¼-inch-thick pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide hummus between bowls or plates; garnish with reserved beans and drizzle with oil. Arrange the asparagus, pita chips, carrot salad, sliced cucumber, and feta around the hummus. Sprinkle parsley over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.15 kcal",
+    "carbohydrateContent": "63.99 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "43.55 g",
+    "fiberContent": "16.03 g",
+    "proteinContent": "21.55 g",
+    "saturatedFatContent": "9.26 g",
+    "sodiumContent": "715.15 mg",
+    "sugarContent": "8.76 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "6.7 g"
+  }
+}

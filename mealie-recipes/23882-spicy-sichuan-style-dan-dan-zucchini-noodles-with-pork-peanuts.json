@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Sichuan-Style \"Dan Dan\" Zucchini Noodles with Pork & Peanuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-sichuan-style-dan-dan-zucchini-noodles-pork-peanuts/23882",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2684/presentation_63adaf5a-5520-46a8-859a-c013a14b085f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium zucchini squash",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "1 ½ lb lean ground pork",
+    "¼ tsp black pepper",
+    "¼ cup tahini",
+    "3 tbsp water",
+    "2 tbsp soy sauce",
+    "4 tsp rice vinegar",
+    "4 tsp chili-garlic sauce",
+    "2 tsp toasted sesame oil",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini; use a julienne (or regular) peeler to make noodles. Transfer to a large baking sheet pan, drizzle with oil, then season with salt and pepper. Toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated), and roast, tossing halfway through, until zucchini is tender, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut green onions crosswise into thin pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green onion, garlic, pork, salt, and pepper. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and additional garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and roughly chop the leaves. Add half of the cilantro to the bowl with the ginger and garlic. (Reserve remaining cilantro for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tahini, water, soy sauce, vinegar, chili-garlic sauce, and additional oil to the bowl. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add cooked zucchini noodles and sauce to the skillet; stir to combine. Cook, stirring frequently, until sauce is warmed through, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork zucchini noodles between plates or bowls; top with reserved cilantro and peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.39 kcal",
+    "carbohydrateContent": "21.43 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "52.65 g",
+    "fiberContent": "6.98 g",
+    "proteinContent": "41.06 g",
+    "saturatedFatContent": "12.16 g",
+    "sodiumContent": "172.99 mg",
+    "sugarContent": "9.31 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "13.1 g"
+  }
+}

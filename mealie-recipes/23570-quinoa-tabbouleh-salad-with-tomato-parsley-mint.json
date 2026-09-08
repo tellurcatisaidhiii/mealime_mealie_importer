@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Tabbouleh Salad with Tomato, Parsley & Mint",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-tabbouleh-salad-tomato-parsley-mint/23570",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2660/presentation_7f4d58a7-c7b9-4db2-9e54-d2317ca5e22f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "⅔ cup quinoa",
+    "1 ⅓ cup water",
+    "¼ tsp salt",
+    "2 lemons",
+    "2 tomatoes",
+    "2 small bunches Italian (flat-leaf) parsley",
+    "1 small pkg fresh mint",
+    "1 shallot",
+    "3 tbsp extra virgin olive oil",
+    "½ tsp garlic powder",
+    "½ tsp cumin, ground",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa, water, and salt; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the lemon juice along with oil and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the quinoa is done, transfer to a baking sheet pan. Spread out in an even layer and let cool for 5 minutes. Once cool, add to the bowl with the other ingredients and stir to combine the tabbouleh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tabbouleh between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Put your quinoa to good use in this light and herby \"tabbouleh\" salad",
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Middle Eastern",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "233.64 kcal",
+    "carbohydrateContent": "26.51 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "12.57 g",
+    "fiberContent": "4.67 g",
+    "proteinContent": "6.08 g",
+    "saturatedFatContent": "1.71 g",
+    "sodiumContent": "25.9 mg",
+    "sugarContent": "4.92 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "2.15 g"
+  }
+}

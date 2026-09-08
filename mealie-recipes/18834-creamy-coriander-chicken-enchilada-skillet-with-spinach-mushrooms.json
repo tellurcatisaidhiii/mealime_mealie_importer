@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Coriander Chicken \"Enchilada\" Skillet with Spinach & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-coriander-chicken-enchilada-skillet-spinach-mushrooms/18834",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2191/presentation_23852367-bb4f-4846-ac88-14b7d748b410.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp butter, unsalted",
+    "3 tbsp all-purpose flour",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp salt",
+    "1 tsp coriander, ground",
+    "2 tomatoes",
+    "1 lb cremini mushrooms",
+    "2 (5 oz) pkgs baby spinach",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp butter, unsalted",
+    "2 tsp chili powder",
+    "1 ½ tsp salt",
+    "1 tsp cumin, ground",
+    "¼ tsp black pepper",
+    "1 (8 oz) block mozzarella cheese",
+    "½ cup plain Greek yogurt",
+    "4 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a small saucepan over medium-high heat. Once the pan is hot, add butter and swirl to coat the bottom; add flour and cook, whisking constantly, until lightly golden, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly whisk in broth, salt, and coriander. Bring to a boil, then reduce heat and simmer until thickened, 3-4 minutes. Remove sauce from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes; thinly slice mushrooms. Place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the veggies and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add veggies, chicken, and spices. Cook, stirring occasionally, until veggies have softened and chicken is cooked through, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt to the pan with the sauce and whisk until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, slice tortillas into 2-inch long strips. When the chicken is done, add tortillas and sauce to the skillet; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top skillet with cheese and place in the oven; broil until the cheese is melted and bubbly, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide \"enchilada\" skillet between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This \"deconstructed\" enchilada skillet is comfort food at it's best... it's rich, creamy, and full of warm spices that soothe the soul",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.24 kcal",
+    "carbohydrateContent": "37.35 g",
+    "cholesterolContent": "204.06 mg",
+    "fatContent": "33.53 g",
+    "fiberContent": "5.07 g",
+    "proteinContent": "65.69 g",
+    "saturatedFatContent": "17.29 g",
+    "sodiumContent": "744.75 mg",
+    "sugarContent": "8.21 g",
+    "transFatContent": "1.19 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

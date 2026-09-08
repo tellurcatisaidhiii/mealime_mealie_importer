@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil & Mushroom Sloppy Joes with Avocado-Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-mushroom-sloppy-joes-avocado-spinach-salad/12650",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1481/presentation_40b25119-6f9c-4070-a7f5-b280a1c19c1a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup brown lentils",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "½ tsp salt",
+    "1 lb cremini mushrooms",
+    "2 green bell peppers",
+    "1 avocado",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "4 tsp brown sugar",
+    "1 tsp cumin",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp chili powder",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp brown sugar",
+    "⅛ tsp salt",
+    "2 (8 oz) cans tomato sauce",
+    "4 whole grain buns or rolls",
+    "1 cup brown lentils, dried",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse lentils under cold water; drain and transfer to a medium saucepan. Add broth and salt, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic; transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop mushrooms. Trim, seed, and roughly chop peppers. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vegetables, sugar, and spices to the skillet; stir to combine. Cook, stirring occasionally, until the vegetables are tender-crisp, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, sugar, and salt in the bowl used for the veggies. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce to the skillet, stir to combine, and bring to a simmer. Once simmering, reduce heat to medium-low, and continue to cook, stirring occasionally, until the vegetables are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocado. Slice thinly while still in skin, then scoop out into the bowl with the dressing. Add spinach and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are tender, drain, and add to the skillet with the vegetables; stir to combine the sloppy joe mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the bottom half of a bun on each plate. Top with sloppy joe mix and close with top half of the bun. Divide salad between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.38 kcal",
+    "carbohydrateContent": "80.29 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.96 g",
+    "fiberContent": "16.47 g",
+    "proteinContent": "28.55 g",
+    "saturatedFatContent": "3.55 g",
+    "sodiumContent": "320.19 mg",
+    "sugarContent": "21.43 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "3.94 g"
+  }
+}

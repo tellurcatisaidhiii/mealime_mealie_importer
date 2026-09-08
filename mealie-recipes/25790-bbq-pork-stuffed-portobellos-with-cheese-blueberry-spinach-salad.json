@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Pork Stuffed Portobellos with Cheese & Blueberry-Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-pork-stuffed-portobellos-cheese-blueberry-spinach-salad/25790",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2910/presentation_75ed6b5e-6526-4a08-844e-ff912ce3140c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 caps portobello mushrooms",
+    "1 (5 oz) pkg baby spinach",
+    "1 (6 oz) pkg blueberries",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb lean ground pork",
+    "⅔ cup barbecue sauce",
+    "1 cup shredded cheese, Italian blend",
+    "¼ cup honey mustard dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems from portobello mushrooms and carefully scrape out the gills. Transfer to a baking sheet pan, rub with oil, and season with spices on both sides; arrange cap-side up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven and broil until starting to soften, about 6 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add pork and cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add barbecue sauce, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using tongs, carefully flip the mushrooms, cap-side down. Fill with BBQ pork and top with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to broil until the mushrooms are soft and cheese is melted, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place spinach, blueberries, and dressing in a medium bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed mushrooms and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Stuffed mushrooms are always a good move; we amp them up with BBQ pork!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.68 kcal",
+    "carbohydrateContent": "39.56 g",
+    "cholesterolContent": "138.13 mg",
+    "fatContent": "42.35 g",
+    "fiberContent": "4.63 g",
+    "proteinContent": "42.62 g",
+    "saturatedFatContent": "12.81 g",
+    "sodiumContent": "899.35 mg",
+    "sugarContent": "26.9 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "7.8 g"
+  }
+}

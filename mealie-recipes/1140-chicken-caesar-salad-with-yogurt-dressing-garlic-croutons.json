@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Caesar Salad with Yogurt Dressing & Garlic Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-caesar-salad-yogurt-dressing-garlic-croutons/1140",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/67/presentation_7a5a4ab8-a435-45ef-8fb1-c80d26c4c415.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 whole grain buns or rolls",
+    "8 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp parsley flakes",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb boneless skinless chicken breasts",
+    "2 tbsp virgin coconut oil",
+    "2 heads romaine lettuce",
+    "2 oz Parmesan cheese",
+    "½ cup plain Greek yogurt",
+    "½ lemon",
+    "1 tsp Dijon mustard",
+    "1 tsp Worcestershire sauce",
+    "1 lb chicken breasts, boneless skinless"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube bread and transfer to a sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and press or mince garlic. Drizzle bread with oil and sprinkle with ¾ of the garlic (save the rest for dressing), parsley flakes, salt, and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until golden brown and crispy, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until browned and cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together remaining garlic, 4 tbsp of the grated Parmesan (save the rest for garnishing), yogurt, lemon juice, oil, Dijon, Worcestershire, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining ½ lemon into wedges. Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of lettuce on a plate and top with chicken and croutons. Drizzle with dressing, sprinkle with remaining Parmesan, and serve with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "481.74 kcal",
+    "carbohydrateContent": "24.26 g",
+    "cholesterolContent": "93.95 mg",
+    "fatContent": "25.75 g",
+    "fiberContent": "8.37 g",
+    "proteinContent": "40.9 g",
+    "saturatedFatContent": "10.7 g",
+    "sodiumContent": "205.47 mg",
+    "sugarContent": "7.53 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "2.78 g"
+  }
+}

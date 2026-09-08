@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Teriyaki Chicken with Bok Choy, Cashews & Coconut Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/teriyaki-chicken-bok-choy-cashews-coconut-rice/4660",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/690/presentation_6e4a4900-09ab-493c-8da9-e9d44477cd04.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (13.5 fl oz) can coconut milk",
+    "⅔ cup water",
+    "½ tsp salt",
+    "1 cup basmati rice",
+    "6 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "2 tsp cornstarch",
+    "2 tbsp water",
+    "2 tbsp soy sauce",
+    "2 tbsp honey",
+    "1 lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp virgin coconut oil",
+    "16 baby bok choy",
+    "¼ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over high heat. Add coconut milk, water, and salt and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir in the rice, and reduce the heat to low. Cover and cook until the rice is tender and all liquid has been absorbed, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, create a slurry by whisking together water and cornstarch until smooth. Add soy sauce, honey, and the minced garlic and ginger to make the teriyaki sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom. Add the chicken and cook until browned and cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bok choy, trim ends, and chop into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bok choy to the skillet; cook, tossing frequently, until the bok choy is wilted and tender, 2-4 minutes. Add the teriyaki sauce. Cook, stirring often, until the sauce is slightly thickened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice between bowls, top with the stir fry, and sprinkle with cashews. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.54 kcal",
+    "carbohydrateContent": "67.58 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "32.62 g",
+    "fiberContent": "6.54 g",
+    "proteinContent": "39.57 g",
+    "saturatedFatContent": "23.16 g",
+    "sodiumContent": "362.54 mg",
+    "sugarContent": "19 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.01 g"
+  }
+}

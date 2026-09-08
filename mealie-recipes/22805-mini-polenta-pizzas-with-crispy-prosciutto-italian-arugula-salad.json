@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mini Polenta Pizzas with Crispy Prosciutto & Italian Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mini-polenta-pizzas-crispy-prosciutto-italian-arugula-salad/22805",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2574/presentation_7232acdc-598c-43a8-bb65-7c461db92097.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "2 (8 oz) cans tomato sauce",
+    "1 tsp Italian seasoning",
+    "¼ tsp crushed red pepper",
+    "12 slices prosciutto",
+    "1 cup shredded cheese, Italian blend",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 (12 oz) jar roasted red bell peppers",
+    "½ cup Kalamata olives, pitted",
+    "1 (5 oz) pkg baby arugula",
+    "⅓ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice polenta crosswise into ½-inch thick rounds. Transfer to the baking sheet, arranging the slices in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place polenta in the oven (it doesn't have to be fully heated) while you prepare the toppings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tomato sauce, Italian seasoning, and crushed red pepper in a medium bowl; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop or tear prosciutto into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Spoon sauce over the polenta slices, then top with cheese and prosciutto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and bake until polenta pizzas are warmed through and cheese is melted, 5-6 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and roughly chop artichokes. Place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop roasted red peppers and olives. Add both to the bowl with the artichokes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula (skip if it came pre-washed). Add to the bowl, along with the dressing, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizzas and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Remember bagel bites? This mini polenta pizzas carry the same joyeux de vivre",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "553.63 kcal",
+    "carbohydrateContent": "62.18 g",
+    "cholesterolContent": "47.89 mg",
+    "fatContent": "24.68 g",
+    "fiberContent": "7.92 g",
+    "proteinContent": "23.53 g",
+    "saturatedFatContent": "6.55 g",
+    "sodiumContent": "2617.17 mg",
+    "sugarContent": "12.6 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "3.26 g"
+  }
+}

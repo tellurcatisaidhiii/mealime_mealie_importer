@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Sausages with Sautéed Apples & Potato Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-sausages-sauteed-apples-potato-mash/4304",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/635/presentation_ece44e0a-1abe-4cea-aa90-bf7e8a0b67fd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "4 Granny Smith apples",
+    "6 pork sausages",
+    "1 tbsp extra virgin olive oil",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the potatoes, then halve lengthwise and crosswise; transfer the quarters to a small saucepan. Cover with hot water (from the tap) by about 1 inch and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sausages on a plate and rub with a little olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the sausages. Cook, turning occasionally, until the sausages are browned and cooked through, 10 to 15 minutes. Once done, transfer to a plate and cover with foil to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples lengthwise, then cut out the core and stem from each section; cut each quarter lengthwise into 4 thin wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, reduce the heat to medium and cook until the potatoes are tender when pierced with a knife, 8 to 12 minutes. Once done, reserve about 1 cup of liquid and drain the rest. Cover the saucepan to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sausages have been transferred, add the apples to the skillet. Cook, stirring frequently, until they are lightly browned and softened, 4 to 6 minutes. Once done, remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the reserved liquid, butter, salt, and pepper to the potatoes; mash with a potato masher until smooth. Add more liquid to thin out the mash if needed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the mashed potatoes, sautéed apples, and sausages between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "785.4 kcal",
+    "carbohydrateContent": "58.69 g",
+    "cholesterolContent": "129.91 mg",
+    "fatContent": "48.37 g",
+    "fiberContent": "9.52 g",
+    "proteinContent": "30.65 g",
+    "saturatedFatContent": "16.71 g",
+    "sodiumContent": "1059.45 mg",
+    "sugarContent": "21.36 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "5.85 g"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Tilapia with Green Onion Miso Sauce, Pickled Veggies & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-tilapia-green-onion-miso-sauce-pickled-veggies-rice/25664",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2898/presentation_d9327595-304d-48e3-95c3-41c44a279bce.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "⅓ cup rice vinegar",
+    "4 tsp brown sugar",
+    "½ tsp salt",
+    "2 bunches radish",
+    "1 (10 oz) bag shredded carrots",
+    "1 ½ lb tilapia fillet",
+    "2 tbsp butter, unsalted",
+    "1 small bunch green onions (scallions)",
+    "¼ cup water",
+    "2 tbsp miso paste, white",
+    "¼ cup butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, sugar, and salt in a medium bowl. Stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and thinly slice radishes. Add to the bowl with the pickling liquid along with the carrots; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the tilapia dry with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the tilapia and cook, flipping once, until fish is crispy and easily flakes with a fork, about 6 minutes. Remove to a plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and cut green onions crosswise into thin pieces. Place in a small bowl along with water and miso paste. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add more butter, and swirl to coat the bottom. Add sauce and cook, stirring constantly, until thickened and fragrant, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, tilapia, and pickled veggies between plates or bowls; top fish with the sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "578.82 kcal",
+    "carbohydrateContent": "55.95 g",
+    "cholesterolContent": "131.46 mg",
+    "fatContent": "21.49 g",
+    "fiberContent": "5.46 g",
+    "proteinContent": "40.5 g",
+    "saturatedFatContent": "12.31 g",
+    "sodiumContent": "474.67 mg",
+    "sugarContent": "11.11 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "1.72 g"
+  }
+}

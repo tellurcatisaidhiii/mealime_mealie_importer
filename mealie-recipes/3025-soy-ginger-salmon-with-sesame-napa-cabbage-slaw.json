@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Soy-Ginger Salmon with Sesame Napa Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/soy-ginger-salmon-sesame-napa-cabbage-slaw/3025",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/392/presentation_3f0e46de-2453-4218-b60b-fa02ee094635.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "4 medium carrots",
+    "2 limes",
+    "2 (1 inch) pieces ginger root",
+    "2 tbsp soy sauce",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb salmon fillets",
+    "2 tbsp sesame seeds",
+    "2 tbsp toasted sesame oil",
+    "2 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the ginger; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the lime juice (save the rest for the salad), soy sauce, and olive oil to the ginger; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon, skin-side-up, in the sauce. Set the bowl aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is warm, measure out the sesame seeds and add to the skillet. Cook, stirring frequently, until they are golden brown, 2 to 3 minutes. Once done, transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon, skin-side down, in the skillet; cook for 3 to 4 minutes on one side, then flip and pour in the remaining sauce. Continue to cook until the flesh is opaque, another 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine the remaining lime juice, olive oil, sesame oil, soy sauce, and honey in a large bowl; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the cabbage lengthwise, then cut out and discard the core; thinly slice crosswise and add to the large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends and peel the carrots; discard the trimmings and coarsely grate the carrots. Add to the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss the salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the salad on a plate and place the salmon on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.94 kcal",
+    "carbohydrateContent": "19.36 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "40.73 g",
+    "fiberContent": "5.07 g",
+    "proteinContent": "42.44 g",
+    "saturatedFatContent": "6.47 g",
+    "sodiumContent": "143.71 mg",
+    "sugarContent": "9.27 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "9.83 g"
+  }
+}

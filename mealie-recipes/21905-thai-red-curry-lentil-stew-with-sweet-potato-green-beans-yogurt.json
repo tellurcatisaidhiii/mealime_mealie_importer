@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Red Curry Lentil Stew with Sweet Potato, Green Beans & Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-red-curry-lentil-stew-sweet-potato-green-beans-yogurt/21905",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2496/presentation_9f93ed6c-6f0b-4f74-8633-4c96a9dc29f5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "1 lb green beans",
+    "2 medium zucchini squash",
+    "1 lime",
+    "2 cup water",
+    "1 (13.5 fl oz) can coconut milk",
+    "¼ cup Thai curry paste, red",
+    "2 (15 oz) cans lentils",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice sweet potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place water, coconut milk, and curry paste in a large pot. Stir to combine the broth and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is simmering, add sweet potato and cook, stirring occasionally, until softened, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut green beans crosswise into 1-inch pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse lentils; add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sweet potato is tender, add veggies, lentils, salt, and pepper to the pot. Stir to combine the stew and return to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, cover the stew with a lid and continue to cook, stirring occasionally, until veggies are fork-tender, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide stew between bowls and top with yogurt. Serve with lime wedges on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.54 kcal",
+    "carbohydrateContent": "83.57 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "21.15 g",
+    "fiberContent": "20.2 g",
+    "proteinContent": "25.22 g",
+    "saturatedFatContent": "17.84 g",
+    "sodiumContent": "865.59 mg",
+    "sugarContent": "21.94 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "0.69 g"
+  }
+}

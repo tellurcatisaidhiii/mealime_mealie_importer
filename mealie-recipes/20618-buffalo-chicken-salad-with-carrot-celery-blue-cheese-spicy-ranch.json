@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Buffalo Chicken Salad with Carrot, Celery, Blue Cheese & Spicy Ranch",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/buffalo-chicken-salad-carrot-celery-blue-cheese-spicy-ranch/20618",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2373/presentation_55f1c30b-d4bf-4aef-80f1-6fc6f84ea551.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 sticks celery",
+    "1 avocado",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "⅔ cup ranch dressing",
+    "2 tbsp hot sauce",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "1 (10 oz) bag shredded carrots",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing, hot sauce, salt, and pepper to the bowl with the parsley; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery crosswise; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and shredded carrots to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and sprinkle with blue cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Comfort food comes in all shapes and sizes and sometimes even salad's",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "622.93 kcal",
+    "carbohydrateContent": "18.12 g",
+    "cholesterolContent": "180.74 mg",
+    "fatContent": "42.47 g",
+    "fiberContent": "7.61 g",
+    "proteinContent": "45.6 g",
+    "saturatedFatContent": "11.34 g",
+    "sodiumContent": "1121.32 mg",
+    "sugarContent": "6.87 g",
+    "transFatContent": "0.27 g",
+    "unsaturatedFatContent": "13.01 g"
+  }
+}

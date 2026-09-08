@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chop with Italian Seasoned Brussels Sprouts & Butternut Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chop-italian-seasoned-brussels-sprouts-butternut-squash/23450",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2649/presentation_b6a90614-6977-4b55-ac44-a2c25fbcd86e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb Brussels sprouts",
+    "4 cup frozen butternut squash, pieces",
+    "¼ cup Italian salad dressing",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, bone-in",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve Brussels sprouts lengthwise. Transfer to a large baking sheet pan along with the butternut squash. Drizzle veggies with dressing and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies are fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and chops between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This proves that \"simple\" doesn't have to = \"bland\"!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "589.19 kcal",
+    "carbohydrateContent": "33.39 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "30.72 g",
+    "fiberContent": "7.82 g",
+    "proteinContent": "49.11 g",
+    "saturatedFatContent": "6.07 g",
+    "sodiumContent": "309.25 mg",
+    "sugarContent": "12.08 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "4.32 g"
+  }
+}

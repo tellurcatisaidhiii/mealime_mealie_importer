@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tortilla Chip-Crusted Chicken Salad with Tomatoes, Cheese & Ranch",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tortilla-chip-crusted-chicken-salad-tomatoes-cheese-ranch/24326",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2715/presentation_0e3ecb6c-4a11-4d69-a5e2-9dcc4ba50290.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "4 oz tortilla chips",
+    "3 tbsp taco seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp mayonnaise",
+    "2 tomatoes",
+    "4 hearts romaine hearts",
+    "1 cup shredded cheese, Mexican blend",
+    "½ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Line a baking sheet pan with aluminum foil and coat with a thin layer of oil; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortilla chips in a medium bowl and crush with the back of a spoon to create coarse crumbs. Add spices and stir to combine the coating."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over both sides of the cutlets, then dredge in the coating, pressing gently to adhere. Transfer cutlets to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, flipping chicken halfway through, until golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry tomatoes. Using a clean cutting board, medium dice, and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop (or tear) lettuce into bite-sized pieces. Add to the bowl with the tomato, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, slice into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls, then top with cheese and chicken. Drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Say goodbye to boring salads and hello to this crispy tortilla chip-crusted chicken salad that will make your taste buds do the happy dance!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.82 kcal",
+    "carbohydrateContent": "31.75 g",
+    "cholesterolContent": "163.03 mg",
+    "fatContent": "40.62 g",
+    "fiberContent": "5.41 g",
+    "proteinContent": "49.43 g",
+    "saturatedFatContent": "9.87 g",
+    "sodiumContent": "1128.3 mg",
+    "sugarContent": "5.94 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "15.07 g"
+  }
+}

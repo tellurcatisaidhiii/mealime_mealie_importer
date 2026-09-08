@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "NY Steak with Herbed Polenta Fries & Tomato Bell Pepper-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ny-steak-herbed-polenta-fries-tomato-bell-pepper-arugula-salad/20774",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2385/presentation_f984a991-5634-4e9c-bbb5-a0b7ce0f7158.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 pint grape tomatoes",
+    "1 yellow bell pepper",
+    "1 (5 oz) pkg baby arugula",
+    "¼ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 475°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve each tube of polenta crosswise, then cut each half lengthwise into ½-inch thick \"fries.\" Transfer to a large baking sheet pan, spreading the fries out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle fries with oil and season with spices; carefully toss to coat, then spread out on the baking sheet so that none of the fries are touching."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, flipping fries halfway through, until golden brown and slightly crisp on the outside, 30-35 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the fries have about 12 minutes left of cooking, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell pepper crosswise, then slice into thin strips; add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl, along with the dressing, and toss to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak, polenta fries, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Simple and delicious. These crispy oven baked polenta fries pair perfectly with a juicy NY steak",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.51 kcal",
+    "carbohydrateContent": "46.45 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "34.52 g",
+    "fiberContent": "4.44 g",
+    "proteinContent": "40.47 g",
+    "saturatedFatContent": "11.13 g",
+    "sodiumContent": "953.79 mg",
+    "sugarContent": "5.79 g",
+    "transFatContent": "1.38 g",
+    "unsaturatedFatContent": "3.67 g"
+  }
+}

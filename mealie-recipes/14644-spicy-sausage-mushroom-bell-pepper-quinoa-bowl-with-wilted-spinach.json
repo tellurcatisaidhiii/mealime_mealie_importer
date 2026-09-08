@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Sausage, Mushroom & Bell Pepper Quinoa Bowl with Wilted Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-sausage-mushroom-bell-pepper-quinoa-bowl-wilted-spinach/14644",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1709/presentation_9ffc62e2-ecef-44cd-8cf1-b79aaa493b48.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 lb cremini mushrooms",
+    "2 jalapeño peppers",
+    "2 orange bell peppers",
+    "1 (5 oz) pkg baby spinach",
+    "4 pork sausages",
+    "4 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "2 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, slice the sausages crosswise into ½-inch thick rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add sausage and cook, stirring occasionally, until starting to brown, about 4 minutes. Use a slotted spoon to transfer the sausage to a plate (the sausage will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince garlic; peel and medium dice onion. Add both to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium-high heat; add veggies and Italian seasoning. Cook, stirring occasionally, until the mushrooms have softened, about 6 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and place in the reserved bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl with the jalapeño."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add jalapeño, bell pepper, browned sausage, salt, and pepper to the skillet; cook, stirring occasionally, until the bell pepper starts to soften and sausage is cooked through, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa, sausage, and veggies between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This hearty quinoa bowl is perfect for weekly meal prep or prepped for a weekend camping trip!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "591.7 kcal",
+    "carbohydrateContent": "42.69 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "34.18 g",
+    "fiberContent": "5.94 g",
+    "proteinContent": "31.17 g",
+    "saturatedFatContent": "9.57 g",
+    "sodiumContent": "759.65 mg",
+    "sugarContent": "9.46 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "5.57 g"
+  }
+}

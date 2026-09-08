@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Arugula, Mushroom & Quinoa Salad with Lemon-Chive Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/arugula-mushroom-quinoa-salad-lemon-chive-vinaigrette/1543",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/106/presentation_e14032ef-6168-4f56-892a-58a24d44d9b5.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 cloves garlic",
+    "1 small pkg chives",
+    "juice of 1 lemon",
+    "6 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (5 oz) pkg baby arugula",
+    "2 lb cremini mushrooms",
+    "1 tbsp extra virgin olive oil",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash and mince chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together the garlic, ½ of the chives, lemon juice, olive oil, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Transfer to a large bowl. Add the remaining minced chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add pine nuts and, stirring constantly, cook until golden brown, 1-2 minutes. Transfer to a small bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add mushrooms and season with salt and pepper. Stirring occasionally, cook until just tender, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa and fluff with a fork. Add quinoa, mushrooms, and pine nuts to bowl with arugula. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "599.16 kcal",
+    "carbohydrateContent": "43.87 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "42.85 g",
+    "fiberContent": "5.87 g",
+    "proteinContent": "17.81 g",
+    "saturatedFatContent": "5.22 g",
+    "sodiumContent": "64.5 mg",
+    "sugarContent": "8.45 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "10.43 g"
+  }
+}

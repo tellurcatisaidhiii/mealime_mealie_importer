@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Turkey Meatballs with Roasted Apples, Plums & Basil Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-turkey-meatballs-roasted-apples-plums-basil-yogurt/30785",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3450/presentation_cdff7e6c-6639-4818-ad85-a730f5dabd57.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp extra virgin olive oil",
+    "4 plums",
+    "4 Gala apples",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb ground turkey",
+    "⅔ cup panko bread crumbs",
+    "2 eggs",
+    "1 tsp salt",
+    "½ tsp crushed red pepper",
+    "1 cup plain Greek yogurt",
+    "¼ cup mayonnaise",
+    "2 tbsp water",
+    "½ tsp garlic powder",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat one half of a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve plums lengthwise (around the pit); twist halves to separate, then remove and discard pits. Cut each half into ½-inch thick slices. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and slice apples into ¼-inch thick wedges. Add to the bowl with the plums."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ¼-inch thick strips. Add to the bowl along with oil, salt, and pepper, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer fruit and onions to the unoiled half of the baking sheet and spread out in an even layer. Set aside. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Divide between the reserved medium bowl and a small bowl. (Set small bowl aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add turkey, bread crumbs, eggs, and spices to the medium bowl with the basil. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the turkey mixture into rounded meatballs. Arrange on the oiled half of the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and bake, tossing fruit and turning meatballs halfway, until meatballs are cooked through and fruit is fork-tender, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add yogurt, mayo, water, and spices to the small bowl with the basil. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide yogurt and roasted fruit between plates; top yogurt with meatballs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.15 kcal",
+    "carbohydrateContent": "47.25 g",
+    "cholesterolContent": "211.41 mg",
+    "fatContent": "35.85 g",
+    "fiberContent": "6.75 g",
+    "proteinContent": "45.64 g",
+    "saturatedFatContent": "7.34 g",
+    "sodiumContent": "260.77 mg",
+    "sugarContent": "30.52 g",
+    "transFatContent": "0.27 g",
+    "unsaturatedFatContent": "11.84 g"
+  }
+}

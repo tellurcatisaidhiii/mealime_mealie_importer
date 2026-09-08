@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon, Tzatziki, Poppy Seed & Caper Flatbread with Mixed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-tzatziki-poppy-seed-caper-flatbread-mixed-salad/26318",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2956/presentation_e4484bc0-9f4e-416a-8512-a30dfefcd365.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 flatbreads or naan",
+    "1 shallot",
+    "⅓ cup French vinaigrette",
+    "1 bunch radish",
+    "2 (4 oz) pkgs smoked salmon",
+    "1 cup tzatziki sauce",
+    "2 tbsp capers",
+    "1 tsp poppy seeds",
+    "1 (5 oz) pkg spring mix (mixed greens)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange flatbreads on a large baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until slightly crispy, 8-10 minutes. Remove from oven and set aside to cool slightly, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallot. Place in a medium bowl along with the vinaigrette."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and thinly slice radishes. Add to the bowl with the vinaigrette and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the flatbreads have cooled slightly, spread tzatziki over the surface. Top with smoked salmon, capers, and poppy seeds. Slice flatbreads into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mixed greens (skip this step if they came pre-washed). Add to the bowl with the vinaigrette and radishes, then toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide flatbread and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "The classic flavors of smoked salmon & cream cheese are brought to you in this convenient flatbread",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.11 kcal",
+    "carbohydrateContent": "60.5 g",
+    "cholesterolContent": "54.51 mg",
+    "fatContent": "31.97 g",
+    "fiberContent": "4.27 g",
+    "proteinContent": "25.58 g",
+    "saturatedFatContent": "11.09 g",
+    "sodiumContent": "1984.82 mg",
+    "sugarContent": "6.17 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "2.24 g"
+  }
+}

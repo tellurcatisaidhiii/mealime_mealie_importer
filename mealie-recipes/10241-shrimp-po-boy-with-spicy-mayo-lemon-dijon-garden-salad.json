@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Po'Boy with Spicy Mayo & Lemon-Dijon Garden Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-poboy-spicy-mayo-lemon-dijon-garden-salad/10241",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1186/presentation_224dc528-4499-44b7-a5ec-3c535b0f4815.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 lemons",
+    "2 heads butter (Boston) lettuce",
+    "2 medium carrots",
+    "2 tomatoes",
+    "2 cloves garlic",
+    "¼ cup mayonnaise",
+    "2 tsp chili-garlic sauce",
+    "½ tsp salt",
+    "¼ cup panko bread crumbs",
+    "2 tbsp all-purpose flour",
+    "½ tsp paprika",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "½ tsp Dijon mustard",
+    "½ tsp honey",
+    "½ tsp thyme",
+    "¼ tsp black pepper",
+    "4 whole grain buns or rolls",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into the bowl with the garlic. Add mayonnaise, chili-garlic sauce, and salt; whisk to combine and set the spicy mayo aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine bread crumbs, flour, and spices. Add shrimp and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add shrimp to the skillet; cook until opaque, 1-2 minutes per side. Once done, transfer to a paper-towel lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the remaining lemon into a large bowl. Add oil, vinegar, Dijon, honey, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves. Set aside 2 large leaves per sandwich; chop or tear remaining leaves into bite-sized pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim carrots and peel into thin noodle-like sticks using a julienne (or regular) peeler. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice one tomato and set aside for the sandwiches. Small dice the remaining tomato and add to the salad bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bottom half of a bun on each plate. Layer with lettuce, shrimp, tomato, and spicy mayo; close with top half of the bun. Serve salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.79 kcal",
+    "carbohydrateContent": "36.79 g",
+    "cholesterolContent": "223.46 mg",
+    "fatContent": "42.65 g",
+    "fiberContent": "6.21 g",
+    "proteinContent": "32.16 g",
+    "saturatedFatContent": "6.49 g",
+    "sodiumContent": "1255.42 mg",
+    "sugarContent": "10.34 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "11.06 g"
+  }
+}

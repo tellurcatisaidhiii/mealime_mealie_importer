@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Taco Stuffed Tomatoes with Cheddar, Lettuce & Greek Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-taco-stuffed-tomatoes-cheddar-lettuce-greek-yogurt/12626",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1478/presentation_3048c584-7783-442c-8959-296c9fd3c17d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "4 tsp chili powder",
+    "1 tsp salt",
+    "1 tsp cumin, ground",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "8 tomatoes",
+    "½ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "1 head butter (Boston) lettuce",
+    "¼ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the skillet; cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground beef and spices to the skillet; cook, breaking apart with a spoon, until crumbly and cooked through, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry tomatoes. Slicing from the top down, cut tomatoes into wedges, being careful to not cut completely through to the bottom; sprinkle with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Stack leaves, one on top of the other, halve lengthwise, then chop crosswise into thin (shred-like) strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tomatoes between plates. Stuff with beef and top with cheese, lettuce, and yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "607.24 kcal",
+    "carbohydrateContent": "17.07 g",
+    "cholesterolContent": "145.37 mg",
+    "fatContent": "40.87 g",
+    "fiberContent": "5.01 g",
+    "proteinContent": "43.76 g",
+    "saturatedFatContent": "16.04 g",
+    "sodiumContent": "318.77 mg",
+    "sugarContent": "8.86 g",
+    "transFatContent": "1.81 g",
+    "unsaturatedFatContent": "2.12 g"
+  }
+}

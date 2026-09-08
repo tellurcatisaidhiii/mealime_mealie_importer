@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Kale & Cauliflower Skillet with Melty Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-kale-cauliflower-skillet-melty-mozzarella/20139",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2308/presentation_df7e82c4-eb5f-4d80-97f5-a30b5d328e55.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 bunch kale",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "½ (8 oz) block cream cheese",
+    "1 (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and separate cauliflower into bite-sized florets; cut stems into smaller pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic; add to the bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add cauliflower, garlic, and spices. Cook, stirring occasionally, until the cauliflower has softened, 6-7 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, cut into bite-sized pieces, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Return cooked veggies to the bowl and set aside. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom; add chicken and cook, stirring occasionally, until golden brown and cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return veggies to the skillet and add cream cheese; cook, stirring occasionally, until cream cheese is melted and everything is warmed through, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top skillet with mozzarella and place in the oven; broil until the cheese is melted and bubbly, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggie skillet between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "The kind of dish that hardly makes it to the table because the whole family is stealing little bites...",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.86 kcal",
+    "carbohydrateContent": "14.87 g",
+    "cholesterolContent": "286.68 mg",
+    "fatContent": "41.67 g",
+    "fiberContent": "3.92 g",
+    "proteinContent": "63.2 g",
+    "saturatedFatContent": "17.18 g",
+    "sodiumContent": "722.67 mg",
+    "sugarContent": "4.93 g",
+    "transFatContent": "0.7 g",
+    "unsaturatedFatContent": "4.14 g"
+  }
+}

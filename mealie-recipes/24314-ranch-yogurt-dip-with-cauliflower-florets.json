@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ranch Yogurt Dip with Cauliflower Florets",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ranch-yogurt-dip-cauliflower-florets/24314",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2714/presentation_dc9d3b61-1ad7-451a-9487-f9c8ef05cc27.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "1 small pkg chives",
+    "1 lime",
+    "⅔ cup plain Greek yogurt",
+    "¼ cup mayonnaise",
+    "1 tsp parsley flakes",
+    "½ tsp dill, dried",
+    "½ tsp garlic powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (10 oz) bags cauliflower florets"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and mince chives. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lime into the bowl with the chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, mayo, and spices to the bowl; whisk to combine the ranch dip."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide dip and cauliflower florets between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Looking for a delicious and healthy snack? Look no further than our Ranch Yogurt Dip with Cauliflower Florets! This dip is creamy, flavorful, and packed with protein making it the perfect choice for a midday pick-me-up",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "168.81 kcal",
+    "carbohydrateContent": "10.62 g",
+    "cholesterolContent": "11.18 mg",
+    "fatContent": "11.95 g",
+    "fiberContent": "3.19 g",
+    "proteinContent": "7.46 g",
+    "saturatedFatContent": "2.06 g",
+    "sodiumContent": "89.52 mg",
+    "sugarContent": "4.66 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.5 g"
+  }
+}

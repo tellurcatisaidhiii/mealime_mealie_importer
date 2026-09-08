@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Beef, Kale & Carrot Stir Fry with Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-beef-kale-carrot-stir-fry-cauliflower-rice/2937",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/377/presentation_113e11e2-292e-4760-9e15-cccef61c8168.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium heads cauliflower",
+    "2 medium carrots",
+    "2 bunches kale",
+    "1 small bunch green onions",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb lean ground beef",
+    "4 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower heads into quarters, then trim off and discard the leaves and thick stems. Using a box grater or food processor, coarsely grate the cauliflower and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the grated cauliflower to the skillet and season with salt; cook, stirring occasionally, until tender, 6 to 8 minutes. Once done, return back to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower cooks, fold the kale leaves in half lengthwise and slice off the stems. Roughly chop the leaves and transfer to a large bowl. Cut the stems into ½-inch pieces and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends and peel the carrots; julienne or coarsely grate the carrots and add to the bowl of kale stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the ginger; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; chop the onions on an angle into ¼-inch pieces. Add all the white parts and about ½ of the greens to the other vegetables and transfer the rest to a small bowl for later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cauliflower has been transferred, increase the heat to medium and add more coconut oil to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef and cook, breaking the meat apart with a spoon, until the beef is browned, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale stems, carrots, garlic, and ginger; cook, stirring regularly, until the vegetables soften, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the kale leaves and drizzle with soy sauce and rice vinegar; continue to cook, stirring occasionally, until the kale is wilted, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the cauliflower rice between four bowls (or two bowls and two lunch containers), top with the stir fry, and sprinkle with the remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "573.96 kcal",
+    "carbohydrateContent": "29.3 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "33.96 g",
+    "fiberContent": "9.22 g",
+    "proteinContent": "42.26 g",
+    "saturatedFatContent": "16.11 g",
+    "sodiumContent": "261.89 mg",
+    "sugarContent": "8.64 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.33 g"
+  }
+}

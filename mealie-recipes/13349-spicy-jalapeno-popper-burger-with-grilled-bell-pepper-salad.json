@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy \"Jalapeño Popper\" Burger with Grilled Bell Pepper Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-jalapeno-popper-burger-grilled-bell-pepper-salad/13349",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1575/presentation_c71f1c71-4802-4c36-83bd-861d4507b43e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 jalapeño peppers",
+    "1 yellow bell pepper",
+    "1 head butter (Boston) lettuce",
+    "2 tomatoes",
+    "½ (8 oz) block mozzarella cheese",
+    "1 ½ lb lean ground beef",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "¼ tsp cumin, ground",
+    "1 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 tsp red wine vinegar",
+    "1 tsp Dijon mustard",
+    "⅛ tsp black pepper",
+    "4 whole grain buns or rolls",
+    "2 tbsp ketchup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and place in a medium bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese into the bowl with the jalapeño. Add ground beef and spices; mix with your hands until well combined. Form into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, quarter, trim, and seed bell pepper. Place in another medium bowl, drizzle with oil, and sprinkle with salt; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add bell pepper and cook, turning occasionally, until charred and fork-tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, salt, and pepper in the bowl used for the peppers. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are done, transfer to a cutting board to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place burger patties on the grill pan and cook, undisturbed, for 5 minutes; flip patties, and grill an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the peppers are cool enough to handle, roughly chop and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves. Set aside 1 leaf per burger and chop or tear remaining leaves into bite-sized pieces; add chopped lettuce to the bowl with the peppers and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If desired, place buns, cut-side down, on the grill pan to toast, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of a bun on each plate, spread with ketchup, then top with burgers, lettuce, and tomato slices. Close with the top half of the bun and serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Because our lives could use a little bit of spicing up right now...",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "645.75 kcal",
+    "carbohydrateContent": "26.77 g",
+    "cholesterolContent": "138.08 mg",
+    "fatContent": "39.43 g",
+    "fiberContent": "4.74 g",
+    "proteinContent": "45.2 g",
+    "saturatedFatContent": "14.62 g",
+    "sodiumContent": "569.52 mg",
+    "sugarContent": "10.12 g",
+    "transFatContent": "1.98 g",
+    "unsaturatedFatContent": "2.62 g"
+  }
+}

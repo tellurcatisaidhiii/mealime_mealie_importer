@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Thyme Chicken with Sweet Potato-Beet Mash & Dijon Kale Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-thyme-chicken-sweet-potato-beet-mash-dijon-kale-salad/14734",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1718/presentation_46e7493a-31d3-475b-9761-079a3f7c1c0a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium beets",
+    "1 lb sweet potato",
+    "2 lemons",
+    "1 bunch kale",
+    "4 tsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 shallots",
+    "1 tsp thyme, dried",
+    "1 (8 oz) block cream cheese",
+    "¼ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and trim beets. Medium dice, transfer to a large pot, and cover with hot water (from the tap). Cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the remaining fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice sweet potatoes; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, reduce to a simmer and cook until beets are starting to soften, about 10 minutes. Add sweet potatoes and cook until veggies are soft, 10-12 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beets are cooking, juice lemons into another medium bowl. Add oil, Dijon, salt, and pepper; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cutlets to the skillet and pan-fry until cooked through and golden brown, 3-4 minutes per side. Remove to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and add to the bowl with the dressing; toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet (with cooking juices), to medium heat; add garlic, shallot, and thyme. Cook, stirring occasionally, until shallot has softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the shallot is cooking, cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese and water to the skillet; stir until melted and combined, 1-2 minutes (if needed, add additional water, 1 tablespoon at a time, to reach a saucy consistency). Return chicken to the skillet, along with any accumulated juices; stir to combine the chicken and sauce. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beet and sweet potato are ready, drain in a colander and return to the pot; add salt and pepper, then use a hand (or regular blender) to purée until smooth. (Add water, if needed, a few tablespoons at a time, to reach desired consistency.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sweet potato-beet mash, chicken, sauce, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This recipe is delightful proof that chicken doesn't need to be marinaded for hours to pick up great flavor",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "643.7 kcal",
+    "carbohydrateContent": "39.22 g",
+    "cholesterolContent": "181.49 mg",
+    "fatContent": "33.96 g",
+    "fiberContent": "6.3 g",
+    "proteinContent": "46.36 g",
+    "saturatedFatContent": "13.81 g",
+    "sodiumContent": "370.17 mg",
+    "sugarContent": "11.86 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "2.79 g"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Dijon Pork Chops with Roasted Brussels Sprouts & Grapes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/dijon-pork-chops-roasted-brussels-sprouts-grapes/1129",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/132/presentation_e9d21025-0fa8-4131-90a1-0ce286f89d9e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb brussels sprouts",
+    "1 lb red grapes",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp thyme",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tsp Dijon mustard",
+    "1 tsp balsamic vinegar",
+    "1 tsp pure maple syrup",
+    "¼ tsp thyme",
+    "4 pork chops, bone-in",
+    "about 2 tbsp virgin coconut oil",
+    "2 tsp balsamic vinegar",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash brussels sprouts and grapes. Trim ends and halve the brussels sprouts. Pick grapes off the stems. Transfer to a sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with oil and season with thyme, salt, and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until browned and tender, 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together Dijon, vinegar, maple syrup, thyme, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork chops to marinade and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add pork chops and cook until cooked through, 3-5 minutes per side, depending on thickness. Spoon any remaining marinade over top while cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove sheet from oven, drizzle brussels sprouts and grapes with vinegar, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pork chops, brussels sprouts, and grapes on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.72 kcal",
+    "carbohydrateContent": "32.93 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "36.58 g",
+    "fiberContent": "5.55 g",
+    "proteinContent": "45.55 g",
+    "saturatedFatContent": "11.83 g",
+    "sodiumContent": "144.98 mg",
+    "sugarContent": "21.68 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "3.03 g"
+  }
+}

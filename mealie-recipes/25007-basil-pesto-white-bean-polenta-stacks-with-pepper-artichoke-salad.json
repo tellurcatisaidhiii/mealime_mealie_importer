@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Basil Pesto-White Bean Polenta Stacks with Pepper & Artichoke Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/basil-pesto-white-bean-polenta-stacks-pepper-artichoke-salad/25007",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2806/presentation_8b9d1e02-7715-4f50-bdbd-5e7d557764fd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "½ cup basil pesto",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup shredded cheese, Italian blend",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 (10 oz) bag shredded carrots",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 (12 oz) jar roasted red bell peppers",
+    "¼ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice polenta crosswise into ½-inch thick rounds. Transfer to the baking sheet, arranging the slices in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place polenta in the oven (it doesn't have to be fully heated) while you prepare the topping."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Place in a large bowl along with pesto, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Spoon the bean topping over the polenta slices, then top with cheese. (Wipe bowl clean with paper towels and reserve for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and bake until polenta stacks are warmed through and cheese is melted, 6-7 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry spring mix (skip if it came pre-washed). Place in the reserved bowl along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop artichokes and roasted peppers. Add both to the bowl with the mixed greens, along with the dressing, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta stacks and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.84 kcal",
+    "carbohydrateContent": "90.96 g",
+    "cholesterolContent": "18.07 mg",
+    "fatContent": "25.9 g",
+    "fiberContent": "16.17 g",
+    "proteinContent": "25.63 g",
+    "saturatedFatContent": "6.49 g",
+    "sodiumContent": "1977.3 mg",
+    "sugarContent": "16.33 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "4.61 g"
+  }
+}

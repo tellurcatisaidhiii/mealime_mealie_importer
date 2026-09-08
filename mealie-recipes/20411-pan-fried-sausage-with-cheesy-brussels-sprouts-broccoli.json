@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Sausage with Cheesy Brussels Sprouts & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-sausage-cheesy-brussels-sprouts-broccoli/20411",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2327/presentation_f7052df8-eb90-41f3-944a-ed9571d378dc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp butter, unsalted",
+    "4 pork sausages",
+    "1 lb Brussels sprouts",
+    "1 tsp salt",
+    "2 crowns broccoli",
+    "½ (8 oz) block cheddar cheese",
+    "2 tbsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "20 fl oz (2 ½ cups) whole milk",
+    "¼ tsp black pepper",
+    "¼ tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add sausages and cook, turning occasionally, until cooked through, 12-15 minutes. Transfer sausages to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausages are cooking, fill a large pot halfway with hot water (from the tap), cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim Brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, uncover, add salt and Brussels sprouts, and stir for a few seconds. Reduce heat to medium and cook until starting to soften, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry broccoli; separate into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the Brussels sprouts start to soften, add broccoli and continue to cook until veggies are fork-tender, 5-6 minutes more. Drain veggies and transfer to a medium bowl; set aside. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, coarsely grate cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium heat. Once the pot is hot, add butter and swirl to coat the bottom; add flour and whisk until smooth. Cook, whisking frequently, until lightly golden, 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slowly pour milk into the pot, whisking constantly. Continue whisking until the sauce has thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese and spices to the pot; whisk until cheese is melted and sauce is smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return drained veggies to the pot with the sauce and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausages and cheesy veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Eating brussels and broccoli has never been this easy",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "678.64 kcal",
+    "carbohydrateContent": "26.76 g",
+    "cholesterolContent": "141.26 mg",
+    "fatContent": "48.84 g",
+    "fiberContent": "6.69 g",
+    "proteinContent": "36.08 g",
+    "saturatedFatContent": "21.71 g",
+    "sodiumContent": "988.76 mg",
+    "sugarContent": "11.74 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "4.61 g"
+  }
+}

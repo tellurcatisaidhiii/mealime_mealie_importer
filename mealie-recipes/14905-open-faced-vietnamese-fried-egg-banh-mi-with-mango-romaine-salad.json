@@ -1,0 +1,188 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Open-faced Vietnamese Fried Egg Banh Mi with Mango & Romaine Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/open-faced-vietnamese-fried-egg-banh-mi-mango-romaine-salad/14905",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1762/presentation_8e95102d-e667-4517-b868-3bc43328176a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "1 bunch radish",
+    "2 limes",
+    "1 mango",
+    "1 English cucumber",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "1 head romaine lettuce",
+    "½ cup rice vinegar",
+    "½ cup water",
+    "4 tsp brown sugar",
+    "1 tsp salt",
+    "4 cloves garlic",
+    "⅓ cup mayonnaise",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp fish sauce",
+    "¼ tsp black pepper",
+    "8 eggs",
+    "4 whole grain buns or rolls",
+    "2 tsp fish sauce",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, water, sugar, and salt in a medium saucepan; stir to combine. Bring the pickling liquid to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and cut carrots into thin matchsticks. Trim and thinly slice radishes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pickling liquid has come to a boil, add carrots and radishes; stir to combine, remove from heat, and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place half the garlic in a small bowl (reserving the rest for the next step); add mayo and stir to combine the garlic aioli. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a large bowl; add remaining garlic, oil, sugar, fish sauce, and pepper. Whisk to combine the salad dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mango and slice flesh away from the pit, starting with the flat sides. Roughly chop and add to the bowl with the dressing; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumber crosswise into thin rounds. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the jalapeño peppers into rounds; add to the plate with the cucumber. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl with the mango; place the other half on the plate with the veggies. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, chop or tear romaine into bite-sized pieces and add to the bowl with the mango and cilantro. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split rolls in half; working in batches if necessary, toast, cut-side down, in another skillet over medium-high heat or in a toaster (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide toasted rolls between plates; spread each half with a layer of garlic aioli, then top with cucumber, pickled carrots and radish, eggs, jalapeños, and cilantro. Drizzle with fish sauce and season with pepper. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Loaded with veggies this open faced Banh Mi is light and fresh with the perfect amount of crunch",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Vietnamese",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.87 kcal",
+    "carbohydrateContent": "57.82 g",
+    "cholesterolContent": "341.06 mg",
+    "fatContent": "37.09 g",
+    "fiberContent": "11.12 g",
+    "proteinContent": "21.83 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "446.83 mg",
+    "sugarContent": "32.32 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "13.64 g"
+  }
+}

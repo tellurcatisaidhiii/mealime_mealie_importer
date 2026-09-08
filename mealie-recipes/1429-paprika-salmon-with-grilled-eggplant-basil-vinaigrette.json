@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": " Paprika Salmon with Grilled Eggplant & Basil Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/paprika-salmon-grilled-eggplant-basil-vinaigrette/1429",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/153/presentation_e55f0edb-19df-4286-90dd-64a0ed75b018.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "¼ tsp paprika",
+    "¼ tsp cumin",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "about 2 tbsp virgin coconut oil",
+    "2 eggplant",
+    "2 tbsp extra virgin olive oil",
+    "1 small pkg fresh basil",
+    "2 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 eggplants",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together oil, paprika, cumin, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rub salmon with spice mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add salmon and cook until opaque, 4-5 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice eggplant into ¼ inch thick pieces. Transfer to a large bowl, drizzle with oil, and season with salt; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggplant to grill/skillet and cook until tender and lightly browned, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry basil. Pick leaves off the stems; discard the stems and mince the leaves. Peel and mince garlic. In a medium bowl, whisk together basil, garlic, oil, vinegar, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salmon and eggplant on a plate and drizzle with basil vinaigrette. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "585.04 kcal",
+    "carbohydrateContent": "17.28 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "40.44 g",
+    "fiberContent": "9.99 g",
+    "proteinContent": "39.96 g",
+    "saturatedFatContent": "11.38 g",
+    "sodiumContent": "86.28 mg",
+    "sugarContent": "6.78 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.18 g"
+  }
+}

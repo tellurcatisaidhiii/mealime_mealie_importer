@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet & Sour Shrimp with Rice Noodles, Carrots and Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-sour-shrimp-rice-noodles-carrots-peppers/9018",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1038/presentation_c49d22d4-afbf-4c87-8513-e2739a1280bb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "10 oz flat rice (pad thai) noodles",
+    "4 medium carrots",
+    "2 red bell peppers",
+    "2 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "1 medium head napa cabbage",
+    "2 limes",
+    "2 oranges",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp black pepper",
+    "2 tbsp cornstarch",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup brown sugar",
+    "¼ cup soy sauce",
+    "2 tbsp fish sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water and bring to a boil. Remove from heat and add rice noodles. Soak for 10 minutes or according to package directions. Then drain in a colander and rinse."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots; then using the peeler, run it along the carrot to make long, noodle-like strips. Seed and slice bell peppers into thin strips. Trim ends of celery and slice into small pieces. Transfer all to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into small pieces. Add half of the onions to the bowl with the sliced vegetables (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sliced vegetables, ginger, garlic, and black pepper to the pot. Sauté until soft, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cabbage to the pot. Cook, stirring occasionally, until cabbage softens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shrimp to the pot and cook, stirring occasionally, until lightly browned and cooked through, 2 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl. Add the cornstarch and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the oranges into the pot; add broth, sugar, soy sauce, and fish sauce. Bring to a boil over high heat, then stir in the cornstarch mixture. Reduce heat to low, add rice noodles, and simmer, stirring occasionally, until slightly thickened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide between bowls, garnish with remaining green onion, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls",
+    "Fried Rice & Noodles",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.35 kcal",
+    "carbohydrateContent": "107.55 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "10.41 g",
+    "fiberContent": "9.59 g",
+    "proteinContent": "35.83 g",
+    "saturatedFatContent": "1.79 g",
+    "sodiumContent": "1201.11 mg",
+    "sugarContent": "29.88 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "1.79 g"
+  }
+}

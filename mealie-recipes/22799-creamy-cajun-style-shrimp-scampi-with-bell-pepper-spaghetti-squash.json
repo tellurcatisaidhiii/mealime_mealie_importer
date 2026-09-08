@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Cajun-Style Shrimp Scampi with Bell Pepper & Spaghetti Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-cajun-style-shrimp-scampi-bell-pepper-spaghetti-squash/22799",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2573/presentation_15df8b4f-b6ec-49b0-82f8-f123b647bf97.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "2 green bell peppers",
+    "4 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp Cajun seasoning",
+    "8 fl oz (1 cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim each squash, halve lengthwise, and scrape out the seeds. Rub the inside of each half with oil, then season with salt and pepper. Arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, if using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into thin pieces. Peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery crosswise into thin pieces. Add to the bowl with the other veggies and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "About 10 minutes before the squash is done, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until veggies start to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the skillet and cook, stirring often, until just cooked through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add parsley and cream to the skillet. Continue to cook, stirring constantly, until simmering, 1 minute more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove squash from the oven and allow to cool slightly, about 5 minutes. Scrape the inside of the squash with a fork to separate into spaghetti-like strands. (Use an oven mitt or towel to hold it with your other hand.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash, shrimp, veggies, and sauce between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Add a little Cajun flair to your dinner table with this creamy shrimp scampi & spaghetti squash delight",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Cajun",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "661.25 kcal",
+    "carbohydrateContent": "55.97 g",
+    "cholesterolContent": "295.84 mg",
+    "fatContent": "38.4 g",
+    "fiberContent": "12.34 g",
+    "proteinContent": "30.51 g",
+    "saturatedFatContent": "16.38 g",
+    "sodiumContent": "2439.6 mg",
+    "sugarContent": "22.16 g",
+    "transFatContent": "0.84 g",
+    "unsaturatedFatContent": "3.63 g"
+  }
+}

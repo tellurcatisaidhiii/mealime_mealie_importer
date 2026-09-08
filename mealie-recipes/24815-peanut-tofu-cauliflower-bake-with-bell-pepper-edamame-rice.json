@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Peanut Tofu-Cauliflower Bake with Bell Pepper, Edamame & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/peanut-tofu-cauliflower-bake-bell-pepper-edamame-rice/24815",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2787/presentation_1fa9b329-f803-4a44-8cf3-2356d25271cb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 tbsp toasted sesame oil",
+    "½ tsp garlic powder",
+    "½ tsp turmeric, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (10 oz) bags cauliflower florets",
+    "2 red bell peppers",
+    "1 cup edamame, shelled",
+    "1 cup peanut sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a large baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, place oil and spices in a large bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu. Add to the bowl with the spice paste, along with the cauliflower, and gently stir to coat. Transfer to the baking sheet and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until tofu and cauliflower are golden brown, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and seed bell peppers; small dice. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; add to the bowl with the bell pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tofu and cauliflower are done, remove from the oven. Add to the bowl, along with the peanut sauce, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between plates or bowls; top with tofu and veggies. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Looking for a new weeknight staple for your rotation? Give this a try!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.22 kcal",
+    "carbohydrateContent": "70.7 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.08 g",
+    "fiberContent": "8.81 g",
+    "proteinContent": "32.62 g",
+    "saturatedFatContent": "4.49 g",
+    "sodiumContent": "1011.05 mg",
+    "sugarContent": "19.06 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "8.2 g"
+  }
+}

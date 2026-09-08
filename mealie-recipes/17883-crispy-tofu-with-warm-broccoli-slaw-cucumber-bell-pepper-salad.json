@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Tofu with Warm Broccoli Slaw, Cucumber & Bell Pepper Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-tofu-warm-broccoli-slaw-cucumber-bell-pepper-salad/17883",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2096/presentation_07434399-0b5f-4e8b-a356-97d53ed5745f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "1 small bunch green onions (scallions)",
+    "½ cup peanuts, roasted unsalted",
+    "2 (12 oz) pkg broccoli slaw",
+    "¼ cup panko bread crumbs",
+    "4 tsp cornstarch",
+    "¼ cup extra virgin olive oil",
+    "⅓ cup rice vinegar",
+    "¼ cup soy sauce",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp brown sugar",
+    "2 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then slice crosswise into thin half-moons; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into strips. Add to the bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts and add to the bowl along with the broccoli slaw. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread crumbs and cornstarch in a small bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tofu into ½-inch thick planks along the short side. Working in batches, roll tofu in the breadcrumb mixture, pressing gently to adhere; transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add breaded tofu and pan-fry, turning occasionally, until browned and crispy, 5-7 minutes. Return crispy tofu to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, soy sauce, oil, sugar, and chili-garlic sauce in a small saucepan; stir to combine and bring the dressing to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until slightly thickened, about 3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the dressing to the bowl with the salad and toss to combine. (Reserve remaining dressing for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and crispy tofu between bowls. Drizzle with remaining dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This minty fresh salad will get you cripsy, crunchy, and spicy!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "604.3 kcal",
+    "carbohydrateContent": "39.06 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "40.89 g",
+    "fiberContent": "9.98 g",
+    "proteinContent": "30.58 g",
+    "saturatedFatContent": "5.39 g",
+    "sodiumContent": "111.23 mg",
+    "sugarContent": "15.98 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "5.4 g"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Indian Tomato-Eggplant Curry with Basmati Rice & Yogurt ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-indian-tomato-eggplant-curry-basmati-rice-yogurt/26567",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3010/presentation_a94dd3de-4c20-4363-a9f4-69cbd6be7c9e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 eggplants",
+    "1 medium yellow onion",
+    "2 (1 inch) pieces ginger root",
+    "3 tbsp virgin coconut oil",
+    "4 tsp curry powder",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "1 (24 oz) jar marinara sauce",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and quarter eggplants lengthwise, then cut crosswise into ½-inch thick pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion. Add to the bowl with the eggplant."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, wash, dry, peel, and mince ginger. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add eggplant, onion, ginger, and spices; cook, stirring occasionally, until eggplant softens, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinara sauce and cream to the pot; stir combine the curry and bring to a boil. Once boiling, reduce to a simmer and continue to cook, stirring occasionally, until eggplant is tender and curry thickens, 3-5 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and curry between plates or bowls, then top with yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.41 kcal",
+    "carbohydrateContent": "76.78 g",
+    "cholesterolContent": "83.05 mg",
+    "fatContent": "36.96 g",
+    "fiberContent": "14.76 g",
+    "proteinContent": "16.15 g",
+    "saturatedFatContent": "23.47 g",
+    "sodiumContent": "795.45 mg",
+    "sugarContent": "10.95 g",
+    "transFatContent": "0.82 g",
+    "unsaturatedFatContent": "2.39 g"
+  }
+}

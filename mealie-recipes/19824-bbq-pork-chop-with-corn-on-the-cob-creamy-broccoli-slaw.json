@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Pork Chop with Corn on the Cob & Creamy Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-pork-chop-corn-on-the-cob-creamy-broccoli-slaw/19824",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2258/presentation_a6f7f7df-7290-4033-bce5-59b0a7d3929c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 ears corn",
+    "4 pork chops, bone-in",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "3 tbsp barbecue sauce",
+    "2 tsp butter, unsalted",
+    "¼ cup barbecue sauce",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "3 tbsp honey mustard dressing",
+    "4 tsp mayonnaise",
+    "1 (12 oz) pkg broccoli slaw",
+    "4 tsp butter, unsalted",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, remove husks and silks from corn; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the pork chops dry with paper towels and place on a plate. Season both sides with salt and pepper, then coat with BBQ sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with butter; working in batches if necessary, add pork chops and grill until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate and coat with additional BBQ sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, uncover the pot and reduce heat to medium; use tongs to lower the corn into the water and cook until just tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry parsley, then shave leaves off the stems; discard stems and mince the leaves. Place in a medium bowl along with dressing and mayo; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw to the bowl with dressing and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, corn, and slaw between plates; spread corn with butter and sprinkle with salt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Smells like summer!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.77 kcal",
+    "carbohydrateContent": "39.75 g",
+    "cholesterolContent": "138.39 mg",
+    "fatContent": "38.43 g",
+    "fiberContent": "4.67 g",
+    "proteinContent": "47.57 g",
+    "saturatedFatContent": "10.04 g",
+    "sodiumContent": "538.91 mg",
+    "sugarContent": "19.58 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "7.58 g"
+  }
+}

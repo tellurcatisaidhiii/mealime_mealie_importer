@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Sockeye Salmon, Potato & Green Bean \"Salade Niçoise\" with Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-sockeye-salmon-potato-green-bean-salade-nicoise-eggs/17769",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2090/presentation_341a0d93-c9fd-4d9c-ab59-5d5274defabf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "1 lb green beans",
+    "1 pint grape tomatoes",
+    "2 heads butter (Boston) lettuce",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb sockeye salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "½ tsp Italian seasoning",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 shallots",
+    "4 hard-cooked eggs, peeled",
+    "⅔ cup Kalamata olives, pitted",
+    "2 tbsp capers",
+    "⅓ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Depending on size, halve or quarter potatoes into bite-sized pieces. Transfer to one half of a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard ends of the green beans; add to the other half of the baking sheet. Drizzle veggies with oil, season with spices, and toss to coat (keeping the veggies separate); spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies are golden brown and fork-tender, 15-20 minutes. Remove from oven and set aside to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are roasting, pat the salmon dry with paper towels and place, skin-side down, on another baking sheet. Drizzle with oil and season with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add baking sheet to the oven and roast until salmon is opaque and flakes easily with a fork, 8-10 minutes. Remove from oven and set aside to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve tomatoes and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallots into rings; add to the plate with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve eggs lengthwise; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves and divide between plates. Top with potatoes, green beans, salmon, tomatoes, shallots, eggs, olives, and capers. Serve with vinaigrette on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "An easy Salmon Nicoise Salad that is refreshing, light, and full of flavor that will make you feel as if you're sitting on a little patio in France",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.33 kcal",
+    "carbohydrateContent": "35.3 g",
+    "cholesterolContent": "216.36 mg",
+    "fatContent": "34.5 g",
+    "fiberContent": "8.32 g",
+    "proteinContent": "36.8 g",
+    "saturatedFatContent": "4.17 g",
+    "sodiumContent": "766.42 mg",
+    "sugarContent": "9.23 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.94 g"
+  }
+}

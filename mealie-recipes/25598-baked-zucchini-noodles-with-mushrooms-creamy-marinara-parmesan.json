@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Zucchini Noodles with Mushrooms, Creamy Marinara & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-zucchini-noodles-mushrooms-creamy-marinara-parmesan/25598",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2891/presentation_44d3d06d-acaa-4857-9f2e-a13cccd90ffe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 medium zucchini squash",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (24 oz) jar marinara sauce",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "1 cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim zucchini; use a julienne (or regular) peeler, make noodles. Divide noodles and mushrooms between two baking sheet pans. Drizzle with oil and season with spices; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until tender, 10-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place marinara sauce and cream in a medium saucepan. Bring to a simmer over medium heat, stirring occasionally. Once simmering, remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini noodles and mushrooms between plates or bowls; top with sauce and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582.63 kcal",
+    "carbohydrateContent": "32.88 g",
+    "cholesterolContent": "101.53 mg",
+    "fatContent": "44.09 g",
+    "fiberContent": "8.39 g",
+    "proteinContent": "22.54 g",
+    "saturatedFatContent": "20.64 g",
+    "sodiumContent": "1244.44 mg",
+    "sugarContent": "13.98 g",
+    "transFatContent": "0.81 g",
+    "unsaturatedFatContent": "3.49 g"
+  }
+}

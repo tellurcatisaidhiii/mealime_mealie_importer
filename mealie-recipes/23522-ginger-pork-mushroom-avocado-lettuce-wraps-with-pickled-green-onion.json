@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ginger Pork, Mushroom & Avocado Lettuce Wraps with Pickled Green Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ginger-pork-mushroom-avocado-lettuce-wraps-pickled-green-onion/23522",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2656/presentation_302173c3-481d-4dad-8da0-b43fe3f50070.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "1 lb cremini mushrooms",
+    "3 (1 inch) pieces ginger root",
+    "2 avocados",
+    "1 head butter (Boston) lettuce",
+    "⅓ cup rice vinegar",
+    "1 ½ tsp brown sugar",
+    "1 tsp salt",
+    "4 tsp toasted sesame oil",
+    "1 ½ lb lean ground pork",
+    "⅛ tsp salt",
+    "2 cloves garlic",
+    "2 tbsp sesame seeds",
+    "2 tbsp soy sauce",
+    "2 tsp rice vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, sugar, and salt in a small bowl; stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop mushrooms. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork and salt; cook, breaking the meat apart with a spoon, until browned and crumbly, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Place both in another small bowl along with sesame seeds, soy sauce, and additional vinegar. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pork is done, add the mushrooms to the skillet. Continue to cook, stirring occasionally, until mushrooms start to brown, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the mushrooms are done, add sauce to the skillet and stir to combine. Continue to cook until heated through, about 30 seconds. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill each wrap with the pork mixture, then top with pickled green onions and avocado. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Gingery pork & creamy avocado find a home in these delectable lettuce wraps",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "666.63 kcal",
+    "carbohydrateContent": "21.9 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "49.85 g",
+    "fiberContent": "9.36 g",
+    "proteinContent": "38.44 g",
+    "saturatedFatContent": "11.67 g",
+    "sodiumContent": "141.41 mg",
+    "sugarContent": "5.52 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "8.6 g"
+  }
+}

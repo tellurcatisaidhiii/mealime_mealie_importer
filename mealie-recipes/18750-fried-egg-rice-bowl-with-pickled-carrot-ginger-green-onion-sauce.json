@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fried Egg Rice Bowl with Pickled Carrot & Ginger-Green Onion Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fried-egg-rice-bowl-pickled-carrot-ginger-green-onion-sauce/18750",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2184/presentation_f0115cae-eb50-47f6-9f12-7d46b3fc10c3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "4 medium carrots",
+    "1 English cucumber",
+    "2 avocados",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp rice vinegar",
+    "2 tbsp soy sauce",
+    "2 tsp chili-garlic sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp water",
+    "1 tsp brown sugar",
+    "½ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "8 eggs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into thin pieces; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; add to the bowl with the green onion along with oil, vinegar, soy sauce, and chili-garlic sauce. Stir to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place additional vinegar, water, sugar, and salt in a medium bowl; stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice cucumber crosswise into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out with a spoon and small dice the flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice, eggs, pickled carrots, cucumber, and avocado between bowls. Top with ginger-green onion sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "There’s something so comforting about the combination of fluffy rice, a runny-yolked, crispy-edged egg, and bright, fresh vegetables",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.24 kcal",
+    "carbohydrateContent": "59.82 g",
+    "cholesterolContent": "327.36 mg",
+    "fatContent": "38.63 g",
+    "fiberContent": "10.89 g",
+    "proteinContent": "18.8 g",
+    "saturatedFatContent": "7.1 g",
+    "sodiumContent": "184.67 mg",
+    "sugarContent": "7.31 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "5.3 g"
+  }
+}

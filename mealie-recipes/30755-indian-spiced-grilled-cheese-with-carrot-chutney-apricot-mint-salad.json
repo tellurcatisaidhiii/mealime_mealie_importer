@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian-Spiced Grilled Cheese with Carrot Chutney & Apricot-Mint Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-spiced-grilled-cheese-carrot-chutney-apricot-mint-salad/30755",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3446/presentation_aec4aa99-924e-47a4-ad20-44106b985607.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "4 apricots",
+    "1 small pkg fresh mint",
+    "1 head butter (Boston) lettuce",
+    "¼ cup water",
+    "¼ cup white wine vinegar",
+    "2 tbsp brown sugar",
+    "1 ½ tsp garam masala",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 tsp white wine vinegar",
+    "¼ tsp black pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "8 slices sourdough bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots. Place in a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, vinegar, sugar, and spices to the pan with the carrot. Bring to a boil over medium-high heat. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until carrots are soft and most of the liquid has evaporated, about 10 minutes. Remove chutney from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, salt, and pepper in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve apricots lengthwise (around the pit); twist halves to separate, then remove and discard pits. Cut each half into thin slices and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and roughly chop the leaves. Add half to the bowl with the dressing and set aside. (Reserve remaining mint for the sandwiches.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mozzarella into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the carrot chutney is done, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place the bread slices on a flat surface. Layer mozzarella, chutney, and reserved mint over half of the slices, then cover sandwiches with the remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, place sandwiches in the skillet and cook until the bottoms are golden brown, 2-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the sandwiches to a plate and add more oil to the skillet. Return sandwiches to the skillet, browned-side up, and cook until golden brown on the other side and the cheese is melted, 2-4 minutes more. Once done, transfer to a cutting board and slice in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear lettuce into bite-sized pieces. Add to the bowl with the dressing and apricots, then toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "\n",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.95 kcal",
+    "carbohydrateContent": "80.18 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "29.85 g",
+    "fiberContent": "6.1 g",
+    "proteinContent": "27.07 g",
+    "saturatedFatContent": "10.02 g",
+    "sodiumContent": "1093.47 mg",
+    "sugarContent": "20.17 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.04 g"
+  }
+}

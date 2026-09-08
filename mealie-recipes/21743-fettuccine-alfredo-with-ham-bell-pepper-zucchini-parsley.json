@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fettuccine Alfredo with Ham, Bell Pepper, Zucchini & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fettuccine-alfredo-ham-bell-pepper-zucchini-parsley/21743",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2482/presentation_7f02cdd2-544e-4294-bb0f-46799ef0c1f7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz fettuccine pasta",
+    "2 medium zucchini squash",
+    "2 red bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "16 oz ham steak, boneless",
+    "4 tsp butter, unsalted",
+    "1 (16 oz) jar alfredo sauce",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then cut crosswise into ¼-inch thick half-moons. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice ham and add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add veggies and ham; cook, stirring occasionally, until veggies soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add parsley, Alfredo sauce, and spices to the skillet; stir to combine. Continue to cook, stirring occasionally, until sauce is warmed through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer drained pasta to the skillet and toss to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Creamy, silky noodles with some good for you veggie additions",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.38 kcal",
+    "carbohydrateContent": "65.45 g",
+    "cholesterolContent": "113.55 mg",
+    "fatContent": "27.59 g",
+    "fiberContent": "5.57 g",
+    "proteinContent": "36.83 g",
+    "saturatedFatContent": "15.23 g",
+    "sodiumContent": "2098.25 mg",
+    "sugarContent": "9.16 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "1.96 g"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean-Quinoa Salad with Citrus, Bell Pepper, Avocado & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-quinoa-salad-citrus-bell-pepper-avocado-spinach/18195",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2115/presentation_a1d21ef0-3ff7-4844-a6de-16e0e7ec7bd7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 yellow bell peppers",
+    "2 oranges",
+    "2 grapefruits",
+    "1 avocado",
+    "1 (5 oz) pkg baby spinach",
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "3 tbsp extra virgin olive oil",
+    "4 tsp Dijon mustard",
+    "4 tsp pure maple syrup",
+    "1 tsp garlic powder",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 shallots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a medium saucepan (set lemon aside for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add quinoa and broth to the saucepan with the zest, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a large bowl, then add oil, Dijon, maple syrup, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice shallots into thin rings; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from the oranges and grapefruits. Slice between the membranes to release segments; cut into bite-sized pieces and add both to the bowl, along with the beans. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked quinoa to a baking sheet pan. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocado; scoop the flesh out with a spoon and medium dice. Add to the bowl with the dressing and citrus fruit."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled quinoa to the bowl and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach between plates and top with salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Eat the rainbow with this refreshing salad that is stacked with gut healthy fiber",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.9 kcal",
+    "carbohydrateContent": "96.93 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.29 g",
+    "fiberContent": "19.49 g",
+    "proteinContent": "24.15 g",
+    "saturatedFatContent": "3.37 g",
+    "sodiumContent": "352.82 mg",
+    "sugarContent": "31.89 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.03 g"
+  }
+}

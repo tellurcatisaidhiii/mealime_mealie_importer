@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Ribeye with Spicy Miso Sauce & Sesame Steamed Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-ribeye-spicy-miso-sauce-sesame-steamed-veggies/24713",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2777/presentation_f3e3f374-78f9-48a3-9125-5fd27bcce97a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp toasted sesame oil",
+    "1 shallot",
+    "3 tbsp miso paste, white",
+    "4 tsp chili-garlic sauce",
+    "4 tsp toasted sesame oil",
+    "2 tsp sesame seeds",
+    "2 tsp brown sugar",
+    "½ tsp garlic powder",
+    "2 (10 oz) bags cauliflower florets",
+    "1 (18 oz) bag broccoli florets",
+    "4 tsp sesame seeds",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot with 2-inches of hot water (from the tap), cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, peel and mince shallot. Place in a small bowl along with miso paste, chili-garlic sauce, oil, sesame seeds, sugar, and garlic powder. Stir to combine the spicy miso sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce heat to medium, then add cauliflower and broccoli. Re-cover and steam until veggies are fork tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, drain and return to the pot. Drizzle with oil, sprinkle with sesame seeds, and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates; drizzle steak with spicy miso sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Topped with a delicious savory-nutty miso sauce this is a steak you don't want to miss!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.68 kcal",
+    "carbohydrateContent": "23.92 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "49.95 g",
+    "fiberContent": "7.96 g",
+    "proteinContent": "40.43 g",
+    "saturatedFatContent": "17.39 g",
+    "sodiumContent": "598.15 mg",
+    "sugarContent": "8.92 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "8.13 g"
+  }
+}

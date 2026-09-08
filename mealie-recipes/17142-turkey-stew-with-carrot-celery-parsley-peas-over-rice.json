@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Stew with Carrot, Celery, Parsley & Peas over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-stew-carrot-celery-parsley-peas-over-rice/17142",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2012/presentation_c91a136f-2290-4a7e-81f2-d49a1894058b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "4 medium carrots",
+    "4 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "1 tsp oregano, dried",
+    "1 tsp paprika",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ⅓ cups frozen peas",
+    "2 tbsp soy sauce",
+    "¼ cup water",
+    "3 tbsp cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice carrots; trim and small dice celery. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the carrot and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add turkey, veggies, and spices; cook, breaking the turkey apart with a spoon, until the veggies are softened and turkey is browned and crumbly, 4-5 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add tomatoes, broth, peas, and soy sauce to the pot; stir to combine and bring the stew to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in the reserved bowl, make a slurry by whisking water with cornstarch until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the stew is boiling, reduce heat to medium, and add the slurry in a steady stream while stirring. Continue to cook, stirring occasionally, until thickened, 2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the parsley to the stew, stir to combine, and remove from heat. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stew between bowls; sprinkle with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nothing feels like home like a hearty and delicious stew",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.01 kcal",
+    "carbohydrateContent": "69.55 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "22.16 g",
+    "fiberContent": "10.46 g",
+    "proteinContent": "45.78 g",
+    "saturatedFatContent": "4.9 g",
+    "sodiumContent": "293.32 mg",
+    "sugarContent": "12.54 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "5.2 g"
+  }
+}

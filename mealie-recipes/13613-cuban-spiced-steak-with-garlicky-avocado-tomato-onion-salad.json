@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cuban-Spiced Steak with Garlicky Avocado, Tomato & Onion Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cuban-spiced-steak-garlicky-avocado-tomato-onion-salad/13613",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1594/presentation_a54d971c-5f43-4822-8129-95c8f1bdf5ac.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 orange",
+    "4 tomatoes",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp cumin, ground",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium yellow onion",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the citrus into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the citrus juice along with oil and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion. Add to the bowl with the dressing and toss to coat; set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot add oil and swirl to coat the bottom. Add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, cut tomatoes into wedges and add to the bowl with the onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Scoop halves out with a spoon and cut into bite-sized pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak between plates; use a slotted spoon to portion salad, then drizzle steak with leftover dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Just something to remind you of summer...",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Cuban",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657 kcal",
+    "carbohydrateContent": "24.03 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "47.17 g",
+    "fiberContent": "10.45 g",
+    "proteinContent": "40.51 g",
+    "saturatedFatContent": "13.14 g",
+    "sodiumContent": "101.06 mg",
+    "sugarContent": "8.73 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "4.09 g"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chili Chicken Skewers with Ranch Cabbage, Apple & Cucumber Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chili-chicken-skewers-ranch-cabbage-apple-cucumber-slaw/26351",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2989/presentation_ab4e855a-a69f-464e-ba11-8924de4caafe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp chili powder",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "4 tsp extra virgin olive oil",
+    "1 English cucumber",
+    "2 Granny Smith apples",
+    "2 avocados",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "⅓ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, cut into 1-inch cubes, and season with spices. Thread onto skewers and place on a plate. (If you don't have skewers, you can cook the chicken directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Working in batches if necessary, add the skewers and cook, turning occasionally, until the chicken is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and medium dice cucumber. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and medium dice apples. Add to the bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl along with shredded cabbage and dressing, then stir to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skewers and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "596.75 kcal",
+    "carbohydrateContent": "32.91 g",
+    "cholesterolContent": "130.08 mg",
+    "fatContent": "34.61 g",
+    "fiberContent": "13.27 g",
+    "proteinContent": "43.08 g",
+    "saturatedFatContent": "5.46 g",
+    "sodiumContent": "309.81 mg",
+    "sugarContent": "15.83 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "9.19 g"
+  }
+}

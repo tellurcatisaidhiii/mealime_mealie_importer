@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "California Club Sandwich with Lemony Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/california-club-sandwich-lemony-spinach-salad/2132",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/240/presentation_5a1ba428-2148-412e-991e-56f82b8e9a2a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "4 whole grain buns or rolls",
+    "1 (5 oz) pkg baby spinach",
+    "2 tomatoes",
+    "2 avocados",
+    "4 cloves garlic",
+    "4 tbsp mayonnaise",
+    "juice of 1 lemon",
+    "3 tbsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 slices bacon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and bacon. Cook chicken until it is golden brown and cooked through and bacon until it is crispy, 3-4 minutes per side. Transfer to a plate lined with paper towels and pat dry the bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns or rolls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. Wash and slice tomatoes into rounds. Halve and pit avocados; cut into slices while still in skin and scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, mix together mayo with ½ of the garlic (save the rest for the salad dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare salad dressing by whisking together remaining garlic, lemon juice, olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread garlic mayo over the bottom halves of bread in each pair. Layer with spinach leaves, chicken, avocado, tomato, and bacon. Top with remaining slices of bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sandwich on a plate and serve with remaining spinach on the side. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "799.68 kcal",
+    "carbohydrateContent": "32.68 g",
+    "cholesterolContent": "110.4 mg",
+    "fatContent": "59.01 g",
+    "fiberContent": "11.31 g",
+    "proteinContent": "38.6 g",
+    "saturatedFatContent": "11.05 g",
+    "sodiumContent": "509.38 mg",
+    "sugarContent": "7.71 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "13.39 g"
+  }
+}

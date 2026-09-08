@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Broccoli Salad with Beans, Peppers, Pickled Onions & Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-broccoli-salad-beans-peppers-pickled-onions-pine-nuts/26126",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2941/presentation_d20abbec-c23b-49c2-90a9-b4b8298b007d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "4 crowns broccoli",
+    "1 small pkg fresh mint",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "⅓ cup red wine vinegar",
+    "1 ½ tsp brown sugar",
+    "1 tsp salt",
+    "1 medium red onion",
+    "½ cup pine nuts",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "½ tsp crushed red pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets. Add to the baking sheet with the bell peppers, drizzle with oil, and season with salt; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are starting to char, 20-25 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, sugar, and salt in a small bowl; stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add pine nuts and cook, stirring often, until golden and fragrant, about 3 minutes. Transfer to another small bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and crushed red pepper in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled veggies, pickled onions, pine nuts, and feta to the bowl. Gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.08 kcal",
+    "carbohydrateContent": "51.9 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "40.41 g",
+    "fiberContent": "14.61 g",
+    "proteinContent": "22.89 g",
+    "saturatedFatContent": "8.24 g",
+    "sodiumContent": "602.27 mg",
+    "sugarContent": "15.2 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "8.49 g"
+  }
+}

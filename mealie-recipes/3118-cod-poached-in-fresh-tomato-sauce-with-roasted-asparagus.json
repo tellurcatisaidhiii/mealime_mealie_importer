@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cod Poached in Fresh Tomato Sauce with Roasted Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cod-poached-in-fresh-tomato-sauce-roasted-asparagus/3118",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/383/presentation_fcbbccfc-93fe-4acc-9571-b042bf37de8f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "6 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 medium yellow onion",
+    "½ cup Kalamata olives, pitted",
+    "2 tbsp capers",
+    "4 tbsp extra virgin olive oil",
+    "1 ½ lb cod fillet"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 425°F and position rack in the center."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; transfer the spears to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the asparagus with olive oil and season with salt and pepper; toss to coat, then spread out in a single layer. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice the tomatoes; add to the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the asparagus in the oven and roast until tender-crisp, 10 to 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and cook, stirring occasionally, until it softens and browns, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, measure out the olives and capers and add to the bowl with the tomatoes and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more olive oil to the skillet, followed by the tomatoes, garlic, olives, and capers. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish in the skillet and sink into the sauce; cook until it is opaque and flakes easily, 4 to 5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the parsley leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add most of the parsley to the skillet (save a little for garnishing) and stir into the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the asparagus between plates and place the fish fillets on top. Spoon the tomato sauce over top and garnish with the remaining parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "481.77 kcal",
+    "carbohydrateContent": "17.44 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "33.22 g",
+    "fiberContent": "5.94 g",
+    "proteinContent": "31.21 g",
+    "saturatedFatContent": "4.02 g",
+    "sodiumContent": "826.67 mg",
+    "sugarContent": "8.44 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.38 g"
+  }
+}

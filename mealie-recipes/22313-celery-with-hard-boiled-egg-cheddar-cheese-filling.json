@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Celery with Hard-Boiled Egg & Cheddar Cheese Filling",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/celery-hard-boiled-egg-cheddar-cheese-filling/22313",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2530/presentation_853d0cab-f010-4e3e-9ca4-c4e0a5d219df.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "¼ cup mayonnaise",
+    "¼ tsp garlic powder",
+    "¼ tsp onion powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "6 hard-cooked eggs, peeled",
+    "¼ (8 oz) block cheddar cheese",
+    "8 sticks celery",
+    "¼ tsp paprika"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo and spices in a medium bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a box grater, coarsely grate eggs. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese. Add to the bowl, stir to combine the filling, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim celery, then cut crosswise into 4-inch long sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stuff celery sticks with the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stuffed celery sticks between plates. Sprinkle with paprika and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A rich and creamy filling balanced with a fresh and crunchy base- these celery sticks are the perfect little snack!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "273.2 kcal",
+    "carbohydrateContent": "4.07 g",
+    "cholesterolContent": "261.39 mg",
+    "fatContent": "23.04 g",
+    "fiberContent": "1.42 g",
+    "proteinContent": "12.23 g",
+    "saturatedFatContent": "6.68 g",
+    "sodiumContent": "265.56 mg",
+    "sugarContent": "2.11 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "7.61 g"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Citrus Chicken Quinoa Salad with Avocado & Orange",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/citrus-chicken-quinoa-salad-avocado-orange/2369",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/266/presentation_12a9a287-d036-4738-b172-2b2bcc990431.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp paprika",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 avocados",
+    "2 oranges",
+    "1 small bunch cilantro.",
+    "4 cloves garlic",
+    "juice of 2 limes",
+    "2 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube chicken into 1 inch pieces. Season with paprika, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken pieces and cook until browned and cooked through, 2-3 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados. Scoop out the flesh, medium dice, and transfer to a salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice off top and bottom from oranges, then cut off the skin and white pith from the sides so you can see the orange flesh. Cut in between the thin membranes to release the segments and add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lime juice, olive oil, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse quinoa in a stainer if there is excess water and add to salad bowl. Add chicken and pour dressing over top. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve in a bowl and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.05 kcal",
+    "carbohydrateContent": "51.9 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "34.99 g",
+    "fiberContent": "12.17 g",
+    "proteinContent": "37.42 g",
+    "saturatedFatContent": "5.22 g",
+    "sodiumContent": "108.65 mg",
+    "sugarContent": "13.1 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.37 g"
+  }
+}

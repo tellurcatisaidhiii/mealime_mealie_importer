@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pistachio Crusted Chicken with Lemon-Dill Carrots & Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pistachio-crusted-chicken-lemon-dill-carrots-snap-peas/14881",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1760/presentation_63b34e24-da3d-43f8-a418-0f1f71d579f9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "1 cup pistachios, unsalted",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 eggs",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 medium carrots",
+    "2 (8 oz) pkg sugar snap peas",
+    "1 lemon",
+    "4 tsp extra virgin olive oil",
+    "1 tsp dill, dried",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat a large baking sheet pan with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop pistachios and place in a medium bowl. Add spices and stir to combine the coating."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into another medium bowl and beat with a whisk or fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working one by one, dip chicken cutlets into the egg, shake off excess, then dredge in the pistachio coating, pressing to adhere. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until the chicken is golden and cooked through, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, trim, and slice carrots crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the carrots and snap peas; cook, stirring occasionally, until starting to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into the skillet and add spices; continue to cook, stirring occasionally, until veggies are fork-tender, 2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lemon into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates. Squeeze lemon over the chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "One of our favorite ways to eat chicken, crispy on the outside and juicy on the inside",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "551.15 kcal",
+    "carbohydrateContent": "25.57 g",
+    "cholesterolContent": "206.01 mg",
+    "fatContent": "27.76 g",
+    "fiberContent": "8.33 g",
+    "proteinContent": "51.54 g",
+    "saturatedFatContent": "4.37 g",
+    "sodiumContent": "158.84 mg",
+    "sugarContent": "10.41 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.27 g"
+  }
+}

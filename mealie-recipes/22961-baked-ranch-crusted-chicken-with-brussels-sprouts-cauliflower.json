@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Ranch-Crusted Chicken with Brussels Sprouts & Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-ranch-crusted-chicken-brussels-sprouts-cauliflower/22961",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2582/presentation_415f0fbd-6684-479e-9a77-e07f4dcaa96c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cup panko bread crumbs",
+    "1 tsp thyme, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "⅔ cup ranch dressing",
+    "1 lb Brussels sprouts",
+    "2 (10 oz) bags cauliflower florets",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread crumbs and spices in a medium bowl. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and spread out on a large baking sheet pan. Spread ranch dressing over the chicken thighs, coating both sides. Working in batches, dredge chicken in the bread crumb mixture, pressing gently to adhere; return to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve Brussels sprouts. Transfer to another large baking sheet along with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil, then season with salt and pepper. Toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place both baking sheets in the oven (it doesn't have to be fully heated) and bake, stirring veggies and flipping chicken halfway through, until veggies are fork-tender and chicken is golden and cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Upgrade your chicken with a few simple ingredients!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.05 kcal",
+    "carbohydrateContent": "36.09 g",
+    "cholesterolContent": "223.69 mg",
+    "fatContent": "36.14 g",
+    "fiberContent": "8.31 g",
+    "proteinContent": "54.73 g",
+    "saturatedFatContent": "6.78 g",
+    "sodiumContent": "815.87 mg",
+    "sugarContent": "8.49 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "13.96 g"
+  }
+}

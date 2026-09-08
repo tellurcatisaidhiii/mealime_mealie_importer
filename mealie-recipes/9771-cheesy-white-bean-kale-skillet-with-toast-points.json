@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy White Bean & Kale Skillet with Toast Points",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-white-bean-kale-skillet-toast-points/9771",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1146/presentation_0c1a245b-697d-4312-a06b-b20f5f1ce2cd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 (15 oz) cans cannellini (white kidney) beans",
+    "1 bunch kale",
+    "6 cloves garlic",
+    "½ (8 oz) block mozzarella cheese",
+    "2 tbsp extra virgin olive oil",
+    "4 tbsp tomato paste",
+    "1 cup water",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp Italian seasoning",
+    "½ tsp onion powder",
+    "4 slices whole grain bread",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale. Fold leaves in half lengthwise, slice off stems, and finely chop leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic and tomato paste; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful; cook, stirring often, until kale softens, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, hot water (from the tap), and spices to the skillet; stir to combine. Bring to a boil, then sprinkle with cheese and place in the oven; broil until cheese has melted and is browned in spots, about 4 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut bread slices on the diagonal and place on a baking sheet pan in a single layer; drizzle with oil on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread in the oven and broil, flipping halfway through, until nicely toasted, 2-3 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide white bean mixture between plates or bowls. Serve with toast for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "618.61 kcal",
+    "carbohydrateContent": "80.56 g",
+    "cholesterolContent": "22.42 mg",
+    "fatContent": "19.79 g",
+    "fiberContent": "18.29 g",
+    "proteinContent": "33.9 g",
+    "saturatedFatContent": "5.77 g",
+    "sodiumContent": "905.59 mg",
+    "sugarContent": "14.3 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "2.37 g"
+  }
+}

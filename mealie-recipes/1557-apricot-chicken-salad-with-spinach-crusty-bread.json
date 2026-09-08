@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apricot Chicken Salad with Spinach & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apricot-chicken-salad-spinach-crusty-bread/1557",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/59/presentation_bd50fcff-07ef-4758-8197-78abd2055b40.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup plain Greek yogurt",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "1 tbsp extra virgin olive oil",
+    "¼ cup almonds, sliced",
+    "2 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "16 dried apricots",
+    "1 (5 oz) pkg baby spinach",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in a small saucepan. Season with salt and pepper. Cover with water and bring to a boil. Reduce heat, cover, and simmer until chicken is cooked through, 8-12 minutes. Remove from liquid and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, prepare dressing by mixing together yogurt, Dijon, honey, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add almonds and, stirring constantly, cook until golden brown, 1-2 minutes. Transfer to a small bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry celery and green onions. Small dice celery and add to bowl with dressing. Trim and discard root ends, chop onions, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice apricots and add to bowl. Add almonds to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat dry the chicken with paper towels, small dice, and add to bowl. Toss salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of spinach on a plate and top with chicken salad. Enjoy with crusty bread!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "438.63 kcal",
+    "carbohydrateContent": "33.05 g",
+    "cholesterolContent": "125.7 mg",
+    "fatContent": "12.46 g",
+    "fiberContent": "5.72 g",
+    "proteinContent": "48.9 g",
+    "saturatedFatContent": "1.97 g",
+    "sodiumContent": "283.63 mg",
+    "sugarContent": "15.15 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.45 g"
+  }
+}

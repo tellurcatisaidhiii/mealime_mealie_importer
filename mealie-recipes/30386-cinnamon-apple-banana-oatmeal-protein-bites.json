@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cinnamon Apple & Banana Oatmeal Protein Bites",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cinnamon-apple-banana-oatmeal-protein-bites/30386",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3387/presentation_3012ccf3-953e-465c-bce8-1c1f657314d6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 bananas",
+    "2 eggs",
+    "2 tbsp pure maple syrup",
+    "1 Gala apple",
+    "1 ½ cup oats, quick cooking",
+    "2 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "1 tsp cinnamon, ground",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F. Line two baking sheet pans with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and place in a medium bowl. Mash with a fork or potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs and maple syrup to the bowl with the banana. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, quarter, core, and small dice apple. Add to the bowl along with oats, protein powder, cinnamon, and salt. Stir once more to combine the batter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼-cup measure, scoop batter onto the baking sheets, leaving some space between. Use the back of a spoon to spread each \"bite\" into a 3-inch circle. Place in the oven and bake until just firm to the touch, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Allow to cool for a few minutes before transferring to plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "296.96 kcal",
+    "carbohydrateContent": "48.67 g",
+    "cholesterolContent": "83.92 mg",
+    "fatContent": "4.58 g",
+    "fiberContent": "6.47 g",
+    "proteinContent": "17.09 g",
+    "saturatedFatContent": "1.14 g",
+    "sodiumContent": "55.15 mg",
+    "sugarContent": "18.38 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.23 g"
+  }
+}

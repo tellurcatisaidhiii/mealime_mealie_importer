@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey, Brussels Sprout & Goat Cheese Pita with Beet-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-brussels-sprout-goat-cheese-pita-beet-arugula-salad/18363",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2128/presentation_ffb82b0f-4e72-4be9-9ee0-6bd44cb5389f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb Brussels sprouts",
+    "1 lemon",
+    "2 medium beets",
+    "1 (5 oz) pkg baby arugula",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "1 tsp sage, dried",
+    "1 tsp thyme, dried",
+    "1 tsp cinnamon, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup dried cranberries",
+    "1 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "1 tsp pure maple syrup",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (4 oz) log goat cheese",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice Brussels sprouts; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add garlic, turkey, and spices. Cook, breaking the turkey apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the turkey is done, add Brussels sprouts and cranberries to the skillet; cook, stirring occasionally, until the sprouts are just tender, about 3 minutes. Remove from heat. (Reserve bowl for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest lemon into a small bowl and set aside. (Reserve lemon for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the reserved bowl; add mayo, Dijon, maple syrup, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and coarsely grate beets; add to the bowl with the dressing, along with the arugula, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sprouts are done, crumble goat cheese into the skillet, add lemon zest, and stir to combine the turkey filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pitas in half and carefully open the pockets; stuff each pocket with turkey filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pita pockets and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.97 kcal",
+    "carbohydrateContent": "66.75 g",
+    "cholesterolContent": "132.65 mg",
+    "fatContent": "29.15 g",
+    "fiberContent": "12.37 g",
+    "proteinContent": "50.76 g",
+    "saturatedFatContent": "9.08 g",
+    "sodiumContent": "566.69 mg",
+    "sugarContent": "17.81 g",
+    "transFatContent": "0.4 g",
+    "unsaturatedFatContent": "7.12 g"
+  }
+}

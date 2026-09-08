@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Bell Pepper Quesadilla with Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-bell-pepper-quesadilla-pico-de-gallo/2490",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/282/presentation_bc039f4c-9a3d-484c-b3a7-22b02fe75dc3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT50M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "2 red bell peppers",
+    "4 tomatoes",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "juice of 1 lime",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "1 tbsp virgin coconut oil",
+    "¼ tsp cumin",
+    "1 (8 oz) block cheddar cheese.",
+    "4 large flour tortillas",
+    "½ tbsp virgin coconut oil",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion. Wash, seed, and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes, jalapeños, and cilantro. Small dice tomatoes. Seed and mince jalapeños. Shave cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare salsa by mixing together the tomatoes, ½ of the onion, ½ of the jalapeño, ½ of the cilantro, lime juice, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally into thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to skillet and swirl to coat bottom. Add chicken and cook until browned and cooked through, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove. Add more oil, bell pepper, and remaining onion, jalapeño, and cilantro. Season with cumin, salt, and pepper. Stirring frequently, cook until vegetables have softened, 2-3 minutes. Transfer to plate with chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 2 cups of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface. Layer one half of each tortilla with ⅛ of the cheese, ¼ of the chicken and vegetable mixture, and top with another ⅛ of the cheese. Fold tortillas over so they are closed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe skillet with paper towel and reduce heat to medium. Add oil and swirl to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place two of the quesadillas in the skillet, straight edges next to each other. Cook until golden brown on both sides and cheese is melted, 2-3 minutes per side. Transfer to a cutting board and cut into wedges. Add more oil and repeat with remaining two quesadillas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place quesadilla on a plate and serve with salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705 kcal",
+    "carbohydrateContent": "45.9 g",
+    "cholesterolContent": "140.67 mg",
+    "fatContent": "37.32 g",
+    "fiberContent": "5.54 g",
+    "proteinContent": "46.7 g",
+    "saturatedFatContent": "21.69 g",
+    "sodiumContent": "861.97 mg",
+    "sugarContent": "10.43 g",
+    "transFatContent": "1.43 g",
+    "unsaturatedFatContent": "2.54 g"
+  }
+}

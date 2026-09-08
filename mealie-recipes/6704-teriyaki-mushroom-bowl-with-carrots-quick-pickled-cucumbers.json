@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Teriyaki Mushroom  Bowl with Carrots & Quick Pickled Cucumbers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/teriyaki-mushroom-bowl-carrots-quick-pickled-cucumbers/6704",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/765/presentation_367a3c7d-4743-4c91-a1f7-4092b5d52130.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ cups jasmine rice",
+    "3 cup water",
+    "2 (15 oz) cans pinto beans",
+    "4 caps portobello mushrooms",
+    "1 English cucumber",
+    "2 medium carrots",
+    "½ small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "⅓ cup rice vinegar",
+    "2 tbsp brown sugar",
+    "½ tsp salt",
+    "6 cloves garlic",
+    "¼ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "1 medium yellow onion",
+    "2 tbsp virgin coconut oil",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine vinegar, sugar, and salt. Thinly slice the cucumber, add to the bowl, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic and the ginger; place in a small bowl. Add soy sauce, brown sugar, and sesame oil to make the teriyaki sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the stems of the portobello mushrooms; scrape out the gills using a spoon. Cut mushrooms in half and then slice crosswise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the yellow onions and cook for about 2 minutes. Add the mushrooms and continue cooking until the mushrooms have started to soften, about 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and teriyaki sauce to the skillet and cook 3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and coarsely grate the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork, and drizzle with sesame oil and sprinkle with sesame seeds. Fold the oil and seeds into the rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between bowls and top with mushrooms, cucumbers, carrots, and green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "745.19 kcal",
+    "carbohydrateContent": "111.11 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.91 g",
+    "fiberContent": "12.45 g",
+    "proteinContent": "19.86 g",
+    "saturatedFatContent": "8.83 g",
+    "sodiumContent": "319.11 mg",
+    "sugarContent": "20.77 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.81 g"
+  }
+}

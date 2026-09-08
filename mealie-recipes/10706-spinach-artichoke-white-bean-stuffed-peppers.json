@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach, Artichoke & White Bean Stuffed Peppers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-artichoke-white-bean-stuffed-peppers/10706",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1256/presentation_f92dd4d8-d27d-4012-ba86-d2beab5fdd61.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 red bell peppers",
+    "4 yellow bell peppers",
+    "2 (5 oz) pkgs baby spinach",
+    "2 tsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 (6 oz) jar artichoke hearts, marinated",
+    "2 oz Parmesan cheese",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "½ cup plain Greek yogurt",
+    "⅔ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off the top ½-inch of each pepper; remove seeds, stems, and white membranes. Small dice remaining top portion of the peppers and set aside. Place the whole peppers on a baking sheet pan and rub with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add diced peppers, onion, garlic, and salt to the skillet; cook, stirring frequently, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and roughly chop artichokes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add artichokes, Parmesan, beans, and yogurt to the skillet. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill peppers with equal portions of the bean mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate mozzarella and sprinkle over the peppers. Place in the oven and bake until peppers are tender and cheese is melted, 15-17 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide peppers between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "547.1 kcal",
+    "carbohydrateContent": "54.82 g",
+    "cholesterolContent": "41.06 mg",
+    "fatContent": "23.78 g",
+    "fiberContent": "14.49 g",
+    "proteinContent": "32.85 g",
+    "saturatedFatContent": "8.99 g",
+    "sodiumContent": "669.07 mg",
+    "sugarContent": "19.53 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "1.84 g"
+  }
+}

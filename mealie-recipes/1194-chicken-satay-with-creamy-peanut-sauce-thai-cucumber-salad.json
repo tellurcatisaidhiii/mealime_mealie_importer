@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Satay with Creamy Peanut Sauce & Thai Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-satay-creamy-peanut-sauce-thai-cucumber-salad/1194",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/170/presentation_e4dec4ea-f96b-45a3-a45e-1b893158420e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger",
+    "6 tbsp natural peanut butter",
+    "4 tbsp warm water",
+    "4 tbsp rice vinegar",
+    "3 tbsp soy sauce",
+    "1 tbsp honey",
+    "1 lime",
+    "2 tsp turmeric",
+    "¼ tsp crushed red pepper",
+    "1 small bunch cilantro",
+    "2 lb chicken thighs, boneless skinless",
+    "about 2 tbsp virgin coconut oil",
+    "2 tbsp soy sauce",
+    "2 tbsp honey",
+    "1 medium red onion",
+    "4 English cucumbers",
+    "2 (1 inch) pieces ginger root",
+    "2 limes",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. In a large bowl, whisk together ginger, peanut butter, water, vinegar, soy sauce, honey, lime juice, turmeric, and crushed red pepper. Transfer ½ of mixture to a medium bowl (to use as sauce) and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add ½ (save the rest for the salad) to the large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Add to large bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread chicken onto 12 skewers and place on a plate. Alternatively, you can cook the chicken pieces directly on the grill/skillet without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add skewers and cook until chicken is cooked through but still juicy, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, prepare salad dressing by whisking together remaining cilantro, lime juice, vinegar, soy sauce, honey, and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion. Wash, trim ends, halve lengthwise, and thinly slice cucumbers into half rounds. Add everything to bowl with dressing and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken skewers on a plate, add salad, and have with peanut sauce on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.21 kcal",
+    "carbohydrateContent": "38.13 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "29.19 g",
+    "fiberContent": "7.28 g",
+    "proteinContent": "55.38 g",
+    "saturatedFatContent": "10.35 g",
+    "sodiumContent": "237.42 mg",
+    "sugarContent": "21.29 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "6.32 g"
+  }
+}

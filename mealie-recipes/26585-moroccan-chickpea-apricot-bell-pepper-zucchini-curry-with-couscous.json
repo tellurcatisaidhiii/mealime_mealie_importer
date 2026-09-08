@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Moroccan Chickpea, Apricot, Bell Pepper & Zucchini Curry with Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/moroccan-chickpea-apricot-bell-pepper-zucchini-curry-couscous/26585",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3012/presentation_c2399857-a2c7-4695-8c95-39d05c49e11e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "2 medium carrots",
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp chili powder",
+    "1 tbsp garam masala",
+    "1 tsp salt",
+    "¼ tsp cinnamon, ground",
+    "¼ tsp cayenne pepper",
+    "16 dried apricots",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 (14.5 oz) cans diced tomatoes",
+    "4 tbsp tomato paste",
+    "4 tsp brown sugar",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous, and stir to combine. Cover and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice carrots crosswise into ¼-inch thick rounds. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and thinly slice bell peppers. Add to the bowl with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Peel and mince garlic. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the veggies and spices; cook, stirring occasionally, until the veggies start to soften, about 5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve zucchini lengthwise, then slice crosswise into ¼-inch thick half-moons. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop apricots and add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies start to soften, add zucchini, apricots, chickpeas, tomatoes, broth, tomato paste, and sugar to the skillet. Stir to combine the curry and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, reduce heat to medium-low, and cook, stirring occasionally, until veggies and chickpeas are tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the curry is done, remove from heat, add half of the parsley, and stir to combine. (Reserve remaining parsley for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous and curry between plates or bowls. Top with reserved parsley and pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.47 kcal",
+    "carbohydrateContent": "107.36 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "19.98 g",
+    "fiberContent": "24.36 g",
+    "proteinContent": "27.15 g",
+    "saturatedFatContent": "2.41 g",
+    "sodiumContent": "423.3 mg",
+    "sugarContent": "29.38 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "5.86 g"
+  }
+}

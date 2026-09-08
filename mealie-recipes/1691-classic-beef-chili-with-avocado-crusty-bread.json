@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Classic Beef Chili with Avocado & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/classic-beef-chili-avocado-crusty-bread/1691",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/147/presentation_6a8a5d93-3103-4195-9af4-0561b70ce9bd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 jalapeño peppers",
+    "1 tbsp virgin coconut oil",
+    "2 (15 oz) cans kidney beans",
+    "2 tbsp chili powder",
+    "2 tsp cumin",
+    "1 ½ lb lean ground beef",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 avocado",
+    "2 whole grain buns or rolls",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic. Wash, seed, and mince jalapeños."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add onion and jalapeños. Stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, chili powder, and cumin to saucepan. Stir and cook for 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and, breaking apart with a spoon, cook until crumbly and browned, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, tomatoes, salt, and pepper. Bring to a boil. Reduce heat to a simmer and cook until chili thickens, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out and medium dice the flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chili in a bowl and garnish with avocado. Enjoy with bread!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "759.67 kcal",
+    "carbohydrateContent": "55.55 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "39.8 g",
+    "fiberContent": "18.35 g",
+    "proteinContent": "48.96 g",
+    "saturatedFatContent": "14.35 g",
+    "sodiumContent": "518.38 mg",
+    "sugarContent": "14.59 g",
+    "transFatContent": "1.64 g",
+    "unsaturatedFatContent": "3.02 g"
+  }
+}

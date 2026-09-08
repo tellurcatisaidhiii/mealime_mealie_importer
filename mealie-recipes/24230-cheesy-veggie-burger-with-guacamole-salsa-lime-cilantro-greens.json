@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Veggie Burger with Guacamole, Salsa & Lime-Cilantro Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-veggie-burger-guacamole-salsa-lime-cilantro-greens/24230",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2708/presentation_0c7506b1-36e9-4d9d-a82b-5ed3acd4d213.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tsp extra virgin olive oil",
+    "4 veggie burger patties, plant-based",
+    "2 tbsp mayonnaise",
+    "2 tbsp Italian salad dressing",
+    "¼ tsp chili powder",
+    "1 cup shredded cheese, Mexican blend",
+    "4 whole grain buns or rolls",
+    "1 cup guacamole",
+    "½ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook until golden brown on one side, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the cilantro. Add mayo, dressing, and chili powder; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Flip the burger patties, top with cheese, and continue to cook until cheese is melted and patties are golden brown and cooked through, 4-5 minutes more (or cook patties according to package instructions). Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of each bun on a plate, then layer with a cheesy burger patty, guacamole, and salsa; close with the top half of each bun. Serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Upgrade your burger game with our mouthwatering Cheesy Veggie Burger topped with creamy guacamole and tangy salsa. A delicious and meat-free meal!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.05 kcal",
+    "carbohydrateContent": "40.12 g",
+    "cholesterolContent": "30.98 mg",
+    "fatContent": "41.76 g",
+    "fiberContent": "12.22 g",
+    "proteinContent": "34.3 g",
+    "saturatedFatContent": "15.78 g",
+    "sodiumContent": "1430.41 mg",
+    "sugarContent": "7.75 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "6.55 g"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Hoisin Drumsticks with Sesame Romaine & Carrot Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-hoisin-drumsticks-sesame-romaine-carrot-salad/22091",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2509/presentation_211965a6-ee7a-4459-ad8a-f5c6352c5600.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup hoisin sauce",
+    "2 tbsp water",
+    "4 tsp soy sauce",
+    "4 tsp toasted sesame oil",
+    "2 ½ lb chicken drumsticks",
+    "⅓ cup Italian salad dressing",
+    "2 tsp toasted sesame oil",
+    "2 tsp sesame seeds",
+    "2 hearts romaine hearts",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place hoisin sauce, water, soy sauce, and oil in a large baking dish; stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, add to the dish with the sauce, and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place dish in the oven (it doesn't have to be fully heated) and bake, turning halfway through, until chicken is cooked through, 25-30 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is almost done, place dressing, additional oil, and sesame seeds in a large bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl with the dressing, along with carrots, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These drumsticks are all about the salty, sweet, robust flavor of hoisin sauce",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.45 kcal",
+    "carbohydrateContent": "28.33 g",
+    "cholesterolContent": "261.91 mg",
+    "fatContent": "40.38 g",
+    "fiberContent": "4.43 g",
+    "proteinContent": "54.74 g",
+    "saturatedFatContent": "9.02 g",
+    "sodiumContent": "1171.65 mg",
+    "sugarContent": "16.48 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "12.1 g"
+  }
+}

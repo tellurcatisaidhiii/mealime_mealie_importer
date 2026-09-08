@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Portobello Mushroom Egg Bakes with Asparagus & Parmesan Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/portobello-mushroom-egg-bakes-asparagus-parmesan-quinoa/2936",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/357/presentation_efab1bfb-a5e5-43ab-b0c6-71799f661c8c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "8 caps portobello mushrooms",
+    "4 tsp extra virgin olive oil",
+    "8 eggs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 small bunches asparagus",
+    "2 tbsp extra virgin olive oil",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 400°F and place the rack in the middle position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine the quinoa and broth; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mushrooms; remove the stems and carefully scrape out the gills, making sure not to damage the rim of the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the mushrooms on the baking sheet; rub with olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the quinoa is boiling, reduce heat to a simmer and cover; cook for 15 minutes. Once cooked, remove from the heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Break an egg into each mushroom cap and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the mushrooms in the oven and bake for 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the asparagus. Snap (or cut) off and discard the woody ends; cut the spears on an angle into 1-inch pieces. Transfer to a large bowl, drizzle with olive oil, and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "After the 8 minutes are up, remove the sheet pan from the oven temporarily. Arrange the asparagus on the sheet around the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the sheet to the oven and continue to bake until the eggs are cooked and the asparagus is tender, 7 to 10 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the quinoa and fluff with a fork. Add the asparagus and Parmesan; stir until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the mushrooms and quinoa between four plates (or two plates and two lunch containers). Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "518.86 kcal",
+    "carbohydrateContent": "41.19 g",
+    "cholesterolContent": "337 mg",
+    "fatContent": "27.35 g",
+    "fiberContent": "7.75 g",
+    "proteinContent": "30.83 g",
+    "saturatedFatContent": "7.31 g",
+    "sodiumContent": "182.96 mg",
+    "sugarContent": "9.66 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "4.76 g"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea Tacos with Avocado Cream",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-tacos-avocado-cream/6928",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/785/presentation_b2e0bbeb-ba1a-47f1-b271-986a16f19f12.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "2 avocados",
+    "1 lime",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup soy sauce",
+    "1 tsp chili powder",
+    "½ tsp paprika",
+    "¼ cup water",
+    "¼ tsp salt",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice the bell peppers; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bell peppers, onion, garlic, and chickpeas. Cook until the chickpeas are slightly golden, stirring occasionally, about 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, chili powder, and paprika to the chickpeas and sauté for 5-7 more minutes, until golden brown."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the avocados, water, and salt to a blender. Juice the lime into the blender. Purée until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble, add the chickpea vegetable mixture to each tortilla. Top with a drizzle of the avocado cream. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "709.43 kcal",
+    "carbohydrateContent": "91.93 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.29 g",
+    "fiberContent": "19.81 g",
+    "proteinContent": "20.85 g",
+    "saturatedFatContent": "4.82 g",
+    "sodiumContent": "859.65 mg",
+    "sugarContent": "10.35 g",
+    "transFatContent": "1.04 g",
+    "unsaturatedFatContent": "5.19 g"
+  }
+}

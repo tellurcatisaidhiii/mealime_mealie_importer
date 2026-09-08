@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Stir-Fried Pork, Pineapple & Bell Pepper with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/stir-fried-pork-pineapple-bell-pepper-basmati-rice/2108",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/116/presentation_39a88fe6-544f-487d-884a-437f57382484.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "¼ tsp salt",
+    "16 fl oz (2 cups) water",
+    "4 tbsp soy sauce",
+    "4 tbsp rice vinegar",
+    "2 tsp honey",
+    "2 tsp cornstarch",
+    "4 pork chops, boneless",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "1 medium red onion",
+    "1 small pineapple",
+    "2 red bell peppers",
+    "1 tbsp virgin coconut oil",
+    "1 small bunch cilantro"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together soy sauce, vinegar, honey, and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice pork into strips. Add to bowl with sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and mince or grate ginger. Peel and medium dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bell peppers and pineapple. Seed and large dice the peppers. Cut off skin from pineapple, core, and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add pork, reserving sauce in bowl, and stir fry until no longer pink, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat skillet with more oil. Add garlic, ginger, onion, and peppers. Stir fry until pepper is tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork, pineapple, and sauce to skillet. Toss to coat and stir fry for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from heat and stir in cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place rice on a plate, top with stir fry, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.84 kcal",
+    "carbohydrateContent": "65.18 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "26.59 g",
+    "fiberContent": "4.76 g",
+    "proteinContent": "37.54 g",
+    "saturatedFatContent": "12.52 g",
+    "sodiumContent": "137.32 mg",
+    "sugarContent": "18.38 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "3.34 g"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Eggplant with Garlic-Tahini Sauce, Pistachios & Chickpea Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-eggplant-garlic-tahini-sauce-pistachios-chickpea-salad/20882",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2393/presentation_8f461197-e8fc-4adf-a0c8-7183535ef8c6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 eggplants",
+    "2 lemons",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "3 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "⅔ cup plain Greek yogurt",
+    "¼ cup water",
+    "2 tbsp tahini",
+    "1 tsp brown sugar",
+    "1 tsp garlic powder",
+    "½ tsp cumin, ground",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp tahini",
+    "¼ tsp black pepper",
+    "⅛ tsp cinnamon, ground",
+    "¼ cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, trim and slice eggplants lengthwise into ½-inch thick planks; place on a plate. Drizzle with oil, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add eggplant and grill, flipping once, until lightly charred and tender, 6-8 minutes. Return to the plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into a small bowl. (Reserve remaining lemon for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, water, tahini, sugar, and spices to the bowl with the lemon juice. Whisk to combine the tahini sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lemon into a medium bowl. Add oil, additional tahini, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl, along with chickpeas, and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide grilled eggplant and salad between plates. Spoon tahini sauce over eggplant and sprinkle with pistachios. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh Mediterranean flavors never let us down, especially when they're served up with a creamy garlic tahini sauce",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.57 kcal",
+    "carbohydrateContent": "60.84 g",
+    "cholesterolContent": "2.04 mg",
+    "fatContent": "31.95 g",
+    "fiberContent": "21.67 g",
+    "proteinContent": "21.32 g",
+    "saturatedFatContent": "4.22 g",
+    "sodiumContent": "312.75 mg",
+    "sugarContent": "14.16 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "7.39 g"
+  }
+}

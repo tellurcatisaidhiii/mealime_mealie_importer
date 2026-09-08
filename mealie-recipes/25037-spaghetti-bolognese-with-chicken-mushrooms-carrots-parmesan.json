@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti Bolognese with Chicken, Mushrooms, Carrots & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-bolognese-chicken-mushrooms-carrots-parmesan/25037",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2810/presentation_f16801a1-609c-4549-a864-13e10721960c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "1 medium yellow onion",
+    "2 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "1 (10 oz) bag shredded carrots",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "½ tsp black pepper",
+    "1 (24 oz) jar marinara sauce",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, chicken, mushrooms, carrots, and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinara sauce to the skillet, stir to combine, and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, reduce heat to medium and continue to simmer until the veggies are soft, 5-6 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sauce is done, add pasta to the skillet, toss to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls; top with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.41 kcal",
+    "carbohydrateContent": "81.21 g",
+    "cholesterolContent": "131.34 mg",
+    "fatContent": "22.69 g",
+    "fiberContent": "9.26 g",
+    "proteinContent": "48 g",
+    "saturatedFatContent": "6.85 g",
+    "sodiumContent": "1094.94 mg",
+    "sugarContent": "8.82 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "4.22 g"
+  }
+}

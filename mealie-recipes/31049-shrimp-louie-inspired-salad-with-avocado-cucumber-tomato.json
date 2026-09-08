@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Louie-Inspired Salad with Avocado, Cucumber & Tomato",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-louie-inspired-salad-avocado-cucumber-tomato/31049",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3476/presentation_8a17a46d-50fc-4709-9ea6-4d70534108d5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "½ small bunch Italian (flat-leaf) parsley",
+    "2 tomatoes",
+    "1 English cucumber",
+    "2 avocados",
+    "1 lb raw peeled shrimp, fresh or frozen",
+    "2 tsp neutral vegetable oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "3 tbsp ranch dressing",
+    "2 tbsp ketchup",
+    "1 tbsp hot sauce",
+    "¼ tsp garlic powder",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, roughly chop shrimp."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shrimp, salt, and pepper; cook, stirring occasionally, until just cooked through, 1-2 minutes. Remove from heat and set aside to cool, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, shave parsley leaves off the stems; discard stems and mince the leaves. Place in a medium bowl along with ranch, ketchup, hot sauce, and spices. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the shrimp are cool, add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "American",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "345.07 kcal",
+    "carbohydrateContent": "18.27 g",
+    "cholesterolContent": "145.84 mg",
+    "fatContent": "23.53 g",
+    "fiberContent": "8.67 g",
+    "proteinContent": "18.99 g",
+    "saturatedFatContent": "3.6 g",
+    "sodiumContent": "929.51 mg",
+    "sugarContent": "5.81 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.11 g"
+  }
+}

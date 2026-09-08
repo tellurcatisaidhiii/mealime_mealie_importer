@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Bacon Burgers with Napa Cabbage & Carrot Sesame Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-bacon-burgers-napa-cabbage-carrot-sesame-slaw/4522",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/667/presentation_1e0bbc5c-cb5e-4055-871e-917073a73655.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "2 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "2 tbsp virgin coconut oil",
+    "8 slices bacon",
+    "1 lb ground turkey",
+    "1 tbsp paprika",
+    "2 tsp garlic powder",
+    "2 tsp cumin",
+    "½ tsp black pepper",
+    "¼ cup soy sauce",
+    "2 tbsp apple cider vinegar",
+    "2 tsp honey",
+    "2 tsp toasted sesame oil",
+    "2 tbsp sesame seeds",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings. Once the skillet is hot, add coconut oil and swirl to coat the bottom. Add onion and, stirring frequently, cook until softened, 4-5 minutes. Once done, transfer onions to a bowl and return skillet to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine turkey, bacon, paprika, garlic powder, ground cumin, and black pepper. Mix well and form into 8 patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the patties in the skillet; cook until they are cooked through and browned, 3 to 5 minutes per side. Once done, transfer patties to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a salad bowl, whisk together soya sauce, apple cider vinegar, honey, sesame oil, and sesame seeds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the ends and peel the carrot; discard the trimmings and coarsely grate the carrots. Add to the salad bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce head into leaves. Slice the tomato crosswise into ¼-inch-thick rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place each patty on a lettuce leaf and top with a slice of tomato and grilled onions, arrange salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.77 kcal",
+    "carbohydrateContent": "23.53 g",
+    "cholesterolContent": "115.2 mg",
+    "fatContent": "44.35 g",
+    "fiberContent": "6.66 g",
+    "proteinContent": "36.76 g",
+    "saturatedFatContent": "16.69 g",
+    "sodiumContent": "490.25 mg",
+    "sugarContent": "11.6 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "8.92 g"
+  }
+}

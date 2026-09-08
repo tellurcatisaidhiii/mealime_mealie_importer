@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Turkey Bowl with Basil Slaw, Cucumber, Avocado & Sesame Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-turkey-bowl-basil-slaw-cucumber-avocado-sesame-sauce/17613",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2080/presentation_17f78ec1-a2d2-4e36-a60e-d7bdf87b003e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 small pkgs fresh basil",
+    "2 medium carrots",
+    "1 English cucumber",
+    "1 avocado",
+    "2 cloves garlic",
+    "4 tsp toasted sesame oil",
+    "1 ½ lb ground turkey",
+    "1 tsp cumin, ground",
+    "1 tsp turmeric, ground",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup tahini",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp rice vinegar",
+    "2 tbsp water",
+    "2 tbsp soy sauce",
+    "1 tsp pure maple syrup",
+    "2 (12 oz) pkg broccoli slaw"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic, turkey, and spices; cook, breaking the turkey apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger; place in a small bowl along with tahini, oil, vinegar, water, soy sauce, and maple syrup. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Place in a large bowl (reserving a small amount for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the basil, along with broccoli slaw, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice cucumber crosswise into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado. Slice thinly while still in the skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide slaw between bowls; top with turkey, cucumber, avocado, and reserved basil. Drizzle sauce over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A super easy weeknight meal that packs in all the good stuff",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "622.44 kcal",
+    "carbohydrateContent": "26.71 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "41.2 g",
+    "fiberContent": "10.83 g",
+    "proteinContent": "44.48 g",
+    "saturatedFatContent": "7.47 g",
+    "sodiumContent": "192.01 mg",
+    "sugarContent": "6.66 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "13.5 g"
+  }
+}

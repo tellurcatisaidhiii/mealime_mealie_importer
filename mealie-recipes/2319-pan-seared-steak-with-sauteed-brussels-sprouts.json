@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Steak with Sautéed Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-steak-sauteed-brussels-sprouts/2319",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/260/presentation_59f92a46-8501-451f-a3e6-8f7693b30bb6.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb brussels sprouts",
+    "1 ½ lb ribeye steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "2 shallots",
+    "4 cloves garlic",
+    "4 tbsp butter, unsalted",
+    "4 tbsp balsamic vinegar",
+    "1 tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash sprouts, trim rough ends and halve lengthwise. Transfer to a bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Place steak in skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallots. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once steak has been transferred, melt butter in skillet. Add brussels sprouts, shallots, and garlic. Cook, stirring occasionally, until sprouts are browned, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add 1 cup water to sprouts and bring to a simmer. Cook, stirring occasionally, until the sprouts are tender and liquid has evaporated, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with vinegar and season with salt and pepper. Cook, stirring occasionally, for another 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve steak with brussels sprouts on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "720.87 kcal",
+    "carbohydrateContent": "26.78 g",
+    "cholesterolContent": "146.61 mg",
+    "fatContent": "53.25 g",
+    "fiberContent": "9.28 g",
+    "proteinContent": "39.75 g",
+    "saturatedFatContent": "28.39 g",
+    "sodiumContent": "150.24 mg",
+    "sugarContent": "8.55 g",
+    "transFatContent": "2.59 g",
+    "unsaturatedFatContent": "2.51 g"
+  }
+}

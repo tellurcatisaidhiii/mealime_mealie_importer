@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak with Black Pepper-Dijon Sauce, Roasted Asparagus & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-black-pepper-dijon-sauce-roasted-asparagus-carrots/12728",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1486/presentation_2a095044-d722-4914-8ede-349307269bca.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 medium carrots",
+    "2 cloves garlic",
+    "½ medium red onion",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp black pepper",
+    "8 fl oz (1 cup) heavy cream",
+    "¼ cup Dijon mustard",
+    "8 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the asparagus. Snap or cut off woody ends, then cut into bite-sized pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and slice carrots into thin rounds. Add to the baking sheet with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and onion; sprinkle both over the veggies. Drizzle with oil, season with salt, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast veggies, tossing once, until fork-tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Remove to a clean plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat; add cream, Dijon, salt, and pepper. Whisk to combine the sauce and bring to a simmer. Cook until heated through and slightly thickened, 1-2 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice steak into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates. Top steak with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.61 kcal",
+    "carbohydrateContent": "12.38 g",
+    "cholesterolContent": "185.27 mg",
+    "fatContent": "55.06 g",
+    "fiberContent": "4.29 g",
+    "proteinContent": "41.08 g",
+    "saturatedFatContent": "24.78 g",
+    "sodiumContent": "123.2 mg",
+    "sugarContent": "6.13 g",
+    "transFatContent": "2.15 g",
+    "unsaturatedFatContent": "3.24 g"
+  }
+}

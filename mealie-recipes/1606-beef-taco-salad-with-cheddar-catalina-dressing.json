@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Taco Salad with Cheddar & Catalina Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-taco-salad-cheddar-catalina-dressing/1606",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/69/presentation_a7834456-204e-4ec2-9305-7d1b2a7cc4f7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 small corn tortillas",
+    "1 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "1 tbsp chili powder",
+    "1 tsp cumin",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 head romaine lettuce",
+    "2 tomatoes",
+    "½ (8 oz) block cheddar cheese",
+    "2 cloves garlic",
+    "2 tbsp ketchup",
+    "4 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp honey",
+    "¼ tsp Worcestershire sauce",
+    "½ tsp onion powder",
+    "¼ tsp paprika",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tortillas into 8 triangles and place on a baking sheet pan. Drizzle with olive oil and season with salt and pepper. Toss to coat, then spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until golden and crispy, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef to the skillet and, breaking apart with a spoon, cook until browned and crumbly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chili powder, cumin, salt, and pepper to the beef. Reduce heat to medium, stir, and cook for another 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into thin (shred-like) strips. Wash and medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 1 cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, ketchup, olive oil, vinegar, honey, Worcestershire, onion powder, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place lettuce in a bowl, crush tortilla chips on top, and add beef and tomatoes. Sprinkle with cheddar and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "733.04 kcal",
+    "carbohydrateContent": "26.12 g",
+    "cholesterolContent": "144.61 mg",
+    "fatContent": "51.47 g",
+    "fiberContent": "6.58 g",
+    "proteinContent": "42.93 g",
+    "saturatedFatContent": "17.49 g",
+    "sodiumContent": "397.06 mg",
+    "sugarContent": "8.58 g",
+    "transFatContent": "1.82 g",
+    "unsaturatedFatContent": "3.53 g"
+  }
+}

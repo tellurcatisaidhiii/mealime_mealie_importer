@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sticky Asian Cauliflower Bites with Carrot & Snap Pea Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sticky-asian-cauliflower-bites-carrot-snap-pea-slaw/12398",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1455/presentation_edd13a94-cbfd-4c63-a97e-9c29060964aa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp toasted sesame oil",
+    "2 medium heads cauliflower",
+    "1 small head red cabbage",
+    "2 medium carrots",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 (1 inch) pieces ginger root",
+    "4 eggs",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cup panko bread crumbs",
+    "2 cloves garlic",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp rice vinegar",
+    "4 tsp pure maple syrup",
+    "2 tsp soy sauce",
+    "½ tsp chili-garlic sauce",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "⅓ cup soy sauce",
+    "¼ cup pure maple syrup",
+    "2 tsp chili-garlic sauce",
+    "¼ cup water",
+    "2 tbsp cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a large baking sheet pan with aluminum foil and coat with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove leaves and thick stems from cauliflower heads; separate the heads into bite-sized florets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Whisk eggs, salt, and pepper in a large bowl. Add ⅓ of the cauliflower florets to the bowl and toss to dredge."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer florets, shaking off excess egg, to another large bowl; add ⅓ of the bread crumbs and toss to coat, pressing gently to adhere. Transfer to the baking sheet and repeat twice more with remaining cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cauliflower in the oven and cook until golden and fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; transfer to a medium bowl along with oil, vinegar, maple syrup, soy sauce, and chili-garlic sauce. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter cabbage lengthwise, then cut out and discard the core; thinly slice crosswise and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; halve snap peas. Add both to the bowl, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and additional garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add oil, ginger, and garlic to the saucepan; cook, stirring often, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, soy sauce, maple syrup, vinegar, and chili-garlic sauce to the saucepan; whisk to combine the sauce and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, make a slurry by whisking water with cornstarch until smooth. Add to the saucepan in a steady stream, while whisking constantly; continue to simmer, until thick, about 3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and roasted cauliflower between plates. Top cauliflower bites with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "630.83 kcal",
+    "carbohydrateContent": "85.69 g",
+    "cholesterolContent": "163.68 mg",
+    "fatContent": "23.9 g",
+    "fiberContent": "14.77 g",
+    "proteinContent": "24.92 g",
+    "saturatedFatContent": "4.65 g",
+    "sodiumContent": "460.19 mg",
+    "sugarContent": "35.83 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "8.72 g"
+  }
+}

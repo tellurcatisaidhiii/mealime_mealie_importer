@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Bell Pepper Fajitas with Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-bell-pepper-fajitas-guacamole/2053",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/234/presentation_a89bfee9-bdf4-4734-ac4e-edf2ec6172d1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "juice of 1 lime",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp virgin coconut oil",
+    "8 small flour tortillas",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "2 limes",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Seed, slice into thin strips, and transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, thinly slice into half rings, and add onion to bowl with peppers. Peel and mince garlic; add ½ to bowl with vegetables and place the other ½ into a medium bowl for preparing guacamole."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve avocados and remove pit; scoop out the flesh into bowl with garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add ½ to bowl with avocado and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lime juice, salt, and pepper to avocado. Mash with a fork until smooth. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets, then thinly slice fillets crosswise into strips. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken strips and cook until no longer pink, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add peppers, onion, and garlic from bowl. Stirring frequently, cook until peppers are tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining ½ lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and any juices to skillet. Season with chili powder, cumin, salt, and pepper. Stir to combine and cook for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place tortillas on a plate and fill with fajita filling. Garnish with guacamole, remaining cilantro, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "619.79 kcal",
+    "carbohydrateContent": "51.59 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "32.51 g",
+    "fiberContent": "11.38 g",
+    "proteinContent": "34.43 g",
+    "saturatedFatContent": "12.74 g",
+    "sodiumContent": "458.73 mg",
+    "sugarContent": "10.54 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "3.44 g"
+  }
+}

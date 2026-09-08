@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Beef, Green Bean & Bell Pepper Stir Fry with Jasmine Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-beef-green-bean-bell-pepper-stir-fry-jasmine-rice/2973",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/404/presentation_eb6fb22c-f125-492a-8814-91a26b42b5fb.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cups water",
+    "½ tsp salt",
+    "1 lb green beans",
+    "2 red bell peppers",
+    "1 lime",
+    "1 small pkg fresh basil",
+    "4 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "2 tbsp soy sauce",
+    "2 tbsp fish sauce",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low and cover. Cook the rice until the liquid is absorbed, 12 to 15 minutes. Once done, remove the saucepan from the heat and let it stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green beans; cut the beans in half and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers into quarters lengthwise; remove and discard the seeds and white membrane. Thinly slice the peppers into strips and add to the bowl with the green beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and transfer the leaves to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 3 to 4 minutes. Once done, transfer to a bowl, leaving juices in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beef has been transferred, add more coconut oil to the skillet followed by the garlic, bell pepper, and green beans. Cook, stirring frequently, until the vegetables are tender-crisp, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the vegetables cook, juice the lime into a small bowl, then add soy sauce, fish sauce, and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the beef to the skillet, pour in the sauce, and season with black pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the skillet from the heat and stir in the basil leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the rice onto a plate and top with the stir fry. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.31 kcal",
+    "carbohydrateContent": "51.53 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "33.19 g",
+    "fiberContent": "5.28 g",
+    "proteinContent": "39.26 g",
+    "saturatedFatContent": "15.79 g",
+    "sodiumContent": "126.2 mg",
+    "sugarContent": "6.85 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.17 g"
+  }
+}

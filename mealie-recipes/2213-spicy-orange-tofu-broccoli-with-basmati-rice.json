@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Orange Tofu & Broccoli with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-orange-tofu-broccoli-basmati-rice/2213",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/182/presentation_0c410919-3fba-47e7-962f-abc6244e1081.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "¼ tsp salt",
+    "16 fl oz (2 cups) water",
+    "2 oranges",
+    "1 tbsp warm water",
+    "4 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp honey",
+    "½ tsp chili-garlic sauce",
+    "1 tbsp cornstarch",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "4 medium crowns broccoli",
+    "1 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash oranges and grate 1 tbsp of zest into a medium bowl, then juice oranges into the same bowl. Add water, soy sauce, rice vinegar, honey, chili-garlic sauce, and cornstarch to bowl and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tofu and pat dry with paper towels. Medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add tofu and cook, stirring occasionally, until golden brown, 7-9 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli. Separate into bite-sized florets and cut stem into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once tofu has been transferred, coat skillet with more oil. Add garlic and broccoli. Cook, stirring occasionally, until tender-crisp and bright green, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return tofu to skillet and pour in sauce. Stir to coat until sauce thickens, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve broccoli and tofu over top rice and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.98 kcal",
+    "carbohydrateContent": "72.08 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "21.41 g",
+    "fiberContent": "7.56 g",
+    "proteinContent": "27.25 g",
+    "saturatedFatContent": "10.06 g",
+    "sodiumContent": "74.35 mg",
+    "sugarContent": "18.91 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "1.33 g"
+  }
+}

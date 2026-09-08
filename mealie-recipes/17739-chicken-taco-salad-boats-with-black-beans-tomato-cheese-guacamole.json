@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Taco Salad Boats with Black Beans, Tomato, Cheese & Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-taco-salad-boats-black-beans-tomato-cheese-guacamole/17739",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2088/presentation_22b34388-24f0-487f-a507-13f3f793acd6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "1 lime",
+    "2 hearts romaine hearts",
+    "2 tsp extra virgin olive oil",
+    "1 lb ground chicken",
+    "2 (15 oz) cans black beans",
+    "⅔ cup water",
+    "3 tbsp taco seasoning",
+    "1 cup shredded cheese, Mexican blend",
+    "1 cup guacamole"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions; cut crosswise into ¼-inch pieces and add to the plate with the tomatoes, keeping them separate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut lime into wedges and add to the plate; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and cook, breaking the meat apart with a spoon, until almost cooked through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, water, and taco seasoning to the skillet with the chicken; continue to cook, stirring occasionally, until sauce has thickened and the meat is no longer pink, 2-3 minutes more. Remove taco filling from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the root end of each romaine heart; separate the leaves to use as taco shells and divide between plates."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide taco filling between the romaine leaves; top with tomatoes, green onions, and shredded cheese. Serve with guacamole and lime wedges on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "How to make your kids excited to eat salad? Taco salad boats!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.43 kcal",
+    "carbohydrateContent": "50.5 g",
+    "cholesterolContent": "147.75 mg",
+    "fatContent": "32.23 g",
+    "fiberContent": "21.07 g",
+    "proteinContent": "46.86 g",
+    "saturatedFatContent": "9.98 g",
+    "sodiumContent": "1462.58 mg",
+    "sugarContent": "5.3 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "4.69 g"
+  }
+}

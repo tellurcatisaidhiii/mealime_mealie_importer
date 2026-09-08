@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Teriyaki Salmon Meatballs with Broccoli, Carrot & Rice Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/teriyaki-salmon-meatballs-broccoli-carrot-rice-pilaf/10247",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1187/presentation_19ab8cc9-5fc3-4159-aa96-d2f789a5a345.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "2 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "2 medium yellow onions",
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (7.5 oz) cans wild pink salmon, traditional style",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "½ cup soy sauce",
+    "¼ cup honey",
+    "¼ cup rice vinegar",
+    "¼ cup water",
+    "4 tsp cornstarch",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the onions. Transfer half to a large bowl and set aside. Transfer the rest to a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop broccoli into small pieces. Peel, trim, and small dice carrots. Add both to the saucepan with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice and broth to the pan with the veggies, stirring to combine. Bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain salmon and place in the bowl with the onion. Add bread crumbs, eggs, salt, and pepper; mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, scrape down the edges of the saucepan so that all of the rice grains are in the liquid. Cover the saucepan, reduce heat to low, and cook until the liquid is fully absorbed, 15-18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat a large baking dish with a thin layer of oil. Form the salmon mixture into 2-inch rounded meatballs and place them in the baking dish. Place the dish in the oven and bake until set, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine garlic, ginger, soy sauce, honey, and vinegar in small saucepan. Bring to a boil over high heat and cook until slightly thickened, 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, make a slurry by whisking water with cornstarch until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cornstarch slurry to the saucepan in a steady stream while stirring quickly. Cook, stirring often, until sauce thickens, 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the salmon meatballs are done, pour the teriyaki sauce over the meatballs and gently toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and salmon meatballs between plates. Garnish with sesame seeds and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "598.13 kcal",
+    "carbohydrateContent": "82.14 g",
+    "cholesterolContent": "170.24 mg",
+    "fatContent": "12.86 g",
+    "fiberContent": "5.72 g",
+    "proteinContent": "41.13 g",
+    "saturatedFatContent": "2.61 g",
+    "sodiumContent": "588.56 mg",
+    "sugarContent": "23.94 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.26 g"
+  }
+}

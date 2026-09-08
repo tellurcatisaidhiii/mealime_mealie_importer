@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Roasted Sausage, Carrot, Zucchini & Pepper Medley with Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-roasted-sausage-carrot-zucchini-pepper-medley-couscous/20127",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2307/presentation_4fcb6f73-edf8-44c7-b950-dff5efed2544.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "2 yellow bell peppers",
+    "2 medium zucchini squash",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork sausages",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "1 (8 oz) can tomato sauce",
+    "2 tbsp Dijon mustard",
+    "4 tsp apple cider vinegar",
+    "4 tsp Worcestershire sauce",
+    "4 tsp brown sugar",
+    "1 tsp salt",
+    "1 tsp onion powder",
+    "½ tsp chili powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and cut carrots crosswise into thin rounds; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the baking sheet with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice zucchini crosswise into thin rounds; add to the baking sheet. Drizzle veggies with oil, then season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausages to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies are fork-tender and sausages are cooked through, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the couscous is cooking, place tomato sauce, Dijon, vinegar, Worcestershire, sugar, and spices in a small bowl; whisk to combine the BBQ sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages and veggies are done, transfer sausages to a cutting board and slice crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return sausages to the baking sheet with the veggies; drizzle with BBQ sauce, toss to combine, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until veggies and sauce are caramelized, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sausage, veggies, and couscous between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644 kcal",
+    "carbohydrateContent": "57.84 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "34.96 g",
+    "fiberContent": "10.05 g",
+    "proteinContent": "29.17 g",
+    "saturatedFatContent": "9.74 g",
+    "sodiumContent": "840.2 mg",
+    "sugarContent": "15.84 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "4.74 g"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Coconut-Turmeric Rice Noodles with Edamame, Veggies & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/coconut-turmeric-rice-noodles-edamame-veggies-cilantro/14764",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1721/presentation_9cad3547-d369-4ee0-ad09-780327cad604.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "2 crowns broccoli",
+    "2 medium carrots",
+    "2 red bell peppers",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "1 small bunch cilantro",
+    "2 cups edamame",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 cloves garlic",
+    "½ medium red onion",
+    "1 (13.5 fl oz) can coconut milk",
+    "½ cup water",
+    "2 tbsp fish sauce",
+    "1 tsp honey",
+    "1 tsp turmeric, ground",
+    "½ tsp black pepper",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap) and bring to a boil. Remove from heat and add rice noodles. Soak for 10 minutes or according to package directions; drain in a colander and rinse."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and cut carrots crosswise into ¼-inch thick rounds. Add to the bowl with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, salt, and pepper to the skillet; cook, stirring occasionally, until tender-crisp, about 5 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, return them to the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add garlic, ginger, and onion to the skillet; cook, stirring occasionally, until starting to soften, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut milk, water, fish sauce, honey, and spices to the skillet; stir to combine the sauce and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add drained rice noodles, edamame, and cooked veggies to the skillet; stir to combine. Continue to cook, stirring occasionally, until noodles are warmed through and sauce has thickened slightly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges; set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add cilantro to the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy noodles and veggies between bowls; top with a squeeze of lime and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This Asian inspired noodle bowl will satisfy that take-out craving while serving up tons of veggie goodness",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.79 kcal",
+    "carbohydrateContent": "88.9 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.89 g",
+    "fiberContent": "11.67 g",
+    "proteinContent": "19.77 g",
+    "saturatedFatContent": "24.2 g",
+    "sodiumContent": "209.29 mg",
+    "sugarContent": "14.31 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.27 g"
+  }
+}

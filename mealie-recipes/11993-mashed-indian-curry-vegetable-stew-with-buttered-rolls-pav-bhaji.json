@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mashed Indian Curry Vegetable Stew with Buttered Rolls (Pav Bhaji)",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mashed-indian-curry-vegetable-stew-buttered-rolls-pav-bhaji/11993",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1391/presentation_c4f24262-0383-4a9a-a141-67ed6ea83985.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium red potatoes",
+    "2 medium carrots",
+    "1 green bell pepper",
+    "2 (1 inch) pieces ginger root",
+    "4 tomatoes",
+    "1 lime",
+    "1 small bunch cilantro",
+    "28 fl oz (3 ½ cups) chicken or vegetable broth",
+    "1 tsp brown sugar",
+    "½ tsp salt",
+    "1 medium red onion",
+    "¼ cup butter, unsalted",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 cup frozen peas",
+    "4 tbsp tomato paste",
+    "4 tsp curry powder",
+    "4 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp cinnamon, ground",
+    "⅛ tsp cayenne pepper",
+    "4 whole grain buns or rolls",
+    "2 tbsp butter, unsalted",
+    "4 tsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice potatoes and carrots. Seed and small dice bell pepper. Transfer veggies to a large pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, sugar, and salt to the pot; stir to combine, then scrape down the edges of the pot so that veggies are submerged. Cover and bring to a boil over high heat; reduce heat to medium and simmer until potatoes and carrots are fork-tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the onion (reserving a handful for garnish) and cook, stirring occasionally, until it begins to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic; add both to the skillet with the onion. Continue to cook, stirring often, until soft and fragrant, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, additional broth, peas, tomato paste, and spices to the skillet. Continue to cook, stirring often, until sauce thickens and peas are heated through, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the potatoes and carrots in the pot are tender, remove from heat. Use a potato masher to gently crush the veggies, forming a textured mash. Transfer the tomato sauce to the pot and mash once more to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return veggie mash to the stove over medium-high heat. Continue to cook, stirring often, until slightly thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add cilantro to the vegetable mash (reserving a handful for garnish) and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast rolls if desired, and spread with butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide veggie mash between plates and top with more butter. Serve with onion, cilantro, lime wedges, and buttered rolls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "616.79 kcal",
+    "carbohydrateContent": "82.17 g",
+    "cholesterolContent": "56.73 mg",
+    "fatContent": "26.3 g",
+    "fiberContent": "14.63 g",
+    "proteinContent": "21.24 g",
+    "saturatedFatContent": "14.7 g",
+    "sodiumContent": "416.51 mg",
+    "sugarContent": "19.6 g",
+    "transFatContent": "1.28 g",
+    "unsaturatedFatContent": "2.76 g"
+  }
+}

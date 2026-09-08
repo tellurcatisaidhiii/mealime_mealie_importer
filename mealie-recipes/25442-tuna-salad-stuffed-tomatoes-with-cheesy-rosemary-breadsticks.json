@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Salad Stuffed Tomatoes with Cheesy Rosemary Breadsticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-salad-stuffed-tomatoes-cheesy-rosemary-breadsticks/25442",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2877/presentation_a8ff8861-e9de-4e3d-8749-c4e63b0c2e0f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 flatbreads or naan",
+    "4 tsp extra virgin olive oil",
+    "½ tsp rosemary, dried",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup shredded cheese, Italian blend",
+    "2 sticks celery",
+    "4 (6 oz) cans chunk light tuna in water",
+    "¼ cup mayonnaise",
+    "2 tbsp Caesar dressing",
+    "¼ tsp salt",
+    "8 tomatoes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flatbreads on a baking sheet pan; drizzle with oil, season with spices, and sprinkle with cheese. Place flatbreads in the oven (it doesn't have to be fully heated) and bake until crispy, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and small dice celery. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and flake with a fork. Add to the bowl with the celery along with mayo, dressing, and salt. Stir to combine the tuna salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim tomatoes. Slicing from the top down, cut tomatoes into wedges, being careful to not cut completely through to the bottom; sprinkle with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the flatbreads are done, remove from oven and slice crosswise into 2-inch wide strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tomatoes between plates and stuff with tuna salad. Serve with cheesy breadsticks on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "615.2 kcal",
+    "carbohydrateContent": "40.2 g",
+    "cholesterolContent": "91.97 mg",
+    "fatContent": "34.72 g",
+    "fiberContent": "4.47 g",
+    "proteinContent": "37.94 g",
+    "saturatedFatContent": "10.94 g",
+    "sodiumContent": "851.44 mg",
+    "sugarContent": "9.05 g",
+    "transFatContent": "0.52 g",
+    "unsaturatedFatContent": "10.69 g"
+  }
+}

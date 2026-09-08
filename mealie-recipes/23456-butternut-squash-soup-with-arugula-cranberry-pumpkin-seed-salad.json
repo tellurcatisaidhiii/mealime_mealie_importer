@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Butternut Squash Soup with Arugula, Cranberry & Pumpkin Seed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/butternut-squash-soup-arugula-cranberry-pumpkin-seed-salad/23456",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2650/presentation_a370b1c8-4cf9-41e7-afa1-a4fef2a4a7fb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "6 cup frozen butternut squash, pieces",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "1 (5 oz) pkg baby arugula",
+    "1 (10 oz) bag shredded carrots",
+    "½ cup Parmesan cheese, shredded",
+    "¼ cup dried cranberries",
+    "¼ cup pumpkin seeds",
+    "¼ cup honey mustard dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place butternut squash, broth, coconut milk, paprika, and salt in a large pot. Stir to combine the soup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring the soup to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until squash is very soft, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry arugula (skip this step if it came pre-washed). Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots, Parmesan, cranberries, and pumpkin seeds to the bowl with the arugula. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, remove from the heat. Purée with an immersion or regular blender (return to the pan)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing to the bowl with the arugula and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls and sprinkle with additional pumpkin seeds; serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Frozen butternut squash is transformed into this cozy bowl of soup - no peeling necessary! Paired with a fresh arugula salad for a complete meal",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "601.76 kcal",
+    "carbohydrateContent": "52.72 g",
+    "cholesterolContent": "14.4 mg",
+    "fatContent": "39.42 g",
+    "fiberContent": "6.88 g",
+    "proteinContent": "21.6 g",
+    "saturatedFatContent": "22.67 g",
+    "sodiumContent": "465.01 mg",
+    "sugarContent": "26.37 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "7.31 g"
+  }
+}

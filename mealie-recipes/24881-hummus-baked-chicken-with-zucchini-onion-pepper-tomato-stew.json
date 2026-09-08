@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hummus Baked Chicken with Zucchini, Onion, Pepper & Tomato Stew",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hummus-baked-chicken-zucchini-onion-pepper-tomato-stew/24881",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2793/presentation_50d80c4b-4fad-4162-9850-8bf228cf1da3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup hummus",
+    "4 tsp extra virgin olive oil",
+    "4 medium zucchini squash",
+    "1 medium yellow onion",
+    "2 (12 oz) jars roasted red bell peppers",
+    "1 (24 oz) jar marinara sauce",
+    "2 tsp oregano, dried",
+    "1 tsp garlic powder",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season chicken with salt and pepper on both sides. Spread ¼-cup hummus over the top of each fillet, then drizzle with more oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until chicken is cooked through, 12-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry zucchini. Using a clean cutting board, trim and medium dice the zucchini; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and medium dice onion. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add zucchini and onion; cook, stirring occasionally, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and roughly chop roasted peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add roasted peppers, marinara sauce, and spices to the pot; stir to combine the stew and bring to a simmer. Once simmering, reduce heat to low, cover, and cook until veggies are tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggie stew between plates or bowls; top with chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Baked hummus gives this chicken a light crust thats as easy as 1-2-3",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.97 kcal",
+    "carbohydrateContent": "40.4 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "29.07 g",
+    "fiberContent": "9.2 g",
+    "proteinContent": "48.17 g",
+    "saturatedFatContent": "4.38 g",
+    "sodiumContent": "1558.52 mg",
+    "sugarContent": "13.41 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.26 g"
+  }
+}

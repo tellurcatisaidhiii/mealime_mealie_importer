@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Butter Chicken with Honey-Roasted Parsnips & Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-butter-chicken-honey-roasted-parsnips-carrots/3229",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/363/presentation_c6568307-6b03-4336-af0d-3048102fc5c3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "8 medium carrots",
+    "4 parsnips",
+    "1 small pkg fresh rosemary",
+    "2 lemons",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp honey",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the stem ends and peel the carrots; quarter lengthwise into wedges and transfer to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the stem ends and peel the parsnips; cut lengthwise into uniform wedges (about the same size as the carrots); add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pinch the top of the rosemary stems with one hand while sliding the other hand down to remove the leaves; discard the stems and roughly chop the leaves. Sprinkle half of the rosemary over the vegetables (save the rest for the chicken)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the vegetables with olive oil and honey and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the vegetables in an even layer and place the sheet in the oven. Roast, stirring once halfway through the cooking time, until browned and tender, 15 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the chicken with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the skillet and cook until browned and cooked through, 3 to 4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice one of the lemons into a small bowl, then add the remaining rosemary. Thinly slice the other lemon into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add more butter and the lemon slices to the skillet. Cook the lemon, turning once, until lightly browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the chicken to the skillet and pour in the lemon-rosemary sauce. Turn the chicken over a few times to coat it in the sauce. Cook until the juices are reduced, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chicken and lemon slices between plates and add the roasted vegetables on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "535.63 kcal",
+    "carbohydrateContent": "41.17 g",
+    "cholesterolContent": "154.67 mg",
+    "fatContent": "23.78 g",
+    "fiberContent": "9.35 g",
+    "proteinContent": "41.09 g",
+    "saturatedFatContent": "9.49 g",
+    "sodiumContent": "175.2 mg",
+    "sugarContent": "19.71 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "2.12 g"
+  }
+}

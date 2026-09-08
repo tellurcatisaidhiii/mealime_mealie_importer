@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Dill Chickpea Salad Sandwich with Strawberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-dill-chickpea-salad-sandwich-strawberries/11807",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1377/presentation_4eb1295a-f5a1-41bb-8caa-7023d22d3d18.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 small bunch fresh dill",
+    "2 medium carrots",
+    "2 tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 (16 oz) pkg strawberries",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "⅓ cup mayonnaise",
+    "2 tsp Dijon mustard",
+    "2 tsp apple cider vinegar",
+    "¼ tsp onion powder",
+    "¼ tsp paprika",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spring mix if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, Dijon, vinegar, and spices to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a fork or potato masher to crush the chickpeas, making a semi-smooth spread. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and julienne or coarsely grate the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread slices on a flat surface. Spread half of the slices with a thick layer of chickpea salad and top carrots, tomato, and spring mix. Cover sandwiches with remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice strawberries in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and strawberries between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.2 kcal",
+    "carbohydrateContent": "72.57 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "23.61 g",
+    "fiberContent": "16.61 g",
+    "proteinContent": "19.69 g",
+    "saturatedFatContent": "3.53 g",
+    "sodiumContent": "646.9 mg",
+    "sugarContent": "13.02 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "12.25 g"
+  }
+}

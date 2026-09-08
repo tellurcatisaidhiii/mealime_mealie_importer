@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Arugula Breakfast Salad with Fried Egg, Prosciutto, Cheddar & Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/arugula-breakfast-salad-fried-egg-prosciutto-cheddar-croutons/26999",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3045/presentation_7a91d7d2-b1e4-4b4f-85b7-f999612184fd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "4 slices whole grain bread",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp garlic powder",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp white wine vinegar",
+    "1 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 eggs",
+    "1 bunch radish",
+    "1 (5 oz) pkg baby arugula",
+    "½ (8 oz) block cheddar cheese",
+    "4 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut bread into 1-inch cubes. Place in a medium bowl, drizzle with oil, and season with spices; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bread cubes and cook, stirring occasionally, until the croutons are golden and toasted, 3-4 minutes. Return to the bowl. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place additional oil, vinegar, honey, salt, and pepper in another medium bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, wash, dry, trim, and thinly slice radishes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula (skip if it came pre-washed). Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice cheese. Add to the bowl, along with the croutons, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear prosciutto into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with prosciutto and eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Salad for breakfast? When it's this good, absolutely!",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "434.73 kcal",
+    "carbohydrateContent": "19.83 g",
+    "cholesterolContent": "202.56 mg",
+    "fatContent": "30.65 g",
+    "fiberContent": "3.48 g",
+    "proteinContent": "21.19 g",
+    "saturatedFatContent": "9.8 g",
+    "sodiumContent": "683.47 mg",
+    "sugarContent": "5.39 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "3.34 g"
+  }
+}

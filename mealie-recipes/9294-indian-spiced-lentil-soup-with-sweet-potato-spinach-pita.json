@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian Spiced Lentil Soup with Sweet Potato, Spinach & Pita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-spiced-lentil-soup-sweet-potato-spinach-pita/9294",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1069/presentation_01c55487-4ded-4886-b96b-fcea29b69c9f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 lb sweet potato",
+    "1 medium head cauliflower",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 cup red lentils",
+    "2 tbsp curry powder",
+    "2 tsp coriander",
+    "1 tsp cumin",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 cup water",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 whole grain pitas",
+    "coriander, ground",
+    "cumin, ground",
+    "red lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the pot; cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, rinse the lentils in a colander or strainer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ginger and spices to the pot; cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the lentils, broth, water, salt and pepper to the pot; bring the mixture to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice the sweet potatoes; add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the leaves and thick stem of the cauliflower and cut into small, bite-sized pieces; add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir to combine the soup, then cover and reduce the heat to a simmer. Cook, stirring occasionally, until lentils and vegetables are tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pita into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the soup and stir in the spinach. Cook until spinach is wilted and soup is heated through, about 3 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and serve with pita on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "525.16 kcal",
+    "carbohydrateContent": "87.73 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "11.57 g",
+    "fiberContent": "16.59 g",
+    "proteinContent": "25.78 g",
+    "saturatedFatContent": "2.05 g",
+    "sodiumContent": "359.99 mg",
+    "sugarContent": "9.77 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.15 g"
+  }
+}

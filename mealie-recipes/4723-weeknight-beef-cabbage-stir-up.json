@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Weeknight Beef & Cabbage Stir Up",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/weeknight-beef-cabbage-stir-up/4723",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/704/presentation_58047090-74b3-4b9d-bc9a-a3b7f91a175b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium heads napa cabbage",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "1 tbsp virgin coconut oil",
+    "2 lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "¼ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "1 tbsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet; cook, breaking apart with a spoon, until browned and crumbly, 4 to 6 minutes. Season with salt and pepper. Once done, transfer to a medium bowl, leaving juices in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press the garlic. Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to the stove over medium heat and add oil. Once oil is melted, add onion, garlic, and ginger. Cook, stirring occasionally, until fragrant, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the root end of the cabbage; halve the cabbage lengthwise then thinly slice crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cabbage to the skillet. Cook, stirring frequently, until the cabbage is softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the beef to the skillet with the cabbage and season with soy sauce, sesame oil, lime juice, and chili-garlic sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the beef mixture between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "710.79 kcal",
+    "carbohydrateContent": "20.51 g",
+    "cholesterolContent": "154.22 mg",
+    "fatContent": "48.9 g",
+    "fiberContent": "6.14 g",
+    "proteinContent": "49.37 g",
+    "saturatedFatContent": "20.15 g",
+    "sodiumContent": "191.5 mg",
+    "sugarContent": "7.85 g",
+    "transFatContent": "1.95 g",
+    "unsaturatedFatContent": "4.37 g"
+  }
+}

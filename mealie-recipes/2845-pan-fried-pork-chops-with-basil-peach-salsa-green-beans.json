@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Pork Chops with Basil Peach Salsa & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-pork-chops-basil-peach-salsa-green-beans/2845",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/326/presentation_bfc9b56b-aa65-4a28-b4e3-3220929f5a81.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb green beans",
+    "1 tbsp virgin coconut oil",
+    "4 cloves garlic",
+    "2 peaches",
+    "2 shallots",
+    "1 small pkg fresh basil",
+    "1 lime",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops on a plate, rub both sides with chili powder, and season with salt and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the green beans, then trim off and discard the ends."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, add the green beans and cook until bright green and tender-crisp, 2-3 minutes. Drain in a colander and rinse under cold water. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom. Add the pork chops and cook until browned and cooked through, 3-4 minutes per side. Transfer to a plate and let them rest for 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chops have been removed, reduce the heat to medium and add more coconut oil to the skillet. Add the garlic and cook until fragrant, 15-30 seconds. Add the green beans and season with salt and pepper. Cook, stirring frequently, for 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the peaches, halve, core, and small dice; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the shallots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the basil. Pick the leaves off the stems; discard the stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle lime juice over the salsa and season with salt and pepper. Mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pork chops on plates, spoon peach salsa over top, and add green beans to the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "456.43 kcal",
+    "carbohydrateContent": "24.59 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "26.44 g",
+    "fiberContent": "7.03 g",
+    "proteinContent": "35.51 g",
+    "saturatedFatContent": "12.42 g",
+    "sodiumContent": "132.68 mg",
+    "sugarContent": "13.28 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "3.51 g"
+  }
+}

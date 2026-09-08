@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheese Tortellini & Cauliflower with Creamy Spinach Marinara",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheese-tortellini-cauliflower-creamy-spinach-marinara/22121",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2513/presentation_b201a96c-1028-44b1-9065-93ef0e8d8159.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (10 oz) bags cauliflower florets",
+    "18 oz cheese tortellini, fresh or frozen",
+    "1 tsp salt",
+    "1 (24 oz) jar marinara sauce",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "½ tsp basil, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (5 oz) pkgs baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add cauliflower, tortellini, and salt; stir for a few seconds. Cook, stirring occasionally, until just tender, about 5 minutes (or cook according to package instructions)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place marinara sauce, cream, and spices in another large pot. Stir to combine and bring the sauce to a simmer over medium heat. Once simmering, reduce heat to medium-low and cook until slightly thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is cooking, wash and dry the spinach (skip if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sauce has thickened, add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower and tortellini are done, drain and add to the pot with the creamy marinara sauce; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "It's hard to resist eating your veggies when they taste like this",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "635.12 kcal",
+    "carbohydrateContent": "71.21 g",
+    "cholesterolContent": "122.34 mg",
+    "fatContent": "32.31 g",
+    "fiberContent": "9.44 g",
+    "proteinContent": "21.64 g",
+    "saturatedFatContent": "17.76 g",
+    "sodiumContent": "1033.44 mg",
+    "sugarContent": "5.59 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy One-Pot Gnocchi with Italian Sausage & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-one-pot-gnocchi-italian-sausage-spinach/9156",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1054/presentation_1dfa2cb6-a10f-4484-94ae-eb3f1cb72c05.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 pork sausages",
+    "½ (8 oz) block mozzarella cheese",
+    "1 oz Parmesan cheese",
+    "1 (16 oz) pkg potato gnocchi",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ cup water",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "1 (5 oz) pkg baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and garlic to the pot; cook, stirring frequently, until slightly softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use the tip of a knife to slice down the length of the sausages. Peel off the casings and discard. Add the pork to the pot and break apart with a spoon. Cook, stirring occasionally, until pork is browned and crumbly, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the mozzarella. Finely grate the Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi, diced tomatoes with their juices, water, Italian seasoning, and salt to the pot. Cover and cook on medium heat until gnocchi is cooked through, 3-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach (Skip the spinach if it came pre-washed.) Add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful, 1-2 minutes. Stir until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle both cheeses over the gnocchi and cover. Let sit for 3-5 minutes until cheese is melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.01 kcal",
+    "carbohydrateContent": "32.33 g",
+    "cholesterolContent": "122.32 mg",
+    "fatContent": "48.61 g",
+    "fiberContent": "6.56 g",
+    "proteinContent": "32.35 g",
+    "saturatedFatContent": "18.67 g",
+    "sodiumContent": "1249.72 mg",
+    "sugarContent": "8.03 g",
+    "transFatContent": "0.59 g",
+    "unsaturatedFatContent": "5 g"
+  }
+}

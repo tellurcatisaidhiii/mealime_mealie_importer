@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tex-Mex Black Bean Salad with Tomato, Corn, Bell Pepper & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tex-mex-black-bean-salad-tomato-corn-bell-pepper-feta/30767",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3448/presentation_dcd18613-5e87-4a17-a3b4-dcc6f056ea7e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 lime",
+    "1 pint grape tomatoes",
+    "½ small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "1 ½ tsp chili powder",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "1 cup frozen corn",
+    "2 (15 oz) cans black beans",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a medium bowl. Add oil and spices, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse corn under hot water (from the tap) to thaw. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Add to the bowl, along with feta, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Tex-Mex",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "347.06 kcal",
+    "carbohydrateContent": "46.46 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "12.04 g",
+    "fiberContent": "15.81 g",
+    "proteinContent": "16.72 g",
+    "saturatedFatContent": "5.07 g",
+    "sodiumContent": "765.9 mg",
+    "sugarContent": "4.7 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "1.56 g"
+  }
+}

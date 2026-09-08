@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eggplant Melts with Fresh Mozzarella & Pan-Fried Chickpeas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/eggplant-melts-fresh-mozzarella-pan-fried-chickpeas/4313",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/636/presentation_8cf99572-e345-4447-80f0-88e350d58278.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 eggplants",
+    "2 tomatoes",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (8oz) pkg fresh mozzarella",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "4 tbsp virgin coconut oil",
+    "2 tsp paprika",
+    "½ tsp cumin",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F and place the rack in the center position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the eggplants lengthwise and place cut-side-up on a baking sheet. Rub with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggplants in the oven and roast until softened, 15 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the tomatoes into rounds and place on a plate lined with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the mozzarella and pat dry with paper towels; slice into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; transfer to paper towels or a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas to the skillet and shake to distribute. Cook the chickpeas, shaking occasionally, until they are golden brown and crispy, 5 to 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine and mix together paprika, cumin, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a slotted spoon, transfer the chickpeas to a paper towel lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the baking sheet from the oven. Top the eggplant halves with tomato and fresh mozzarella slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the eggplants to the oven and bake until the cheese has melted, another 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas to the bowl with the spices and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the eggplant melts and chickpeas between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "577.91 kcal",
+    "carbohydrateContent": "49.27 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "34.04 g",
+    "fiberContent": "18.75 g",
+    "proteinContent": "25.08 g",
+    "saturatedFatContent": "20.12 g",
+    "sodiumContent": "635.7 mg",
+    "sugarContent": "9.6 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "2.63 g"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Louie Salad with Hard-Boiled Egg, Lettuce, Avocado & Tomato",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-louie-salad-hard-boiled-egg-lettuce-avocado-tomato/20594",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2371/presentation_20f1b8a7-829a-41c1-99a8-9b49bf38bc90.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 eggs",
+    "2 lemons",
+    "1 bunch radish",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "2 heads butter (Boston) lettuce",
+    "¼ cup extra virgin olive oil",
+    "4 tsp honey",
+    "2 tsp chili-garlic sauce",
+    "2 tsp Worcestershire sauce",
+    "2 tsp garlic powder",
+    "2 tsp paprika",
+    "2 tsp parsley flakes",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tbsp capers",
+    "¼ cup mayonnaise",
+    "¼ cup ketchup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into a small bowl; add oil, honey, chili-garlic sauce, Worcestershire, and spices. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, place shrimp in a medium bowl, drizzle with half of the sauce, and toss to coat. (Reserve remaining sauce for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, working in batches if necessary, add shrimp in a single layer (along with any sauce left in the bowl); cook until opaque, 1-2 minutes per side. Remove to a plate and set aside to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop capers; add to the bowl with the remaining sauce along with mayo and ketchup. Whisk to combine the creamy dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; place on another plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the plate with the radish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter eggs; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide lettuce between plates or bowls; top with radish, tomato, egg, avocado, and shrimp. Serve with creamy dressing on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Shrimp Louie salad is a classic shrimp salad originating in San Francisco in the early 1900’s. It's light, filled with goodies, and perfect for summer.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "577.96 kcal",
+    "carbohydrateContent": "28.12 g",
+    "cholesterolContent": "387.14 mg",
+    "fatContent": "38.96 g",
+    "fiberContent": "7.14 g",
+    "proteinContent": "32.92 g",
+    "saturatedFatContent": "6.71 g",
+    "sodiumContent": "1260.16 mg",
+    "sugarContent": "14.9 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "10.44 g"
+  }
+}

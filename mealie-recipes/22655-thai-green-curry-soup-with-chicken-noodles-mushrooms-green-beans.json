@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Green Curry Soup with Chicken, Noodles, Mushrooms & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-green-curry-soup-chicken-noodles-mushrooms-green-beans/22655",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2563/presentation_853e1bbd-f6e5-4f5b-ae38-27afccb43728.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 tsp virgin coconut oil",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "¼ cup Thai curry paste, green",
+    "½ tsp salt",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "10 oz flat rice (pad thai) noodles",
+    "1 lb green beans",
+    "1 lime"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add mushrooms, curry paste, and salt. Cook, stirring occasionally, until mushrooms start to soften, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pot. Stir to combine, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup comes to a boil, place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is boiling, uncover, then add chicken and rice noodles; stir to combine. Reduce heat to medium and simmer, stirring occasionally, until noodles are almost soft, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry green beans. Using a clean cutting board, trim and cut green beans crosswise into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the noodles are almost soft, add green beans. Continue to cook until noodles and beans are tender, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lime into the soup. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This glowing bowl of Thai green curry noodle soup is quick, simple, and soul-warming.",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.12 kcal",
+    "carbohydrateContent": "79.16 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "18.16 g",
+    "fiberContent": "5.8 g",
+    "proteinContent": "55.88 g",
+    "saturatedFatContent": "7.41 g",
+    "sodiumContent": "1482.51 mg",
+    "sugarContent": "7.29 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "2.38 g"
+  }
+}

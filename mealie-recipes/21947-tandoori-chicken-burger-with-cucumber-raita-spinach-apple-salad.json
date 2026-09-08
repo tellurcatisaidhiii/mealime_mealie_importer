@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tandoori Chicken Burger with Cucumber Raita & Spinach-Apple Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tandoori-chicken-burger-cucumber-raita-spinach-apple-salad/21947",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2499/presentation_233a8e64-47d6-46cc-a3b0-f094ad4e3aca.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 English cucumber",
+    "1 lime",
+    "2 Granny Smith apples",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "1 lb ground chicken",
+    "½ cup panko bread crumbs",
+    "4 tsp curry powder",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "4 tsp extra virgin olive oil",
+    "1 cup plain Greek yogurt",
+    "¼ tsp salt",
+    "1 tsp honey",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken, bread crumbs, and spices to the bowl; mix with your hands until well combined. Form the chicken mixture into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add burger patties and cook, undisturbed, for 5 minutes; flip patties and cook an additional 5-7 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and coarsely grate cucumber. Use paper towels or a clean cloth to squeeze excess moisture out of the grated cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cucumber in a small bowl, then add yogurt and salt. Whisk to combine the raita and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into in a clean medium bowl. Add oil, honey, and salt; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples. Add to the bowl with the dressing, along with the spinach, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the burgers, spread the bottom half of each bun with half of the raita. Layer with burger patties and remaining raita, then close with the top half of the buns."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "564.35 kcal",
+    "carbohydrateContent": "48.78 g",
+    "cholesterolContent": "124.4 mg",
+    "fatContent": "24.51 g",
+    "fiberContent": "8.75 g",
+    "proteinContent": "42.09 g",
+    "saturatedFatContent": "5.43 g",
+    "sodiumContent": "408.83 mg",
+    "sugarContent": "19.73 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "4.67 g"
+  }
+}

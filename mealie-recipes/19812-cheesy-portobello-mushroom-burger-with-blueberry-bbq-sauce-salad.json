@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Portobello Mushroom Burger with Blueberry BBQ Sauce & Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-portobello-mushroom-burger-blueberry-bbq-sauce-salad/19812",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2257/presentation_bb47252f-d149-4487-8280-85ad39d1dba8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 (6 oz) pkgs blueberries",
+    "4 caps portobello mushrooms",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 cloves garlic",
+    "¼ cup ketchup",
+    "2 tsp brown sugar",
+    "1 tsp soy sauce",
+    "½ tsp cumin, ground",
+    "¼ tsp chili powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "½ tsp parsley flakes",
+    "⅛ tsp black pepper",
+    "½ cup almonds, sliced",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into a blender. (Reserve remaining lemon for the dressing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic; add to the blender along with blueberries, ketchup, sugar, soy sauce, and spices. Blend on high until very smooth, about 1 minute. Set BBQ sauce aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems from the mushrooms and carefully scrape out the gills; place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, peel and slice onion crosswise into ¼-inch thick rings; add to the plate with the mushrooms. Drizzle veggies with oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add the veggies and grill, undisturbed, until tender and lightly charred on one side, 3-4 minutes. (Reserve plate for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are grilling, thinly slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are charred on one side, flip, then top each mushroom with cheese; continue to grill until veggies are tender and cheese is melted, 3-4 minutes more. Return to the plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the remaining lemon into a medium bowl; add oil, Dijon, and spices. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl along with mixed greens and almonds; toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread half of the BBQ sauce over the bottom half of each bun; layer with mushrooms, onions, and remaining sauce. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Thanks to the fresh blueberries, this  BBQ sauce has a naturally sweet and tangy flare which makes the  perfect topping to a earthy portobello mushroom burger.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "603.4 kcal",
+    "carbohydrateContent": "56.23 g",
+    "cholesterolContent": "28.94 mg",
+    "fatContent": "36.73 g",
+    "fiberContent": "13.28 g",
+    "proteinContent": "20.4 g",
+    "saturatedFatContent": "9.06 g",
+    "sodiumContent": "553.87 mg",
+    "sugarContent": "25.34 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "5.27 g"
+  }
+}

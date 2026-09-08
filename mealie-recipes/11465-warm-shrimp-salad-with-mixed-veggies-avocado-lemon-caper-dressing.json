@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Shrimp Salad with Mixed Veggies, Avocado & Lemon Caper Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-shrimp-salad-mixed-veggies-avocado-lemon-caper-dressing/11465",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/702/presentation_60dbeeac-1ca1-40c7-9755-3fdbff14fdc1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 pint grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "1 (8 oz) pkg sugar snap peas",
+    "2 medium zucchini squash",
+    "2 avocados",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 anchovy fillets, packed in oil",
+    "½ cup mayonnaise",
+    "2 tbsp capers",
+    "2 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "⅛ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spring mix if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals (if using fresh shrimp, skip this step). Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a small bowl. Shave leaves off the parsley stems; discard stems, mince the leaves, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely chop the anchovy fillets. Add to the bowl along with mayo, capers, oil, Dijon, and salt; whisk to combine dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes. Trim green onions and cut crosswise into ¼-inch pieces at an angle; place both in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut snap peas crosswise into ¼-inch pieces at an angle. Trim zucchini, halve lengthwise, and cut crosswise into ¼-inch-thick half-rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add peas, zucchini, and salt. Cook, stirring occasionally, until golden brown, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove peas and zucchini to the bowl with the tomatoes. Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp, garlic, salt, and pepper to the skillet. Cook, stirring often, until cooked through and slightly golden, about 4 minutes; remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mixed greens between plates; top with shrimp, vegetables, avocado, and dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.22 kcal",
+    "carbohydrateContent": "26.59 g",
+    "cholesterolContent": "234.29 mg",
+    "fatContent": "51.74 g",
+    "fiberContent": "12.22 g",
+    "proteinContent": "31.27 g",
+    "saturatedFatContent": "8.02 g",
+    "sodiumContent": "1141.88 mg",
+    "sugarContent": "9.16 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "16.76 g"
+  }
+}

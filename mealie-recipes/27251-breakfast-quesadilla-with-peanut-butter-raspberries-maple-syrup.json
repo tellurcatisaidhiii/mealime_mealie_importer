@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Breakfast Quesadilla with Peanut Butter, Raspberries & Maple Syrup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/breakfast-quesadilla-peanut-butter-raspberries-maple-syrup/27251",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3060/presentation_6324d155-bc59-4d1b-98c1-f07e98db4b0c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (6 oz) pkgs raspberries",
+    "4 large flour tortillas",
+    "½ cup natural peanut butter",
+    "2 tsp pure maple syrup",
+    "4 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry raspberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, lay tortillas on a flat surface and spread peanut butter on one half of each tortilla. Top with raspberries and drizzle with maple syrup; fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut each quesadilla into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "470.57 kcal",
+    "carbohydrateContent": "51.17 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.56 g",
+    "fiberContent": "9.57 g",
+    "proteinContent": "13.73 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "428.53 mg",
+    "sugarContent": "9.86 g",
+    "transFatContent": "0.76 g",
+    "unsaturatedFatContent": "6.42 g"
+  }
+}

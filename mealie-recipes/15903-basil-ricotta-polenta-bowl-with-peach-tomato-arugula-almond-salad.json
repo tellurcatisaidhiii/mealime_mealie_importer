@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Basil-Ricotta Polenta Bowl with Peach, Tomato, Arugula & Almond Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/basil-ricotta-polenta-bowl-peach-tomato-arugula-almond-salad/15903",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1880/presentation_d2d7755c-3907-41f8-9e76-110443137cb3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "1 cup polenta (cornmeal)",
+    "1 pint grape tomatoes",
+    "4 peaches",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp honey",
+    "1 tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "¼ cup almonds",
+    "1 (15 oz) pkg ricotta cheese",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a large pot, bring broth to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated into the liquid. Cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, honey, Dijon, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Medium dice each quarter and add to the bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop almonds and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is almost done, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the basil to the bowl with the tomatoes and peaches (reserve the rest of the basil for the polenta)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and almonds to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is done, add ricotta, salt, and pepper; whisk until smooth and creamy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta and salad between bowls; sprinkle reserved basil over the polenta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Easy to make, easy to look at, easy to eat",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.6 kcal",
+    "carbohydrateContent": "56.11 g",
+    "cholesterolContent": "54.19 mg",
+    "fatContent": "28.39 g",
+    "fiberContent": "6.43 g",
+    "proteinContent": "25.64 g",
+    "saturatedFatContent": "10.82 g",
+    "sodiumContent": "200.15 mg",
+    "sugarContent": "22.22 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "3.23 g"
+  }
+}

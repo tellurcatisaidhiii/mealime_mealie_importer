@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Alfredo Macaroni & Butternut Squash Bake with Spinach-Apple Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/alfredo-macaroni-butternut-squash-bake-spinach-apple-salad/22295",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2528/presentation_f069ff10-0f5c-4341-afae-c6eda16b4c87.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 cup frozen butternut squash, pieces",
+    "10 oz macaroni (elbow) pasta",
+    "1 tsp salt",
+    "2 Gala apples",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby spinach",
+    "1 (16 oz) jar alfredo sauce",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup pumpkin seeds",
+    "¼ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil. Uncover, add butternut squash, pasta, and salt; stir for a few seconds. Cook until pasta reaches desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and thinly slice apples. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the apple and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta and butternut squash are done, drain and transfer to a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Alfredo sauce and spices to the baking dish with the pasta and butternut squash. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place dish in the oven and bake until sauce is warmed through and the top is golden, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add spinach, pumpkin seeds, and vinaigrette to the bowl with the apple and cucumber. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta bake and salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This creamy delight feels like an indulgence, but it’s loaded with plant power",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.49 kcal",
+    "carbohydrateContent": "88.81 g",
+    "cholesterolContent": "52.21 mg",
+    "fatContent": "29.58 g",
+    "fiberContent": "7.93 g",
+    "proteinContent": "18.46 g",
+    "saturatedFatContent": "12.34 g",
+    "sodiumContent": "810.08 mg",
+    "sugarContent": "20.56 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

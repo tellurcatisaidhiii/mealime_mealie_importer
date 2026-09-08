@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chimichurri Chicken & Grilled Vegetable Kebabs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chimichurri-chicken-grilled-vegetable-kebabs/7454",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/859/presentation_cfb7d338-1df2-4bdb-862f-b111540c76e0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small bunch cilantro",
+    "2 red bell peppers",
+    "2 medium zucchini squash",
+    "½ lb white mushrooms",
+    "2 cloves garlic",
+    "½ cup extra virgin olive oil",
+    "¼ cup red wine vinegar",
+    "1 tsp oregano",
+    "½ tsp cumin",
+    "¼ tsp crushed red pepper",
+    "1 tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 medium red onion",
+    "¼ cup extra virgin olive oil",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 6-8 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley and cilantro leaves off the stems; discard the stems and mince the leaves; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the chimichurri sauce, add olive oil, red wine vinegar, and spices to the bowl with the fresh herbs and garlic. Stir to combine. Pour half of the sauce into a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into 1-inch cubes. Add to the medium bowl with half of the chimichurri sauce and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and chop onion into 1-inch pieces and add to another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed the peppers and chop into 1-inch pieces. Halve zucchinis lengthwise, then slice crosswise into 1-inch half rounds; halve the mushrooms. Add veggies to the bowl with the onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the veggies and toss until well coated."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread chicken and veggies onto skewers and place on a plate. Alternatively, you can cook the chicken and veggies directly on the grill/skillet without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When hot, coat grill or bottom of grill/skillet with oil; add the kebabs (as many as will fit). Cook until vegetables are tender, and chicken is cooked through, 4-6 minutes per side. Transfer to a plate and loosely cover with foil. Repeat with remaining kebabs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide kebabs between plates, and top with the remaining chimichurri sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "South American",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.5 kcal",
+    "carbohydrateContent": "13.81 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "50.03 g",
+    "fiberContent": "4.59 g",
+    "proteinContent": "43.19 g",
+    "saturatedFatContent": "9.8 g",
+    "sodiumContent": "112.34 mg",
+    "sugarContent": "7.58 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "5.39 g"
+  }
+}

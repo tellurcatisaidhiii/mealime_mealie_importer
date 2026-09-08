@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Beet, Butternut & Chickpea Bowl with Rice Pilaf & Lemon Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-beet-butternut-chickpea-bowl-rice-pilaf-lemon-yogurt/14057",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1629/presentation_1522f4b8-3981-4344-8eeb-e2eae80de2cd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium beets",
+    "1 small butternut squash",
+    "1 lemon",
+    "1 small bunch cilantro",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp cumin, ground",
+    "1 tsp paprika",
+    "1 tsp garlic powder",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 tsp turmeric, ground",
+    "½ tsp paprika",
+    "⅔ cup plain Greek yogurt",
+    "2 tsp pure maple syrup",
+    "⅛ tsp black pepper",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and cut beets into ½-inch cubes. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel butternut squash. Halve lengthwise, scrape out seeds, and cut flesh into ½-inch cubes; add to the baking sheet with the beets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies and chickpeas with oil and sprinkle with spices. Toss to coat and spread out in an even layer. Place in the oven and roast, stirring halfway through, until fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and spices; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice cooks, juice lemon into a small bowl. Add yogurt, maple syrup, and spices to the bowl; whisk to combine the lemon yogurt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almonds and half the cilantro to the cooked rice; stir to combine the pilaf. (Reserve remaining cilantro for garnish.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice pilaf, veggies, and chickpeas between bowls. Drizzle with lemon yogurt, sprinkle with reserved cilantro, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We can't get enough of the warm and bright flavors in this Mediterranean inspired bowl",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.45 kcal",
+    "carbohydrateContent": "91.08 g",
+    "cholesterolContent": "2.04 mg",
+    "fatContent": "14.31 g",
+    "fiberContent": "15.52 g",
+    "proteinContent": "20.42 g",
+    "saturatedFatContent": "1.65 g",
+    "sodiumContent": "336.52 mg",
+    "sugarContent": "9.98 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.93 g"
+  }
+}

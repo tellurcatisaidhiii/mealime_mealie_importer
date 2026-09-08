@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Biryani with Chickpeas, Cashews, Cauliflower and Jalapeño-Mint Chutney",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/biryani-chickpeas-cashews-cauliflower-jalapeno-mint-chutney/12392",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1454/presentation_b152573e-de66-44f5-b8be-9f6ddad41cdb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "1 tsp turmeric",
+    "½ tsp cumin",
+    "½ tsp coriander",
+    "½ tsp salt",
+    "⅛ tsp cinnamon",
+    "1 medium head cauliflower",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "1 jalapeño pepper",
+    "1 small pkg fresh mint",
+    "1 small bunch cilantro",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "4 fl oz (½ cup) chicken or vegetable broth",
+    "1 tsp salt",
+    "4 tsp brown sugar",
+    "½ cup cashews, roasted unsalted",
+    "cinnamon, ground",
+    "coriander, ground",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add garlic, onion, and spices; cook, stirring occasionally, until veggies begin to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, add broth to the pot and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth comes to a boil, add rice, stir the mixture, cover the pot, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cauliflower, chickpeas, broth, and spices; cook, stirring occasionally, until cauliflower is tender, 10-12 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into a medium bowl. Peel and mince ginger; add to the bowl along with the sugar. Whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint and cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the chutney."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and veggies between bowls. Top with chutney and cashews. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.12 kcal",
+    "carbohydrateContent": "93.71 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.74 g",
+    "fiberContent": "14.39 g",
+    "proteinContent": "22.46 g",
+    "saturatedFatContent": "3.74 g",
+    "sodiumContent": "382.97 mg",
+    "sugarContent": "11.03 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.96 g"
+  }
+}

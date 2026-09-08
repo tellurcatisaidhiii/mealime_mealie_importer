@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Cinnamon Quinoa Porridge with Blueberry Compote ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-cinnamon-quinoa-porridge-blueberry-compote/7078",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/808/presentation_e40ffeb6-22bf-4407-88f1-e40fd464d46d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "24 fl oz (3 cups) almond milk, unsweetened",
+    "2 tbsp pure maple syrup",
+    "¼ tsp salt",
+    "2 tsp cinnamon",
+    "2 cup frozen blueberries",
+    "4 fl oz (½ cup) almond milk, unsweetened",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place quinoa, almond milk, maple syrup, salt, and cinnamon in a medium saucepan. Bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the quinoa mixture comes to a boil, reduce heat to low, allow to cool slightly, and cover with a lid. Cook until most of the liquid is absorbed, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the blueberries and maple syrup to a small saucepan. Heat on medium-high, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide porridge between bowls, drizzle with more milk, and top with blueberry compote. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "306.23 kcal",
+    "carbohydrateContent": "60.27 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "4.91 g",
+    "fiberContent": "5.69 g",
+    "proteinContent": "7.26 g",
+    "saturatedFatContent": "0.5 g",
+    "sodiumContent": "170.95 mg",
+    "sugarContent": "30.53 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "2 g"
+  }
+}

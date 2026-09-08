@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Fish & Basmati Rice with Strawberry, Cucumber & Mint Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-fish-basmati-rice-strawberry-cucumber-mint-salsa/2977",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/403/presentation_bd11d6bb-9205-4586-97a1-fb672237389c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "½ tsp salt",
+    "1 (16 oz) pkg strawberries",
+    "1 English cucumber",
+    "1 small pkg fresh mint",
+    "1 lemon",
+    "1 ½ lb cod fillets",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; cover and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low and cook the rice until the liquid is absorbed, 15 to 18 minutes. Once done, remove the saucepan from the heat and let the rice stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the stem ends of the strawberries; small dice the strawberries and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the cucumber; small dice the cucumber and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the mint leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish fillets on a plate and season with salt and pepper, then drizzle with ½ of the lemon juice (save the rest for the salsa) and olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish on the grill pan or skillet; cook until the fish is opaque in the center, 2 to 4 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the fish cooks, add the remaining lemon juice, olive oil, salt, and pepper to the salsa; mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the rice and fish on a plate and spoon the salsa over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "460.29 kcal",
+    "carbohydrateContent": "50.21 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "15.02 g",
+    "fiberContent": "4.39 g",
+    "proteinContent": "30.85 g",
+    "saturatedFatContent": "2.16 g",
+    "sodiumContent": "523.53 mg",
+    "sugarContent": "7.28 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.02 g"
+  }
+}

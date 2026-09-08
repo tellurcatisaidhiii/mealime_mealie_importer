@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gnocchi with Creamy Parmesan Tomato Sauce & Vegetables",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/gnocchi-creamy-parmesan-tomato-sauce-vegetables/9558",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1093/presentation_902e8b9c-6041-4a98-827b-6c2a92ee5139.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "2 medium zucchini squash",
+    "2 cloves garlic",
+    "2 (16 oz) pkg potato gnocchi",
+    "3 tbsp butter, unsalted",
+    "¼ cup all-purpose flour",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 (8 oz) can tomato sauce",
+    "4 fl oz (½ cup) heavy cream",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "3 oz Parmesan cheese",
+    "4 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water from the tap, cover, and bring to a boil"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. Peel and small dice carrots. Small dice zucchinis."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots to the pot and cook until fork-tender, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and gnocchi to the pot with the carrots; boil for 2 minutes more, then drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to the stove over medium heat. Add butter and swirl to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and flour; whisk until smooth. Gradually add broth; bring to a boil over high heat, then reduce heat and simmer, whisking occasionally, until sauce thickens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in the tomato sauce, cream, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi and vegetables back to the pot. Cook, stirring often, until heated through, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide gnocchi between bowls and top with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.43 kcal",
+    "carbohydrateContent": "60.18 g",
+    "cholesterolContent": "115.72 mg",
+    "fatContent": "40.86 g",
+    "fiberContent": "6.32 g",
+    "proteinContent": "19.49 g",
+    "saturatedFatContent": "25.04 g",
+    "sodiumContent": "785.86 mg",
+    "sugarContent": "10.69 g",
+    "transFatContent": "1.47 g",
+    "unsaturatedFatContent": "1.96 g"
+  }
+}

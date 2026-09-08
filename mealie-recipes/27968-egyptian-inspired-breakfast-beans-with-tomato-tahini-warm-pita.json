@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Egyptian-Inspired Breakfast Beans with Tomato, Tahini & Warm Pita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/egyptian-inspired-breakfast-beans-tomato-tahini-warm-pita/27968",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3144/presentation_113027ba-ff9a-467d-b367-47ff616b3dcd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 whole grain pitas",
+    "1 lemon",
+    "2 tbsp tahini"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion, garlic, and spices; cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onion is soft, add beans and tomatoes to the pot. Stir to combine and bring to a boil. Once boiling, reduce heat to medium and simmer until the sauce has thickened and beans are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beans are cooking, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add half to the pot with the beans and stir to combine (reserve the remaining for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pita breads into wedges and arrange on a large baking sheet pan. When the beans are almost done, place pita bread in the oven and bake until warmed through, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beans are done, wash, dry, and juice lemon into the pot. Add tahini, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide beans between plates or bowls and sprinkle with reserved parsley. Serve with pita on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "recipeCuisine": "Middle Eastern",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "479.66 kcal",
+    "carbohydrateContent": "78.06 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "12.65 g",
+    "fiberContent": "17.9 g",
+    "proteinContent": "20.91 g",
+    "saturatedFatContent": "1.83 g",
+    "sodiumContent": "602.42 mg",
+    "sugarContent": "12.5 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.48 g"
+  }
+}

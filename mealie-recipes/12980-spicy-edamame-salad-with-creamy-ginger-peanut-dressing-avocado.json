@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Edamame Salad with Creamy Ginger-Peanut Dressing & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-edamame-salad-creamy-ginger-peanut-dressing-avocado/12980",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1511/presentation_cae7ee6e-b047-4e6f-9ca1-824bf35b30e8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 English cucumber",
+    "2 red chili peppers",
+    "2 avocados",
+    "1 head romaine lettuce",
+    "4 cups edamame",
+    "3 tbsp natural peanut butter",
+    "2 tbsp water",
+    "2 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tsp chili-garlic sauce",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add edamame and cook until tender, 5-7 minutes. Drain and rinse under cold water. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince or grate ginger; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut butter, water, soy sauce, vinegar, and chili-garlic sauce to the bowl with the ginger; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumber into thin rounds; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter chili peppers lengthwise; seed and remove ribs with a spoon. Thinly slice and add to the bowl. (Be careful, with chili peppers, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut romaine crosswise into thin (shred-like) strips; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add edamame to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls, top with peanuts, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Giving you every reason to become a salad enthusiast",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.98 kcal",
+    "carbohydrateContent": "40.84 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "38.71 g",
+    "fiberContent": "22.13 g",
+    "proteinContent": "31.57 g",
+    "saturatedFatContent": "5.47 g",
+    "sodiumContent": "35.69 mg",
+    "sugarContent": "10.16 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "9.24 g"
+  }
+}

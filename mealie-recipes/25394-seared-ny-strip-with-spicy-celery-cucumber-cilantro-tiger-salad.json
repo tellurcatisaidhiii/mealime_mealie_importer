@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared NY Strip with Spicy Celery, Cucumber & Cilantro \"Tiger Salad\"",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-ny-strip-spicy-celery-cucumber-cilantro-tiger-salad/25394",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2872/presentation_e2e88cc0-1e60-42e4-b4a3-90033151e93a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 jalapeño peppers",
+    "1 small bunch green onions (scallions)",
+    "2 small bunches cilantro",
+    "6 sticks celery",
+    "1 English cucumber",
+    "2 tbsp soy sauce",
+    "2 tbsp toasted sesame oil",
+    "1 tbsp chili-garlic sauce",
+    "1 tbsp brown sugar",
+    "⅓ cup rice vinegar",
+    "4 tsp toasted sesame oil",
+    "4 tsp brown sugar",
+    "½ tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Place in a small bowl along with soy sauce, oil, chili-garlic sauce, and sugar. Whisk to combine the sauce and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, oil, sugar, and salt in a medium bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate. Season with salt on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice jalapeño peppers crosswise into rings; seed and remove ribs with a spoon to reduce spice level (optional). Add to the bowl with the dressing. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice green onions on the diagonal into thin pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery on the diagonal into thin pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and add the leaves to the bowl. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and salad between plates. Drizzle sauce over the steak and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.13 kcal",
+    "carbohydrateContent": "18.57 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "39.43 g",
+    "fiberContent": "4.2 g",
+    "proteinContent": "39.18 g",
+    "saturatedFatContent": "12.05 g",
+    "sodiumContent": "151.91 mg",
+    "sugarContent": "11.71 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "8.02 g"
+  }
+}

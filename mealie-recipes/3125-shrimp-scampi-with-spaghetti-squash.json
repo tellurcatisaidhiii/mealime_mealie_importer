@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Scampi with Spaghetti Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-scampi-spaghetti-squash/3125",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/460/presentation_6dbea5b7-c40c-4f3b-b245-3b9e8c95f82e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "6 cloves garlic",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "6 tbsp butter, unsalted",
+    "¼ tsp crushed red pepper",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 500°F and place the rack in the center position. Line a baking sheet with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the squash lengthwise and scrape out the seeds; Rub each half with olive oil and season with salt and freshly ground pepper. Place halves, cut side down, on a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the squash in the oven (it doesn't have to be fully heated) and roast until tender so a knife can easily pierce though the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash cooks, using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Transfer the parsley to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the lemon, then juice the lemon. Add the zest and juice to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add olive oil and butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic and crushed red pepper to the skillet; stir until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shrimp to the skillet; cook, tossing occasionally, until opaque and cooked through, 2-4 minutes total."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the lemon zest, lemon juice, and parsley to the shrimp; season with salt and pepper and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the squash from the oven; allow squash to cool slightly, about 5 minutes. Using a fork, scrape up the squash flesh to make spaghetti-like strings (use an oven mitt or towel to hold it with your other hand)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, top the squash with the shrimp scampi. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "592.84 kcal",
+    "carbohydrateContent": "49.18 g",
+    "cholesterolContent": "260.08 mg",
+    "fatContent": "34.45 g",
+    "fiberContent": "10.32 g",
+    "proteinContent": "28.53 g",
+    "saturatedFatContent": "13.69 g",
+    "sodiumContent": "1098.06 mg",
+    "sugarContent": "17.71 g",
+    "transFatContent": "0.75 g",
+    "unsaturatedFatContent": "3.5 g"
+  }
+}

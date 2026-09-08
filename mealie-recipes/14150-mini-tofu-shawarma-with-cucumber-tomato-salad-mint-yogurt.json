@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mini Tofu Shawarma with Cucumber-Tomato Salad & Mint Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mini-tofu-shawarma-cucumber-tomato-salad-mint-yogurt/14150",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1665/presentation_2630ae6d-cf18-45a2-ba64-05283d291491.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 tomatoes",
+    "1 English cucumber",
+    "1 small pkg fresh mint",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp cumin, ground",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cinnamon, ground",
+    "¼ tsp cardamom, ground",
+    "¼ tsp nutmeg, ground",
+    "¼ tsp cloves, ground",
+    "¼ tsp turmeric, ground",
+    "¼ tsp cayenne pepper",
+    "2 tbsp red wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "2 cloves garlic",
+    "1 ½ cups plain Greek yogurt",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil and spices in a medium bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu, add to the bowl with the spice paste, and gently toss to coat. Transfer tofu to a large baking sheet and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until tofu is golden brown, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, oil, salt, and pepper in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Peel, trim, and small dice cucumber. Add both to the bowl and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the mint, along with yogurt, salt, and pepper; stir to combine the yogurt sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, fill tortillas with tofu, cucumber-tomato salad, and mint yogurt. Divide between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "590.09 kcal",
+    "carbohydrateContent": "59.92 g",
+    "cholesterolContent": "4.59 mg",
+    "fatContent": "25.63 g",
+    "fiberContent": "5.93 g",
+    "proteinContent": "34.91 g",
+    "saturatedFatContent": "3.81 g",
+    "sodiumContent": "635.23 mg",
+    "sugarContent": "11.72 g",
+    "transFatContent": "1.05 g",
+    "unsaturatedFatContent": "3.29 g"
+  }
+}

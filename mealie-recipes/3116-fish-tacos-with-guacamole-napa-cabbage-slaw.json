@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fish Tacos with Guacamole & Napa Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fish-tacos-guacamole-napa-cabbage-slaw/3116",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/389/presentation_88e69d2d-564e-49ea-8db1-0c5fb2e09d6f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "2 tomatoes",
+    "2 avocados",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 ½ lb halibut fillets",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "16 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut out and discard the core from the cabbage; quarter the cabbage lengthwise, then thinly slice crosswise and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes and add to the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; cube the flesh while still in the skin. Scoop out the flesh into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add ½ of the cilantro to the cabbage and the other ½ to the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl; add ½ to the cabbage and the other ½ to the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish on a plate, drizzle with olive oil, and season with chili powder, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish in the grill pan or skillet; cook until opaque and golden brown, 2 to 3 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the avocado with salt and pepper; mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the cabbage mixture with salt and pepper; toss until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the tortillas on a plate and cover with a damp paper towel. Microwave for 30 to 60 seconds until they are warmed through. (This step is optional.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using your hands or a fork, flake the fish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the cabbage slaw among the tortillas (leaving any extra on the side), then add the fish, and spoon dollops of the guacamole on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.51 kcal",
+    "carbohydrateContent": "64.22 g",
+    "cholesterolContent": "83.35 mg",
+    "fatContent": "27.35 g",
+    "fiberContent": "17.3 g",
+    "proteinContent": "42.87 g",
+    "saturatedFatContent": "4.15 g",
+    "sodiumContent": "198.94 mg",
+    "sugarContent": "6.73 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.72 g"
+  }
+}

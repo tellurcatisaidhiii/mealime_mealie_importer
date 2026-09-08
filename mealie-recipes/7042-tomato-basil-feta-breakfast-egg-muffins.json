@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato, Basil & Feta Breakfast Egg Muffins",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-basil-feta-breakfast-egg-muffins/7042",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/802/presentation_07005a99-fcc2-42c4-a870-853bd694eb60.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tbsp butter, unsalted",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "10 eggs",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F and position a rack near the bottom of the oven. Grease 12 muffin cups with butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the grape tomatoes and add to the muffin tins."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the muffin tins."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with salt and pepper; whisk together and pour on top of the tomatoes and basil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top eggs with feta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake for 15-18 minutes, until eggs are set in the center. Remove from the oven and let cool for 1 minute. Use a spatula to wedge each egg out of its cup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve warm or cool for breakfast on the go. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "muffin pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "299.28 kcal",
+    "carbohydrateContent": "5.26 g",
+    "cholesterolContent": "449.81 mg",
+    "fatContent": "22.51 g",
+    "fiberContent": "1.11 g",
+    "proteinContent": "18.8 g",
+    "saturatedFatContent": "11.39 g",
+    "sodiumContent": "420.56 mg",
+    "sugarContent": "3.45 g",
+    "transFatContent": "0.58 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

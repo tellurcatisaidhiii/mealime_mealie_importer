@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Garlic Zucchini Salad with Walnuts & Ricotta Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-garlic-zucchini-salad-walnuts-ricotta-cheese/4512",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/662/presentation_0faa833e-7808-4eb8-b7b9-362c66de4532.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "6 medium zucchini squash",
+    "1 small pkg fresh basil",
+    "1 tsp salt",
+    "2 cloves garlic",
+    "⅓ cup extra virgin olive oil",
+    "½ tsp black pepper",
+    "½ cup walnuts",
+    "1 (15 oz) pkg ricotta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the zucchini ends. Using a spiralizer, julienne peeler (or regular peeler) peel into noodle-like sticks; transfer to colander and sprinkle with salt. Set the colander in a bowl to catch the excess moisture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all the zest from the lemons, then juice the lemons; transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press the garlic; transfer to the bowl, whisking together with oil, lemon juice, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place a skillet over medium heat. Coarsely chop walnuts. Toast walnuts until fragrant (2-4 minutes) stirring regularly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems and slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shake the zucchini noodles in the colander over the sink to remove excess water. Transfer the noodles to the centre of a clean towel, roll up the towel and wring it over the sink to remove as much moisture as possible (you should squeeze out at least ½ a cup). Process in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini to the bowl with the dressing and toss until coated with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange zucchini noodles on a plate and top with walnuts and teaspoon sized scoops of ricotta cheese. Sprinkle with basil ribbons and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "487.88 kcal",
+    "carbohydrateContent": "16.61 g",
+    "cholesterolContent": "54.19 mg",
+    "fatContent": "41.26 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "17.86 g",
+    "saturatedFatContent": "12.37 g",
+    "sodiumContent": "114.8 mg",
+    "sugarContent": "10.53 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "8.53 g"
+  }
+}

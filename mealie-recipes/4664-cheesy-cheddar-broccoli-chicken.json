@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Cheddar Broccoli & Chicken",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-cheddar-broccoli-chicken/4664",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/692/presentation_49ab815e-07c0-47c9-ad44-50afa4b37466.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "1 tsp salt",
+    "1 cup plain Greek yogurt",
+    "½ cup mayonnaise",
+    "½ tsp curry powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "1 (8 oz) block cheddar cheese",
+    "1 lb chicken breasts, boneless skinless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 375°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the broccoli and cut into bite-sized florets; transfer to a large pot. Fill with just enough water to cover florets and add salt to season."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bring to a boil, then reduce heat to a simmer and cook until the broccoli is fork-tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, mayo, curry powder, salt, pepper and garlic powder to a medium mixing bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the cheddar, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When broccoli is done, drain well in a colander and add to a baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour yogurt mixture over broccoli and top with cheddar cheese. Bake in the oven for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While broccoli mixture cooks, heat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken breasts dry with paper towel and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place the chicken breasts in the skillet; cook until the chicken is golden brown and cooked through, 4-5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide broccoli and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.59 kcal",
+    "carbohydrateContent": "10 g",
+    "cholesterolContent": "162 mg",
+    "fatContent": "47.71 g",
+    "fiberContent": "2.46 g",
+    "proteinContent": "48.26 g",
+    "saturatedFatContent": "17.37 g",
+    "sodiumContent": "529.28 mg",
+    "sugarContent": "4.12 g",
+    "transFatContent": "0.8 g",
+    "unsaturatedFatContent": "14.24 g"
+  }
+}

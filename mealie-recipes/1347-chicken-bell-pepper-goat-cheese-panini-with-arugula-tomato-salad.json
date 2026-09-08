@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Bell Pepper & Goat Cheese Panini with Arugula Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-bell-pepper-goat-cheese-panini-arugula-tomato-salad/1347",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/54/presentation_82ec53f2-f27b-4040-a23a-71396771452f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb boneless skinless chicken breasts",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "2 red bell peppers",
+    "2 cloves garlic",
+    "1 (4 oz) log goat cheese",
+    "1 tsp balsamic vinegar",
+    "1 tsp oregano",
+    "4 whole grain buns or rolls",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (5 oz) pkg baby arugula",
+    "2 tomatoes",
+    "1 lb chicken breasts, boneless skinless",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill/skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and cut bell peppers into short strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill/skillet to stove. Add peppers and cook until tender-crisp, 3-4 minutes. Transfer to plate with chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare the spread by mashing together garlic, goat cheese, vinegar, and oregano."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice buns/rolls in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread ⅛ of the goat cheese mixture onto each of the 8 bun/roll halves. Top bottom halves with a few arugula leaves, chicken, and ½ of the bell peppers (save the rest for the salad). Close with top halves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sandwiches on grill/skillet and carefully flatten using a panini press or something heavy. Cook until browned and crispy on the bottom, 1-2 minutes. Carefully flip and continue cooking until browned on the other side, another 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, prepare salad dressing by whisking together oil, vinegar, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula and tomatoes. Cut the tomatoes into thin wedges. Add arugula, tomatoes, and remaining bell pepper to bowl with dressing. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut panini in half and place on a plate with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "panini press or something heavy"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "513.38 kcal",
+    "carbohydrateContent": "26.76 g",
+    "cholesterolContent": "95.78 mg",
+    "fatContent": "28.11 g",
+    "fiberContent": "5.63 g",
+    "proteinContent": "38.53 g",
+    "saturatedFatContent": "12.55 g",
+    "sodiumContent": "375.01 mg",
+    "sugarContent": "10.01 g",
+    "transFatContent": "0.58 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

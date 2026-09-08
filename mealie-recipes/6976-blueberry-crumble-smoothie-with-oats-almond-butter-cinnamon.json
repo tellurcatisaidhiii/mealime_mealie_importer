@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Blueberry Crumble Smoothie with Oats, Almond Butter & Cinnamon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/blueberry-crumble-smoothie-oats-almond-butter-cinnamon/6976",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/793/presentation_9b90e22a-8296-4be2-8810-25c8f526214c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT5M",
+  "recipeIngredient": [
+    "4 bananas",
+    "4 cup frozen blueberries",
+    "1 cup plain Greek yogurt",
+    "1 cup oats, quick cooking",
+    "16 fl oz (2 cups) almond milk, unsweetened",
+    "¼ cup natural almond butter",
+    "2 tsp cinnamon",
+    "2 tsp honey",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add blueberries, yogurt, oats (uncooked), almond milk, almond butter, cinnamon, and honey to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "470 kcal",
+    "carbohydrateContent": "82.77 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "12.22 g",
+    "fiberContent": "10.85 g",
+    "proteinContent": "13.4 g",
+    "saturatedFatContent": "1.08 g",
+    "sodiumContent": "120.62 mg",
+    "sugarContent": "49.28 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.12 g"
+  }
+}

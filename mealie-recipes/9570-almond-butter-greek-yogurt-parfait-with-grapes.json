@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Almond Butter Greek Yogurt Parfait with Grapes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/almond-butter-greek-yogurt-parfait-grapes/9570",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1095/presentation_d1bdceb4-9b8f-4b0c-8ac6-9e85e1db3098.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "⅔ cup almonds, sliced",
+    "3 cups plain Greek yogurt",
+    "2 tbsp honey",
+    "½ cup natural almond butter",
+    "½ lb red grapes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almonds to the skillet; cook, stirring occasionally, until lightly toasted, 2-3 minutes. Set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine yogurt, honey, and almond butter in a medium bowl and whisk until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and cut grapes into halves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide yogurt, grapes, and almonds between jars or bowls, alternating ingredients to create layers. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "463.63 kcal",
+    "carbohydrateContent": "35 g",
+    "cholesterolContent": "9.19 mg",
+    "fatContent": "26.06 g",
+    "fiberContent": "5.71 g",
+    "proteinContent": "29.05 g",
+    "saturatedFatContent": "2.14 g",
+    "sodiumContent": "70.09 mg",
+    "sugarContent": "25.63 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6.26 g"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak with Tomato, Corn & Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-tomato-corn-avocado-salad/2993",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/415/presentation_adbb1a4a-a6b4-4806-88b9-77698ae9eec0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 ears corn",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "1 lime",
+    "1 small bunch green onions",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp cumin",
+    "1 small bunch green onions (scallions)",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise, then remove and discard the pit. Scoop out and medium dice the flesh; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the jalapeño peppers into quarters lengthwise; remove and discard the seeds and white membranes. Finely dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green onions; chop the onions crosswise on an angle into ¼-inch pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and pour over the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak on a plate and season with salt and pepper on both sides; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shuck the corn to remove the leaves and silk threads."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the corn on the grill pan / skillet. Cook, turning frequently, until it is softened and lightly charred, 3 to 4 minutes in total. Once done, transfer to a cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the corn has been transferred, coat the bottom of the grill pan / skillet with coconut oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the steak in the grill pan / skillet; cook until desired doneness, 2 to 5 minutes per side. Once done, transfer to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak cooks, stand the corn vertically and slice off the kernels; add them to the bowl with the other salad ingredients."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and season with salt, pepper, and cumin; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the steak and salad on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "752.19 kcal",
+    "carbohydrateContent": "24.69 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "59.79 g",
+    "fiberContent": "9.72 g",
+    "proteinContent": "36.26 g",
+    "saturatedFatContent": "21.1 g",
+    "sodiumContent": "109.09 mg",
+    "sugarContent": "6.78 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "4.53 g"
+  }
+}

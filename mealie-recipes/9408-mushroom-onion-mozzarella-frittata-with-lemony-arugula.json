@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mushroom, Onion & Mozzarella Frittata with Lemony Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mushroom-onion-mozzarella-frittata-lemony-arugula/9408",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1079/presentation_f79be9ea-9db3-4e32-81a2-cab54b2ed41f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb cremini mushrooms",
+    "1 lemon",
+    "1 (5 oz) pkg baby arugula",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp thyme",
+    "1 (8 oz) block mozzarella cheese",
+    "12 eggs",
+    "⅛ tsp black pepper",
+    "2 tsp pure maple syrup",
+    "¼ tsp black pepper",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; peel and mince garlic. Transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the skillet and cook, stirring occasionally, until softened, about 4 minutes. Reserve bowl for later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Increase heat to medium-high and add mushrooms; season with salt and thyme. Cook, stirring occasionally, until mushrooms are softened and liquid has evaporated, about 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine eggs, half the cheese, salt, and pepper in the reserved bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the mushrooms evenly in the skillet. Reduce heat to medium-low and pour in the egg mixture. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but the top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle remaining cheese over the frittata. Place skillet in the oven until the top is set, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the lemon into a medium salad bowl. Add oil, maple syrup, salt, and pepper; whisk to combine the dressing. Add arugula and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and place on plates; top with arugula and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "539.29 kcal",
+    "carbohydrateContent": "14.7 g",
+    "cholesterolContent": "535.87 mg",
+    "fatContent": "39.36 g",
+    "fiberContent": "1.88 g",
+    "proteinContent": "33.39 g",
+    "saturatedFatContent": "13.55 g",
+    "sodiumContent": "562.79 mg",
+    "sugarContent": "7.25 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "4.57 g"
+  }
+}

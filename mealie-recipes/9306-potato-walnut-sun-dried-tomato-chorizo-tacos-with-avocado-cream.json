@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Potato, Walnut & Sun-Dried Tomato \"Chorizo\" Tacos with Avocado Cream",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/potato-walnut-sun-dried-tomato-chorizo-tacos-avocado-cream/9306",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1070/presentation_632e0dad-8d04-48aa-b319-d6125d75e4d7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow potatoes",
+    "1 lime",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "2 tomatoes",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "1 ⅓ cups walnuts",
+    "4 cloves garlic",
+    "8 sun-dried tomatoes, oil-packed",
+    "1 ½ cup water",
+    "1 tsp brown sugar",
+    "1 ½ tsp paprika",
+    "1 ½ tsp cumin",
+    "1 ½ tsp chili powder",
+    "2 cloves garlic",
+    "4 fl oz (½ cup) almond milk, unsweetened",
+    "12 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice potatoes into ¼-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add potatoes and salt; cook, stirring often, until golden and crisp, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely chop the walnuts and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Mince the sun-dried tomatoes; add both to the bowl with the walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, sugar, and spices to the bowl with the walnuts and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, add the walnut mixture to the skillet; cook, stirring often, until the liquid has evaporated, 4-5 minutes. Remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and add leaves to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic; add to the blender along with almond milk and salt. Blend on high until smooth; set avocado cream aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the tortillas between plates and fill with potato-walnut mixture. Top with green onion, tomato, and avocado cream. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "713.01 kcal",
+    "carbohydrateContent": "73.67 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "45.08 g",
+    "fiberContent": "19.29 g",
+    "proteinContent": "15.57 g",
+    "saturatedFatContent": "5.39 g",
+    "sodiumContent": "117.18 mg",
+    "sugarContent": "8.4 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "19.56 g"
+  }
+}

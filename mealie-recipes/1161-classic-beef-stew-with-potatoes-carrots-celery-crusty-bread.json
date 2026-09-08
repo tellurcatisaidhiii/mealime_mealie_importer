@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Classic Beef Stew with Potatoes, Carrots, Celery & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/classic-beef-stew-potatoes-carrots-celery-crusty-bread/1161",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/118/presentation_198dc88c-136e-4caf-a41f-bffa69a3acc3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup all-purpose flour",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 medium yellow potatoes",
+    "4 medium carrots",
+    "2 sticks celery",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "about 2 tbsp virgin coconut oil",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 ½ cups water",
+    "2 tbsp Worcestershire sauce",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine flour, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube steak, add to bowl, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry potatoes, carrots, celery, and green onions. Peel and medium dice potatoes and carrots. Trim ends and medium dice celery. Trim root ends and chop onions. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add beef and cook until browned on all sides, 3-4 minutes total."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potatoes, carrots, celery, onions, and garlic. Stir and cook for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, water, Worcestershire, salt, and pepper; bring to a boil. Reduce heat to a simmer and cook until vegetables are tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place stew in a bowl and have with crusty bread. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "787.21 kcal",
+    "carbohydrateContent": "76.05 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "32.45 g",
+    "fiberContent": "11.33 g",
+    "proteinContent": "50.61 g",
+    "saturatedFatContent": "16.32 g",
+    "sodiumContent": "498.11 mg",
+    "sugarContent": "11.64 g",
+    "transFatContent": "1.74 g",
+    "unsaturatedFatContent": "2.63 g"
+  }
+}

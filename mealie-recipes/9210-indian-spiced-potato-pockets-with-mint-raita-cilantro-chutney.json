@@ -1,0 +1,179 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian Spiced Potato Pockets with Mint Raita & Cilantro Chutney",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-spiced-potato-pockets-mint-raita-cilantro-chutney/9210",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1061/presentation_73fb63e5-7bd5-4f73-87ce-2a44f46e74a0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "4 (1 inch) pieces ginger root",
+    "2 jalapeño peppers",
+    "1 lemon",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "2 tsp salt",
+    "½ cup shredded unsweetened coconut",
+    "¼ cup water",
+    "½ tsp salt",
+    "¼ tsp chili powder",
+    "¼ tsp brown sugar",
+    "1 cup plain Greek yogurt",
+    "2 tbsp water",
+    "¼ tsp salt",
+    "¼ tsp cumin",
+    "1 medium red onion",
+    "¼ cup virgin coconut oil",
+    "1 cup water",
+    "2 tsp Dijon mustard",
+    "1 tsp salt",
+    "1 tsp curry powder",
+    "1 tsp turmeric",
+    "1 tsp cumin",
+    "½ tsp chili powder",
+    "2 cups frozen peas",
+    "4 whole grain pitas",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice potatoes. Transfer to a medium saucepan, add salt, cover with water, and bring to a boil. Reduce heat to medium and cook until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger. Transfer half of the ginger to a blender; place the other half in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeños with a spoon. Finely dice; add half to the blender and half to the small bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems. Add cilantro to the blender, along with coconut, water, salt, chili powder, and sugar. Blend on high until smooth and creamy. Transfer cilantro chutney to a small bowl and set aside. Rinse blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard the stems. Transfer mint leaves to the blender along with yogurt, water, sugar, and spices. Blend on high until smooth and creamy. Transfer mint raita to a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add reserved ginger, jalapeño, and onion to the skillet; cook, stirring constantly, until softened, 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked potatoes, water, Dijon, and spices to the skillet; mash with a fork or potato masher, leaving some small pieces whole."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas, and cook, stirring often, until peas are tender and potatoes are soft and fragrant, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast pita if desired, then slice in half and carefully open using your fingers. Fill each pita with an equal portion of the potato filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spiced potato pockets between plates. Enjoy with cilantro chutney and mint raita on the side!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.96 kcal",
+    "carbohydrateContent": "92.14 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "23.75 g",
+    "fiberContent": "17.3 g",
+    "proteinContent": "22.07 g",
+    "saturatedFatContent": "18.48 g",
+    "sodiumContent": "434.91 mg",
+    "sugarContent": "12.03 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "1.41 g"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Smoked Salmon & Dilly Baby Potato Salad with Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-smoked-salmon-dilly-baby-potato-salad-avocado/11090",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1289/presentation_ea739352-737f-4ea7-8c3e-10820f8eb431.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lb new potatoes",
+    "1 small bunch fresh dill",
+    "2 avocados",
+    "1 small bunch green onions (scallions)",
+    "2 (5 oz) pkgs baby arugula",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cups frozen peas",
+    "2 tbsp extra virgin olive oil",
+    "2 (4 oz) pkgs smoked salmon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut potatoes in half and place in a large pot. Cover with hot water (from the tap) by 1-inch and bring to a boil over high heat. Once boiling, reduce heat to medium and cook until fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, Dijon, honey, salt, and pepper in a small bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add half to the bowl with the dressing, stir to combine, and set aside. Reserve the other half for the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice thinly while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas to the potatoes during the last 2 minutes of cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain potatoes and peas in a colander, then return to the pot. Add oil and reserved dill; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula between plates and top with dilly potatoes, avocado, green onions, and salmon. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "663.59 kcal",
+    "carbohydrateContent": "61.69 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "39.12 g",
+    "fiberContent": "17.34 g",
+    "proteinContent": "22.43 g",
+    "saturatedFatContent": "5.7 g",
+    "sodiumContent": "1274.48 mg",
+    "sugarContent": "11.99 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "5.09 g"
+  }
+}

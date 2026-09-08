@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smothered Pork Chops in Creamy Onion Gravy with Broccoli & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smothered-pork-chops-in-creamy-onion-gravy-broccoli-mushrooms/12500",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1465/presentation_78698a26-bc02-469b-9c00-5d6a48a4ac32.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup all-purpose flour",
+    "½ tsp garlic powder",
+    "½ tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "4 tsp extra virgin olive oil",
+    "2 medium yellow onions",
+    "2 tbsp extra virgin olive oil",
+    "2 crowns broccoli",
+    "1 lb cremini mushrooms",
+    "2 cloves garlic",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "4 fl oz (½ cup) heavy cream",
+    "4 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, stir together flour and spices; remove 2 tablespoons seasoned flour and set aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels, add to the bowl with the flour, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chops to the skillet; cook until golden brown, about 2 minutes per side. Once golden, transfer to a plate and loosely cover with aluminum foil (the pork will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and thinly slice onions into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Once hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions, salt, and pepper to the skillet. Cook, stirring occasionally, until onions are soft and slightly caramelized, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry broccoli. Separate into bite-sized florets and cut stems into smaller pieces; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice mushrooms. Peel and mince garlic. Transfer both to the bowl with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add reserved flour to the skillet and stir to coat onions. Cook, stirring frequently, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and cream to the skillet, stir to combine, and bring to a simmer. Once simmering, reduce heat to low and cook, stirring occasionally, until sauce begins to thicken, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pork chops to the skillet and turn to coat in sauce. Cover and simmer until chops are cooked through, 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat another large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies, salt, and pepper to the skillet; stir-fry until broccoli is bright green and tender-crisp, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, sauce, and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.45 kcal",
+    "carbohydrateContent": "30.94 g",
+    "cholesterolContent": "126.31 mg",
+    "fatContent": "47.05 g",
+    "fiberContent": "4.6 g",
+    "proteinContent": "40.86 g",
+    "saturatedFatContent": "15.74 g",
+    "sodiumContent": "197.38 mg",
+    "sugarContent": "6.77 g",
+    "transFatContent": "0.55 g",
+    "unsaturatedFatContent": "5.37 g"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean, Asparagus & Mushroom Sauté over Parmesan Polenta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-asparagus-mushroom-saute-over-parmesan-polenta/21476",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2436/presentation_08befe4b-8522-4890-82db-9c0f8e857e7e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 small bunches asparagus",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "¼ cup balsamic vinegar",
+    "1 cup Parmesan cheese, shredded",
+    "½ tsp basil, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice polenta; place in a large pot along with broth, salt, and pepper. Bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth is simmering, reduce heat to medium. Using a potato masher, mash the polenta until smooth; continue to cook, stirring occasionally, until heated through, 2-3 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and snap (or cut) off woody ends of the asparagus; cut spears into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add asparagus, garlic, mushrooms, and spices. Cook, stirring occasionally, until veggies are tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and vinegar to the skillet. Continue to cook, stirring occasionally, until beans are warmed through, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan to the pot with the polenta and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta between plates or bowls; top with bean and veggie sauté. Sprinkle with basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A simple, cozy vegetarian dish with creamy polenta, topped with sautéed veggies",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.1 kcal",
+    "carbohydrateContent": "81.21 g",
+    "cholesterolContent": "20.02 mg",
+    "fatContent": "18.43 g",
+    "fiberContent": "13.74 g",
+    "proteinContent": "32.58 g",
+    "saturatedFatContent": "6.35 g",
+    "sodiumContent": "1512.32 mg",
+    "sugarContent": "12.41 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "1.57 g"
+  }
+}

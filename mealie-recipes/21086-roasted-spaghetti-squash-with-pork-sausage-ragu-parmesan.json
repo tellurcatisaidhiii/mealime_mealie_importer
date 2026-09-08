@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Spaghetti Squash with Pork Sausage Ragù & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-spaghetti-squash-pork-sausage-ragu-parmesan/21086",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2407/presentation_806957b8-cd67-4246-b42e-53a0bc9f0984.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 sticks celery",
+    "1 medium yellow onion",
+    "1 lb ground pork sausage",
+    "1 (24 oz) jar marinara sauce",
+    "½ cup water",
+    "¼ tsp black pepper",
+    "¼ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry each squash; trim, halve lengthwise, and scrape out the seeds. Rub the inside of the squash with oil and season with salt and pepper. Arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and small dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add celery, onion, and sausage; cook, breaking the meat apart with a spoon, until browned and crumbly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinara, water, salt, and pepper to the pot; stir to combine the ragù. Continue to cook, stirring occasionally, until thickened, about 5 minutes. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the squash is done, remove from oven and allow to cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Scrape the inside of the squash with a fork to separate into spaghetti-like strands. (Use an oven mitt or towel to hold it with your other hand.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash and ragù between plates or bowls. Top with Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Saucy and full of flavor, this ragù is lighter thanks to the spaghetti squash but still hits the spot in that ragù kind of way",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.45 kcal",
+    "carbohydrateContent": "66.17 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "39.32 g",
+    "fiberContent": "13.8 g",
+    "proteinContent": "25.46 g",
+    "saturatedFatContent": "12.32 g",
+    "sodiumContent": "1880.01 mg",
+    "sugarContent": "18.97 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "7.18 g"
+  }
+}

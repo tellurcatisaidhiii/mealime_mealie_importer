@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chocolate, Cherry & Date Protein Shake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chocolate-cherry-date-protein-shake/30326",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3379/presentation_f8e952b8-bc60-4b78-a476-95c4bfe3cdaf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) whole milk",
+    "1 ⅓ cup water",
+    "4 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "1 cup frozen cherries",
+    "½ cup medjool dates, pitted",
+    "¼ cup cocoa powder",
+    "½ tsp vanilla extract",
+    "¼ tsp cinnamon, ground",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Not all protein powders are created equal. If desired, adjust shake consistency by adding more or less liquid per package instructions. This recipe will make about 8 cups of shake. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place milk, water, protein powder, cherries, dates, cocoa powder, vanilla, cinnamon, and salt in a blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shake between glasses, adding ice if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "268.43 kcal",
+    "carbohydrateContent": "34.11 g",
+    "cholesterolContent": "16.36 mg",
+    "fatContent": "5.35 g",
+    "fiberContent": "5.26 g",
+    "proteinContent": "26.07 g",
+    "saturatedFatContent": "2.97 g",
+    "sodiumContent": "94.97 mg",
+    "sugarContent": "26.61 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "0.39 g"
+  }
+}

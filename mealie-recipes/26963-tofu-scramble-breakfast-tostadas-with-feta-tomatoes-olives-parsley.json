@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu Scramble Breakfast Tostadas with Feta, Tomatoes, Olives & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-scramble-breakfast-tostadas-feta-tomatoes-olives-parsley/26963",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3041/presentation_58464306-cbf4-4333-90da-79005da2a16a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "8 small corn tortillas",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "2 tsp oregano, dried",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange tortillas on a large baking sheet. Drizzle with oil on both sides, then season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas in the oven (it doesn't have to be fully heated) and bake until starting to crisp, 5-7 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Crumble tofu into large pieces with your fingers and add to the skillet along with spices. Cook, stirring occasionally, until tofu is golden brown, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tofu is cooking, wash, dry, and medium dice tomatoes. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tofu is done, remove from the heat. Add tomatoes, parsley, and olives, then stir to combine the scramble."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates; top with tofu scramble and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "We're putting breakfast scrambles back in style with this fusion-style take on a tofu scramble",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "474.58 kcal",
+    "carbohydrateContent": "33.96 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "29.35 g",
+    "fiberContent": "6 g",
+    "proteinContent": "25.29 g",
+    "saturatedFatContent": "6.37 g",
+    "sodiumContent": "598.66 mg",
+    "sugarContent": "5.83 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "2.62 g"
+  }
+}

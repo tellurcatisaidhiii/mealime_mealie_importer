@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Florentine Pasta with Mushrooms, Grape Tomatoes & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-florentine-pasta-mushrooms-grape-tomatoes-spinach/1087",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/161/presentation_d9be720f-de61-41d4-b8e7-aca86c85af06.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) linguine pasta",
+    "1 (5 oz) pkg baby spinach",
+    "2 pints grape tomatoes",
+    "½ lb white mushrooms",
+    "4 cloves garlic",
+    "1 lb chicken breasts, boneless skinless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "about 2 tbsp virgin coconut oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain once cooked."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. Wash tomatoes and mushrooms. Halve the tomatoes. Quarter the mushrooms. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until browned and cooked through, 1-2 minutes per side. Transfer to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove, reduce heat to medium, and add more oil (if needed). Add garlic and cook until fragrant, 15-30 seconds. Add mushrooms and season with salt and pepper. Cook until tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate or shave ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and cook until reduced by about ½. Remove pan from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to skillet and add tomatoes, spinach, and pasta. Toss until ingredients are mixed and spinach is wilted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta on a plate or in a bowl and sprinkle with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.62 kcal",
+    "carbohydrateContent": "74.25 g",
+    "cholesterolContent": "87.6 mg",
+    "fatContent": "20.92 g",
+    "fiberContent": "5.89 g",
+    "proteinContent": "44.61 g",
+    "saturatedFatContent": "14.2 g",
+    "sodiumContent": "113.9 mg",
+    "sugarContent": "7.43 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "1.6 g"
+  }
+}

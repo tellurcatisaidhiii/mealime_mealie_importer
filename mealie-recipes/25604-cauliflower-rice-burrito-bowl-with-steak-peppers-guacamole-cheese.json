@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower Rice Burrito Bowl with Steak, Peppers, Guacamole & Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-rice-burrito-bowl-steak-peppers-guacamole-cheese/25604",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2892/presentation_d1a53644-dabd-4a31-8e4c-a7d107bf15c6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "4 tsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "¼ tsp black pepper",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "⅓ cup water",
+    "¼ tsp salt",
+    "1 cup guacamole",
+    "1 cup shredded cheese, Mexican blend",
+    "2 tsp hot sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and place on one half of the baking sheet. Drizzle with oil and season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; slice lengthwise into strips. Add to the other half of the baking sheet, drizzle with additional oil, and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring veggies and flipping steak halfway through, until veggies are tender and steak is cooked to desired doneness, 13-15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add riced cauliflower, water, and salt to the skillet; cook, stirring occasionally, until liquid has evaporated and cauliflower is tender, 5-6 minutes. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak and veggies are done, transfer steak to the cutting board and let rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide cauliflower rice, steak, veggies, guacamole, and cheese between bowls. Serve with hot sauce on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.46 kcal",
+    "carbohydrateContent": "21.66 g",
+    "cholesterolContent": "130.17 mg",
+    "fatContent": "49.32 g",
+    "fiberContent": "10.37 g",
+    "proteinContent": "48.35 g",
+    "saturatedFatContent": "17.22 g",
+    "sodiumContent": "572.01 mg",
+    "sugarContent": "8.13 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "3.69 g"
+  }
+}

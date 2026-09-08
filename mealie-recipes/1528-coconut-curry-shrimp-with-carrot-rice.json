@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Coconut Curry Shrimp with Carrot Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/coconut-curry-shrimp-carrot-rice/1528",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/185/presentation_aaaad973-02a1-4fab-8476-c99e34bceb2a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "16 fl oz (2 cups) water",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 small bunch green onions",
+    "1 lime",
+    "⅛ tsp cayenne pepper",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "2 tbsp curry powder",
+    "4 tbsp water",
+    "about 2 tbsp virgin coconut oil",
+    "1 (13.5 fl oz) can coconut milk",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a bowl and cover with cold water to thaw. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry green onions. Trim root ends and chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse shrimp under cold water until there are no more ice chunks. Place on paper towels and pat dry. Return to empty bowl. Add lime juice, ½ of the green onions (save the rest for garnishing), and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. In a small bowl mix together garlic, ginger, curry powder, salt, and water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add curry mixture and cook for about 1 minute. Add coconut milk, stir, and cook 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp and cook until opaque, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, trim ends, peel, and coarsely grate carrots. Add to rice and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice and curry on a plate and garnish with remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "594.81 kcal",
+    "carbohydrateContent": "55.97 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "29.4 g",
+    "fiberContent": "5.11 g",
+    "proteinContent": "29.67 g",
+    "saturatedFatContent": "24.15 g",
+    "sodiumContent": "1026.14 mg",
+    "sugarContent": "8.16 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.12 g"
+  }
+}

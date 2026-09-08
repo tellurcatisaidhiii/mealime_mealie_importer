@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Burrito Bowl with Cilantro-Lime Rice & Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-burrito-bowl-cilantro-lime-rice-pico-de-gallo/4428",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/654/presentation_b40ddce6-3630-47a3-ad23-477dd31998f2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "2 pints grape tomatoes",
+    "2 green bell peppers",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "½ tsp salt",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb raw peeled shrimp, fresh or frozen"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the grape tomatoes and transfer to a medium bowl (that will be used for the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion into ¼-inch pieces. Transfer one ½ to the salsa bowl and the other ½ to a separate medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Small dice the peppers into ¼-inch pieces. Add to the medium bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl; add about ½ of the juice to the salsa bowl and save the rest for the rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add about ½ of the cilantro to the salsa bowl and add the rest to the bowl with the remaining lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water until there are no more ice chunks. Then, lay them out on a clean towel or paper towels and pat dry. If using fresh shrimp, skip the first step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the shrimp and cook until they are opaque, 1 to 2 minutes per side. Once done, transfer to a bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the shrimp has been transferred, add more coconut oil to the skillet followed by the onion and bell peppers. Cook, stirring frequently, until the vegetables are browned and softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork. Add the remaining lime juice and cilantro to the rice and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the rice, veggie mixture, shrimp, and salsa in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "408.8 kcal",
+    "carbohydrateContent": "52.4 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "9.39 g",
+    "fiberContent": "4.62 g",
+    "proteinContent": "29.09 g",
+    "saturatedFatContent": "6.52 g",
+    "sodiumContent": "985.16 mg",
+    "sugarContent": "7.21 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "0.89 g"
+  }
+}

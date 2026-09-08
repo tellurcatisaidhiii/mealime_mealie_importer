@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef, Ginger, Mushroom & Bok Choy Stir-Fry with Jasmine Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-ginger-mushroom-bok-choy-stir-fry-jasmine-rice/14180",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1668/presentation_15728ea4-a78d-43ae-9967-e27257bcd7b9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 ½ lb cremini mushrooms",
+    "6 baby bok choy",
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb striploin (New York strip) steak",
+    "¼ cup soy sauce",
+    "4 tsp virgin coconut oil",
+    "4 cloves garlic",
+    "2 tbsp soy sauce",
+    "2 tsp rice vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain into strips. Transfer to a medium bowl, add soy sauce, and toss to combine; set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, thinly slice mushrooms; transfer to another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak strips to the skillet and stir-fry until just cooked through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim ends and separate bok choy into leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak strips are done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add mushrooms and cook, stirring occasionally, until starting to brown, about 3 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms cook, slice white stems of the bok choy crosswise into thin strips; chop or tear leaves into bite-sized pieces. Transfer leaves to the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bok choy stems to the skillet and stir to combine. Cook, stirring occasionally, until veggies are fork-tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic; add to the skillet and stir-fry until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bok choy leaves to the skillet in handfuls, waiting for the leaves to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return steak strips (and any accumulated juices) to the skillet along with soy sauce and vinegar; stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Super satisfying and packed with nutritious veggies, we never met a stir-fry we didn't like",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.04 kcal",
+    "carbohydrateContent": "51.48 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "32.97 g",
+    "fiberContent": "3.73 g",
+    "proteinContent": "48.57 g",
+    "saturatedFatContent": "17.83 g",
+    "sodiumContent": "200.31 mg",
+    "sugarContent": "5.23 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "1.71 g"
+  }
+}

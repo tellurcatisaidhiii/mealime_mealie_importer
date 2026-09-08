@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Chicken Taquitos with Pico de Gallo Corn Salad & Yogurt Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-chicken-taquitos-pico-de-gallo-corn-salad-yogurt-crema/10361",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1196/presentation_24b3a905-42f3-4481-878b-402c4ce961eb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp chili powder",
+    "4 tsp cumin",
+    "2 tsp garlic powder",
+    "1 tsp salt",
+    "12 small corn tortillas",
+    "½ (8 oz) block cheddar cheese",
+    "2 tsp extra virgin olive oil",
+    "1 pint grape tomatoes",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 cups frozen corn",
+    "1 medium red onion",
+    "½ tsp salt",
+    "⅔ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and place on a cutting board. Cut chicken into bite sized cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken to the skillet and season with spices. Stir-fry until golden brown and cooked through, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, warm tortillas in another skillet, oven, or microwave (optional), 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat a large sheet pan with a thin layer of oil to prevent sticking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill tortillas with chicken and cheese. Roll tightly and place seam-side down on the sheet pan. Place in the oven and bake until golden and crispy, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in a colander and run under cold water to thaw. Pat dry with paper towels and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, halve tomatoes. Peel and small dice onion. Shave cilantro leaves off the stems; discard stems and mince leaves. Add everything to the bowl with the corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the corn, season with salt, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the other lime into a medium bowl, add yogurt, and whisk to combine the crema."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide taquitos between plates, top with pico de gallo salad, and drizzle with yogurt crema. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.47 kcal",
+    "carbohydrateContent": "59.42 g",
+    "cholesterolContent": "155.16 mg",
+    "fatContent": "27.07 g",
+    "fiberContent": "9.23 g",
+    "proteinContent": "57.85 g",
+    "saturatedFatContent": "8.31 g",
+    "sodiumContent": "328.2 mg",
+    "sugarContent": "7.59 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "3.73 g"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Orange Beef & Broccoli Stir-Fry",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-orange-beef-broccoli-stir-fry/7132",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/817/presentation_e71007a6-9c0e-42b9-8ba8-eb449c1612b9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "2 (1 inch) pieces ginger root",
+    "2 oranges",
+    "2 crowns broccoli",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "2 tsp chili-garlic sauce",
+    "2 tbsp brown sugar",
+    "½ cup rice vinegar",
+    "½ cup soy sauce",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic. Peel and mince or grate the ginger. Set both aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a grater to zest the oranges and transfer to the bowl with the garlic and ginger. Juice the orange into a separate small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oil in a small saucepan over medium-low heat. Once the oil is hot, add the garlic, ginger, orange zest, and chili-garlic sauce. Sauté until ingredients soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add orange juice, brown sugar, rice vinegar, and soy sauce to the saucepan. Bring to a boil, then lower the heat and simmer, uncovered and stirring occasionally, until sauce thickens and reduces by half, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the steak against the grain into ½-inch strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beef to the skillet and cook, without stirring, for 1 minute. Then turn the beef pieces over and cook, stirring occasionally, 2-3 minutes for medium-rare. Transfer beef to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets. Return the skillet to medium heat and add the broccoli. Stir-fry until tender-crisp, about 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beef back into the skillet with the broccoli. Add green onions and orange sauce to the skillet and stir well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice into bowls and top with the beef and veggie mixture. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Bowls",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "706.39 kcal",
+    "carbohydrateContent": "62.8 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "30.57 g",
+    "fiberContent": "5.59 g",
+    "proteinContent": "46 g",
+    "saturatedFatContent": "10.79 g",
+    "sodiumContent": "114.65 mg",
+    "sugarContent": "15.46 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "2.12 g"
+  }
+}

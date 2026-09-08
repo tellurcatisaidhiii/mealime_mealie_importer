@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan Seared Salmon with Soy Tossed Mushrooms & Zucchini-Thyme Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-salmon-soy-tossed-mushrooms-zucchini-thyme-rice/20356",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2324/presentation_d43cf1ea-07ff-4fd8-abef-00c94adce2c3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 leeks",
+    "2 medium zucchini squash",
+    "1 small pkg fresh thyme",
+    "1 lb cremini mushrooms",
+    "1 cup jasmine rice",
+    "4 tsp extra virgin olive oil",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "½ tsp salt",
+    "1 ½ lb salmon fillet",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini; add to the bowl with the leek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard the stems. Add leaves to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, place rice in a strainer or colander and rinse under cold, running water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add oil and swirl to coat the bottom; add veggies and rice. Cook, stirring constantly, until the veggies start to soften, 3-4 minutes. Stir in broth and salt, then bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the saucepan comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook until the liquid is mostly absorbed, 15-18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat salmon dry with paper towels and place skin-side down on a plate; season the top side with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add salmon, skin-side down, and cook, flipping once, until skin is crispy and flesh is opaque, 3-4 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil. (Reserve skillet for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice mushrooms. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat; add more oil and swirl to coat the bottom. Add mushrooms and garlic; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce to the skillet and continue to cook until the liquid has evaporated, 1-2 minutes more; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between plates or bowls; top with salmon and mushrooms. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This elegant dish has it all; fragrant rice, deeply flavored mushrooms, and beautifully seared salmon",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "659.78 kcal",
+    "carbohydrateContent": "55.25 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "27.84 g",
+    "fiberContent": "4.14 g",
+    "proteinContent": "48.24 g",
+    "saturatedFatContent": "4.81 g",
+    "sodiumContent": "143.41 mg",
+    "sugarContent": "6.44 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.58 g"
+  }
+}

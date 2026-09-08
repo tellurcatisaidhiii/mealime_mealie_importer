@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "British-Style Sausage with Mashed Potatoes, Onion Gravy & Kale Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/british-style-sausage-mashed-potatoes-onion-gravy-kale-salad/19578",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2244/presentation_716fb2af-028f-4dfc-a8e2-d7d1ad3aef6f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium yellow potatoes",
+    "1 bunch kale",
+    "1 pint grape tomatoes",
+    "2 tsp butter, unsalted",
+    "4 pork sausages",
+    "1 medium red onion",
+    "4 tsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "½ tsp salt",
+    "4 tsp white wine vinegar",
+    "2 tsp water",
+    "2 tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice potatoes; place in a large pot and cover with hot water (from the tap). Cover and bring to a boil over high heat; once boiling, reduce to a simmer and cook until soft, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add sausages and cook, turning occasionally, until golden, about 5 minutes (the sausages will not be cooked all the way through). Transfer to a plate. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sausages cook, peel, halve, and slice onion into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add more butter, and swirl to coat the bottom; add onion and cook, stirring constantly, until softened, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour over onion and continue to cook, stirring constantly, until lightly golden, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in broth and spices, then bring gravy to a simmer. Once simmering, return sausages to the skillet, reduce heat to low, and cover with a lid; cook, turning sausages occasionally, until gravy has thickened and sausages are cooked through, 6-8 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain in a colander and return to the pot. Add butter, salt, and pepper; using a potato masher, mash until smooth. Cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, water, Dijon, and salt in medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and add to the bowl with the dressing. Using your hands, massage the dressing into the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes, add to the bowl with the kale, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide mashed potatoes between plates, then top with sausages and gravy. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nothing like a hearty British breakfast to start the day!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "British",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.04 kcal",
+    "carbohydrateContent": "64.55 g",
+    "cholesterolContent": "102.23 mg",
+    "fatContent": "37.27 g",
+    "fiberContent": "10.15 g",
+    "proteinContent": "28.46 g",
+    "saturatedFatContent": "14.89 g",
+    "sodiumContent": "795.11 mg",
+    "sugarContent": "7.34 g",
+    "transFatContent": "0.52 g",
+    "unsaturatedFatContent": "4.31 g"
+  }
+}

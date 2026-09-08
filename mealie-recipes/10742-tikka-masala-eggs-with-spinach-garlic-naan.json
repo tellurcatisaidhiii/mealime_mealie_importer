@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tikka Masala Eggs with Spinach & Garlic Naan ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tikka-masala-eggs-spinach-garlic-naan/10742",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1260/presentation_f26e77cb-e5f3-4c76-b0ea-9b9fc8bc4cb2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 eggs",
+    "2 red bell peppers",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "½ medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp cumin",
+    "2 tsp curry powder",
+    "1 tsp salt",
+    "1 tsp coriander",
+    "½ tsp chili powder",
+    "2 (8 oz) cans tomato sauce",
+    "1 cup plain Greek yogurt",
+    "2 flatbreads or naan",
+    "2 tsp extra virgin olive oil",
+    "coriander, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 4 minutes. Drain hot water and add ice or run under cold water to cool; peel and halve."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice bell peppers; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic, then set aside ⅓ of the garlic for the naan. Peel and small dice onion. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bell pepper, garlic, and onion. Season with spices and cook, stirring frequently, until vegetables have softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce to the skillet and bring to a simmer. Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful; simmer 2-3 minutes, stirring frequently. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Let the skillet sit for 5 minutes, then stir in yogurt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter and toast the naan. Drizzle with oil and spread with reserved garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide masala, eggs, and naan between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "489.44 kcal",
+    "carbohydrateContent": "44.03 g",
+    "cholesterolContent": "349.03 mg",
+    "fatContent": "23.89 g",
+    "fiberContent": "5.75 g",
+    "proteinContent": "26.3 g",
+    "saturatedFatContent": "8.21 g",
+    "sodiumContent": "407.68 mg",
+    "sugarContent": "10.83 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "3.24 g"
+  }
+}

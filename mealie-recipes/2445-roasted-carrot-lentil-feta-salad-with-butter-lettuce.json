@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Carrot, Lentil & Feta Salad with Butter Lettuce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-carrot-lentil-feta-salad-butter-lettuce/2445",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/275/presentation_e662ef53-6670-47be-b323-9fd1e6195f6b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cups green lentils",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "6 medium carrots",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp cumin",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "1 tsp honey",
+    "¼ tsp Dijon mustard",
+    "¼ tsp salt",
+    "2 heads butter (Boston) lettuce",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 ½ cups green lentils, dried",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position rack in the centre."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Cover with broth and bring to a boil. Reduce heat to a simmer and, stirring occasionally, cook until just tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash carrots, trim ends, and peel. Halve lengthwise and thinly slice on the diagonal into ¼ inch thick half rounds; transfer to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings; add to sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle carrots and onion with olive oil and season with cumin, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place carrots in the oven and roast, tossing halfway through cooking, until tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a salad bowl, prepare dressing by whisking together the minced garlic, olive oil, vinegar, honey, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Tear into smaller pieces and add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Assemble salad by adding carrots and lentils to salad bowl and tossing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve by placing salad on a plate and sprinkle with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "497.09 kcal",
+    "carbohydrateContent": "65.81 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "15.55 g",
+    "fiberContent": "12.35 g",
+    "proteinContent": "28.51 g",
+    "saturatedFatContent": "5.72 g",
+    "sodiumContent": "399.17 mg",
+    "sugarContent": "10.8 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "1.77 g"
+  }
+}

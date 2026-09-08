@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pita Bread Pizza with Basil Pesto, Mozzarella & Sun-Dried Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pita-bread-pizza-basil-pesto-mozzarella-sun-dried-tomatoes/22601",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2558/presentation_9a12a0d3-0eba-4fe8-8688-837a67c61a70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 whole grain pitas",
+    "¼ cup basil pesto",
+    "¼ (8 oz) block mozzarella cheese",
+    "4 sun-dried tomatoes, oil-packed",
+    "⅛ tsp Italian seasoning"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pitas on a baking sheet pan and spread with pesto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese. Sprinkle over the pesto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice sun-dried tomatoes. Arrange tomatoes over the cheese, then sprinkle with Italian seasoning."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until pita bread is lightly crisp and cheese is melted, 5-7 minutes. Remove from oven and let cool slightly before cutting into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizza wedges between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    }
+  ],
+  "description": "Drop the granola bars, your snack just got a whole lot better...",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "199.87 kcal",
+    "carbohydrateContent": "20.22 g",
+    "cholesterolContent": "11.21 mg",
+    "fatContent": "10.34 g",
+    "fiberContent": "2.84 g",
+    "proteinContent": "7.98 g",
+    "saturatedFatContent": "3.17 g",
+    "sodiumContent": "333.82 mg",
+    "sugarContent": "1.82 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "1.54 g"
+  }
+}

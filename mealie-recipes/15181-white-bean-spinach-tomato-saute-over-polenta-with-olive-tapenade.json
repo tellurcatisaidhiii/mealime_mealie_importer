@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean, Spinach & Tomato Sauté over Polenta with Olive Tapenade ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-spinach-tomato-saute-over-polenta-olive-tapenade/15181",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1783/presentation_bbe79bfd-e911-40e7-a480-bc98f3f10eba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 cup water",
+    "1 ½ cups polenta (cornmeal)",
+    "1 lemon",
+    "2 yellow bell peppers",
+    "2 (5 oz) pkgs baby spinach",
+    "1 small pkg fresh basil",
+    "½ cup Kalamata olives, pitted",
+    "8 sun-dried tomatoes, oil-packed",
+    "2 tbsp capers",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 (14.5 oz) can diced tomatoes",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth and water to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated into the broth. Cover and cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a small bowl. Cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince olives, sun-dried tomatoes, and capers; add to the bowl with the lemon zest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl along with the oil. Stir to combine the tapenade and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, onion, and spices; cook, stirring occasionally, until soft, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and tomatoes to the skillet; cook, stirring occasionally, until warmed through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the polenta and stir to combine; if the polenta is too firm, add hot water, a few tablespoons at a time, until you reach a desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta and veggie sauté between bowls; top with olive tapenade and fresh basil. Serve with lemon wedges and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We would never say no to a cozy polenta dish to welcome fall",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.98 kcal",
+    "carbohydrateContent": "85.43 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "21.6 g",
+    "fiberContent": "14.64 g",
+    "proteinContent": "23.46 g",
+    "saturatedFatContent": "2.62 g",
+    "sodiumContent": "729.89 mg",
+    "sugarContent": "14.53 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "2.55 g"
+  }
+}

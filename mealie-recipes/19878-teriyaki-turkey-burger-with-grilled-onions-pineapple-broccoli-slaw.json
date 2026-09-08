@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Teriyaki Turkey Burger with Grilled Onions & Pineapple-Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/teriyaki-turkey-burger-grilled-onions-pineapple-broccoli-slaw/19878",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2261/presentation_d1a415fb-92b7-41be-b9ed-9d08883ad7c2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small pineapple",
+    "6 baby bok choy",
+    "4 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup soy sauce",
+    "4 tsp rice vinegar",
+    "2 tsp brown sugar",
+    "1 tsp chili-garlic sauce",
+    "¼ cup water",
+    "2 tbsp cornstarch",
+    "1 medium red onion",
+    "1 tsp toasted sesame oil",
+    "¼ tsp salt",
+    "1 ½ lb ground turkey",
+    "½ cup panko bread crumbs",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 tbsp toasted sesame oil",
+    "4 tsp soy sauce",
+    "2 tsp rice vinegar",
+    "1 tsp brown sugar",
+    "1 (12 oz) pkg broccoli slaw",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; place both in a small saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, soy sauce, vinegar, sugar, and chili-garlic sauce to the saucepan with the ginger and garlic; whisk to combine. Place over high heat and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, make a slurry by whisking water with cornstarch until smooth. Once the liquid in the saucepan comes to a boil, add slurry in a steady stream while whisking quickly. Let boil for 1 minute, then remove teriyaki sauce from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, peel and slice onion crosswise into thin rings. Transfer to a plate, drizzle with oil, and season with salt on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add the onions and grill, flipping once, until tender and lightly charred, 3-4 minutes. Return onions to the plate and loosely cover with aluminum foil. (Reserve pan for the burger patties.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place turkey, bread crumbs, salt, pepper, and half of the teriyaki sauce in a medium bowl; mix with your hands until well combined. Form the turkey mixture into 4 equal-sized patties and place on another plate. (Reserve remaining teriyaki sauce for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onions are done, return the pan to medium-high heat and coat with oil. Add burger patties and cook, undisturbed, for 5 minutes; flip patties, and cook an additional 5-6 minutes, until cooked through. Add to the plate with the onions and re-cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the patties are cooking, place additional oil, soy sauce, vinegar, sugar, and chili-garlic sauce in a clean medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and medium dice. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice bok choy crosswise into shred-like strips; add to the bowl, along with the broccoli slaw, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of each bun on a plate; layer with burger patties, remaining teriyaki sauce, onions, and a small portion of the slaw. Close with the top half of each bun and serve with remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Grab the tongs, find your apron, and fire up that grill! This one is patio dinner party approved",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "679.68 kcal",
+    "carbohydrateContent": "60.94 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "28.93 g",
+    "fiberContent": "9.39 g",
+    "proteinContent": "49.65 g",
+    "saturatedFatContent": "5.92 g",
+    "sodiumContent": "515.45 mg",
+    "sugarContent": "24.46 g",
+    "transFatContent": "0.55 g",
+    "unsaturatedFatContent": "10.64 g"
+  }
+}

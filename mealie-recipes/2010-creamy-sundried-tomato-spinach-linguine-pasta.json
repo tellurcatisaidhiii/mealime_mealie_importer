@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Sundried Tomato & Spinach Linguine Pasta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-sundried-tomato-spinach-linguine-pasta/2010",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/226/presentation_52960af4-67ad-41df-b8b4-fccbf46e8964.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) linguine pasta",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "12 sun-dried tomatoes, oil-packed",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "1 (5 oz) pkg baby spinach",
+    "2 (8 oz) cans tomato sauce",
+    "½ tsp basil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "½ cup plain Greek yogurt",
+    "basil, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic. Thinly slice sun-dried tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onion, garlic, tomatoes, and crushed red pepper. Stirring frequently, cook until onion is softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, basil, salt, and pepper to pan. Stir to combine and simmer for 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt to pan, reduce heat to medium-low, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and fold in until wilted. Remove pan from heat until pasta is ready."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta in a colander, reserving about 1 cup of the pasta water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta and ½ of the water to sauce; toss to coat. If sauce is too thick, add more pasta water to thin it out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pasta in a bowl or on a plate and garnish with grated Parmesan."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "492.11 kcal",
+    "carbohydrateContent": "77.84 g",
+    "cholesterolContent": "6.35 mg",
+    "fatContent": "11.89 g",
+    "fiberContent": "6.31 g",
+    "proteinContent": "20.08 g",
+    "saturatedFatContent": "2.64 g",
+    "sodiumContent": "82.78 mg",
+    "sugarContent": "9.86 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "1.65 g"
+  }
+}

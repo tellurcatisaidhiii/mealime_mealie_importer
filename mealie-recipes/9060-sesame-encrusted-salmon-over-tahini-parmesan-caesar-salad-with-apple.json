@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Encrusted Salmon over Tahini-Parmesan Caesar Salad with Apple",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-encrusted-salmon-over-tahini-parmesan-caesar-salad-apple/9060",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1043/presentation_7fbdc23b-2632-479f-ac10-2ddc39014911.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 heads romaine lettuce",
+    "2 Gala apples",
+    "¼ cup water",
+    "¼ cup tahini",
+    "4 tsp Dijon mustard",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 anchovy fillets, packed in oil",
+    "2 oz Parmesan cheese",
+    "1 ½ lb salmon fillet",
+    "1 egg",
+    "1 tbsp cornstarch",
+    "¼ cup sesame seeds",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest the lemons into a large salad bowl. Juice 1 lemon into the same bowl. Cut remaining lemon into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water, tahini, Dijon, oil, salt, and pepper to the bowl with lemon juice and zest; whisk until the dressing becomes smooth and glossy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and finely mince garlic. Finely mince anchovy fillets; transfer both to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate half of the Parmesan and add to the salad bowl (set the rest aside for garnish). Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon fillets dry with paper towels and place on a plate; season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine the egg and cornstarch into a medium bowl; beat with a whisk or fork until smooth and frothy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dip the skinless side of the salmon into the egg mixture and place back on the plate, skin-side down. Sprinkle sesame seeds over the surface of the fish, pressing down gently with your fingers to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salmon to the skillet, sesame-seed side down, and cook until crust is firm and seeds are golden brown, about 3 minutes. Flip and cook until salmon is cooked through and skin is crispy, 5-7 minutes longer. Remove skillet from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or tear the romaine into bite-sized pieces and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and thinly slice the apples; add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and salmon between bowls or plates. Grate reserved Parmesan over top and garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.73 kcal",
+    "carbohydrateContent": "32.43 g",
+    "cholesterolContent": "128.8 mg",
+    "fatContent": "37.36 g",
+    "fiberContent": "11.71 g",
+    "proteinContent": "52.88 g",
+    "saturatedFatContent": "8.03 g",
+    "sodiumContent": "216.69 mg",
+    "sugarContent": "14.13 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "13.24 g"
+  }
+}

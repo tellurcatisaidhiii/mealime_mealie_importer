@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Three Mushroom & Parmesan Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/three-mushroom-parmesan-pilaf/4582",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/677/presentation_b303b1a0-0419-442d-85d1-0d1dc6653da4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 shallots",
+    "2 tsp extra virgin olive oil",
+    "1 lb white mushrooms",
+    "1 lb cremini mushrooms",
+    "2 caps portobello mushrooms",
+    "2 cloves garlic",
+    "⅛ tsp thyme",
+    "2 tsp salt",
+    "⅛ tsp black pepper",
+    "1 tsp rosemary",
+    "2 cups basmati rice",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 oz Parmesan cheese",
+    "¼ cup butter, unsalted",
+    "rosemary, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat olive oil in skillet over medium heat. Trim off and discard the ends of the shallots; peel and finely dice the shallot. Add to the skillet, stirring regularly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry all of the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the stems of the portobello mushrooms; scrape out the gills using a spoon. Dice into 1-inch cubes and add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the remaining mushrooms and add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season mushroom mixture with thyme, rosemary, salt, and pepper. Cook, stirring occasionally, until mushrooms are tender and shallots are translucent, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to skillet. Add broth and bring mixture to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lower heat to medium-low. Cover with a tight-fitting lid and cook without disturbing for 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When rice is cooked, stir in butter and Parmesan cheese until melted. Top with prepared parsley. Serve warm, enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.04 kcal",
+    "carbohydrateContent": "91.36 g",
+    "cholesterolContent": "50.22 mg",
+    "fatContent": "23.84 g",
+    "fiberContent": "4.69 g",
+    "proteinContent": "28.73 g",
+    "saturatedFatContent": "13 g",
+    "sodiumContent": "90.49 mg",
+    "sugarContent": "7.08 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "1.55 g"
+  }
+}

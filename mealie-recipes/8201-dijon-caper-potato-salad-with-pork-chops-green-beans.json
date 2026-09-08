@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Dijon-Caper Potato Salad with Pork Chops & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/dijon-caper-potato-salad-pork-chops-green-beans/8201",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/900/presentation_058ac8ae-d32d-4626-8f75-fb5a1849f363.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb green beans",
+    "1 lb new potatoes",
+    "1 (5 oz) pkg baby arugula",
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "2 tbsp capers",
+    "2 tbsp white wine vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp honey",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim ends from the green beans; cut potatoes in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the boiling water and cook until tender-crisp, 1-2 minutes. Using tongs, remove the beans and transfer to a colander, leaving water on the heat. Rinse under cold water and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potatoes to the boiling water and cook until fork-tender, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chops to the skillet and cook, flipping once, until browned on both sides and cooked through, 6-7 minutes. When done, transfer to a plate and cover with aluminum foil; set aside to rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic; rinse and roughly chop the capers. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, Dijon, honey, salt, and pepper to the bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain potatoes and rinse under cold water to cool. Add potatoes and green beans to the bowl with the dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the pork chops crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula between plates, top with potato-bean salad and sliced pork. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Main-Course Salads",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "556.84 kcal",
+    "carbohydrateContent": "31.3 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "33.45 g",
+    "fiberContent": "6.81 g",
+    "proteinContent": "36.03 g",
+    "saturatedFatContent": "8.45 g",
+    "sodiumContent": "155.58 mg",
+    "sugarContent": "8.76 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "4.79 g"
+  }
+}

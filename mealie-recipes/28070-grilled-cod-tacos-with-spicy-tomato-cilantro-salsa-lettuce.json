@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Cod Tacos with Spicy Tomato-Cilantro Salsa & Lettuce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-cod-tacos-spicy-tomato-cilantro-salsa-lettuce/28070",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3153/presentation_fae29c66-10e5-4a66-8f2a-0da9ff5346bb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tbsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp coriander, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb cod fillet",
+    "2 tsp extra virgin olive oil",
+    "1 lime",
+    "1 small bunch cilantro",
+    "4 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "1 medium red onion",
+    "2 tsp chili-garlic sauce",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place oil and spices in a medium bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, add cod to the bowl with the spice paste and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add cod and grill until the flesh is opaque and flakey, 3-4 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, chili-garlic sauce, salt, and pepper to the bowl. Stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce leaves, then slice crosswise into thin (shred-like) strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a fork to break the cod into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in the grill pan, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates; fill with grilled cod, salsa, and lettuce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "562.98 kcal",
+    "carbohydrateContent": "54.05 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "22.93 g",
+    "fiberContent": "5.47 g",
+    "proteinContent": "35.31 g",
+    "saturatedFatContent": "3.81 g",
+    "sodiumContent": "1111.41 mg",
+    "sugarContent": "9.16 g",
+    "transFatContent": "1.06 g",
+    "unsaturatedFatContent": "3.39 g"
+  }
+}

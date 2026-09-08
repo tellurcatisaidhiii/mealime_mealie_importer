@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chocolate-Strawberry Oatmeal with Sliced Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chocolate-strawberry-oatmeal-sliced-almonds/10035",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1169/presentation_8fe04f64-673d-4261-a27a-cc0d440a7092.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "2 cup oats, quick cooking",
+    "¼ cup cocoa powder",
+    "3 tbsp pure maple syrup",
+    "½ (16 oz) pkg strawberries",
+    "1 cup almonds, sliced",
+    "16 fl oz (2 cups) whole milk"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place salt and water in a medium saucepan, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, add oats, cocoa powder, and maple syrup; whisk to combine. Cover and let simmer, on low, 3-5 minutes, or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, trim, and thinly slice strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oats between bowls and top with strawberries, almonds, and milk. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "431.98 kcal",
+    "carbohydrateContent": "56.05 g",
+    "cholesterolContent": "12.2 mg",
+    "fatContent": "19.05 g",
+    "fiberContent": "10.18 g",
+    "proteinContent": "15.55 g",
+    "saturatedFatContent": "4.06 g",
+    "sodiumContent": "58.74 mg",
+    "sugarContent": "19.49 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "4.13 g"
+  }
+}

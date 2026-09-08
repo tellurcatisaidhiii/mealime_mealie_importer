@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Stuffed Mexican Sweet Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/stuffed-mexican-sweet-potatoes/4662",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/691/presentation_a6d59512-6cd5-4114-bb5d-d6f189520b75.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT50M",
+  "recipeIngredient": [
+    "1 lb sweet potato",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "2 tsp extra virgin olive oil",
+    "2 tsp salt",
+    "2 tbsp butter, unsalted",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "2 (15 oz) cans black beans",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 tsp salt",
+    "½ tsp cumin",
+    "½ tsp chili powder",
+    "¼ tsp cayenne pepper",
+    "½ (8 oz) block cheddar cheese",
+    "2 avocados",
+    "1 lime",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and place the rack in the center position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut sweet potatoes in half lengthwise. Rub the inside and outside of the potato with oil and season with salt. Place cut side down on a baking sheet pan and pierce skin all over with a fork. Bake for 25 minutes until sweet potatoes are fork tender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a medium saucepan over medium heat. When heated, add butter to the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion. Peel and mince or press the garlic. Add to onions and garlic to the pan; cook, stirring frequently, until translucent, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Add to pan with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain diced tomatoes using the colander and discard juice. Add tomatoes to pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the bean mixture with chili powder, cumin, salt, and cayenne pepper. Stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn heat up to medium-high and cook, stirring occasionally, until the beans are warmed through and tender, 5 minutes. Mash some of the beans with a potato masher."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the sweet potatoes from the oven when fork-tender. Let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Scrape out the flesh of the sweet potatoes, leaving the skins intact and a thin layer of potato inside, set skins aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sweet potato flesh to a bowl with the bean mixture, stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheddar cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice avocados crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard root ends of green onions, and chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, return the bean mixture to the sweet potato skins. Top with cheese, avocado, cilantro and green onion. Squeeze lime over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Stuffed Vegetables",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.63 kcal",
+    "carbohydrateContent": "81.98 g",
+    "cholesterolContent": "44.41 mg",
+    "fatContent": "34.17 g",
+    "fiberContent": "29.98 g",
+    "proteinContent": "24.65 g",
+    "saturatedFatContent": "11.92 g",
+    "sodiumContent": "788.28 mg",
+    "sugarContent": "14.54 g",
+    "transFatContent": "0.57 g",
+    "unsaturatedFatContent": "3.63 g"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Pork & Warm Broccoli-Potato Salad with Creamy Cajun Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-pork-warm-broccoli-potato-salad-creamy-cajun-dressing/22949",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2581/presentation_9d2c0b9d-d8e4-47dc-a844-ce689fa3e259.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "1 (18 oz) bag broccoli florets",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 pork chops, boneless",
+    "2 tsp extra virgin olive oil",
+    "⅓ cup ranch dressing",
+    "1 tbsp white wine vinegar",
+    "1 tbsp Cajun seasoning",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and roughly chop bell peppers into bite-sized pieces. Add to the baking sheet with the potatoes along with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the pork chops dry with paper towels and add to the baking sheet, nestling them into the veggies. Drizzle chops with additional oil and season both sides with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring veggies and turning pork halfway through, until veggies are fork-tender and pork is cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut green onions crosswise into thin pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing, vinegar, Cajun seasoning, and salt to the bowl with the green onion. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies and pork are done, remove from the oven. Add roasted veggies to the bowl with the dressing and toss to combine the warm broccoli-potato salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide broccoli-potato salad and pork between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "637.58 kcal",
+    "carbohydrateContent": "41.96 g",
+    "cholesterolContent": "91.46 mg",
+    "fatContent": "36.63 g",
+    "fiberContent": "9.3 g",
+    "proteinContent": "38.45 g",
+    "saturatedFatContent": "9.14 g",
+    "sodiumContent": "1044.04 mg",
+    "sugarContent": "8.27 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "9.83 g"
+  }
+}

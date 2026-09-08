@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Turkey Meatballs with Mashed Sweet Potatoes & Apple-Carrot Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-turkey-meatballs-mashed-sweet-potatoes-apple-carrot-slaw/13535",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1589/presentation_eaa2ddca-03d1-4202-94ff-a76cf796183b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 ½ lb sweet potatoes",
+    "2 medium carrots",
+    "2 Granny Smith apples",
+    "2 cloves garlic",
+    "1 ½ lb ground turkey",
+    "2 tsp soy sauce",
+    "2 tsp chili-garlic sauce",
+    "2 tsp brown sugar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 tsp apple cider vinegar",
+    "1 tsp Dijon mustard",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "2 tsp pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a large baking dish with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger; transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and mince green onions; transfer half to the bowl with the garlic (set remaining green onions aside for the slaw)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground turkey, soy sauce, chili-garlic sauce, sugar, salt, and pepper to the bowl. Mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a scant ¼-cup measure, form the turkey mixture into meatballs and place in the baking dish. Place in the oven (it doesn't have to be fully heated) and bake until meatballs are cooked through, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and medium dice the sweet potatoes. Transfer to a large pot, cover with hot water (from the tap), and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid in the pot is simmering, reduce heat to medium, cover, and cook until the potatoes are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, place oil, vinegar, Dijon, salt, and pepper in a clean medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and grate carrots; transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and coarsely grate apples; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add reserved green onions to the bowl and toss to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, remove from heat, and drain in a colander. Return to the pot and add butter, maple syrup, salt, and pepper; mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sweet potato mash, meatballs, and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Ginger, garlic, and chili sauce give these meatballs the perfect hint of spice",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "610.34 kcal",
+    "carbohydrateContent": "58.82 g",
+    "cholesterolContent": "132.84 mg",
+    "fatContent": "26.25 g",
+    "fiberContent": "9.31 g",
+    "proteinContent": "37.79 g",
+    "saturatedFatContent": "8.19 g",
+    "sodiumContent": "222.57 mg",
+    "sugarContent": "23.28 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "4.86 g"
+  }
+}

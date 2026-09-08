@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mozzarella, Prosciutto, Corn & Arugula Flatbread Pizza",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mozzarella-prosciutto-corn-arugula-flatbread-pizza/9006",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1036/presentation_f6e81ac7-925f-440a-a39b-b9d5ec5b6d8a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 cups frozen corn",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ (8 oz) block mozzarella cheese",
+    "4 flatbreads or naan",
+    "12 slices prosciutto",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in a medium bowl and cover with hot water from the tap."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a small bowl. Add oil and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, drain the corn and transfer to a clean towel; pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the flatbreads between two baking sheets and spread with the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Layer cheese, corn, and prosciutto onto the flatbreads."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pizzas in the oven and bake, until the cheese is golden and melted, about 7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the basil and arugula. (Skip the arugula if it came pre-washed.) Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When pizzas are done top with arugula, basil, and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut pizzas into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.56 kcal",
+    "carbohydrateContent": "71.72 g",
+    "cholesterolContent": "89.46 mg",
+    "fatContent": "33.82 g",
+    "fiberContent": "4.23 g",
+    "proteinContent": "30.74 g",
+    "saturatedFatContent": "15.65 g",
+    "sodiumContent": "1398.03 mg",
+    "sugarContent": "6.69 g",
+    "transFatContent": "0.68 g",
+    "unsaturatedFatContent": "2.34 g"
+  }
+}

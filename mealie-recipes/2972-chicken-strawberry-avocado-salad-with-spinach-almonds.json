@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Strawberry & Avocado Salad with Spinach & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-strawberry-avocado-salad-spinach-almonds/2972",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/399/presentation_e0ae7de6-9f97-46ae-8fc8-67ffd47df9fc.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "2 avocados",
+    "1 (5 oz) pkg baby spinach",
+    "¼ cup almonds, sliced",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the stem ends of the strawberries; cut the strawberries into quarters lengthwise and transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados, then scoop out the flesh and cut crosswise into slices; transfer to the plate with the strawberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the almonds into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken on a cutting board and holding a knife parallel to the board, cut the chicken in half horizontally to form thin fillets. Season with salt and pepper, then rub with olive oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken in the grill pan or skillet; cook until golden brown and cooked through, 3 to 4 minute per side. Once done, transfer to a cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, in a small bowl, combine olive oil, balsamic vinegar, Dijon, salt, and pepper and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into bite-sized strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of the spinach on a plate and top with the avocado, strawberries, and chicken. Sprinkle with almonds and drizzle with the dressing just before serving. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582.32 kcal",
+    "carbohydrateContent": "21.49 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "43.61 g",
+    "fiberContent": "10.63 g",
+    "proteinContent": "30.63 g",
+    "saturatedFatContent": "6.15 g",
+    "sodiumContent": "90.12 mg",
+    "sugarContent": "7.81 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "5.63 g"
+  }
+}

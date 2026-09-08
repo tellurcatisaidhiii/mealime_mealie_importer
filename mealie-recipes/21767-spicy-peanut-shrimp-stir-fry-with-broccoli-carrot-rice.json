@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Peanut Shrimp Stir-Fry with Broccoli, Carrot & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-peanut-shrimp-stir-fry-broccoli-carrot-rice/21767",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2483/presentation_21e21fec-b4ab-475a-8996-a4ed8bcb2dfe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ cup peanut sauce",
+    "¼ cup water",
+    "4 tsp chili-garlic sauce",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 tsp virgin coconut oil",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 (18 oz) bag broccoli florets",
+    "1 (10 oz) bag shredded carrots",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place peanut sauce, water, and chili-garlic sauce in a medium bowl. Stir to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add shrimp and stir-fry until just cooked through, 2-3 minutes. Transfer cooked shrimp to the bowl with the sauce and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and slice onion lengthwise into thin strips. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add onion, garlic, broccoli, carrots, salt, and pepper. Stir-fry until the broccoli is fork-tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the broccoli is done, return shrimp and sauce to the skillet, then stir to combine. Continue to cook, stirring occasionally, until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Sprinkle with peanuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Peanut fans rejoice, this super easy weeknight dinner is fun and flavorful!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.27 kcal",
+    "carbohydrateContent": "70.04 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "26.67 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "38.01 g",
+    "saturatedFatContent": "11.12 g",
+    "sodiumContent": "1532.68 mg",
+    "sugarContent": "14.21 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "4.46 g"
+  }
+}

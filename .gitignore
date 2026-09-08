@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local run state, including per-server import progress.
+mealie-recipes/.state/
+
+# Never commit local credentials or environment overrides.
+.env
+.env.*
+!.env.example

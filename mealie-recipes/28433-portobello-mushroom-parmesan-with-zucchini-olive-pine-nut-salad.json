@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Portobello Mushroom \"Parmesan\" with Zucchini, Olive & Pine Nut Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/portobello-mushroom-parmesan-zucchini-olive-pine-nut-salad/28433",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3211/presentation_d829d225-e356-4e7e-8d92-da8b8ac7c59c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 caps portobello mushrooms",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "½ tsp crushed red pepper",
+    "¼ tsp salt",
+    "4 oz Parmesan cheese",
+    "1 cup panko bread crumbs",
+    "1 tsp Italian seasoning",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "½ tsp Italian seasoning",
+    "1 shallot",
+    "⅔ cup Kalamata olives, pitted",
+    "4 medium zucchini squash",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and remove stems from portobello mushrooms, then carefully scrape out the gills. Transfer to a baking sheet pan, rub with oil, and season with salt and pepper on both sides; arrange cap-side up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven and broil until starting to soften, about 6 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Place in a medium saucepan along with tomato sauce, crushed red pepper, and salt. Stir to combine the sauce and bring to a simmer over high heat. Once simmering, remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is heating, finely grate Parmesan. Place in a medium bowl along with bread crumbs and spices, then stir to combine the Parmesan topping."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using tongs, carefully flip the mushrooms, cap-side down. Spread evenly with warm tomato sauce and sprinkle with Parmesan topping. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to broil until the mushrooms are soft and cheese topping is golden brown, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, and spices in the reserved bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot lengthwise into thin strips. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim zucchini, then run a vegetable peeler along the length of the zucchini to make ribbons. Add to the bowl, along with the pine nuts, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the mushrooms and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.23 kcal",
+    "carbohydrateContent": "36.39 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "39.13 g",
+    "fiberContent": "7.71 g",
+    "proteinContent": "22.1 g",
+    "saturatedFatContent": "7.57 g",
+    "sodiumContent": "541.32 mg",
+    "sugarContent": "15.39 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "7.97 g"
+  }
+}

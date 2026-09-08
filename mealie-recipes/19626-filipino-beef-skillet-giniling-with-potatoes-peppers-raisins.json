@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Filipino Beef Skillet (Giniling) with Potatoes, Peppers & Raisins",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/filipino-beef-skillet-giniling-potatoes-peppers-raisins/19626",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2246/presentation_6b71357e-5dbd-4882-827a-613eda3495b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium red potatoes",
+    "2 medium carrots",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "1 ½ lb lean ground beef",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "⅔ cup raisins",
+    "2 tbsp soy sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add potatoes and ground beef; cook, breaking the meat apart with a spoon, until browned and crumbly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice carrots; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add veggies to the skillet; continue to cook, stirring occasionally, until starting to soften, 6-7 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, trim, seed, and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are starting to soften, add bell peppers to the skillet along with tomato sauce, raisins, soy sauce, and spices. Stir to combine, cover, and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, reduce heat to medium and cook, stirring occasionally, until the veggies are tender and liquid is mostly absorbed, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skillet between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Experience the wonderful flavors of the Philippines with this hearty beef skillet. The tender and juicy beef is cooked to perfection with a medley of potatoes, peppers, and sweet raisins",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.37 kcal",
+    "carbohydrateContent": "71.86 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "26.71 g",
+    "fiberContent": "9.95 g",
+    "proteinContent": "40.27 g",
+    "saturatedFatContent": "9.94 g",
+    "sodiumContent": "192.78 mg",
+    "sugarContent": "27.58 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.16 g"
+  }
+}

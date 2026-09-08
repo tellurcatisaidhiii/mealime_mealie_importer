@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brazilian Seafood Stew (Moqueca) with Shrimp, Cod, Bell Pepper & Lime",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brazilian-seafood-stew-moqueca-shrimp-cod-bell-pepper-lime/19959",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2298/presentation_53bdf5b6-bb97-42a9-a61d-20d7a340663e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "4 tomatoes",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "2 tsp chili-garlic sauce",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb raw peeled shrimp, fresh or frozen",
+    "1 lb cod fillet",
+    "1 medium yellow onion",
+    "4 tsp virgin coconut oil",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (13.5 fl oz) cans coconut milk"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest limes into a medium bowl. (Reserve limes for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lime zest along with chili-garlic sauce, salt, and pepper. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry; add to the bowl with the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the cod dry with paper towels and cut into 1-inch pieces; add to the bowl and gently stir to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim, seed, and halve bell peppers crosswise, then slice into thin strips; place in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add veggies and salt. Cook, stirring occasionally, until starting to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and broth to the pot; stir to combine and bring to a boil over medium-high heat. Once boiling, reduce heat to medium and simmer, stirring occasionally, until veggies are soft, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinated seafood and coconut milk to the pot; stir to combine, return to a simmer, and continue to cook until seafood is cooked through, 1 minute more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the stew is done, juice reserved limes into the pot, add cilantro, and gently stir to combine; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide seafood stew between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Loaded with succulent shrimp, cod, and colorful bell peppers, this fragrant dish is the perfect balance of spicy and savory. Each spoonful will transport you to the sunny beaches of Brazil!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "South American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.09 kcal",
+    "carbohydrateContent": "30.97 g",
+    "cholesterolContent": "196.18 mg",
+    "fatContent": "47.18 g",
+    "fiberContent": "6.82 g",
+    "proteinContent": "41.57 g",
+    "saturatedFatContent": "39.76 g",
+    "sodiumContent": "1067.78 mg",
+    "sugarContent": "17.77 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "1.41 g"
+  }
+}

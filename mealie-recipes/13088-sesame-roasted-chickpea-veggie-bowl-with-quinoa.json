@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Roasted Chickpea & Veggie Bowl with Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-roasted-chickpea-veggie-bowl-quinoa/13088",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1519/presentation_c50c80ab-9de7-4f0e-91bb-4e5291e471c9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 medium zucchini squash",
+    "2 crowns broccoli",
+    "1 lb cremini mushrooms",
+    "2 (1 inch) pieces ginger root",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "4 cloves garlic",
+    "3 tbsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "4 tsp soy sauce",
+    "2 tbsp soy sauce",
+    "4 tsp pure maple syrup",
+    "1 tsp chili-garlic sauce",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into half rounds. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger; add to the bowl along with oil, salt, and pepper. Toss to combine, transfer to a large baking sheet pan, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place veggies in the oven and roast until starting to brown, about 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place chickpeas, oil, and soy sauce in the bowl used for the veggies; stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are starting to brown, add seasoned chickpeas to the baking sheet; return to the oven and continue to bake until the veggies are fork-tender, 5-7 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place additional soy sauce, maple syrup, and chili-garlic sauce in the bowl; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa between bowls. Top with roasted chickpeas, veggies, and sesame seeds. Drizzle with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "An easy staple to include in your rotation - plus bowls are just more fun",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "602.74 kcal",
+    "carbohydrateContent": "78.91 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.7 g",
+    "fiberContent": "15.35 g",
+    "proteinContent": "25.8 g",
+    "saturatedFatContent": "3.22 g",
+    "sodiumContent": "355.43 mg",
+    "sugarContent": "13.53 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "9.67 g"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gingered Pumpkin Bisque with Shrimp",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/gingered-pumpkin-bisque-shrimp/4167",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/612/presentation_0f477ee7-f173-4655-a565-16f4f75b5150.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 (1 inch) pieces ginger root",
+    "1 medium yellow onion",
+    "1 tbsp virgin coconut oil",
+    "½ tsp cinnamon",
+    "⅛ tsp cayenne pepper",
+    "1 (15 oz) can pure pumpkin purée",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 fl oz (½ cup) heavy cream",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 whole grain buns or rolls",
+    "4 fl oz heavy whipping cream",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Medium dice the carrots (cut into ½-inch cubes). Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the celery; medium dice the celery (cut into ½-inch cubes). Add to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the saucepan heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add to the bowl with the carrots and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion, celery, and carrots to the saucepan; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ginger, cinnamon, and cayenne pepper to the saucepan; stir and cook until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pumpkin purée and broth to the saucepan; stir to combine and bring to a boil. Once boiling, reduce the heat to a simmer and cook for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup cooks, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water until there are no more ice chunks. Then, lay them out on a clean towel or paper towels and pat dry. If using fresh shrimp, skip the first step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shrimp to the skillet; cook until they are opaque, 1 to 2 minutes per side. Once done, transfer to a bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir the heavy cream into the soup and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using an immersion (hand) blender, purée the soup until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the soup between bowls and top with the shrimp. Serve with buns on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "497.48 kcal",
+    "carbohydrateContent": "39.43 g",
+    "cholesterolContent": "255.08 mg",
+    "fatContent": "22.98 g",
+    "fiberContent": "8 g",
+    "proteinContent": "36.37 g",
+    "saturatedFatContent": "14.16 g",
+    "sodiumContent": "1296.7 mg",
+    "sugarContent": "12 g",
+    "transFatContent": "0.83 g",
+    "unsaturatedFatContent": "2.37 g"
+  }
+}

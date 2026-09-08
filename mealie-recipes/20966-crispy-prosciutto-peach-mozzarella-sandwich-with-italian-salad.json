@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Prosciutto, Peach & Mozzarella Sandwich with Italian Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-prosciutto-peach-mozzarella-sandwich-italian-salad/20966",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2399/presentation_3d318c1c-1d7e-4abf-915c-a3c42d4ebe42.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 peaches",
+    "2 tomatoes",
+    "2 hearts romaine hearts",
+    "16 slices prosciutto",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "1 (6 oz) jar artichoke hearts, marinated",
+    "8 slices whole grain bread",
+    "¼ cup mayonnaise",
+    "¼ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide prosciutto between two baking sheet pans and arrange in an single layer. Working in batches, place in the oven and broil until crispy, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pit. Cut each quarter into thin wedges and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice tomatoes, then season with salt and pepper; add to the plate with the peach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mozzarella into rounds; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add one lettuce leaf per sandwich to the plate and set aside. Chop or tear remaining lettuce into bite-sized pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl with the lettuce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over each bread slice. Layer half of the slices with lettuce, tomato, mozzarella, peach, and crispy prosciutto. Close with remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing to the bowl with the lettuce and artichokes; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Tomato and peach season came only comes around once a year, and this delicious sandwich is the perfect opportunity to make the most of the season",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "653.42 kcal",
+    "carbohydrateContent": "47.24 g",
+    "cholesterolContent": "93.73 mg",
+    "fatContent": "37.01 g",
+    "fiberContent": "8.44 g",
+    "proteinContent": "37.47 g",
+    "saturatedFatContent": "13.26 g",
+    "sodiumContent": "1954.15 mg",
+    "sugarContent": "16.1 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "9.75 g"
+  }
+}

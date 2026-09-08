@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Tuna Salad with Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-tuna-salad-tortilla-chips/22631",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2561/presentation_4bab2b33-d0c0-493b-a10d-ac19dd76c78d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 tbsp capers",
+    "¼ cup plain Greek yogurt",
+    "3 tbsp mayonnaise",
+    "½ tsp dill, dried",
+    "¼ tsp garlic powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ shallot",
+    "1 stick celery",
+    "2 (6 oz) cans chunk light tuna in water",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and mince capers. Place in a medium bowl along with yogurt, mayo, and spices. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to the bowl, and flake with a fork. Stir to combine the tuna salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tuna salad between plates and serve with chips. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Throw this high protein snack together in no time when the hunger is hitting!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "284.05 kcal",
+    "carbohydrateContent": "21.23 g",
+    "cholesterolContent": "29.22 mg",
+    "fatContent": "15.51 g",
+    "fiberContent": "1.76 g",
+    "proteinContent": "15.51 g",
+    "saturatedFatContent": "2.3 g",
+    "sodiumContent": "273.61 mg",
+    "sugarContent": "1.5 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "7.61 g"
+  }
+}

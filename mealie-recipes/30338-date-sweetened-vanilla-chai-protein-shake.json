@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Date-Sweetened Vanilla Chai Protein Shake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/date-sweetened-vanilla-chai-protein-shake/30338",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3380/presentation_07b10832-b14d-4e6a-83a7-ae89185f2c8f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "24 fl oz (3 cups) whole milk",
+    "½ cup water",
+    "4 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "1 cup plain Greek yogurt",
+    "½ cup medjool dates, pitted",
+    "1 tsp vanilla extract",
+    "1 tsp cinnamon, ground",
+    "½ tsp cardamom, ground",
+    "¼ tsp cloves, ground",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Not all protein powders are created equal. If desired, adjust shake consistency by adding more or less liquid per package instructions. This recipe will make about 8 cups of shake. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place milk, water, protein powder, yogurt, dates, vanilla, and spices in a blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shake between glasses, adding ice if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "315.17 kcal",
+    "carbohydrateContent": "32.46 g",
+    "cholesterolContent": "25.52 mg",
+    "fatContent": "6.68 g",
+    "fiberContent": "2.98 g",
+    "proteinContent": "32.85 g",
+    "saturatedFatContent": "3.7 g",
+    "sodiumContent": "142.21 mg",
+    "sugarContent": "28.09 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "0.45 g"
+  }
+}

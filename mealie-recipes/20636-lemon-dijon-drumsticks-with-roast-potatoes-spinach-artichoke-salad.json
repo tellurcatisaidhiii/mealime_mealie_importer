@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon Dijon Drumsticks with Roast Potatoes & Spinach-Artichoke Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-dijon-drumsticks-roast-potatoes-spinach-artichoke-salad/20636",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2375/presentation_bd03d448-f200-4b7a-b6da-a2de9bf743c4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 lb new potatoes",
+    "1 (5 oz) pkg baby spinach",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 ½ lb chicken drumsticks",
+    "4 tsp mayonnaise",
+    "2 tsp extra virgin olive oil",
+    "2 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (6 oz) jars artichoke hearts, marinated"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the garlic, then add oil, Dijon, and spices; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and add to the bowl with the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels, add to the bowl, and toss to coat. Transfer potatoes and drumsticks to the baking sheet, arranging them in an even layer; drizzle any leftover marinade over top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, turning halfway through, until potatoes and chicken are cooked through, 25-30 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, oil, vinegar, Dijon, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Right before serving, add spinach to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, potatoes, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "678.3 kcal",
+    "carbohydrateContent": "27.74 g",
+    "cholesterolContent": "263.86 mg",
+    "fatContent": "37.59 g",
+    "fiberContent": "7.01 g",
+    "proteinContent": "56.27 g",
+    "saturatedFatContent": "8.66 g",
+    "sodiumContent": "515.72 mg",
+    "sugarContent": "2.46 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "8.72 g"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Bacon, Eggplant & Mushroom Pasta (Amatriciana) with Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-bacon-eggplant-mushroom-pasta-amatriciana-parsley/16407",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1921/presentation_9e39ce84-070e-4733-8201-bdaa6ce89cdf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "2 eggplants",
+    "½ lb white mushrooms",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "8 slices bacon",
+    "½ medium red onion",
+    "4 cloves garlic",
+    "½ tsp salt",
+    "2 oz Parmesan cheese",
+    "2 (8 oz) cans tomato sauce",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice eggplants; quarter mushrooms. Transfer both to a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add the bacon and cook, stirring occasionally, until crispy, 5-6 minutes. Using a slotted spoon, transfer bacon to a paper towel-lined plate, leaving the drippings in the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bacon cooks, using a clean cutting board, peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pot (with bacon drippings) to medium heat. Once the pot is hot, add eggplant, mushrooms, onion, garlic, and salt; cook, stirring occasionally, until eggplant and mushrooms are soft and golden, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander and return to the pot; cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add tomato sauce and spices to pot. Stir to combine the veggie sauce and bring to a simmer; cook, stirring occasionally, until warmed through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggie sauce, bacon, and half of the parsley (reserving the rest for garnish) to the pot with the pasta; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls; top with reserved parsley, additional crushed red pepper, and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A hearty pasta dish with the perfect little finishing kick",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.14 kcal",
+    "carbohydrateContent": "81.77 g",
+    "cholesterolContent": "46.6 mg",
+    "fatContent": "28.23 g",
+    "fiberContent": "15.2 g",
+    "proteinContent": "28.13 g",
+    "saturatedFatContent": "10.19 g",
+    "sodiumContent": "406.63 mg",
+    "sugarContent": "15.28 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "4.6 g"
+  }
+}

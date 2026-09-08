@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mango, Avocado & Bacon Salad with Lemony Chive Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mango-avocado-bacon-salad-lemony-chive-dressing/8378",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/946/presentation_21b093a7-1177-4eb8-9f27-36ebc7dcb1db.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small pkg chives",
+    "1 lemon",
+    "1 head romaine lettuce",
+    "2 avocados",
+    "2 mangoes",
+    "8 slices bacon",
+    "2 cloves garlic",
+    "2 cups edamame",
+    "3 tbsp mayonnaise",
+    "½ tsp salt",
+    "¼ tsp cayenne pepper",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bacon to the skillet and cook until crispy, 3-5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely dice chives. Peel and mince garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place frozen edamame in a medium bowl, cover with hot water (from the tap), and let sit 5 minutes. Drain in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into the bowl with the chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayonnaise and spices to the bowl and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear the lettuce into bite-sized pieces and transfer to a salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bacon is cooked transfer to a plate lined with paper towels and pat to remove excess oil. Crumble or chop into small pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Slice thinly while still in skin, then scoop out into the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice the flesh away from the pit, starting with the flat sides. Slice the mangoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add edamame to the bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Drizzle dressing over salad and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.71 kcal",
+    "carbohydrateContent": "48.56 g",
+    "cholesterolContent": "43.81 mg",
+    "fatContent": "50.7 g",
+    "fiberContent": "17.06 g",
+    "proteinContent": "22.13 g",
+    "saturatedFatContent": "11.66 g",
+    "sodiumContent": "420.52 mg",
+    "sugarContent": "28.53 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "12.34 g"
+  }
+}

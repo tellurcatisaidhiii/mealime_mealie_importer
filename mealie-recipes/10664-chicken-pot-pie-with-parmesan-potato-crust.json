@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Pot Pie with Parmesan Potato Crust ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-pot-pie-parmesan-potato-crust/10664",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1253/presentation_5759c05b-6ecd-4fe0-8c9c-71837f8c5910.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium red potatoes",
+    "2 medium carrots",
+    "2 sticks celery",
+    "2 tsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp thyme",
+    "1 tsp rosemary",
+    "1 tsp sage",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ cup frozen peas",
+    "½ cup frozen corn",
+    "¼ cup all-purpose flour",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "2 tsp Worcestershire sauce",
+    "2 oz Parmesan cheese",
+    "rosemary, dried",
+    "sage, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice potatoes, using a mandoline or knife, into very thin rounds. Coat the bottom of a baking sheet pan with oil. Add potatoes in a single layer, and bake until tender; 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice the carrots. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard ends of the celery; small dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium-high heat. Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots, celery, onion, and spices to the pot. Cook, stirring occasionally, while you prep the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces and add to the pot with the vegetables. Cook, stirring occasionally, until vegetables are tender and chicken is cooked through, 6-9 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas, corn, and flour, stirring to coat. Add broth and Worcestershire sauce; bring to a simmer and cook, stirring occasionally, until sauce has thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully pour chicken and vegetable mixture into a baking dish and use tongs to top with the sliced, par-baked, potatoes. Cover potatoes evenly with Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake for 7 minutes, then increase oven temperature to broil on high. Broil for 2-3 minutes or until bubbly and potato topping is golden brown. Remove from oven and let rest 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pot pie between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "518.37 kcal",
+    "carbohydrateContent": "37.62 g",
+    "cholesterolContent": "133.81 mg",
+    "fatContent": "18.46 g",
+    "fiberContent": "5.15 g",
+    "proteinContent": "50.23 g",
+    "saturatedFatContent": "4.87 g",
+    "sodiumContent": "210.07 mg",
+    "sugarContent": "6.07 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "2.14 g"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Savoury Spinach & White Bean Scramble Breakfast Quesadilla",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/savoury-spinach-white-bean-scramble-breakfast-quesadilla/7292",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/838/presentation_61d79f77-aa43-4e74-a77d-196d2b972b2a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 (15 oz) can cannellini (white kidney) beans",
+    "1 (5 oz) pkg baby spinach",
+    "6 eggs",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "¼ (8 oz) block cheddar cheese",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the spinach (skip if it came pre-washed) and roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a medium bowl and season with salt and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet and season with salt and pepper; cook, tossing frequently, until the spinach has wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the skillet and stir to combine; add the egg mixture. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan; cook until the eggs are no longer runny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the quesadillas, lay the tortillas on a flat surface and divide cheese and egg mixture between them, arranging it on one half of the tortilla; fold in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe skillet clean and return to heat. Working in batches, drizzle the skillet with oil, and lay the assembled quesadillas in the pan. Cook until golden on both sides, 5-6 minutes, turning halfway through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut quesadillas into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "471.04 kcal",
+    "carbohydrateContent": "48.37 g",
+    "cholesterolContent": "259.99 mg",
+    "fatContent": "20.65 g",
+    "fiberContent": "6.01 g",
+    "proteinContent": "23.04 g",
+    "saturatedFatContent": "6.6 g",
+    "sodiumContent": "777.57 mg",
+    "sugarContent": "5.69 g",
+    "transFatContent": "0.96 g",
+    "unsaturatedFatContent": "3.02 g"
+  }
+}

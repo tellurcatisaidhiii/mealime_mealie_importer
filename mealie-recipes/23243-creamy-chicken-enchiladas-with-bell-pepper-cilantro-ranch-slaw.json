@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Chicken Enchiladas with Bell Pepper, Cilantro & Ranch Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-chicken-enchiladas-bell-pepper-cilantro-ranch-slaw/23243",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2601/presentation_3101b0a2-4bf4-47a3-b7c2-aae5ea2c66af.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "1 cup plain Greek yogurt",
+    "3 tbsp taco seasoning",
+    "½ tsp salt",
+    "12 small corn tortillas",
+    "1 ⅓ cup salsa",
+    "1 cup shredded cheese, Mexican blend",
+    "1 small bunch cilantro",
+    "2 green bell peppers",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "¼ cup ranch dressing",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat the bottom of a large baking dish with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, taco seasoning, and salt to the bowl with the shredded chicken. Stir to combine the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place tortillas on a flat surface and divide the filling between them. Wrap tortillas around the filling and place, seam-side down, in the baking dish. Top with salsa and cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until cheese is melted and filling is warmed through, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry cilantro. Using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves. Place half in a clean medium bowl. (Set remaining cilantro aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; small dice. Add to the bowl with the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded cabbage, dressing, and salt to the bowl. Stir to combine the slaw and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide enchiladas and slaw between plates; sprinkle with reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Creamy, cheesy, and flavorful!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.45 kcal",
+    "carbohydrateContent": "59.15 g",
+    "cholesterolContent": "182.46 mg",
+    "fatContent": "28.3 g",
+    "fiberContent": "12.22 g",
+    "proteinContent": "57.44 g",
+    "saturatedFatContent": "8.67 g",
+    "sodiumContent": "2334.33 mg",
+    "sugarContent": "9.19 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "6.73 g"
+  }
+}

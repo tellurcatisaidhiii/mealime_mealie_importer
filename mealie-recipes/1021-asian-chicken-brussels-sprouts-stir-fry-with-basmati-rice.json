@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Chicken & Brussels Sprouts Stir Fry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-chicken-brussels-sprouts-stir-fry-basmati-rice/1021",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/188/presentation_8872b7c8-e3c6-4cb0-a8cf-98517f559586.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 tsp soy sauce",
+    "2 lb brussels sprouts",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "1 small bunch green onions (scallions)",
+    "about 2 tbsp virgin coconut oil",
+    "¼ cup peanuts, roasted unsalted",
+    "¼ tsp crushed red pepper",
+    "4 tbsp soy sauce",
+    "4 tbsp rice vinegar",
+    "1 tbsp honey",
+    "1 tsp sesame oil",
+    "½ cup water",
+    "2 (1 inch) pieces ginger root",
+    "toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into thin strips. Transfer to a small bowl, drizzle with soy sauce, and toss to coat. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, trim ends, and thinly slice brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. Wash and dry green onions; trim the root ends and chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken strips and cook until cooked through, 3-4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add a little more oil. Add garlic, ginger, and pepper and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sprouts and, stirring occasionally, cook until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, whisk together soy sauce, vinegar, honey, sesame oil, and water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to skillet and cook, stirring occasionally, until liquid thickens, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to skillet and add green onions. Toss and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice on a plate, top with stir fry, and sprinkle with peanuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "639.91 kcal",
+    "carbohydrateContent": "68.25 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "18.28 g",
+    "fiberContent": "11.01 g",
+    "proteinContent": "53.89 g",
+    "saturatedFatContent": "8.07 g",
+    "sodiumContent": "142.82 mg",
+    "sugarContent": "10.72 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

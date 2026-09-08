@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Caesar Salad Pitas with Strawberries & Lime Yogurt Dip",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-caesar-salad-pitas-strawberries-lime-yogurt-dip/21242",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2418/presentation_428e0764-9978-4ce7-bafd-14c91ca6a884.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "1 lime",
+    "1 pint grape tomatoes",
+    "2 hearts romaine hearts",
+    "⅔ cup plain Greek yogurt",
+    "1 tsp honey",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "½ cup Parmesan cheese, shredded",
+    "½ cup Caesar dressing",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve strawberries; place on a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a small bowl; add yogurt and honey. Whisk to combine the dip and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then cut crosswise into thin (shred-like) strips. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan and dressing to the bowl. Stir to combine the chicken salad filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, cut pitas in half and carefully open the pockets. Stuff each pocket with the filling."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas, strawberries, and dip between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Remember trading lunches at school as a kid? We would definitely be trying to trade our sandwiches for this...",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.38 kcal",
+    "carbohydrateContent": "53.88 g",
+    "cholesterolContent": "172.92 mg",
+    "fatContent": "32.28 g",
+    "fiberContent": "9.24 g",
+    "proteinContent": "54.14 g",
+    "saturatedFatContent": "7.55 g",
+    "sodiumContent": "1369.55 mg",
+    "sugarContent": "12.57 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "12.3 g"
+  }
+}

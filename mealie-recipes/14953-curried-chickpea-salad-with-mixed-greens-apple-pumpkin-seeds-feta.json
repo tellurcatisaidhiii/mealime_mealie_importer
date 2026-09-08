@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Chickpea Salad with Mixed Greens, Apple, Pumpkin Seeds & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-chickpea-salad-mixed-greens-apple-pumpkin-seeds-feta/14953",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1764/presentation_dc991198-d1a4-434b-932c-a48e225647e8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 lemons",
+    "2 sticks celery",
+    "1 small pkg chives",
+    "1 small bunch fresh dill",
+    "2 Gala apples",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "¼ cup mayonnaise",
+    "1 tsp curry powder",
+    "½ tsp turmeric, ground",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp garlic powder",
+    "¼ cup extra virgin olive oil",
+    "2 tsp honey",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lemon into a medium bowl. (Set remaining lemon aside for later.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Transfer half the chickpeas to the bowl with the lemon juice; add mayo and spices. Using a fork or potato masher, mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining chickpeas to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the chickpea salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lemon into a large bowl. Add oil, honey, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter and core apples, then thinly slice each quarter; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens, feta, and pumpkin seeds to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide green salad between plates or bowls, top with curried chickpea salad, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.34 kcal",
+    "carbohydrateContent": "54.32 g",
+    "cholesterolContent": "34.28 mg",
+    "fatContent": "42.58 g",
+    "fiberContent": "13.63 g",
+    "proteinContent": "19.85 g",
+    "saturatedFatContent": "9.58 g",
+    "sodiumContent": "605.59 mg",
+    "sugarContent": "16.57 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "12.42 g"
+  }
+}

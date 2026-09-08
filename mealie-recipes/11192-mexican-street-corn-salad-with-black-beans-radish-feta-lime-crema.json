@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican Street Corn Salad with Black Beans, Radish, Feta & Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-street-corn-salad-black-beans-radish-feta-lime-crema/11192",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1297/presentation_9f3a4c75-53d8-4d94-bb93-5311ee72f1a2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 red bell peppers",
+    "1 bunch radish",
+    "2 heads romaine lettuce",
+    "3 cups frozen corn",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp cumin",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans black beans",
+    "⅔ cup plain Greek yogurt",
+    "2 tbsp water",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "4 tsp honey",
+    "1 tsp salt",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into ¼-inch pieces; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add corn to the baking sheet; drizzle with oil, season with spices, and toss to combine. Place in the oven and broil, stirring halfway through, until veggies are lightly charred, 10-12 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest limes into a small bowl. Add yogurt, water, and spices to the bowl and whisk to combine the crema. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl (reserving a small handful for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, honey, salt, and pepper to the bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell peppers into thin strips. Trim and thinly slice radishes. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine leaves into bite-sized pieces; transfer to the bowl, along with the beans, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls, top with the corn mixture, and drizzle with lime crema. Sprinkle with feta and reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "677.11 kcal",
+    "carbohydrateContent": "84.6 g",
+    "cholesterolContent": "27.18 mg",
+    "fatContent": "29.82 g",
+    "fiberContent": "26.01 g",
+    "proteinContent": "27.96 g",
+    "saturatedFatContent": "7.55 g",
+    "sodiumContent": "839.76 mg",
+    "sugarContent": "19.86 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.99 g"
+  }
+}

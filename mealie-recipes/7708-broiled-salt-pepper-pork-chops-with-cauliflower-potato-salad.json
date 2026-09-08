@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broiled Salt & Pepper Pork Chops with Cauliflower \"Potato Salad\"",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broiled-salt-pepper-pork-chops-cauliflower-potato-salad/7708",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/870/presentation_1d1683e8-7338-45a1-9193-51c3fdc2488d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 sticks celery",
+    "1 small bunch fresh dill",
+    "½ tsp salt",
+    "4 pork chops, bone-in",
+    "½ tsp black pepper",
+    "⅓ cup mayonnaise",
+    "2 tbsp Dijon mustard",
+    "4 tsp red wine vinegar",
+    "½ tsp garlic powder",
+    "½ tsp curry powder",
+    "¼ tsp paprika",
+    "1 shallot"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Cut into small, bite-sized florets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water comes to a boil, uncover, add cauliflower and salt; stir for a few seconds. Cook until crisp-tender, about 3 minutes. Drain and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the broiler to high and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops on a broiler pan and season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops in the oven and broil, flipping halfway through cooking time. Cook until chops are no longer pink in the center and are browned at the edges, 12-14 minutes, or until they reach an internal temperature of 145°F. Remove from the oven and let rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pork chops are cooking, add mayonnaise, Dijon, vinegar, and spices to a large bowl; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Small dice celery (reserving celery leaves for garnish); transfer both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the dill leaves off the stems; discard the stems and mince the leaves. Add dill and drained cauliflower to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower salad and pork chops between plates. Garnish with celery leaves and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "588.08 kcal",
+    "carbohydrateContent": "11.51 g",
+    "cholesterolContent": "130.28 mg",
+    "fatContent": "40.24 g",
+    "fiberContent": "4.23 g",
+    "proteinContent": "44.92 g",
+    "saturatedFatContent": "7.73 g",
+    "sodiumContent": "225.76 mg",
+    "sugarContent": "4.43 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "11.78 g"
+  }
+}

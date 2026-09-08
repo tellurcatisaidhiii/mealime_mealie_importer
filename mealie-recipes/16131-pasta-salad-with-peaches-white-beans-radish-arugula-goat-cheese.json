@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta Salad with Peaches, White Beans, Radish, Arugula & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pasta-salad-peaches-white-beans-radish-arugula-goat-cheese/16131",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1900/presentation_4d7c9d9d-b093-4fc3-9a0a-1005025985db.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "1 lemon",
+    "1 bunch radish",
+    "4 peaches",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "2 tsp honey",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a large bowl. Add oil, Dijon, honey, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot lengthwise into very thin strips; add to the bowl with the dressing and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Medium dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta and arugula to the bowl; toss to combine the pasta salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between plates or bowls. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "One of those meals where you're excited about every single bite",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.29 kcal",
+    "carbohydrateContent": "104.52 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "19.68 g",
+    "fiberContent": "13.85 g",
+    "proteinContent": "28.39 g",
+    "saturatedFatContent": "6.08 g",
+    "sodiumContent": "419.44 mg",
+    "sugarContent": "25.17 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "2.23 g"
+  }
+}

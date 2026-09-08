@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Satay over Rice Noodles with Cucumber & Radish Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-satay-over-rice-noodles-cucumber-radish-salad/16071",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1895/presentation_d0a990ca-01b1-4ac4-9a96-e2d19d31a585.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 (1 inch) pieces ginger root",
+    "2 English cucumbers",
+    "1 bunch radish",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "¼ cup natural peanut butter",
+    "2 tbsp fish sauce",
+    "2 tbsp water",
+    "4 tsp brown sugar",
+    "½ tsp turmeric, ground",
+    "¼ tsp curry powder",
+    "⅛ tsp crushed red pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "10 oz flat rice (pad thai) noodles",
+    "2 tsp toasted sesame oil",
+    "4 tsp toasted sesame oil",
+    "2 tsp fish sauce",
+    "2 tsp brown sugar",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into a small bowl (reserve remaining lime for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; add to the bowl with the lime juice along with peanut butter, fish sauce, water, sugar, and spices. Whisk to combine the satay sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and cut into bite-sized pieces; place in a medium bowl. Pour half of the satay sauce over the chicken, stir to coat, and set aside. (Set remaining sauce aside for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, remove from heat and add rice noodles. Soak for 10 minutes, or according to package directions, then drain in a colander and rinse under cold water; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread chicken onto skewers and place on a plate; alternatively, you can cook the chicken pieces directly on the grill pan without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add the skewers and cook, turning occasionally, until chicken is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice remaining lime into another medium bowl. Add oil, fish sauce, sugar, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and slice cucumbers crosswise into thin rounds. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice radishes into thin rounds; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; pick mint leaves off the stems. Discard stems, roughly chop the leaves, and add to the bowl with the veggies. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice noodles, salad, and chicken skewers between plates or bowls; drizzle reserved satay sauce over the chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Chicken skewers coated in a rich peanut satay sauce over a light and bright cucumber salad, served with rice noodles. This one is a gem!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.89 kcal",
+    "carbohydrateContent": "79.82 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "20.38 g",
+    "fiberContent": "6.51 g",
+    "proteinContent": "49.29 g",
+    "saturatedFatContent": "3.29 g",
+    "sodiumContent": "247.56 mg",
+    "sugarContent": "12.34 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6.42 g"
+  }
+}

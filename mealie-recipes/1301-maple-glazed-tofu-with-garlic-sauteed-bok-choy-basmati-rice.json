@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Glazed Tofu with Garlic Sautéed Bok Choy & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-glazed-tofu-garlic-sauteed-bok-choy-basmati-rice/1301",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/112/presentation_da5ca6b3-f062-4c6d-965f-e6b5d858bbf8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "2 (12 oz) pkgs extra firm tofu",
+    "about 2 tbsp virgin coconut oil",
+    "8 cloves garlic",
+    "6 tbsp soy sauce",
+    "4 tbsp pure maple syrup",
+    "2 tbsp rice vinegar",
+    "12 baby bok choy",
+    "¼ tsp crushed red pepper",
+    "1 tbsp soy sauce",
+    "black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and large dice tofu; place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add tofu and, stirring frequently, cook until lightly browned, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, whisk together ½ of the garlic (save the rest for the bok choy), soy sauce, maple syrup, and rice vinegar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to tofu. Stirring frequently, cook until sauce thickens and coats tofu, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bok choy, trim ends, and separate into leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer tofu and sauce to a plate and return skillet to stove. Add more oil, remaining garlic, and pepper; cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bok choy and soy sauce. Tossing occasionally, cook until greens are just wilted and stalks are tender-crisp, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange rice, tofu, and bok choy in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "566.61 kcal",
+    "carbohydrateContent": "64.87 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "24.96 g",
+    "fiberContent": "5.12 g",
+    "proteinContent": "28.21 g",
+    "saturatedFatContent": "13.09 g",
+    "sodiumContent": "241.49 mg",
+    "sugarContent": "17.18 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "1.69 g"
+  }
+}

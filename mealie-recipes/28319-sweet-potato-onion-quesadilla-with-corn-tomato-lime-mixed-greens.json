@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato-Onion Quesadilla with Corn, Tomato & Lime Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-onion-quesadilla-corn-tomato-lime-mixed-greens/28319",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3200/presentation_d38118ee-cefd-4f5b-8305-14210dd10b37.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb sweet potato",
+    "1 lime",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp smoked paprika",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp black pepper",
+    "2 tsp honey",
+    "¼ tsp salt",
+    "1 cup frozen corn",
+    "¼ cup pumpkin seeds",
+    "1 (8 oz) block mozzarella cheese",
+    "4 large flour tortillas",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice sweet potatoes. Transfer to a baking sheet pan, drizzle with oil, and season with spices. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until sweet potatoes are browned and fork-tender, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and slice onion crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, salt, and pepper; cook, stirring occasionally, until onions are soft and golden brown, about 10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, juice lime into a medium bowl. Add oil, honey, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse corn under hot water (from the tap) to thaw. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes. Add to the bowl, along with pumpkin seeds, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide onion, sweet potato, and cheese between them, arranging the filling on one half of each tortilla; fold in half to close. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, add quesadillas and cook until cheese is melted and tortillas are golden, 2½-3 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add mixed greens to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates; serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.68 kcal",
+    "carbohydrateContent": "75.07 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "36.07 g",
+    "fiberContent": "8.53 g",
+    "proteinContent": "24.28 g",
+    "saturatedFatContent": "11.29 g",
+    "sodiumContent": "863.02 mg",
+    "sugarContent": "15.56 g",
+    "transFatContent": "1.09 g",
+    "unsaturatedFatContent": "4.68 g"
+  }
+}

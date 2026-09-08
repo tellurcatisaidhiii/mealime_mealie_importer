@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Portuguese Sausage, Potato & Leafy Greens Soup (Caldo Verde)",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/portuguese-sausage-potato-leafy-greens-soup-caldo-verde/14320",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1679/presentation_8f847f77-9f47-4dd8-8d2b-6b340a460357.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 pork sausages",
+    "2 tsp extra virgin olive oil",
+    "2 leeks",
+    "2 tomatoes",
+    "4 medium red potatoes",
+    "1 bunch kale",
+    "1 (5 oz) pkg baby spinach",
+    "4 cloves garlic",
+    "1 ½ tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "64 fl oz (8 cups) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, cut the sausages into ½-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add sausage and pan-fry, stirring occasionally, until browned and cooked through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausage is done, remove to a plate using a slotted spoon and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim off the root end and dark green top of the leeks, leaving only the white and pale green parts. Cut in half lengthwise and rinse under running water, separating the layers to remove dirt and grit. Slice crosswise into ¼-inch thick pieces; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and add to the bowl with the leeks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pot (with cooking juices) to medium-high heat and add more oil. Add leeks, tomatoes, garlic, and spices; cook, stirring occasionally, until veggies start to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies cook, peel, quarter, and slice potatoes into ½-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add potatoes and broth to the pot; stir to combine and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces; add to the soup. Once the soup comes to a boil, reduce heat to a simmer, and cook until potatoes and kale are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup cooks, roughly chop spinach and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes and kale are tender, add cooked sausage and spinach to the soup and continue to simmer until spinach is wilted and sausage is heated through, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.64 kcal",
+    "carbohydrateContent": "55.47 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "34.47 g",
+    "fiberContent": "7.18 g",
+    "proteinContent": "35.55 g",
+    "saturatedFatContent": "10.04 g",
+    "sodiumContent": "928.38 mg",
+    "sugarContent": "7.45 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "5.02 g"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti Puttanesca",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-puttanesca/2120",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/238/presentation_2a0d1be6-b733-40d6-a10c-50c77b8638c8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz spaghetti pasta",
+    "4 cloves garlic",
+    "1 cup Kalamata olives, pitted",
+    "4 tbsp capers",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp oregano",
+    "¼ tsp crushed red pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 small pkg fresh basil",
+    "1 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Halves olives. Measure out capers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic, olives, capers, oregano, and crushed red pepper. Stir and cook for 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and bring to a boil. Reduce heat and simmer the sauce while the pasta cooks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash basil. Pick leaves off the stems; discard the stems and thinly slice the leaves into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta to sauce and drizzle with olive oil. Stir in the basil and season with salt and pepper. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, add pasta to a shallow bowl or plate and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "546.34 kcal",
+    "carbohydrateContent": "75.32 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "21.88 g",
+    "fiberContent": "7.47 g",
+    "proteinContent": "13.43 g",
+    "saturatedFatContent": "1.77 g",
+    "sodiumContent": "604.79 mg",
+    "sugarContent": "7.64 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "1.85 g"
+  }
+}

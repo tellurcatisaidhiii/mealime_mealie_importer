@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean-Zucchini Quesadilla with Zingy Greens & Lime Crema ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-zucchini-quesadilla-zingy-greens-lime-crema/12878",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1499/presentation_12a8ad7b-681b-4872-9dc5-6ba2c870a815.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 lime",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "2 (15 oz) cans black beans",
+    "1 (8 oz) can tomato sauce",
+    "1 cup plain Greek yogurt",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "4 large flour tortillas",
+    "2 tsp extra virgin olive oil",
+    "2 tsp apple cider vinegar",
+    "½ tsp cumin",
+    "⅛ tsp cayenne pepper",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice onion into half moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, chili powder, and salt; cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and tomato sauce to the skillet, stir to combine, and bring to a simmer. Reduce heat to medium-low and cook until the beans are warm and the sauce has reduced, 4-5 minutes. Transfer to a medium bowl and wipe the skillet clean with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and coarsely grate zucchini. Transfer to the colander and sprinkle with salt. Set the colander in a bowl to catch the excess moisture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a small bowl; add yogurt, salt, and pepper. Whisk to combine the crema and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place grated zucchini in the middle of a clean towel, bring the corners together, and squeeze out excess moisture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the quesadillas, lay tortillas on a flat surface and divide beans, zucchini, and cheese between them, arranging it on one half of the tortilla; fold in half to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches, drizzle the skillet with oil, and lay the assembled quesadillas in the pan. Cook until golden on both sides, 5-6 minutes, turning halfway through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine oil, vinegar, and spices in another medium bowl; whisk to combine the dressing. Add mixed greens and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates. Serve with salad and crema on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love quesadillas for the timeless simplicity and comfort they bring",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.78 kcal",
+    "carbohydrateContent": "79.68 g",
+    "cholesterolContent": "25.48 mg",
+    "fatContent": "23.81 g",
+    "fiberContent": "18.52 g",
+    "proteinContent": "31.09 g",
+    "saturatedFatContent": "6.69 g",
+    "sodiumContent": "1149.3 mg",
+    "sugarContent": "11.69 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "3.27 g"
+  }
+}

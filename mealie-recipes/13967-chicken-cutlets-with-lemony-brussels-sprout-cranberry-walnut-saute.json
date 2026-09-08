@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Cutlets with Lemony Brussels Sprout, Cranberry & Walnut Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-cutlets-lemony-brussels-sprout-cranberry-walnut-saute/13967",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1619/presentation_3a1f3842-7cd0-4277-818e-32f747180875.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb Brussels sprouts",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup all-purpose flour",
+    "2 tbsp extra virgin olive oil",
+    "½ medium red onion",
+    "2 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 cup dried cranberries",
+    "¼ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts; transfer to a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, sprinkle flour over both sides of each cutlet and press gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add cutlets and pan-fry until golden and cooked through, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, remove to a plate and cover loosely with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add additional oil, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the skillet; cook, stirring frequently, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Brussels sprouts, broth, cranberries, and salt to the skillet; cover and cook, stirring occasionally, until Brussels sprouts are fork-tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves. Place in the bowl used for the Brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the skillet, then add the parsley, lemon juice, and walnuts. Stir to combine and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and Brussels sprout sauté between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Something about this dish feels a little fancy but we're not complaining",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.84 kcal",
+    "carbohydrateContent": "51.58 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "23.78 g",
+    "fiberContent": "9.72 g",
+    "proteinContent": "47.82 g",
+    "saturatedFatContent": "3.53 g",
+    "sodiumContent": "149.18 mg",
+    "sugarContent": "24.73 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "5.71 g"
+  }
+}

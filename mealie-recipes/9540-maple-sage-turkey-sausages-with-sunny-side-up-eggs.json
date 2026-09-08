@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Sage Turkey Sausages with Sunny-Side Up Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-sage-turkey-sausages-sunny-side-up-eggs/9540",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1091/presentation_03e087ce-3a9b-4963-a0b3-cf7caabf28b2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 lb ground turkey",
+    "4 tsp pure maple syrup",
+    "1 tsp sage, dried",
+    "½ tsp thyme, dried",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp garlic powder",
+    "4 tsp extra virgin olive oil",
+    "2 tsp extra virgin olive oil",
+    "8 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place turkey, maple syrup, and spices in a medium bowl and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼ cup measure, portion and form the meat mixture into thin patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat. Once the skillet is hot add oil and swirl to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place patties in the skillet and cook until nicely browned and cooked through, 3-4 minutes per side. Once done, transfer to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat and add more oil. Working in batches if necessary, gently crack eggs into the skillet and cook until whites are set but yolks are still runny, about 3 minutes. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast, eggs, and breakfast sausage patties between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "455.4 kcal",
+    "carbohydrateContent": "19.48 g",
+    "cholesterolContent": "405.6 mg",
+    "fatContent": "25.11 g",
+    "fiberContent": "2.24 g",
+    "proteinContent": "37.47 g",
+    "saturatedFatContent": "6.25 g",
+    "sodiumContent": "338.11 mg",
+    "sugarContent": "5.78 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "5.44 g"
+  }
+}

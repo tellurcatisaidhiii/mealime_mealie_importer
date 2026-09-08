@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp, Bell Pepper & Mushroom Stir Fry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-bell-pepper-mushroom-stir-fry-basmati-rice/2205",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/175/presentation_33ee08c2-0792-446c-9d92-912de1e7a2b4.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "¼ tsp salt",
+    "16 fl oz (2 cups) water",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "½ lb white mushrooms",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "2 tbsp virgin coconut oil",
+    "4 tbsp soy sauce",
+    "1 tbsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "1 tsp honey",
+    "2 tsp cornstarch"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a large bowl, cover with cold water, and set aside to thaw. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bell peppers and mushrooms. Seed and slice peppers into strips. Slice mushrooms. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and mince or grate ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain shrimp in a colander and rinse under cold water until there are no more ice chunks. Spread out on a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add shrimp and cook, stirring frequently, until opaque and pink, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once shrimp have been transferred, add more oil to skillet. Add garlic, ginger, bell peppers, and mushrooms. Stir fry until peppers are tender-crisp, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare sauce by whisking together soy sauce, vinegar, sesame oil, honey, and cornstarch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return shrimp to skillet and pour in the sauce. Stir fry until sauce thickens, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve by placing rice in a bowl or on a plate and adding stir fry over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "503.9 kcal",
+    "carbohydrateContent": "52.86 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "18.79 g",
+    "fiberContent": "3.24 g",
+    "proteinContent": "31.12 g",
+    "saturatedFatContent": "12.89 g",
+    "sodiumContent": "973.69 mg",
+    "sugarContent": "8.42 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "1.99 g"
+  }
+}

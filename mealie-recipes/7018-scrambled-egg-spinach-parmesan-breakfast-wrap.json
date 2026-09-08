@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Scrambled Egg, Spinach & Parmesan Breakfast Wrap",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/scrambled-egg-spinach-parmesan-breakfast-wrap/7018",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/798/presentation_a6bbc7c5-f30c-4e55-9e44-13fdbc7a31b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "8 eggs",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "2 tbsp butter, unsalted",
+    "2 oz Parmesan cheese",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach (skip this step if the spinach came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Break the eggs into a medium bowl and add spices; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom; add the spinach and cook, stirring constantly, until wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture into the skillet. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the skillet from the heat. Sprinkle the eggs with the Parmesan; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and top with egg mixture. Tightly roll to close. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "429.23 kcal",
+    "carbohydrateContent": "34.45 g",
+    "cholesterolContent": "352.47 mg",
+    "fatContent": "22.21 g",
+    "fiberContent": "2.34 g",
+    "proteinContent": "22.21 g",
+    "saturatedFatContent": "9.82 g",
+    "sodiumContent": "579.97 mg",
+    "sugarContent": "3.34 g",
+    "transFatContent": "1.11 g",
+    "unsaturatedFatContent": "2.95 g"
+  }
+}

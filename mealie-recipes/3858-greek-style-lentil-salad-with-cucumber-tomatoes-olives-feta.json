@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek-Style Lentil Salad with Cucumber, Tomatoes, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-style-lentil-salad-cucumber-tomatoes-olives-feta/3858",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/549/presentation_e64b3e39-93e8-4f7a-a0a9-b39be78c3ffb.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ cups green lentils",
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 cloves garlic",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "½ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 ½ cups green lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the lentils, then transfer to a small saucepan and cover with hot water (from the tap) by about 2 inches. Bring to a boil over high heat, then reduce to a simmer and cook until just tender, 15 to 20 minutes. Drain in a colander, rinse under cold water, and set aside to cool and drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, combine and whisk together the minced garlic, olive oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; quarter the cucumber lengthwise, then slice crosswise into ¼-inch-thick pieces at an angle and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes crosswise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; quarter the onion lengthwise, then thinly slice crosswise into quarter-rings. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the olives lengthwise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the feta and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between bowls or plates and top with the feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "602.66 kcal",
+    "carbohydrateContent": "57.83 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "32.38 g",
+    "fiberContent": "10.56 g",
+    "proteinContent": "23.85 g",
+    "saturatedFatContent": "7.23 g",
+    "sodiumContent": "568.5 mg",
+    "sugarContent": "7.07 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "2.82 g"
+  }
+}

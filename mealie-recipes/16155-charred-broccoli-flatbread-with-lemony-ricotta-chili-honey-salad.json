@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Charred Broccoli Flatbread with Lemony Ricotta, Chili Honey & Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/charred-broccoli-flatbread-lemony-ricotta-chili-honey-salad/16155",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1901/presentation_e66157ed-f755-4191-bed2-fa46e42bb4e3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "1 lemon",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "4 flatbreads or naan",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp honey",
+    "1 tsp white wine vinegar",
+    "½ tsp crushed red pepper",
+    "⅛ tsp salt",
+    "1 (15 oz) pkg ricotta cheese",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange flatbreads on a large baking sheet pan. Place in the oven and broil, flipping once, until golden and slightly crispy, 1-2 minutes per side. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, separate broccoli into bite-sized florets and cut stems into smaller pieces; transfer to another large baking sheet. Drizzle with oil, season with salt and pepper, and toss to coat; spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the flatbreads are done, place broccoli in the oven and broil, tossing halfway through, until crisp-tender and lightly charred around the edges, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the broccoli is cooking, place honey, vinegar, crushed red pepper, and salt in a small bowl; whisk to combine the chili honey and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into another small bowl (set lemon aside for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ricotta, salt, and pepper to the bowl with the lemon zest; stir to combine the lemony ricotta. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a medium bowl; add oil, Dijon, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread lemony ricotta over each flatbread, then top with the charred broccoli. Slice flatbreads into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide flatbreads between plates and drizzle with chili honey. Serve with mixed greens on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh, bright, and full of phytonutrients, this flatbread is a serious upgrade to pizza night",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.24 kcal",
+    "carbohydrateContent": "73.47 g",
+    "cholesterolContent": "91.41 mg",
+    "fatContent": "34.57 g",
+    "fiberContent": "5.15 g",
+    "proteinContent": "25.72 g",
+    "saturatedFatContent": "18.27 g",
+    "sodiumContent": "556.96 mg",
+    "sugarContent": "15.56 g",
+    "transFatContent": "0.94 g",
+    "unsaturatedFatContent": "2.11 g"
+  }
+}

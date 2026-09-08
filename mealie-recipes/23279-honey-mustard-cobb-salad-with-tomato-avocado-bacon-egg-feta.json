@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey Mustard Cobb Salad with Tomato, Avocado, Bacon, Egg & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-mustard-cobb-salad-tomato-avocado-bacon-egg-feta/23279",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2604/presentation_0a7e3f6d-0c57-4625-8094-59a2196c5580.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "1 pint grape tomatoes",
+    "2 avocados",
+    "4 hearts romaine hearts",
+    "4 hard-cooked eggs, peeled",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup honey mustard dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove crispy bacon to a paper towel-lined plate; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, roughly chop eggs. Place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add to the plate with the egg."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) lettuce into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lettuce between plates or bowls; top with tomatoes, avocado, bacon, eggs, and feta. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A fully loaded cobb salad is always a welcome reminder that salads don't have to be boring",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "707.37 kcal",
+    "carbohydrateContent": "24.47 g",
+    "cholesterolContent": "229.41 mg",
+    "fatContent": "60.33 g",
+    "fiberContent": "10.08 g",
+    "proteinContent": "20.72 g",
+    "saturatedFatContent": "16.77 g",
+    "sodiumContent": "857.25 mg",
+    "sugarContent": "11.02 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "13.37 g"
+  }
+}

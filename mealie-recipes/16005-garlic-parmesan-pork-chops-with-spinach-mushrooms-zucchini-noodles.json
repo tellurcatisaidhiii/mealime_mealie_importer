@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Parmesan Pork Chops with Spinach, Mushrooms & Zucchini Noodles",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-parmesan-pork-chops-spinach-mushrooms-zucchini-noodles/16005",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1889/presentation_162ae5f9-5f4a-425f-adbb-12942f195246.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 lb cremini mushrooms",
+    "1 (5 oz) pkg baby spinach",
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 cloves garlic",
+    "1 (8 oz) block cream cheese",
+    "2 oz Parmesan cheese",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "½ tsp oregano, dried",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and use a julienne (or regular) peeler to make noodles. Place in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer chops to a clean plate and loosely cover with aluminum foil. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat and add more oil. Add mushrooms and garlic to the skillet and cook, stirring occasionally, until mushrooms begin to soften, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese, Parmesan, broth, and spices to the skillet; stir until cheese is melted and combined. Bring to a simmer and continue to cook, stirring occasionally, until sauce thickens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach and zucchini noodles to the skillet in handfuls, waiting for them to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pork chops to the skillet and turn to coat in sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy veggies and pork chops between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "A little bit of health and a little bit of comfort",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.1 kcal",
+    "carbohydrateContent": "14.45 g",
+    "cholesterolContent": "152.51 mg",
+    "fatContent": "52.13 g",
+    "fiberContent": "2.66 g",
+    "proteinContent": "45.66 g",
+    "saturatedFatContent": "21.7 g",
+    "sodiumContent": "359.78 mg",
+    "sugarContent": "6.92 g",
+    "transFatContent": "0.9 g",
+    "unsaturatedFatContent": "5.16 g"
+  }
+}

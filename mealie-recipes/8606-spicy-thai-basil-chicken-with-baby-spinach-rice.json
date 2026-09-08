@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Thai Basil Chicken with Baby Spinach & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-thai-basil-chicken-baby-spinach-rice/8606",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/971/presentation_ea2ee7a3-92f6-4bd3-be14-6423e76536c9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "2 jalapeño peppers",
+    "2 (5 oz) pkgs baby spinach",
+    "4 small pkgs fresh basil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup soy sauce",
+    "4 tsp fish sauce",
+    "4 tsp brown sugar",
+    "1 ½ lb chicken thighs, boneless skinless",
+    "4 cloves garlic",
+    "2 shallots",
+    "¼ cup extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine the broth, soy sauce, fish sauce, and brown sugar. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the chicken thighs into ½-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic and shallot. Quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeños with a spoon. Finely dice and set aside. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and stir-fry for 3-4 minutes, then add the garlic, shallot, and jalapeño. Continue cooking on high heat for 3-4 more minutes, stirring often."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the baby spinach into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the sauce into the skillet. Cook on high, stirring often, until the sauce thickens and glazes the meat, 8-12 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Reserve a few leaves for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the baby spinach (one handful at a time) and basil to the skillet and stir until wilted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice and chicken between bowls. Garnish with reserved basil and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Pan-Fried",
+    "Skillets & Sautés",
+    "Bowls",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.48 kcal",
+    "carbohydrateContent": "50.52 g",
+    "cholesterolContent": "159.89 mg",
+    "fatContent": "22 g",
+    "fiberContent": "3.46 g",
+    "proteinContent": "43.3 g",
+    "saturatedFatContent": "4.03 g",
+    "sodiumContent": "245.1 mg",
+    "sugarContent": "6.74 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.5 g"
+  }
+}

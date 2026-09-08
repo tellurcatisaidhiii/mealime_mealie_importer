@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mushroom, Cheddar & Jalapeño Quesadilla with Poppy Seed Fruit Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mushroom-cheddar-jalapeno-quesadilla-poppy-seed-fruit-salad/18642",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2178/presentation_3b48edd8-fe38-4a12-ab9f-a7cd5842f098.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lime",
+    "4 caps portobello mushrooms",
+    "2 jalapeño peppers",
+    "1 small bunch green onions (scallions)",
+    "2 Gala apples",
+    "4 kiwifruit",
+    "1 (6 oz) pkg blueberries",
+    "½ cup plain Greek yogurt",
+    "2 tsp poppy seeds",
+    "2 tsp brown sugar",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (8 oz) block cheddar cheese",
+    "4 large flour tortillas",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a medium bowl; add yogurt, poppy seeds, and sugar. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems from mushrooms and carefully scrape out the gills; halve and slice crosswise into ¼-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add mushrooms, garlic, and spices. Cook, stirring occasionally, until soft, 4-5 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Slice crosswise into thin half-moons. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the quesadillas, lay tortillas on a flat surface and divide mushrooms, jalapeño, green onion, and cheese between them, arranging on one half of each tortilla; fold in half to close. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, place assembled quesadillas in the skillet and cook, flipping halfway through, until golden on both sides, 5-6 minutes. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, quarter, core, and medium dice apples; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and medium dice kiwis; add to the bowl, along with the blueberries, and stir to combine the fruit salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into wedges and divide between plates. Serve with fruit salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.04 kcal",
+    "carbohydrateContent": "72.63 g",
+    "cholesterolContent": "59.42 mg",
+    "fatContent": "32.07 g",
+    "fiberContent": "9.31 g",
+    "proteinContent": "25.89 g",
+    "saturatedFatContent": "13.2 g",
+    "sodiumContent": "819 mg",
+    "sugarContent": "29.29 g",
+    "transFatContent": "1.44 g",
+    "unsaturatedFatContent": "3.34 g"
+  }
+}

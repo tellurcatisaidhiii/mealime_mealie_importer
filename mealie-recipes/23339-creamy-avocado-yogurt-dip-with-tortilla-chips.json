@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Avocado-Yogurt Dip with Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-avocado-yogurt-dip-tortilla-chips/23339",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2610/presentation_e120d4cd-1d90-49b6-922c-8dbded2f6e7f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 lime",
+    "½ small bunch cilantro",
+    "2 avocados",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp onion powder",
+    "¼ tsp garlic powder",
+    "¼ cup plain Greek yogurt",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and add to the bowl. Season with spices and mash with a fork or potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt to the bowl and stir to combine the avocado-yogurt dip."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide dip and chips between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "A crispy tortilla chip dipped in creamy avocado dip? Dare we say the perfect snack",
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Tex-Mex",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "317.32 kcal",
+    "carbohydrateContent": "29.88 g",
+    "cholesterolContent": "0.77 mg",
+    "fatContent": "21.19 g",
+    "fiberContent": "8.47 g",
+    "proteinContent": "5.77 g",
+    "saturatedFatContent": "2.95 g",
+    "sodiumContent": "105.8 mg",
+    "sugarContent": "1.79 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.44 g"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry, Spinach & Quinoa Salad with Balsamic Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-spinach-quinoa-salad-balsamic-vinaigrette/1906",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/61/presentation_7ea5c5a3-8dfc-43c3-8c3e-1d2d0abd6014.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 (5 oz) pkg baby spinach",
+    "1 small pkg fresh basil",
+    "1 (16 oz) pkg strawberries",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp Dijon mustard",
+    "½ tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "½ cup almonds, sliced",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth. Bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach and basil. Thinly slice the leaves into ribbons and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, trim and discard stem ends, and slice strawberries. Add to bowl with spinach and basil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together oil, vinegar, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add almonds and, stirring constantly, cook until golden brown, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa and fluff with a fork. Drain any excess liquid and add to bowl with other ingredients. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "586.31 kcal",
+    "carbohydrateContent": "43.68 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "39.56 g",
+    "fiberContent": "7.64 g",
+    "proteinContent": "18.24 g",
+    "saturatedFatContent": "8.43 g",
+    "sodiumContent": "175.57 mg",
+    "sugarContent": "10.94 g",
+    "transFatContent": "0.27 g",
+    "unsaturatedFatContent": "5.91 g"
+  }
+}

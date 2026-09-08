@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Honey Butter Shrimp with Sautéed Kale & Creamy Cheddar Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-honey-butter-shrimp-sauteed-kale-creamy-cheddar-rice/11885",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1382/presentation_823c01b5-8cb4-4b30-8cfc-fd6c73007450.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "8 fl oz (1 cup) whole milk",
+    "½ (8 oz) block cheddar cheese",
+    "2 bunches kale",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "¼ cup butter, unsalted",
+    "2 tbsp honey",
+    "2 tbsp chili-garlic sauce",
+    "4 tsp butter, unsalted",
+    "½ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and milk; bring the mixture to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheese, transfer to a small bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a simmer, stir the mixture, cover the saucepan, and reduce heat to low. Cook until liquid is partially absorbed and the rice is tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter, honey, and chili-garlic sauce; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add shrimp to the skillet and cook until opaque, 1-2 minutes per side. Once done, transfer shrimp and butter sauce to a medium bowl; cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is tender, with some liquid remaining, add the cheese and stir to combine. Remove from the heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more butter, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Season with salt and pepper; cook, stirring often, until soft, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, kale, and shrimp between bowls. Drizzle with honey butter and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.81 kcal",
+    "carbohydrateContent": "61.29 g",
+    "cholesterolContent": "290.62 mg",
+    "fatContent": "30.31 g",
+    "fiberContent": "2.66 g",
+    "proteinContent": "40.08 g",
+    "saturatedFatContent": "17.26 g",
+    "sodiumContent": "1239.36 mg",
+    "sugarContent": "13.78 g",
+    "transFatContent": "1.09 g",
+    "unsaturatedFatContent": "2.09 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon Sushi Stacks with Ginger Rice & Avocado-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-sushi-stacks-ginger-rice-avocado-cucumber-salad/14015",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1624/presentation_0a8e4bc3-d0d0-4dac-92e5-8646974c0938.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 yellow bell pepper",
+    "1 English cucumber",
+    "1 (8 oz) pkg sugar snap peas",
+    "2 avocados",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "2 cloves garlic",
+    "½ cup mayonnaise",
+    "2 (4 oz) pkgs smoked salmon",
+    "1 tbsp sesame seeds",
+    "2 tsp toasted sesame oil",
+    "2 tsp rice vinegar",
+    "2 tsp soy sauce",
+    "1 tsp brown sugar",
+    "½ tsp chili powder",
+    "⅛ tsp salt",
+    "1 tsp rice vinegar",
+    "½ tsp brown sugar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince ginger; transfer to a small saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to the saucepan with the ginger. Add water and salt; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; transfer to a medium bowl along with mayo and whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions; add to the bowl with the mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into small pieces and add to the bowl. Stir to combine the salmon mixture and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sesame seeds, oil, vinegar, soy sauce, sugar, chili powder, and salt in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the snap peas crosswise into ¼-inch pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork. Add vinegar and sugar; stir to combine, then spread the rice out on a baking sheet pan to cool, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocados; scoop out flesh with a spoon and medium dice. Add to the bowl with the other veggies and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place a ⅓-cup of the salmon mixture in a small cup or bowl; top with a ½-cup of rice and press gently to secure. Once the stack is complete, flip the cup or bowl onto a plate; tap on the bottom to loosen the stack. If the rice is sticking, run a knife around the edge before flipping."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Repeat with remaining salmon mixture and rice, creating 2 stacks per plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "No fancy tools needed, just layer your ingredients in a cup and flip it!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.63 kcal",
+    "carbohydrateContent": "60.95 g",
+    "cholesterolContent": "31.27 mg",
+    "fatContent": "44.3 g",
+    "fiberContent": "11.2 g",
+    "proteinContent": "19.79 g",
+    "saturatedFatContent": "7.01 g",
+    "sodiumContent": "1212.15 mg",
+    "sugarContent": "8.76 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "17.03 g"
+  }
+}

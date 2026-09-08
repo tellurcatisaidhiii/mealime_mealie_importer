@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lebanese-Style Beef Meatballs with Tahini Sauce, Peppers & Onions",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lebanese-style-beef-meatballs-tahini-sauce-peppers-onions/23804",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2677/presentation_4dd04602-979a-4e80-9fe1-003fc42b5079.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 orange bell peppers",
+    "2 small pkgs fresh mint",
+    "2 lemons",
+    "2 medium red onions",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "1 ½ cup panko bread crumbs",
+    "2 eggs",
+    "1 ½ tsp cumin, ground",
+    "1 tsp cinnamon, ground",
+    "1 tsp salt",
+    "½ tsp cayenne pepper",
+    "¼ cup tahini",
+    "¼ cup water",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onions lengthwise into thin strips; add to the baking sheet with the peppers. Drizzle veggies with oil, then season with salt and pepper; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until veggies are starting to soften, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick mint leaves off the stems; discard stems and mince the leaves. Place half in a medium bowl. (Reserve the other half for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, bread crumbs, eggs, and spices to the bowl with the mint; use your hands to combine the beef mixture. Using a tablespoon, form the mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, remove from the oven. Add meatballs to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until the veggies are golden brown and meatballs are cooked through, about 12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice one lemon into a small bowl. Cut remaining lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tahini, water, pepper, and salt to the bowl with the lemon juice. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide veggies and meatballs between plates; drizzle meatballs with tahini sauce and sprinkle veggies with reserved mint. Serve with lemon wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.9 kcal",
+    "carbohydrateContent": "36.44 g",
+    "cholesterolContent": "197.51 mg",
+    "fatContent": "42.27 g",
+    "fiberContent": "6.88 g",
+    "proteinContent": "42.58 g",
+    "saturatedFatContent": "12.58 g",
+    "sodiumContent": "338.48 mg",
+    "sugarContent": "10.39 g",
+    "transFatContent": "1.49 g",
+    "unsaturatedFatContent": "5.84 g"
+  }
+}

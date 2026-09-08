@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon, Goat Cheese, Onion Pizza with Balsamic Glaze & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-goat-cheese-onion-pizza-balsamic-glaze-arugula-salad/4580",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/676/presentation_fb14449d-88b1-4d82-bda4-0fa0930c6c0e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup balsamic vinegar",
+    "1 tbsp brown sugar",
+    "4 slices bacon",
+    "1 medium yellow onion",
+    "4 flatbreads or naan",
+    "2 tsp extra virgin olive oil",
+    "1 (4 oz) log goat cheese",
+    "1 (5 oz) pkg baby arugula",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 lemon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar and sugar in a small saucepan over medium-high heat; stir until sugar is dissolved. Continue to cook, stirring often, until reduced by about half, or until thick enough to coat the back of a spoon, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely chop bacon and transfer to the skillet. Cook, stirring occasionally, until crispy, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bacon is cooking, peel, halve, and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a slotted spoon, remove crispy bacon from the skillet and transfer to a small bowl (leave cooking liquids in the skillet)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat; add onions and cook, stirring occasionally, until caramelized, about 7 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flatbreads on a large baking sheet pan and drizzle with oil; top each flatbread with crumbled goat cheese, bacon, and onion. Place baking sheet in the oven and bake until flatbread become golden and crispy, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry arugula (skip if it came pre-washed). Transfer arugula to a large bowl along with oil, salt, and pepper; toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When pizzas are done, remove from the oven; top each with a small handful of arugula salad and drizzle on balsamic glaze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide pizzas and remaining arugula salad between plates. Serve with lemon wedges for squeezing over the salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.85 kcal",
+    "carbohydrateContent": "67.44 g",
+    "cholesterolContent": "68.7 mg",
+    "fatContent": "36.45 g",
+    "fiberContent": "3.11 g",
+    "proteinContent": "20.83 g",
+    "saturatedFatContent": "17.12 g",
+    "sodiumContent": "736.53 mg",
+    "sugarContent": "13.18 g",
+    "transFatContent": "0.76 g",
+    "unsaturatedFatContent": "3.54 g"
+  }
+}

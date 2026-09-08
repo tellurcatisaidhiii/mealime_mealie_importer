@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Pork Schnitzel with Ranch-Dressed Apple & Broccoli Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-pork-schnitzel-ranch-dressed-apple-broccoli-slaw/21893",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2494/presentation_63f40fec-8b12-4818-a134-506b6bde4c23.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg chives",
+    "1 lime",
+    "4 Granny Smith apples",
+    "½ cup plain Greek yogurt",
+    "3 tbsp mayonnaise",
+    "1 tsp parsley flakes",
+    "½ tsp dill, dried",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "2 eggs",
+    "1 ½ cup panko bread crumbs",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince chives and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, mayo, and spices to the bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter and core apples; cut into matchsticks or coarsely grate. Add to the bowl with the dressing, along with the broccoli slaw, and stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack eggs into another medium bowl and beat with a whisk or fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread crumbs on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chops in half horizontally to form thin cutlets. Season cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Dip the seasoned cutlets into the beaten egg (letting the excess drip off), then into the bread crumbs, pressing to adhere. Transfer to another plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add the breaded cutlets and cook until golden brown and cooked through, 2-3 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork schnitzel and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.39 kcal",
+    "carbohydrateContent": "49.26 g",
+    "cholesterolContent": "175.77 mg",
+    "fatContent": "38.23 g",
+    "fiberContent": "7.56 g",
+    "proteinContent": "43.12 g",
+    "saturatedFatContent": "9.82 g",
+    "sodiumContent": "376.28 mg",
+    "sugarContent": "23.09 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "9.67 g"
+  }
+}

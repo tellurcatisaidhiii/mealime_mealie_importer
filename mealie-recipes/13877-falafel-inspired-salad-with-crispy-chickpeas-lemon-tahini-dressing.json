@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Falafel-Inspired Salad with Crispy Chickpeas & Lemon Tahini Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/falafel-inspired-salad-crispy-chickpeas-lemon-tahini-dressing/13877",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1613/presentation_ece53bce-ee2c-40d6-a0de-326a202b4748.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp sesame seeds",
+    "1 tsp paprika",
+    "1 tsp cumin, ground",
+    "1 tsp coriander, ground",
+    "½ tsp salt",
+    "2 medium carrots",
+    "1 English cucumber",
+    "2 tomatoes",
+    "1 bunch radish",
+    "2 heads romaine lettuce",
+    "1 small bunch cilantro",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 lemons",
+    "2 cloves garlic",
+    "½ cup tahini",
+    "⅓ cup water",
+    "2 tsp Dijon mustard",
+    "1 tsp brown sugar",
+    "½ tsp cumin, ground",
+    "½ tsp coriander, ground",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas. Place on a clean towel or paper towels and pat dry, then transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, sesame seeds, and spices to the bowl with the chickpeas; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chickpeas to a large baking sheet pan and spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until slightly crispy, about 15 minutes. (Reserve bowl for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; transfer to the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Medium dice tomatoes; add both to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard tops and root ends of radishes; thinly slice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut romaine crosswise into thin (shred-like) strips and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro and parsley leaves off the stems; discard stems and mince the leaves. Add both to the bowl and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into the bowl with the garlic. Add tahini, water, Dijon, sugar, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates. Top with crispy chickpeas and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Creamy lemony dressing with fresh greens and crispy chickpeas is a winning combination any day of the week",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.16 kcal",
+    "carbohydrateContent": "62.38 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "36.52 g",
+    "fiberContent": "23.26 g",
+    "proteinContent": "22.59 g",
+    "saturatedFatContent": "4.89 g",
+    "sodiumContent": "401.43 mg",
+    "sugarContent": "12.07 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "12.06 g"
+  }
+}

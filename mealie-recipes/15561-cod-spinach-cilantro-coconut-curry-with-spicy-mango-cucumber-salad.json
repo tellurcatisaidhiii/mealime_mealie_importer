@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cod, Spinach & Cilantro Coconut Curry with Spicy Mango-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cod-spinach-cilantro-coconut-curry-spicy-mango-cucumber-salad/15561",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1817/presentation_ab5eb29e-82bc-4c0e-8100-1a0ec6d96e12.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby spinach",
+    "2 (1 inch) pieces ginger root",
+    "2 limes",
+    "2 mangoes",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "4 tsp curry powder",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 ½ lb cod fillet",
+    "2 tsp brown sugar",
+    "¼ tsp crushed red pepper",
+    "⅛ tsp black pepper",
+    "1 shallot"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop spinach and transfer to a medium bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add garlic and ginger; cook, stirring constantly, until golden, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spices to the pot and continue to cook, stirring constantly, until fragrant, 1 minute more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut milk, then bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the coconut milk is heating up, pat cod dry with paper towels and cut into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the coconut milk is boiling, reduce heat to medium-low, add cod, and simmer, undisturbed, until the fish is cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, zest and juice limes into another medium bowl; add oil, sugar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice flesh away from the pit, starting with the flat sides. Medium dice and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim cucumber, halve lengthwise, and thinly slice crosswise into half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice shallot; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl (reserving the rest for the curry) and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the curry is done, add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the fish curry between bowls and sprinkle with reserved cilantro. Enjoy with mango-cucumber salad on the side."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Coconut milk and zippy aromatics bring this soup to life",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "551.01 kcal",
+    "carbohydrateContent": "43.76 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "31.06 g",
+    "fiberContent": "7.03 g",
+    "proteinContent": "31.68 g",
+    "saturatedFatContent": "19.22 g",
+    "sodiumContent": "573.04 mg",
+    "sugarContent": "32.14 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "1.77 g"
+  }
+}

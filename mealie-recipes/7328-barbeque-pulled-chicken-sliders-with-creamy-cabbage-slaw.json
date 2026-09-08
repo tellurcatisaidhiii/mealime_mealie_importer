@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Barbeque Pulled Chicken Sliders with Creamy Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/barbeque-pulled-chicken-sliders-creamy-cabbage-slaw/7328",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/842/presentation_49f9c345-a728-4fed-8c43-03994b159257.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "¼ cup white wine vinegar",
+    "2 tbsp brown sugar",
+    "2 tsp paprika",
+    "½ tsp chili powder",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup mayonnaise",
+    "2 tsp white wine vinegar",
+    "1 tsp brown sugar",
+    "1 tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "2 medium carrots",
+    "1 small bunch green onions (scallions)",
+    "½ small head red cabbage",
+    "2 tbsp ketchup",
+    "8 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place a large pot over medium heat. Add broth, vinegar, sugar, and spices; stir to combine and bring to a gentle boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the dressing, combine mayo, vinegar, sugar, salt, and pepper in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the pot and cover with a lid. Poach until chicken is cooked through, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim carrot ends, peel, and grate. Trim off and discard the ends of the green onions; slice crosswise into ¼-inch pieces. Add carrots and onions to the bowl with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise into shreds and add to the bowl with the carrots. Toss the slaw until well coated."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When chicken thighs are cooked through, use tongs to transfer them to a plate, leaving the liquid in the pot. Increase the temperature to medium-high and stir the ketchup into the liquid. Simmer, stirring frequently, until liquid is reduced by half and can coat the back of a spoon, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack in the center of the the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using two forks, shred the chicken into bite-sized pieces. When the sauce is reduced, add the chicken back to the pot and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the buns and arrange them cut-side up on a baking sheet; toast until golden brown, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the buns between plates, top the bottoms with chicken and some of the slaw; close with the top half of the bun. Serve with remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.42 kcal",
+    "carbohydrateContent": "58.54 g",
+    "cholesterolContent": "222.32 mg",
+    "fatContent": "24.56 g",
+    "fiberContent": "9.5 g",
+    "proteinContent": "59.94 g",
+    "saturatedFatContent": "5.19 g",
+    "sodiumContent": "798.93 mg",
+    "sugarContent": "23.46 g",
+    "transFatContent": "0.84 g",
+    "unsaturatedFatContent": "10.77 g"
+  }
+}

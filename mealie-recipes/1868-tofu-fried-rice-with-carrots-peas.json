@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu Fried Rice with Carrots & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-fried-rice-carrots-peas/1868",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/104/presentation_cc5cea05-cd43-477b-9983-129a8a9ecd37.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "4 carrots",
+    "1 small bunch green onions",
+    "2 cups frozen peas",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 tbsp toasted sesame oil",
+    "¼ tsp salt",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 eggs",
+    "4 tbsp soy sauce",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash carrots and green onions. Peel and small dice carrots. Trim and discard root ends and chop onions. Transfer both to a plate. Measure out peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and medium dice tofu. Transfer to paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add tofu and season with salt. Stirring occasionally, cook until lightly browned, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer tofu to a plate and return skillet to stove. Add more oil to skillet, followed by garlic, yellow onion, ½ of the green onions (save the rest for garnishing), carrots, and peas. Stirring often, cook until carrots are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Move vegetables to one side of skillet and pour eggs on the other side. Scramble eggs until cooked and mix with vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice, tofu, and soy sauce to vegetables. Stir until well combined and heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place fried rice in a bowl and garnish with remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.67 kcal",
+    "carbohydrateContent": "61.3 g",
+    "cholesterolContent": "81.84 mg",
+    "fatContent": "26.73 g",
+    "fiberContent": "7.3 g",
+    "proteinContent": "29.28 g",
+    "saturatedFatContent": "3.76 g",
+    "sodiumContent": "168.02 mg",
+    "sugarContent": "9.06 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "7.45 g"
+  }
+}

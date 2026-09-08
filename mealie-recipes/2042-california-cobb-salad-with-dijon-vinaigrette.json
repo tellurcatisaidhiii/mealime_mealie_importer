@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "California Cobb Salad with Dijon Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/california-cobb-salad-dijon-vinaigrette/2042",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/233/presentation_4faaeba6-cc3a-4550-a7ed-ba0b4a7c6894.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 eggs",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 strips bacon",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "1 head romaine lettuce",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut bacon strips in half crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and bacon. Cook chicken until golden brown and no longer pink inside, 4-5 minutes per side. Cook bacon until crispy, 4-5 minutes per side. Transfer both to a plate lined with paper towels."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, prepare dressing by whisking together the garlic, olive oil, vinegar, Dijon, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash lettuce, halve lengthwise, then chop crosswise into 1 inch strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out the flesh and medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into cubes. Roughly chop bacon. Peel and roughly chop eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of lettuce on a plate, then add tomatoes, avocado, chicken, bacon, eggs, and blue cheese in rows over top. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "821.32 kcal",
+    "carbohydrateContent": "14.39 g",
+    "cholesterolContent": "327.52 mg",
+    "fatContent": "59.97 g",
+    "fiberContent": "7.69 g",
+    "proteinContent": "57.17 g",
+    "saturatedFatContent": "18.28 g",
+    "sodiumContent": "345.92 mg",
+    "sugarContent": "4.76 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "7.08 g"
+  }
+}

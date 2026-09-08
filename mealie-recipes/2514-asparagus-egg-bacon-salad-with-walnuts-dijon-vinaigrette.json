@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus, Egg & Bacon Salad with Walnuts & Dijon Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-egg-bacon-salad-walnuts-dijon-vinaigrette/2514",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/285/presentation_cda72d8f-1c05-43d1-a82d-4f2d87dc888b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "8 eggs",
+    "8 slices bacon",
+    "2 small bunches asparagus",
+    "4 tbsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "4 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggs into a medium saucepan, fill about halfway with water, and bring to a boil. Once boiling, cook them for 5 minutes. Then remove to a bowl and cover with cold water or ice. Keep the saucepan on the burner for cooking the asparagus after."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bacon to the skillet and cook until crispy, 3-4 minutes per side. Remove to a cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the asparagus and snap (or cut) off woody ends. Cut on an angle into 2 inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once eggs have been removed, add asparagus to the boiling water and cook until tender and bright green, 2-3 minutes. Drain and rinse under cold water to stop it from cooking further. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the dressing by whisking together olive oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the eggs and quarter lengthwise. Chop the bacon into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange asparagus, eggs, bacon, and walnuts on a plate and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.02 kcal",
+    "carbohydrateContent": "9.96 g",
+    "cholesterolContent": "364.32 mg",
+    "fatContent": "61.06 g",
+    "fiberContent": "4.44 g",
+    "proteinContent": "24.83 g",
+    "saturatedFatContent": "13.7 g",
+    "sodiumContent": "499.71 mg",
+    "sugarContent": "4.01 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "18.66 g"
+  }
+}

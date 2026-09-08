@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quick Pickled Spicy Shrimp & Avocado Salad with Buttered Toast Points",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quick-pickled-spicy-shrimp-avocado-salad-buttered-toast-points/8432",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/951/presentation_66be6a0c-2947-400c-a7ed-14f02c098ac9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small pkg fresh thyme",
+    "8 cup water",
+    "1 cup apple cider vinegar",
+    "2 tbsp salt",
+    "2 tsp coriander",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 lemons",
+    "1 jalapeño pepper",
+    "1 red bell pepper",
+    "1 English cucumber",
+    "2 medium carrots",
+    "2 avocados",
+    "2 cloves garlic",
+    "2 tbsp apple cider vinegar",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 shallot",
+    "8 slices whole grain bread",
+    "2 tbsp butter, unsalted",
+    "coriander, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry thyme. Add thyme sprigs, water, vinegar, salt, and coriander to a large pot; cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, uncover, add shrimp, and stir for a few seconds. Remove from heat, and let the shrimp pickle in the cooking liquid while you prepare the rest of the salad, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the lemons and transfer to a large bowl, then juice the lemons into the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add additional vinegar, oil, salt, and pepper to the bowl and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the jalapeño into rounds (be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallot into rings. Add shallots and jalapeños to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell pepper into thin strips. Peel and medium dice the cucumber. Peel and thinly slice carrots into rounds. Add vegetables to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out the flesh and medium dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the shrimp and discard the liquid. Remove tails, then add shrimp to the bowl with the vegetables and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast and butter the bread, then slice on the diagonal to make toast points."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shrimp salad between bowls. Enjoy with a side of buttered toast points for dipping."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.73 kcal",
+    "carbohydrateContent": "51.46 g",
+    "cholesterolContent": "229.79 mg",
+    "fatContent": "38.83 g",
+    "fiberContent": "14.74 g",
+    "proteinContent": "35.17 g",
+    "saturatedFatContent": "8.74 g",
+    "sodiumContent": "1295.43 mg",
+    "sugarContent": "9.12 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "5.16 g"
+  }
+}

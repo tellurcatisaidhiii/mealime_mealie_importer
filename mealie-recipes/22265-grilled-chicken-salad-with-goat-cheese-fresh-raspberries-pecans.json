@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Salad with Goat Cheese, Fresh Raspberries & Pecans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-salad-goat-cheese-fresh-raspberries-pecans/15061",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1772/presentation_3d24e360-c3dd-452b-8833-c73473d8df3d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 (6 oz) pkgs raspberries",
+    "½ cup pecan halves",
+    "⅓ cup French vinaigrette",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut chicken in half horizontally to form thin cutlets. Season chicken with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add chicken to the pan and grill, turning once, until cooked through, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry mixed greens (skip if they came pre-washed). Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry raspberries. Add to the bowl with the mixed greens."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, roughly chop pecans. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, transfer to a cutting board and cut into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and vinaigrette to the bowl, then toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls, crumble goat cheese over top, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Fresh and simple, just the way we like it",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.24 kcal",
+    "carbohydrateContent": "14.39 g",
+    "cholesterolContent": "137.17 mg",
+    "fatContent": "36.56 g",
+    "fiberContent": "8.26 g",
+    "proteinContent": "46.92 g",
+    "saturatedFatContent": "7.38 g",
+    "sodiumContent": "408.06 mg",
+    "sugarContent": "4.97 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "4.57 g"
+  }
+}

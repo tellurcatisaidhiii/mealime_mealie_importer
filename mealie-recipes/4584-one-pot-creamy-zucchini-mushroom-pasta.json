@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "One-Pot Creamy Zucchini & Mushroom Pasta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/one-pot-creamy-zucchini-mushroom-pasta/4584",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/678/presentation_31b86aca-f303-4530-87dd-3fbb0d42f02f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 caps portobello mushrooms",
+    "2 medium zucchini squash",
+    "1 small bunch green onions (scallions)",
+    "½ small pkg fresh thyme",
+    "10 oz spaghetti pasta",
+    "4 cloves garlic",
+    "2 tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp butter, unsalted",
+    "8 oz Parmesan cheese",
+    "4 fl oz (½ cup) heavy cream",
+    "4 fl oz heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dried spaghetti to a large pot, off the heat, breaking noodles in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the stems of the portobello mushrooms. Using a spoon, carefully scrape out the gills, making sure not to damage the rim of the mushrooms. Dice mushrooms into ½-inch cubes and add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the zucchini; small dice the zucchini into ½-inch cubes and add to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or press the garlic; add to pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the stem ends of the green onions. Slice in ¼-inch pieces and add to pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide the thyme leaves off the stems; discard the stems, add to the pot. Add butter and season everything with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add enough water to the pot just to cover noodles. Bring to a boil over high heat, then reduce heat to medium; water should remain at a low boil for the entire cooking process."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Ensure pasta is mostly submerged in cooking liquid while cooking. Stirring frequently, simmer, uncovered, until pasta is cooked through, vegetables have softened and liquid has reduced. About 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When pasta is done cooking drain any excess liquid from the pot using a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pasta and veggies to the pot. Stir in heavy cream and Parmesan. Serve immediately. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.15 kcal",
+    "carbohydrateContent": "65.65 g",
+    "cholesterolContent": "87.05 mg",
+    "fatContent": "30.38 g",
+    "fiberContent": "5.58 g",
+    "proteinContent": "33.97 g",
+    "saturatedFatContent": "18.36 g",
+    "sodiumContent": "37.95 mg",
+    "sugarContent": "8.36 g",
+    "transFatContent": "0.87 g",
+    "unsaturatedFatContent": "1.47 g"
+  }
+}

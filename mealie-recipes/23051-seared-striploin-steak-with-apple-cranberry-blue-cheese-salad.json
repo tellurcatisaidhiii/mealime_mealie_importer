@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Striploin Steak with Apple, Cranberry & Blue Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-striploin-steak-apple-cranberry-blue-cheese-salad/23051",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2587/presentation_bde365e4-75da-402b-bb40-f8f4ba9ca8ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 hearts romaine hearts",
+    "2 Gala apples",
+    "½ cup dried cranberries",
+    "⅓ cup blue cheese dressing",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and chop or tear lettuce into bite-sized pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, quarter, and core apples; thinly slice. Add to the bowl with the lettuce along with cranberries. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add dressing, salt, and pepper to the bowl, then toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "We'd never say no to a good steak and salad combo",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.4 kcal",
+    "carbohydrateContent": "28.23 g",
+    "cholesterolContent": "110.8 mg",
+    "fatContent": "37.16 g",
+    "fiberContent": "4.42 g",
+    "proteinContent": "37.23 g",
+    "saturatedFatContent": "11.93 g",
+    "sodiumContent": "227.41 mg",
+    "sugarContent": "20.77 g",
+    "transFatContent": "1.66 g",
+    "unsaturatedFatContent": "7.88 g"
+  }
+}

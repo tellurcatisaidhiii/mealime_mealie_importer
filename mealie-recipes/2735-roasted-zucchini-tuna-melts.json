@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Zucchini Tuna Melts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-zucchini-tuna-melts/2735",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/313/presentation_c3e6e784-7a53-44cd-ab02-31072d0dab7d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 sticks celery",
+    "2 cloves garlic",
+    "4 (6 oz) cans chunk light tuna in water",
+    "juice of ½ lemon",
+    "4 tbsp extra virgin olive oil",
+    "2 tsp dill",
+    "2 oz Parmesan cheese",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and position rack in the centre."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the zucchini. Halve lengthwise and, using a spoon, scrape out the centre and reserve for later. Place the halves cut-side up on the baking sheet. Rub with olive oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until just tender when pierced with a fork, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the reserved zucchini flesh; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the celery, trim ends, and small dice; add to the bowl with the zucchini. Peel and mince the garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tuna, lemon juice, olive oil, dill, salt, and pepper to the bowl with vegetables and mix together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 1 cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the zucchini is done, take it out of the oven. Turn on the broiler and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill the zucchini halves with the tuna mixture and sprinkle with the grated Parmesan. Return to the oven and broil until the cheese has browned, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the remaining ½ lemon into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the zucchini tuna melts on a plate and garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "387.74 kcal",
+    "carbohydrateContent": "9.73 g",
+    "cholesterolContent": "52.84 mg",
+    "fatContent": "26.13 g",
+    "fiberContent": "2.89 g",
+    "proteinContent": "31.35 g",
+    "saturatedFatContent": "5.61 g",
+    "sodiumContent": "346.8 mg",
+    "sugarContent": "6.06 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

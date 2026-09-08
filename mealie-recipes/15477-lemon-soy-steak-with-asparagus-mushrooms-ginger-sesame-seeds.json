@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Soy Steak with Asparagus, Mushrooms, Ginger & Sesame Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-soy-steak-asparagus-mushrooms-ginger-sesame-seeds/15477",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1811/presentation_bbbc792e-f259-4eb5-82dd-a8042e6ec540.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 small bunches asparagus",
+    "4 caps portobello mushrooms",
+    "2 (1 inch) pieces ginger root",
+    "2 cloves garlic",
+    "2 tbsp soy sauce",
+    "2 tbsp toasted sesame oil",
+    "1 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 cloves garlic",
+    "4 tsp toasted sesame oil",
+    "4 tsp soy sauce",
+    "2 tbsp sesame seeds",
+    "½ tsp salt",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lemon juice, along with soy sauce, oil, and spices. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add steak to the bowl with the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mushrooms into ¼-inch thick pieces and add to the baking sheet with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and additional garlic; sprinkle over the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and soy sauce; sprinkle with sesame seeds, salt, and pepper. Toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, tossing once, until veggies are fork-tender, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the steak and marinade; pan-fry until steak reaches desired doneness, 2-5 minutes per side. Transfer to a plate and let rest 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and steak between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "With a bit of Asian flare, the flavors in this dish are mouth-wateringly delicious!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "568.11 kcal",
+    "carbohydrateContent": "13.23 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "40.11 g",
+    "fiberContent": "4.8 g",
+    "proteinContent": "43.09 g",
+    "saturatedFatContent": "12.21 g",
+    "sodiumContent": "90.59 mg",
+    "sugarContent": "4.91 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "8.35 g"
+  }
+}

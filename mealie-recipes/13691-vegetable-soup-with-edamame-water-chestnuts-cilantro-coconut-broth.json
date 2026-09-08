@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegetable Soup with Edamame, Water Chestnuts & Cilantro-Coconut Broth",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegetable-soup-edamame-water-chestnuts-cilantro-coconut-broth/13691",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1599/presentation_a3bb48ba-c7aa-4e55-a4ae-0208949c035f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 medium carrots",
+    "2 medium yellow potatoes",
+    "1 red bell pepper",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "½ medium red onion",
+    "2 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "4 tsp soy sauce",
+    "1 tsp brown sugar",
+    "10 oz water chestnuts",
+    "1 ½ cups edamame",
+    "1 cup frozen corn"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the ginger and garlic; transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice the carrots and potatoes; add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and small dice the onion; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies, salt, and pepper to the pot; cook, stirring often, until they begin to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies cook, seed and slice bell pepper into thin, bite-sized strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bell pepper, broth, coconut milk, soy sauce, and sugar to the pot; stir to combine and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse the water chestnuts in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup comes to a boil, add water chestnuts, edamame, and corn. Return to a boil, then reduce heat to low and simmer until edamame is heated through and veggies are tender, 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems. Add cilantro to the pot, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This warm, sweater-weather soup is perfect for a cozy Sunday",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "549.63 kcal",
+    "carbohydrateContent": "57.03 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.99 g",
+    "fiberContent": "11.3 g",
+    "proteinContent": "18.88 g",
+    "saturatedFatContent": "24.44 g",
+    "sodiumContent": "151.89 mg",
+    "sugarContent": "12.64 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.2 g"
+  }
+}

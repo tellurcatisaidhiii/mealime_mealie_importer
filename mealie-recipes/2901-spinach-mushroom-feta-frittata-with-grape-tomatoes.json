@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinach, Mushroom & Feta Frittata with Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spinach-mushroom-feta-frittata-grape-tomatoes/2901",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/354/presentation_0940a059-e0d2-4bd4-adb3-cf8a9f90d86e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 lb white mushrooms",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yelllow onion",
+    "2 tbsp extra virgin olive oil",
+    "12 eggs",
+    "4 tbsp water",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 medium yellow onion"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the mushrooms; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to the broil setting."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom. Add the diced onion and cook, stirring frequently, until translucent, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more olive oil and the mushrooms to the skillet; cook, stirring occasionally, until the mushrooms are tender, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms cook, in a large bowl, combine and whisk together the eggs, water, salt, and black pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the spinach (a handful at a time) to the skillet and stir until wilted, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the egg mixture over top the vegetables and sprinkle with the feta cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While tilting the skillet with one hand, lift up the edges of the frittata with a spatula and let the eggs run underneath during the first few minutes of cooking. Cook until most of the frittata is set, but the top is still runny, 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the skillet to the oven and broil until the top is set and lightly browned, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the frittata into wedges and divide between four plates (or two plates and two lunch containers). Serve with the grape tomatoes on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "440.25 kcal",
+    "carbohydrateContent": "12.6 g",
+    "cholesterolContent": "516.18 mg",
+    "fatContent": "32.77 g",
+    "fiberContent": "3.3 g",
+    "proteinContent": "26.07 g",
+    "saturatedFatContent": "10.33 g",
+    "sodiumContent": "485.46 mg",
+    "sugarContent": "7.07 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "4.42 g"
+  }
+}

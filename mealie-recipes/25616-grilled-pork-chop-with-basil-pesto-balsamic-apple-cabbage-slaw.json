@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Chop with Basil Pesto & Balsamic Apple-Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-chop-basil-pesto-balsamic-apple-cabbage-slaw/25616",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2893/presentation_9a37e7f2-bfe3-4388-89d3-db8bcbd08a77.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 pork chops, bone-in",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 Granny Smith apples",
+    "1 small pkg chives",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "⅓ cup balsamic vinaigrette",
+    "½ cup basil pesto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the pork chops dry with paper towels and place on a plate. Season both sides with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add pork chops and grill until golden and cooked through, 4-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, quarter, and core apples; small dice. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and chop chives into small pieces. Add to the bowl with the apple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded cabbage and dressing to the bowl. Toss to combine the slaw and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and slaw between plates; drizzle chops with pesto. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.45 kcal",
+    "carbohydrateContent": "23.65 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "45.73 g",
+    "fiberContent": "5.58 g",
+    "proteinContent": "45.65 g",
+    "saturatedFatContent": "8.44 g",
+    "sodiumContent": "541.74 mg",
+    "sugarContent": "16.27 g",
+    "transFatContent": "0.28 g",
+    "unsaturatedFatContent": "4.57 g"
+  }
+}

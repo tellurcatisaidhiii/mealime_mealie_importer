@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef 'Doner' with Cucumber, Tomatoes & Yogurt Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-doner-cucumber-tomatoes-yogurt-sauce/4699",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/698/presentation_860511ba-c5ce-408a-8c8c-835103ba0d6d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "1 English cucumber",
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp cumin",
+    "2 tsp paprika",
+    "½ tsp crushed red pepper",
+    "1 medium red onion",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp virgin coconut oil",
+    "4 whole grain pitas",
+    "½ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tomatoes and cucumbers into ¼-inch cubes and transfer to a medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave leaves off the parsley stems; discard the stems and mince the leaves. Add to the medium salad bowl with the cucumber and tomatoes to make the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon, add half of the juice to the salad and put the other half aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, salt, and pepper to the salad; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine oil, cumin, paprika, salt, pepper, crushed red pepper, and two thirds of the garlic in an another medium bowl to make the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; transfer to the marinade bowl with the oil and spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the beef dry with paper towels, then cut into 1-inch chunks. Add to the bowl with the marinade; stir until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add beef mixture. Cook, stirring occasionally, until onions are soft and beef is cooked through, 4-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast pita bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the remaining lemon juice, add yogurt, salt, and one-third of the garlic. Whisk to make the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pita bread on a plate and top with beef, salad, and yogurt dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "708.64 kcal",
+    "carbohydrateContent": "52.05 g",
+    "cholesterolContent": "105.29 mg",
+    "fatContent": "36.93 g",
+    "fiberContent": "8.92 g",
+    "proteinContent": "48.46 g",
+    "saturatedFatContent": "13.38 g",
+    "sodiumContent": "392.81 mg",
+    "sugarContent": "8.12 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

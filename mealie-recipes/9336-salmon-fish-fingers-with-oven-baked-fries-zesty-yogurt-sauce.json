@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Fish Fingers with Oven-Baked Fries & Zesty Yogurt Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-fish-fingers-oven-baked-fries-zesty-yogurt-sauce/9336",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1073/presentation_ce72678b-d2a7-4ee8-94e4-5bead709633d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "2 lemons",
+    "2 cup panko bread crumbs",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "½ cup plain Greek yogurt",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and slice potatoes into ¼-inch thick strips. Place in a medium bowl and add oil and salt; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread potatoes out in a single layer on a baking sheet and place in the lower third of the oven (it doesn't have to be fully heated). Tossing once halfway through, roast until golden brown, 15-20 minutes. Reserve bowl for next step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and zest lemons into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread crumbs, oil, salt, and pepper to the bowl with the lemon zest; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on a cutting board. Holding the tail end firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin); discard the skin. If you don’t have a tail end, start at one corner of the fillet and work your way in until the knife is between the skin and flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the crosswise into 1-inch wide fingers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line a baking sheet pan with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roll the salmon in the bread crumb mixture, pressing to adhere; place on the prepared baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place salmon in the upper third of the oven and bake until golden, crispy, and cooked through, 6-8 minutes. Watch carefully because the bread crumbs can burn quickly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice half of the lemons into a small bowl. Cut the remaining lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Add to the bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, Dijon, salt, and pepper to the bowl; stir to combine the yogurt sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salmon and fries between plates; serve with lemon wedges and yogurt sauce on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.72 kcal",
+    "carbohydrateContent": "58.73 g",
+    "cholesterolContent": "78.07 mg",
+    "fatContent": "25.99 g",
+    "fiberContent": "6.98 g",
+    "proteinContent": "47.95 g",
+    "saturatedFatContent": "4.52 g",
+    "sodiumContent": "349.27 mg",
+    "sugarContent": "6 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "5.6 g"
+  }
+}

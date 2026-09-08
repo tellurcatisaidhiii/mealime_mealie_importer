@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spiced Honey Chicken with Sauteed Snap Peas, Carrots, & Cabbage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spiced-honey-chicken-sauteed-snap-peas-carrots-cabbage/6808",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/771/presentation_1abaf52b-f9d9-4b2a-9747-a7ccff8bea51.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "4 tsp chili-garlic sauce",
+    "½ cup soy sauce",
+    "2 tbsp honey",
+    "2 tbsp toasted sesame oil",
+    "1 ½ lb chicken thighs, boneless skinless",
+    "2 medium carrots",
+    "1 medium head napa cabbage",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 medium yellow onions",
+    "2 tbsp virgin coconut oil",
+    "¼ cup sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; combine with chili garlic sauce, soy sauce, honey, and sesame oil in a small bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in a baking dish, making sure to unroll the thigh pieces and lay them flat. Drizzle with half the marinade and place in the oven. Reserve the remaining, untouched marinade for later. Bake chicken until cooked through and golden, 20 minutes, flipping once halfway through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While chicken is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onions into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions to the skillet and stir-fry until tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or julienne the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas and carrots to the skillet with the onions and stir-fry, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cabbage and remaining marinade to skillet and stir-fry until cabbage is just wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fried vegetables between plates; top with chicken and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "563.72 kcal",
+    "carbohydrateContent": "37.12 g",
+    "cholesterolContent": "159.89 mg",
+    "fatContent": "27.66 g",
+    "fiberContent": "9.02 g",
+    "proteinContent": "45.29 g",
+    "saturatedFatContent": "9.89 g",
+    "sodiumContent": "215.56 mg",
+    "sugarContent": "20.83 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "7.44 g"
+  }
+}

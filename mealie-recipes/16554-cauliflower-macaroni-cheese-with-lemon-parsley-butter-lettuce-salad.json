@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cauliflower Macaroni & Cheese with Lemon-Parsley Butter Lettuce Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cauliflower-macaroni-cheese-lemon-parsley-butter-lettuce-salad/16554",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1961/presentation_e7ad85dd-f71a-4311-8c30-43ae091f35da.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 heads butter (Boston) lettuce",
+    "10 oz macaroni (elbow) pasta",
+    "2 tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅔ (8 oz) block cheddar cheese",
+    "½ (8 oz) block cream cheese",
+    "8 fl oz (1 cup) whole milk",
+    "1 tsp salt",
+    "½ tsp paprika",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water is heating, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, uncover, and add cauliflower, pasta, and salt; stir for a few seconds. Cook until pasta reaches desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add half of the parsley to the bowl with lemon juice (reserving the rest for the pasta)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, honey, salt, and pepper to the bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar. Cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add milk, cheddar, cream cheese, and spices. Cook, whisking frequently, until cheeses melt and combine, 3-4 minutes; remove cheese sauce from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower and pasta are done, drain in a strainer, and return to the pot. Add cheese sauce and stir to combine the cauliflower macaroni & cheese. Cover and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces and add to the bowl with the dressing; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower macaroni & cheese and salad between plates. Top pasta with reserved parsley and crushed red pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Kids that don't like veggies? They won't even have to know",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.77 kcal",
+    "carbohydrateContent": "72.18 g",
+    "cholesterolContent": "73.35 mg",
+    "fatContent": "33.27 g",
+    "fiberContent": "6.85 g",
+    "proteinContent": "26.51 g",
+    "saturatedFatContent": "15.6 g",
+    "sodiumContent": "422.54 mg",
+    "sugarContent": "13.13 g",
+    "transFatContent": "0.86 g",
+    "unsaturatedFatContent": "2.4 g"
+  }
+}

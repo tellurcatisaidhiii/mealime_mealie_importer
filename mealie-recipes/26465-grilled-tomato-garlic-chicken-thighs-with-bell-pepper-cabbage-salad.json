@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Tomato-Garlic Chicken Thighs with Bell Pepper & Cabbage Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-tomato-garlic-chicken-thighs-bell-pepper-cabbage-salad/26465",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2999/presentation_48ab4105-7923-4c27-9909-f8f7fd33c836.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 anchovy fillets, packed in oil",
+    "4 tbsp tomato paste",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "2 red bell peppers",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "¼ cup pumpkin seeds",
+    "¼ cup Italian salad dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets. Place in a medium bowl along with tomato paste, oil, and spices. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and add to the bowl with the marinade. Using your hands, massage the marinade into the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add the chicken and grill until cooked through, 3-4 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry bell peppers. Using a clean cutting board, trim, seed, and medium dice the peppers. Place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded cabbage, pumpkin seeds, and dressing to the bowl with the bell pepper. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and cabbage salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "556.33 kcal",
+    "carbohydrateContent": "16.89 g",
+    "cholesterolContent": "216.59 mg",
+    "fatContent": "31.8 g",
+    "fiberContent": "5.17 g",
+    "proteinContent": "50.91 g",
+    "saturatedFatContent": "5.78 g",
+    "sodiumContent": "545.92 mg",
+    "sugarContent": "9.48 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "7 g"
+  }
+}

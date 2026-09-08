@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brussels Sprout, Grape, Couscous & Goat Cheese Stuffed Acorn Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brussels-sprout-grape-couscous-goat-cheese-stuffed-acorn-squash/15723",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1863/presentation_647cd253-f995-4880-9d2a-772ef56d4f9a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 acorn squash",
+    "1 lb Brussels sprouts",
+    "1 lb red grapes",
+    "1 lemon",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup whole wheat couscous",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "1 tsp thyme, dried",
+    "1 tsp garlic powder",
+    "½ tsp black pepper",
+    "½ cup water",
+    "¼ cup pumpkin seeds",
+    "2 (4 oz) logs goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 500°F and place the rack in the center position. Line a baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve each acorn squash lengthwise, trim ends, then scoop out the seeds. Rub the inside of the squash with oil and season with salt and pepper. Arrange the squash halves cut-side down on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the squash is cooking, place couscous in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth into a large skillet, cover, and bring to a boil over high heat. Remove from heat, pour into the bowl with the couscous, and stir (reserve skillet for later use). Tightly cover the bowl with foil and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve Brussels sprouts; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and spices; cook, stirring often, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Brussels sprouts and water to the skillet; cover with a lid and cook until the sprouts are fork-tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve grapes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sprouts are ready, juice lemon into the skillet and add grapes. Continue to cook, uncovered, until most of the liquid has evaporated and grapes are soft, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggie-grape mixture and pumpkin seeds to the bowl with the couscous; stir to combine the stuffing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash halves between plates and fill with the veggie-couscous stuffing. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.12 kcal",
+    "carbohydrateContent": "102.9 g",
+    "cholesterolContent": "25.99 mg",
+    "fatContent": "24.32 g",
+    "fiberContent": "21.57 g",
+    "proteinContent": "28.28 g",
+    "saturatedFatContent": "10.31 g",
+    "sodiumContent": "292.41 mg",
+    "sugarContent": "24.56 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "3.11 g"
+  }
+}

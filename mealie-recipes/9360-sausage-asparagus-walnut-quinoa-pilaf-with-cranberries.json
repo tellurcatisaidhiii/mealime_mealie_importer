@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage, Asparagus & Walnut Quinoa Pilaf with Cranberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-asparagus-walnut-quinoa-pilaf-cranberries/9360",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1075/presentation_e7f9220d-be27-4f5f-a2d7-97abd66eb06b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "⅔ cup quinoa",
+    "1 ⅓ cup water",
+    "6 pork sausages",
+    "2 tsp extra virgin olive oil",
+    "2 small bunches asparagus",
+    "2 cloves garlic",
+    "2 tbsp white wine vinegar",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup walnuts",
+    "¼ cup dried cranberries"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the sausages at an angle into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sausage to the skillet and cook, stirring occasionally, until browned on all sides and almost cooked through, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and snap or cut off the woody ends of the asparagus; then cut into 2-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, prepare dressing by whisking together vinegar, oil, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausage is almost cooked through, add asparagus, garlic, and walnuts; continue to cook, stirring occasionally, until asparagus is crisp-tender, about 4 minutes. When done, remove from the heat, cover, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the quinoa and fluff with a fork. Add quinoa and asparagus-sausage mixture to the bowl with the sauce and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pilaf between plates and garnish with cranberries. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "722.85 kcal",
+    "carbohydrateContent": "30.8 g",
+    "cholesterolContent": "114.66 mg",
+    "fatContent": "51.77 g",
+    "fiberContent": "5.54 g",
+    "proteinContent": "34.36 g",
+    "saturatedFatContent": "14.09 g",
+    "sodiumContent": "1027.96 mg",
+    "sugarContent": "9.12 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "9.84 g"
+  }
+}

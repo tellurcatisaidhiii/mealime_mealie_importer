@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey Mustard Chicken Salad with Strawberries, Avocado & Corn",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-mustard-chicken-salad-strawberries-avocado-corn/20435",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2329/presentation_122d4d0a-8a00-4393-a3f2-936b6a882402.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "¼ cup mayonnaise",
+    "2 tbsp honey",
+    "2 tbsp water",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt",
+    "1 (16 oz) pkg strawberries",
+    "1 small bunch green onions (scallions)",
+    "2 heads romaine lettuce",
+    "2 avocados",
+    "½ cup frozen corn"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil; add chicken and grill until charred and cooked through, 3-4 minutes per side. Remove to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, honey, water, Dijon, and salt in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and thinly slice strawberries; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine into bite-sized pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in the colander and rinse under hot, running water (from the tap) to defrost; add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; cut crosswise while still in the skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with chicken and avocado. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Summer is here and we'll be serving up this sweet and savory salad all summer long",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.54 kcal",
+    "carbohydrateContent": "42.41 g",
+    "cholesterolContent": "133.31 mg",
+    "fatContent": "36.69 g",
+    "fiberContent": "16.74 g",
+    "proteinContent": "46.19 g",
+    "saturatedFatContent": "5.72 g",
+    "sodiumContent": "145.94 mg",
+    "sugarContent": "20.06 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "10.25 g"
+  }
+}

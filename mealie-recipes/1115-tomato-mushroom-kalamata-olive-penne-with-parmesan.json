@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato, Mushroom & Kalamata Olive Penne with Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-mushroom-kalamata-olive-penne-parmesan/1115",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/179/presentation_d6b0cb76-970f-442d-95a0-5ca71fe4eaa2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (4 ½ cups) penne pasta",
+    "2 pints grape tomatoes",
+    "½ lb white mushrooms",
+    "4 cloves garlic",
+    "about 2 tbsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "½ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash tomatoes and mushrooms. Halve the tomatoes. Thinly slice the mushrooms. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and crushed red pepper and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, mushrooms, Italian seasoning, salt, and pepper. Stirring occasionally, cook until mushrooms are tender and tomatoes are juicy, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave or grate Parmesan cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olives and pasta to pan and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta on a plate or in a bowl and garnish with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "524.28 kcal",
+    "carbohydrateContent": "73.97 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "17.15 g",
+    "fiberContent": "5.31 g",
+    "proteinContent": "19.44 g",
+    "saturatedFatContent": "3.6 g",
+    "sodiumContent": "305.18 mg",
+    "sugarContent": "7.28 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "1.52 g"
+  }
+}

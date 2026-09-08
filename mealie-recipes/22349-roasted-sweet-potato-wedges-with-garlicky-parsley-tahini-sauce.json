@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Sweet Potato Wedges with Garlicky Parsley-Tahini Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-sweet-potato-wedges-garlicky-parsley-tahini-sauce/22349",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2534/presentation_c96f3d16-f4c0-42e2-af6c-dd59fadb8475.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "1 lemon",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp cumin, ground",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 clove garlic",
+    "⅓ cup tahini",
+    "¼ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and cut each sweet potato lengthwise into 6-8 wedges, depending on size, then transfer to a large baking sheet pan. Drizzle with oil and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, flipping halfway through, until potatoes are golden brown and fork-tender, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into a blender. (Alternatively, you can prepare the sauce using a food processor.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and add leaves to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic. Add to the blender along with tahini, water, and salt. Blend on high until smooth, adding additional water, 1 tablespoon at a time, if needed, to reach a drizzling consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide sweet potato wedges between plates. Serve with tahini sauce for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "silicone spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "A healthy snack the kiddos will love",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "329.15 kcal",
+    "carbohydrateContent": "40.74 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "16.99 g",
+    "fiberContent": "7.57 g",
+    "proteinContent": "6.88 g",
+    "saturatedFatContent": "2.39 g",
+    "sodiumContent": "124.76 mg",
+    "sugarContent": "7.6 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "5.88 g"
+  }
+}

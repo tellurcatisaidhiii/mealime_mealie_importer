@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spanakopita-Inspired Flatbread with Creamy Feta, Spinach, Lemon & Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spanakopita-inspired-flatbread-creamy-feta-spinach-lemon-dill/25892",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2918/presentation_4fc38ffa-d48d-4ee7-8478-a437e9bebe58.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch fresh dill",
+    "2 (5 oz) pkgs baby spinach",
+    "2 (4 oz) pkgs crumbled feta cheese",
+    "1 cup plain Greek yogurt",
+    "2 tsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "⅛ tsp salt",
+    "4 flatbreads or naan",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a medium bowl. Add ⅔ of the feta, yogurt, oil, pepper, and salt. Mash with a fork until semi-smooth and combined, then set aside. (Reserve lemon and remaining feta for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange flatbreads on a large baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until flatbreads are slightly crispy, about 8 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice reserved lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise. Add to the bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl along with oil and salt, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add lemon-oil mixture. Add spinach to the skillet in handfuls, waiting for spinach to wilt slightly before adding the next handful. Cook, stirring frequently, until wilted, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the creamy feta over each flatbread, then top with sautéed greens and reserved feta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut flatbreads into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.47 kcal",
+    "carbohydrateContent": "63.85 g",
+    "cholesterolContent": "90.57 mg",
+    "fatContent": "36.36 g",
+    "fiberContent": "4.49 g",
+    "proteinContent": "27.71 g",
+    "saturatedFatContent": "18.44 g",
+    "sodiumContent": "1033.05 mg",
+    "sugarContent": "8.19 g",
+    "transFatContent": "1.13 g",
+    "unsaturatedFatContent": "2.44 g"
+  }
+}

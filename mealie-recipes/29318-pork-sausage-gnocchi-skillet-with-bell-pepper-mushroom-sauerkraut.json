@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Sausage-Gnocchi Skillet with Bell Pepper, Mushroom & Sauerkraut",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-sausage-gnocchi-skillet-bell-pepper-mushroom-sauerkraut/29318",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3303/presentation_d875c6f2-0eb6-4d96-985b-f07a360b4875.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 (16 oz) pkgs potato gnocchi",
+    "1 tsp salt",
+    "1 red bell pepper",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "4 pork sausages",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ⅓ cups sauerkraut"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and slice onion crosswise into thin half-moons. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add gnocchi and salt. Cook, stirring occasionally, until gnocchi begins to float to the surface, about 3 minutes. Drain in a colander and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the gnocchi are cooking, wash, dry, trim, and seed bell pepper; medium dice. Add bell pepper and mushrooms to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, slice sausages crosswise into 1-inch thick rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, sausage, salt, and pepper; cook, stirring occasionally, until veggies soften and sausage is cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain sauerkraut in a colander to remove excess liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies and sausage are done, add cooked gnocchi and sauerkraut to the skillet; stir to combine. Continue to cook, stirring occasionally, until gnocchi are warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi, sausage, and veggies between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.17 kcal",
+    "carbohydrateContent": "48.88 g",
+    "cholesterolContent": "113.74 mg",
+    "fatContent": "45.09 g",
+    "fiberContent": "6.13 g",
+    "proteinContent": "27.59 g",
+    "saturatedFatContent": "17.84 g",
+    "sodiumContent": "1682.1 mg",
+    "sugarContent": "7.69 g",
+    "transFatContent": "0.67 g",
+    "unsaturatedFatContent": "4.8 g"
+  }
+}

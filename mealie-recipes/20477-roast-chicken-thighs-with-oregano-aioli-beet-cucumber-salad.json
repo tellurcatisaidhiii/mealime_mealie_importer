@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roast Chicken Thighs with Oregano Aioli & Beet-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roast-chicken-thighs-oregano-aioli-beet-cucumber-salad/20477",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2332/presentation_0c1d7aee-ea68-4ef2-8a4e-41c364ac2bc9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium beets",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 cloves garlic",
+    "½ cup mayonnaise",
+    "2 tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "½ tsp oregano, dried",
+    "⅛ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice beets; place in a medium saucepan and cover with hot water (from the tap). Cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a small bowl along with mayo and spices. Stir to combine the aioli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, reduce to a simmer and cook until beets are fork-tender, 12-14 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beets are cooking, pat chicken dry with paper towels and transfer to a baking sheet pan. Remove half of the aioli and divide between the chicken, spreading evenly over each thigh; season with salt and pepper. (Reserve remaining aioli for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until chicken is cooked through, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, and spices in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beets are done, drain and run under cold water to cool; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add beets and feta to the bowl with the dressing; stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates; top chicken with reserved aioli. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Vibrant beet salad perfectly compliments roasted chicken thighs in this future classic",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.83 kcal",
+    "carbohydrateContent": "14.57 g",
+    "cholesterolContent": "256.6 mg",
+    "fatContent": "45.23 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "51.38 g",
+    "saturatedFatContent": "11.37 g",
+    "sodiumContent": "611.75 mg",
+    "sugarContent": "8.64 g",
+    "transFatContent": "0.47 g",
+    "unsaturatedFatContent": "15.98 g"
+  }
+}

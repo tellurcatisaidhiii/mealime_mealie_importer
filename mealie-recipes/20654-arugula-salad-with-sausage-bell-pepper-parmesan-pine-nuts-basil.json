@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Arugula Salad with Sausage, Bell Pepper, Parmesan, Pine Nuts & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/arugula-salad-sausage-bell-pepper-parmesan-pine-nuts-basil/20654",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2377/presentation_53e77f84-1a89-4132-992d-ba31b00c4fcd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 small pkg fresh basil",
+    "2 red bell peppers",
+    "1 English cucumber",
+    "2 (5 oz) pkgs baby arugula",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "1 tsp oregano, dried",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork sausages",
+    "4 tsp extra virgin olive oil",
+    "8 sun-dried tomatoes, oil-packed",
+    "2 oz Parmesan cheese",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, vinegar, and spices to the bowl with the basil; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, slice the sausages crosswise into ½-inch thick rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add sausage and cook, turning occasionally, until golden brown and crispy, 5-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, trim, seed, and slice bell peppers lengthwise into thin strips. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice sun-dried tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and pine nuts to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and top with crispy sausage. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.43 kcal",
+    "carbohydrateContent": "12.64 g",
+    "cholesterolContent": "86.08 mg",
+    "fatContent": "48.29 g",
+    "fiberContent": "4.2 g",
+    "proteinContent": "27.45 g",
+    "saturatedFatContent": "12.87 g",
+    "sodiumContent": "722.66 mg",
+    "sugarContent": "6.5 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "8 g"
+  }
+}

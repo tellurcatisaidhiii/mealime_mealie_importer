@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Black Bean, Kale & Bell Pepper Stuffed Acorn Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-black-bean-kale-bell-pepper-stuffed-acorn-squash/28028",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3149/presentation_02b77b58-ed68-45c0-a7c0-55061a8a17df.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 acorn squash",
+    "1 bunch kale",
+    "2 red bell peppers",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 (15 oz) cans black beans",
+    "⅔ (8 oz) block cream cheese",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tsp chili powder",
+    "1 tsp coriander, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup panko bread crumbs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve each acorn squash lengthwise, trim ends, then scoop out the seeds. Rub the inside of the squash with oil, then season with salt and pepper; arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add kale, bell pepper, and garlic to the skillet in handfuls, waiting for kale to wilt slightly before adding the next handful. Cook, stirring often, until the veggies are tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add beans, cream cheese, broth, and spices to the skillet; stir until cheese is melted and combined. Bring to a simmer and continue to cook, stirring occasionally, until sauce thickens, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide squash halves between plates, stuff with filling, and sprinkle with bread crumbs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "585.48 kcal",
+    "carbohydrateContent": "79.69 g",
+    "cholesterolContent": "38.21 mg",
+    "fatContent": "24.57 g",
+    "fiberContent": "25.98 g",
+    "proteinContent": "19.36 g",
+    "saturatedFatContent": "9.35 g",
+    "sodiumContent": "690.85 mg",
+    "sugarContent": "8.06 g",
+    "transFatContent": "0.47 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

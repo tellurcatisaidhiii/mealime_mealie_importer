@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Pork Chops with Maple-Roasted Acorn Squash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-pork-chops-maple-roasted-acorn-squash/3097",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/458/presentation_490046c7-ec13-4f4e-805a-6acdaa72154b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 acorn squash",
+    "2 tbsp extra virgin olive oil",
+    "4 tbsp pure maple syrup",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 pork chops, bone-in",
+    "2 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the center position. Place a baking sheet in the oven to warm up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and halve the squash lengthwise; trim off the ends, then scoop out the seeds and cut the halves crosswise into ¼-inch-thick slices. Remove the baking sheet from the oven and transfer the squash to it."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the squash with olive oil and maple syrup and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the squash in the oven and bake until it is tender, 18 to 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat dry the pork chops with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the skillet and sear until they develop a nice crust, 1 to 2 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 4 to 6 minutes. Cook the pork in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the squash slices and pork chop on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.56 kcal",
+    "carbohydrateContent": "44.99 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "36.09 g",
+    "fiberContent": "9.63 g",
+    "proteinContent": "43.24 g",
+    "saturatedFatContent": "11.65 g",
+    "sodiumContent": "124.95 mg",
+    "sugarContent": "14.67 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "2.91 g"
+  }
+}

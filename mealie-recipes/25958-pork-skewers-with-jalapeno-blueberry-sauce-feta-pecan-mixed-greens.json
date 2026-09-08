@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Skewers with Jalapeño Blueberry Sauce & Feta-Pecan Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-skewers-jalapeno-blueberry-sauce-feta-pecan-mixed-greens/25958",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2924/presentation_58abb6cb-24ed-4c91-b483-77d3b4b60d2a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 jalapeño pepper",
+    "2 (6 oz) pkgs blueberries",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 tbsp pure maple syrup",
+    "2 tbsp apple cider vinegar",
+    "2 tbsp ketchup",
+    "1 tsp Worcestershire sauce",
+    "¼ tsp salt",
+    "4 pork chops, boneless",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ tsp paprika",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "2 tsp Dijon mustard",
+    "1 cup frozen corn",
+    "¼ cup pecan halves",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon to reduce spice level. Mince and place in a medium saucepan. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add blueberries to the pan with the jalapeño along with maple syrup, vinegar, ketchup, Worcestershire, and salt. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set pan over high heat and bring to a boil. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until saucy and thickened, 6-8 minutes. Remove from heat and allow to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the pork dry with paper towels and cut into 1-inch cubes. Place in a medium bowl along with oil and spices; stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread pork onto skewers and place on a plate. Alternatively, you can cook the pork pieces directly on the grill pan without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor skillet, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add the skewers and grill, turning occasionally, until pork is cooked through, about 8 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince shallot. Place in a clean medium bowl along with oil, vinegar, Dijon, salt, and pepper; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place corn in the colander and rinse under hot water (from the tap) to defrost. Add to the bowl with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans. Add to the bowl along with mixed greens and feta. Gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skewers and salad between plates. Top skewers with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.98 kcal",
+    "carbohydrateContent": "34.61 g",
+    "cholesterolContent": "110.69 mg",
+    "fatContent": "44.55 g",
+    "fiberContent": "4.98 g",
+    "proteinContent": "38.21 g",
+    "saturatedFatContent": "13.07 g",
+    "sodiumContent": "478.52 mg",
+    "sugarContent": "19.77 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "6.4 g"
+  }
+}

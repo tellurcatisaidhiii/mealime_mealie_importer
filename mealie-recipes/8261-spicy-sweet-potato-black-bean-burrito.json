@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Sweet Potato & Black Bean Burrito",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-sweet-potato-black-bean-burrito/8261",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/906/presentation_5982a55c-7dd5-4e2a-b9bd-6f11dbad6bcc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 lb sweet potato",
+    "1 small bunch cilantro",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (15 oz) can black beans",
+    "½ (8 oz) block cheddar cheese",
+    "½ cup plain Greek yogurt",
+    "1 tbsp chili powder",
+    "1 ½ tsp salt",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp cumin",
+    "½ tsp cayenne pepper",
+    "4 large flour tortillas",
+    "4 tsp extra virgin olive oil",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat. Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions and bell peppers to the pot; cook, stirring frequently, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice sweet potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sweet potatoes and broth to the pot and bring to a boil; reduce heat and simmer, 10-12 minutes, until potatoes are fork-tender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheddar. Shave cilantro leaves off the stems; discard stems and mince leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once potatoes are tender, drain vegetables; return them to the pot and place on low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, cheddar, cilantro, yogurt, and spices to the pot. Stir to combine and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay tortillas on a flat surface. Divide vegetable mixture evenly and place in the middle of each tortilla. Fold in sides of the tortilla and roll tightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium-high heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay burritos seam side down and cook for 2-3 minutes on each side, until golden brown and crispy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove burritos from heat, cut in half, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Wraps",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.23 kcal",
+    "carbohydrateContent": "84.5 g",
+    "cholesterolContent": "30.47 mg",
+    "fatContent": "27.93 g",
+    "fiberContent": "14.75 g",
+    "proteinContent": "28.73 g",
+    "saturatedFatContent": "8.74 g",
+    "sodiumContent": "1019.24 mg",
+    "sugarContent": "13.14 g",
+    "transFatContent": "1.16 g",
+    "unsaturatedFatContent": "3.39 g"
+  }
+}

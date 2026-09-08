@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sautéed Vegetable & Black Bean Tacos Boats with Tangy Tomato Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sauteed-vegetable-black-bean-tacos-boats-tangy-tomato-guacamole/7262",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/835/presentation_46758c51-15da-402d-8e95-2f1321160a04.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "4 tomatoes",
+    "2 limes",
+    "1 head romaine lettuce",
+    "2 avocados",
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ (8 oz) block mozzarella cheese",
+    "2 cups frozen corn",
+    "2 (8 oz) cans tomato sauce",
+    "2 tsp chili powder",
+    "2 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp salt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and medium dice the bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion, bell pepper, and garlic to the skillet; cook, stirring occasionally, until softened, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, corn, tomato sauce, and spices to the skillet, stirring to combine. Reduce heat to low and simmer for 15 minutes, stirring occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocadoes. Slice while still in the skin, then scoop out into a medium bowl; mash slightly with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice the tomatoes; place in the bowl with the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl, add salt, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate whole leaves from the head of romaine to use as taco shells."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange romaine leaves on plates and fill with seasoned beans and veggies. Top with guacamole and cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "Stuffed Vegetables",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "663.36 kcal",
+    "carbohydrateContent": "82.16 g",
+    "cholesterolContent": "22.42 mg",
+    "fatContent": "30.89 g",
+    "fiberContent": "30.41 g",
+    "proteinContent": "26.79 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "721.08 mg",
+    "sugarContent": "15.27 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "4.33 g"
+  }
+}

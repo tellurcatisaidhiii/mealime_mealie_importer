@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu & Eggplant Stir Fry with Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-eggplant-stir-fry-basmati-rice/4154",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/610/presentation_0720d77d-676e-47c5-b41b-fab55703bece.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "2 cups water",
+    "2 eggplants",
+    "1 small bunch fresh basil",
+    "4 cloves garlic",
+    "2 (12 oz) pkg extra firm tofu",
+    "1 tbsp virgin coconut oil",
+    "4 tbsp water",
+    "4 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tsp honey",
+    "1 tsp toasted sesame oil",
+    "2 tsp cornstarch",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt and add water; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and roughly chop the leaves. Transfer to a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, drain and large dice the tofu (cut into ¾-inch cubes); place the cubes on paper towels or a clean towel and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tofu to the skillet and cook, stirring occasionally, until golden brown, 8 to 10 minutes. Once done, transfer the tofu to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tofu cooks, trim off and discard the ends of the eggplants; large dice the eggplants (cut into ¾-inch cubes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the tofu has been transferred, add more coconut oil to the skillet followed by the garlic. Cook the garlic until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the eggplants to the skillet; cook, stirring occasionally, until the eggplant is tender, 6 to 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine and whisk together water, soy sauce, rice vinegar, honey, sesame oil, cornstarch, and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the tofu and about ¾ of the basil (save the rest for garnishing) to the skillet, then pour in the sauce; stir until the tofu and eggplant are thoroughly coated in the sauce the sauce has thickened, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice between plates or bowls, top with the stir fry, and garnish with the remaining basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "494.04 kcal",
+    "carbohydrateContent": "62.94 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "18.86 g",
+    "fiberContent": "11.38 g",
+    "proteinContent": "24.82 g",
+    "saturatedFatContent": "7.18 g",
+    "sodiumContent": "24.06 mg",
+    "sugarContent": "10.66 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "1.91 g"
+  }
+}

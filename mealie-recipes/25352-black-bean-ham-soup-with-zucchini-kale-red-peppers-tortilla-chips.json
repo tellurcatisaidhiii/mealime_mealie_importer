@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean-Ham Soup with Zucchini, Kale, Red Peppers & Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-ham-soup-zucchini-kale-red-peppers-tortilla-chips/25352",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2868/presentation_22ed3d9d-aca7-4ff8-9401-cac811fa118c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "1 (12 oz) jar roasted red bell peppers",
+    "16 oz ham steak, boneless",
+    "4 tsp extra virgin olive oil",
+    "4 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans black beans",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice zucchini. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop roasted peppers. Add to the bowl with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice ham. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies, ham, and spices; cook, stirring occasionally, until veggies start to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add beans and broth to the pot; stir to combine the soup and bring to a boil. Once boiling, reduce heat to low and simmer until veggies and beans are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the pot in handfuls, waiting for the kale to wilt slightly before adding the next handful. Continue to cook, stirring occasionally, until kale is tender, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with tortilla chips and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "636.56 kcal",
+    "carbohydrateContent": "71.39 g",
+    "cholesterolContent": "51.03 mg",
+    "fatContent": "20.08 g",
+    "fiberContent": "18.11 g",
+    "proteinContent": "46.21 g",
+    "saturatedFatContent": "4 g",
+    "sodiumContent": "2415.57 mg",
+    "sugarContent": "6.78 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "5.03 g"
+  }
+}

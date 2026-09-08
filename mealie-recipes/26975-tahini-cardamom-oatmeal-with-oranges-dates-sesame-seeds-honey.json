@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tahini-Cardamom Oatmeal with Oranges, Dates, Sesame Seeds & Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tahini-cardamom-oatmeal-oranges-dates-sesame-seeds-honey/26975",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3042/presentation_09e24fdf-00c2-40df-81ef-9059618e95a6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "28 fl oz (3 ½ cups) water",
+    "⅛ tsp salt",
+    "2 cup oats, quick cooking",
+    "2 tsp honey",
+    "¼ tsp cardamom, ground",
+    "2 oranges",
+    "⅔ cup medjool dates, pitted",
+    "2 tbsp tahini",
+    "2 tsp sesame seeds",
+    "4 tsp honey"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place water and salt in a medium saucepan, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, stir in oats, honey, and cardamom. Cover and let simmer, on low, 3-5 minutes, or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and peel oranges; separate into segments and roughly chop the flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop dates."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the oatmeal is done, add tahini to the saucepan and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oatmeal between bowls; top with oranges, dates, and sesame seeds. Drizzle with honey and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Jazz up your breakfast with this exotic twist on a classic bowl of oatmeal",
+  "recipeCategory": "Breakfast",
+  "recipeCuisine": "Middle Eastern",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "366.55 kcal",
+    "carbohydrateContent": "71.21 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "7.84 g",
+    "fiberContent": "8.9 g",
+    "proteinContent": "8.25 g",
+    "saturatedFatContent": "1.18 g",
+    "sodiumContent": "21.06 mg",
+    "sugarContent": "37.68 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

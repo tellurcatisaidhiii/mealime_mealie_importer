@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fettuccine Alfredo with Crispy Smoked Salmon & Honey-Mustard Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fettuccine-alfredo-crispy-smoked-salmon-honey-mustard-arugula/25019",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2808/presentation_fe6718c9-d5db-44cc-9908-7a42033e4c3f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "10 oz fettuccine pasta",
+    "1 tsp salt",
+    "2 (4 oz) pkgs smoked salmon",
+    "2 tbsp butter, unsalted",
+    "1 ½ cups frozen peas",
+    "1 (16 oz) jar Alfredo sauce",
+    "1 (5 oz) pkg baby arugula",
+    "¼ cup honey mustard dressing",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add pasta and salt, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, tear smoked salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add salmon and cook, stirring often, until crispy, about 4 minutes. Use a slotted spoon to transfer to a paper towel-lined plate and set aside. (Reserve skillet with cooking juices for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium heat. Add peas and cook, stirring often, until tender, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Alfredo sauce to the skillet with the peas. Bring to a simmer, stirring occasionally, then remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the arugula (skip this step if it came pre-washed). Place in a medium bowl along with dressing and additional salt; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and add to the skillet with the sauce; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and arugula between plates; top pasta with crispy salmon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "667.62 kcal",
+    "carbohydrateContent": "66.28 g",
+    "cholesterolContent": "85.07 mg",
+    "fatContent": "33.13 g",
+    "fiberContent": "5.16 g",
+    "proteinContent": "25.99 g",
+    "saturatedFatContent": "16.04 g",
+    "sodiumContent": "1910.53 mg",
+    "sugarContent": "8.54 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "5.57 g"
+  }
+}

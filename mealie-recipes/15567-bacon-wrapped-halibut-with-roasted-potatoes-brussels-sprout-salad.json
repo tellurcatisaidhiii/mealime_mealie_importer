@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon Wrapped Halibut with Roasted Potatoes & Brussels Sprout Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-wrapped-halibut-roasted-potatoes-brussels-sprout-salad/15567",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1818/presentation_4e3d3a06-07ef-4045-8e44-464401fdcaa2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "1 lemon",
+    "1 lb Brussels sprouts",
+    "2 tsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 ½ lb halibut fillet",
+    "½ tsp thyme, dried",
+    "8 slices bacon",
+    "2 oz Parmesan cheese",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and transfer to a baking sheet pan. Drizzle with oil and season with spices; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on lower rack of the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until potatoes are fork-tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lemon juice, along with oil, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat halibut dry with paper towels, cut into portions (if necessary), and transfer to another baking sheet. Season with spices, then wrap 2 slices of bacon around each portion; drizzle with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on upper rack of the oven and roast until the fish is almost cooked through, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice Brussels sprouts crosswise and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almonds to the bowl, toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the fish is almost cooked through, change oven setting to broil on high, and continue to cook until the bacon is crisp and fish is cooked through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide halibut, potatoes, and Brussels sprout salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This buttery soft halibut wrapped in perfectly salty bacon is absolutely scrumptious",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.33 kcal",
+    "carbohydrateContent": "32.14 g",
+    "cholesterolContent": "129.95 mg",
+    "fatContent": "38.39 g",
+    "fiberContent": "8.02 g",
+    "proteinContent": "50.86 g",
+    "saturatedFatContent": "11.55 g",
+    "sodiumContent": "534.65 mg",
+    "sugarContent": "5.21 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "5.85 g"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti al Limone (Lemon Pasta) with Basil & Garlic-Roasted Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-al-limone-lemon-pasta-basil-garlic-roasted-veggies/16263",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1911/presentation_948a82a6-0aa2-4569-bffd-b524140bea56.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "2 crowns broccoli",
+    "1 bunch kale",
+    "1 lemon",
+    "1 small pkg fresh basil",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 fl oz (½ cup) heavy whipping cream",
+    "¼ tsp crushed red pepper",
+    "2 oz Parmesan cheese",
+    "⅛ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve ½-cup cooking water before draining and set aside.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place in a medium bowl along with oil, salt, and pepper; stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Transfer to a large baking sheet pan, drizzle with half of the garlic oil (reserving the rest for the kale), toss to coat, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast broccoli while you prepare the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces, add to the bowl with reserved garlic oil, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven, add seasoned kale, and toss to combine with the broccoli. Return baking sheet to the oven and continue to roast until veggies are tender-crisp, 8-10 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are roasting, zest and juice lemon into a small bowl. Add cream, oil, salt, and crushed red pepper; whisk to combine the lemon cream."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan, add to the bowl with the lemon cream, and stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return drained pasta to the pot and place over medium heat. Stir in the Parmesan-lemon cream and reserved pasta water; cook, stirring gently, until cheese has melted and sauce has thickened slightly, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir basil into the pasta."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta and veggies between plates or bowls. Top pasta with additional crushed red pepper and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh, light, and simple. The perfect way to end your day.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "600.73 kcal",
+    "carbohydrateContent": "66.05 g",
+    "cholesterolContent": "50.4 mg",
+    "fatContent": "30.15 g",
+    "fiberContent": "5.57 g",
+    "proteinContent": "19.12 g",
+    "saturatedFatContent": "11.35 g",
+    "sodiumContent": "63.39 mg",
+    "sugarContent": "5.08 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "2.55 g"
+  }
+}

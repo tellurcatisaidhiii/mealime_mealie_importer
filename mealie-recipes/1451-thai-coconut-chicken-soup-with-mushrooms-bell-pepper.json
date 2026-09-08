@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Coconut Chicken Soup with Mushrooms & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-coconut-chicken-soup-mushrooms-bell-pepper/1451",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/46/presentation_90c9fcb3-599f-4136-87fa-431572d0061b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ lb white mushrooms",
+    "2 orange bell peppers",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "2 limes",
+    "1 lb chicken breasts, boneless skinless",
+    "about 2 tbsp virgin coconut oil",
+    "1 tbsp virgin coconut oil",
+    "1 lime",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "4 tsp fish sauce",
+    "2 tsp honey",
+    "4 slices whole grain bread",
+    "1 small bunch cilantro",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mushrooms and bell peppers. Thinly slice mushrooms. Seed and small dice peppers. Transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. Grate 2 tsp of lime zest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add chicken and, stirring frequently, cook until cooked through, 3-4 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return saucepan to stove. Add more oil, garlic and ginger. Stir until fragrant, 15-30 seconds. Add mushrooms, bell pepper, lime zest and juice. Stirring frequently, cook until vegetables are tender, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, coconut milk, fish sauce, honey, and chicken. Simmer for about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Cut remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, pour soup into a bowl, garnish with cilantro and squeeze lime juice, and have bread on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "576.42 kcal",
+    "carbohydrateContent": "33.36 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "35.44 g",
+    "fiberContent": "4.67 g",
+    "proteinContent": "36.95 g",
+    "saturatedFatContent": "27.65 g",
+    "sodiumContent": "260.51 mg",
+    "sugarContent": "13.8 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "1.67 g"
+  }
+}

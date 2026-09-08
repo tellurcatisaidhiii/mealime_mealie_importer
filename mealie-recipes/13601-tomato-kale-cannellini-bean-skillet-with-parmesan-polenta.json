@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tomato, Kale & Cannellini Bean Skillet with Parmesan Polenta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tomato-kale-cannellini-bean-skillet-parmesan-polenta/13601",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1593/presentation_fc9e458c-60b8-439c-9a79-f424641b9aab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 cup water",
+    "1 cup polenta (cornmeal)",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 green bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp paprika",
+    "¼ tsp crushed red pepper",
+    "1 bunch kale",
+    "4 oz Parmesan cheese",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth and water to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated into the liquid. Cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, seed, and medium dice bell peppers; add to the bowl with the onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, tomatoes, and spices to the skillet; stir to combine, and cook until heated through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Cook, stirring occasionally, until tender, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the kale cooks, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half the Parmesan, salt, and pepper to the polenta and stir to combine. If the polenta is too firm, add hot water, 1-2 tablespoons at a time, until you reach a desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta between bowls; top with veggie-bean skillet and remaining Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Comfort food that's good for the body and soul is the best kind",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "551.87 kcal",
+    "carbohydrateContent": "73.18 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "17.86 g",
+    "fiberContent": "14.99 g",
+    "proteinContent": "29.45 g",
+    "saturatedFatContent": "6.3 g",
+    "sodiumContent": "358.59 mg",
+    "sugarContent": "14.27 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "1.97 g"
+  }
+}

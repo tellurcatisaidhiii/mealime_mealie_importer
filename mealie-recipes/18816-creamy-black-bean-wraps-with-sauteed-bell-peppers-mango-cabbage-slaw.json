@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Black Bean Wraps with Sautéed Bell Peppers & Mango-Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-black-bean-wraps-sauteed-bell-peppers-mango-cabbage-slaw/18816",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2189/presentation_5fc62275-177d-4bbc-84af-0e1c47c8f476.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "2 limes",
+    "1 jalapeño pepper",
+    "1 mango",
+    "1 small head red cabbage",
+    "2 red bell peppers",
+    "1 shallot",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp cumin, ground",
+    "2 tsp extra virgin olive oil",
+    "2 (15 oz) cans black beans",
+    "2 cloves garlic",
+    "1 cup water",
+    "½ cup pumpkin seeds",
+    "2 tsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp coriander, ground",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Place half in a large bowl and half in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the cilantro; juice remaining lime into the blender and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the cilantro. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl along with oil, salt, and cumin; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mango and slice flesh away from the pit, starting with the flat sides; medium dice and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the cabbage lengthwise, then cut out and discard the core; slice crosswise into thin (shred-like) strips and add to the bowl. Stir to combine the slaw and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim, seed, and thinly slice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add bell pepper and salt. Cook, stirring occasionally, until softened, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans; add to the blender with the cilantro and lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic; add to the blender along with water, pumpkin seeds, and spices. Blend on high until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and spread each with an even layer of black bean spread. Top with bell peppers and a small portion of slaw (reserving the rest for serving); roll tightly to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut wraps in half and divide between plates; serve with remaining slaw on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Red cabbage in a wrap? Trust us, you'll want to make it your new go-to after trying this!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.54 kcal",
+    "carbohydrateContent": "99.87 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.35 g",
+    "fiberContent": "23.23 g",
+    "proteinContent": "24.47 g",
+    "saturatedFatContent": "3.53 g",
+    "sodiumContent": "979.42 mg",
+    "sugarContent": "24.21 g",
+    "transFatContent": "0.77 g",
+    "unsaturatedFatContent": "5.55 g"
+  }
+}

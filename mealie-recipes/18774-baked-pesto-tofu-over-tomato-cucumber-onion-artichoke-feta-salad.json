@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Pesto Tofu over Tomato, Cucumber, Onion, Artichoke & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-pesto-tofu-over-tomato-cucumber-onion-artichoke-feta-salad/18774",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2186/presentation_01964f85-6fa7-4e42-9400-4a08dd32f522.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (12 oz) pkg extra firm tofu",
+    "2 pints grape tomatoes",
+    "1 English cucumber",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "½ tsp salt",
+    "½ cup basil pesto",
+    "1 cup panko bread crumbs",
+    "1 medium red onion",
+    "⅓ cup French vinaigrette",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on another baking sheet. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu and place in a large bowl. Sprinkle with salt, drizzle with pesto, and gently stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle bread crumbs over the tofu and stir once more to coat. Transfer tofu to the baking sheet and spread out in a single layer. (Wipe the bowl clean with paper towels and set aside for the salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until tofu is golden brown, 18-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and thinly slice onion. Place in the reserved bowl, along with vinaigrette, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add mixed greens and feta to the bowl with the other veggies; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with tofu and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Mediterranean inspired flavors never seem to let us down",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.91 kcal",
+    "carbohydrateContent": "37.65 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "42.21 g",
+    "fiberContent": "9.37 g",
+    "proteinContent": "30.57 g",
+    "saturatedFatContent": "8.77 g",
+    "sodiumContent": "965.09 mg",
+    "sugarContent": "12.25 g",
+    "transFatContent": "0.44 g",
+    "unsaturatedFatContent": "4 g"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kale Salad with Chicken, Apple, Dates, Pumpkin Seeds & Crispy Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kale-salad-chicken-apple-dates-pumpkin-seeds-crispy-parmesan/23087",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2591/presentation_90ce845c-3773-4999-aeac-e3f211972d12.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 shallot",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp apple cider vinegar",
+    "2 tbsp mayonnaise",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 bunches kale",
+    "3 oz Parmesan cheese",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "2 Granny Smith apples",
+    "¼ cup medjool dates, pitted",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a large baking sheet pan with parchment paper and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot and garlic. Place both in a large bowl along with oil, vinegar, mayo, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale. Fold leaves in half lengthwise and slice off the stems; finely chop leaves. Add to the bowl with the dressing. Using your hands, massage kale with the dressing until wilted, 1-2 minutes. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Divide into 2 piles and place on the baking sheet several inches apart from each other. Spread each pile out into a 6-inch circle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until Parmesan is lightly browned and crisp, 5-7 minutes. (Watch carefully as the Parmesan can burn quickly.) Remove from the oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry apples; using a clean cutting board, quarter, core, and thinly slice. Add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop dates and add to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Break the crispy Parmesan into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls and top with sliced chicken, pumpkin seeds, and crispy Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This kale salad gets jazzed up with the addition of crispy Parm, sweet dates & crunchy green apple",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "687.38 kcal",
+    "carbohydrateContent": "35.04 g",
+    "cholesterolContent": "143.2 mg",
+    "fatContent": "38.51 g",
+    "fiberContent": "5.96 g",
+    "proteinContent": "53.82 g",
+    "saturatedFatContent": "8.77 g",
+    "sodiumContent": "132.61 mg",
+    "sugarContent": "19.77 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "8.89 g"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Fish Tacos with Spicy Avocado, Grape & Cilantro Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-fish-tacos-spicy-avocado-grape-cilantro-salsa/13661",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1597/presentation_3a8b6010-bbb5-4dc9-a7ab-eedb0daa020c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 limes",
+    "2 jalapeño peppers",
+    "½ lb red grapes",
+    "1 small bunch cilantro",
+    "2 avocados",
+    "1 tsp honey",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "2 shallots",
+    "4 tsp extra virgin olive oil",
+    "1 tsp chili powder",
+    "½ tsp cumin, ground",
+    "½ tsp coriander, ground",
+    "½ tsp onion powder",
+    "1 ½ lb tilapia fillet",
+    "2 tsp extra virgin olive oil",
+    "12 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a medium bowl. Add honey and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl with the dressing. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallots. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice grapes and add to the bowl. Stir to combine, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil and spices in a large bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, place tilapia in the bowl with the spice paste and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add the tilapia and grill until the flesh is opaque and flakey, 3-4 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the grapes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon. Add to the bowl and stir to combine the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in the grill pan, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a fork to break the tilapia into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates; fill with grilled tilapia and salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Everything we love about a taco- fresh, juicy, and loaded with flavor",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "616.15 kcal",
+    "carbohydrateContent": "59.41 g",
+    "cholesterolContent": "85.05 mg",
+    "fatContent": "26.99 g",
+    "fiberContent": "13.63 g",
+    "proteinContent": "41.95 g",
+    "saturatedFatContent": "4.48 g",
+    "sodiumContent": "142.41 mg",
+    "sugarContent": "13.6 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.31 g"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Black Pepper Steak with Creamy Mushroom-Spinach Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-black-pepper-steak-creamy-mushroom-spinach-saute/24869",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2792/presentation_e37ff7ec-b450-455a-b0c8-a7831ac77673.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "4 tsp butter, unsalted",
+    "1 (16oz) bag frozen chopped spinach",
+    "2 shallots",
+    "2 tsp butter, unsalted",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer steak to a clean plate, loosely cover with aluminum foil, and set aside to rest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place spinach in a colander and rinse under hot, running water (from the tap) to defrost; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, wipe the skillet clean with paper towels. Return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more butter and swirl to coat the bottom. Add shallot and mushrooms; cook, stirring occasionally, until mushrooms soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach, cream, and spices to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to low and cook until spinach is warmed through and sauce thickens slightly, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and creamy veggie sauté between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Pour yourself a glass of red and enjoy a perfectly seared steak served with a creamy spinach and mushroom side",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.75 kcal",
+    "carbohydrateContent": "14.23 g",
+    "cholesterolContent": "200.75 mg",
+    "fatContent": "51.99 g",
+    "fiberContent": "6.04 g",
+    "proteinContent": "45.84 g",
+    "saturatedFatContent": "27.32 g",
+    "sodiumContent": "217.21 mg",
+    "sugarContent": "5.62 g",
+    "transFatContent": "2.38 g",
+    "unsaturatedFatContent": "2.79 g"
+  }
+}

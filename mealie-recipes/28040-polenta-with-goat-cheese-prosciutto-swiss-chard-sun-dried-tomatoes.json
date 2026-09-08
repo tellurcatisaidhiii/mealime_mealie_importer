@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Polenta with Goat Cheese, Prosciutto, Swiss Chard & Sun-Dried Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/polenta-goat-cheese-prosciutto-swiss-chard-sun-dried-tomatoes/28040",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3150/presentation_2227bc44-212b-4add-804b-ac455a0f4035.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 ½ cups polenta (cornmeal)",
+    "½ tsp salt",
+    "2 bunches Swiss chard",
+    "4 cloves garlic",
+    "8 slices prosciutto",
+    "2 tbsp butter, unsalted",
+    "¼ tsp black pepper",
+    "12 sun-dried tomatoes, oil-packed",
+    "1 small pkg fresh basil",
+    "2 (4 oz) logs goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated; add salt. Cover and cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry chard; fold leaves in half lengthwise and slice off the stems. Cut leaves into bite-sized pieces and thinly slice the stems, keeping them separate. Place leaves in a medium bowl and stems in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice garlic. Add to the bowl with the stems and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, working in batches if necessary, add prosciutto and cook until crispy, about 1 minute per side. Remove to a plate and set aside. (Reserve skillet for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add butter, and swirl to coat the bottom. Add chard stems, garlic, salt, and pepper to the skillet; cook, stirring occasionally, until softened, about 3 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop sun-dried tomatoes. Add to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chard leaves to the skillet in handfuls, waiting for the leaves to wilt slightly before adding the next handful. Cook, stirring occasionally, until warmed through and tender, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise, and thinly slice into ribbons. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl with the basil and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is done, add butter, pepper, and half of both the basil and goat cheese to the pan, then stir to combine (reserve remaining basil and goat cheese for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta and Swiss chard sauté between bowls. Crumble prosciutto over top, then sprinkle with reserved basil and goat cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "599.59 kcal",
+    "carbohydrateContent": "51.66 g",
+    "cholesterolContent": "76.81 mg",
+    "fatContent": "31.8 g",
+    "fiberContent": "5.28 g",
+    "proteinContent": "32.27 g",
+    "saturatedFatContent": "18.13 g",
+    "sodiumContent": "1232.19 mg",
+    "sugarContent": "5.41 g",
+    "transFatContent": "0.95 g",
+    "unsaturatedFatContent": "1.91 g"
+  }
+}

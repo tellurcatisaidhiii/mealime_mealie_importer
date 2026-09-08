@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cottage Cheese Flatbread with Bell Pepper, Tomato, Basil & Hot Honey",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cottage-cheese-flatbread-bell-pepper-tomato-basil-hot-honey/29828",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3345/presentation_ea987ba3-ceff-42a3-88d3-1beec8c1ec5a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 flatbreads or naan",
+    "2 cups cottage cheese",
+    "⅛ tsp salt",
+    "3 tbsp honey",
+    "2 tsp hot sauce",
+    "2 tsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim, seed, and slice bell peppers lengthwise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, tomatoes, and salt. Cook, stirring occasionally, until tender and starting to brown, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, arrange flatbreads on a large baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until slightly crispy, about 8 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the flatbreads are baking, place cottage cheese in a strainer to remove excess liquid. Transfer to a small bowl, season with salt, and stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place honey, hot sauce, and salt in another small bowl. Whisk to combine the hot honey and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add vinegar to the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add half to the skillet with the veggies and stir to combine. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the cottage cheese over each flatbread, then top with veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut flatbreads into wedges and divide between plates. Drizzle with hot honey and top with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "645.01 kcal",
+    "carbohydrateContent": "77.56 g",
+    "cholesterolContent": "56.53 mg",
+    "fatContent": "26.63 g",
+    "fiberContent": "4.28 g",
+    "proteinContent": "24.77 g",
+    "saturatedFatContent": "11.54 g",
+    "sodiumContent": "860.31 mg",
+    "sugarContent": "23.5 g",
+    "transFatContent": "0.52 g",
+    "unsaturatedFatContent": "1.98 g"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fish Tacos with Mango-Jalapeño Salsa & Lime Crema",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fish-tacos-mango-jalapeno-salsa-lime-crema/3713",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/502/presentation_2ed35efe-9233-4049-9f8a-e0fceb1fdcfe.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 mangoes",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "1 tbsp extra virgin olive oil",
+    "1 ½ lb sole fillets",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup plain Greek yogurt",
+    "16 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes, then slice off the flesh from the pit, starting with the flatter sides; discard the pit and small dice the flesh (cut into ¼-inch cubes). Transfer to a medium bowl (that will hold the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the sole fillets dry with paper towels and place on a plate. Season with chili powder, cumin, salt, and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the fish fillets and cook until opaque throughout, 2 to 3 minutes per side. Once done, transfer to a plate. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the fish cooks, using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes; add ½ of the juice to the salsa and the other ½ to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt to the bowl of lime juice and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the tortillas on a small plate and cover with a damp paper towel; microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Flake the fish with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the fish among the tortillas, top with the salsa, and drizzle with the crema. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.83 kcal",
+    "carbohydrateContent": "100.73 g",
+    "cholesterolContent": "78.07 mg",
+    "fatContent": "11.18 g",
+    "fiberContent": "13.13 g",
+    "proteinContent": "33.57 g",
+    "saturatedFatContent": "2.05 g",
+    "sodiumContent": "573.9 mg",
+    "sugarContent": "49.8 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.7 g"
+  }
+}

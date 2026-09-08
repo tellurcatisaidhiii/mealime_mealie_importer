@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Chicken with Zucchini Noodles & Creamy Lemon-Dill Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-chicken-zucchini-noodles-creamy-lemon-dill-spinach/18594",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2174/presentation_eab505a7-58bd-4985-b2ef-9d19a46c96eb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 medium zucchini squash",
+    "1 (5 oz) pkg baby spinach",
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "2 tbsp butter, unsalted",
+    "½ tsp salt",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "4 tsp butter, unsalted",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "8 fl oz (1 cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and use a julienne (or regular) peeler to make noodles; transfer to a large baking sheet pan and spread out in an even layer. Cut butter into small pieces and sprinkle over top; season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated), and roast, tossing halfway through, until zucchini is tender, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add chicken and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove chicken to a plate, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, roughly chop spinach; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the spinach and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add more butter, and swirl to coat the bottom; add garlic and cook, stirring constantly, until fragrant, about 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth and cream to the skillet; stir to combine the sauce and bring to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until thickened, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce has thickened, add spinach and dill in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Juice lemon into the skillet and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini noodles, spinach, and chicken between plates. Spoon sauce over chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.66 kcal",
+    "carbohydrateContent": "15.6 g",
+    "cholesterolContent": "246.94 mg",
+    "fatContent": "43.99 g",
+    "fiberContent": "4.01 g",
+    "proteinContent": "47.13 g",
+    "saturatedFatContent": "25.03 g",
+    "sodiumContent": "195.76 mg",
+    "sugarContent": "9.95 g",
+    "transFatContent": "1.45 g",
+    "unsaturatedFatContent": "2.62 g"
+  }
+}

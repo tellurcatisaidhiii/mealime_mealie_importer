@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Turkey, Potato, Carrot & Celery Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-turkey-potato-carrot-celery-soup/24947",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2799/presentation_d8f5d71c-4461-4fde-a4ee-177e3c74d9ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "4 sticks celery",
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "1 medium yellow onion",
+    "1 (10 oz) bag shredded carrots",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "8 fl oz (1 cup) whole milk",
+    "1 cup shredded cheese, Mexican blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and medium dice potatoes. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice celery. Add to the bowl with the potatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add turkey, salt, and pepper; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onion. Add to the bowl with the potato and celery along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add veggies to the pot; cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth to the pot; stir to combine the soup, then bring to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until veggies are tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, add milk and cheese. Continue to cook, stirring constantly, until the cheese is melted and combined, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Heat up a bowl of this hearty soup around the campfire and get cozy!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.15 kcal",
+    "carbohydrateContent": "51.99 g",
+    "cholesterolContent": "149.88 mg",
+    "fatContent": "27.94 g",
+    "fiberContent": "8.24 g",
+    "proteinContent": "54.21 g",
+    "saturatedFatContent": "10.41 g",
+    "sodiumContent": "522.34 mg",
+    "sugarContent": "11.41 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "5.02 g"
+  }
+}

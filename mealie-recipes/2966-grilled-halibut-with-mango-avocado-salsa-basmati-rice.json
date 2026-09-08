@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Halibut with Mango-Avocado Salsa & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-halibut-mango-avocado-salsa-basmati-rice/2966",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/396/presentation_645d8cf4-b6df-4795-a3e6-e6ab2f453a91.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "½ tsp salt",
+    "2 mangoes",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 ½ lb halibut fillet",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low and cover. Cook the rice until the liquid is absorbed, 15 to 18 minutes. Once done, remove the saucepan from the heat and let it stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes and cut the flesh away from the pit, starting from the flat sides. Small dice the flesh and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; scoop out the flesh and small dice. Add to the bowl with the mango."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the jalapeños and remove the seeds; mince the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish on a plate; season with salt and pepper, then drizzle with olive oil and ½ of the lime juice (save the rest for the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish on the grill pan or skillet; cook until it is opaque in the center, 3 to 4 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add to the mango and avocado mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining lime juice to the salsa and season with salt and pepper; mix well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the rice and fish on a plate and spoon the mango-avocado salsa on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.44 kcal",
+    "carbohydrateContent": "74.13 g",
+    "cholesterolContent": "83.35 mg",
+    "fatContent": "24.85 g",
+    "fiberContent": "11.01 g",
+    "proteinContent": "38.9 g",
+    "saturatedFatContent": "3.82 g",
+    "sodiumContent": "137.66 mg",
+    "sugarContent": "24.51 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.26 g"
+  }
+}

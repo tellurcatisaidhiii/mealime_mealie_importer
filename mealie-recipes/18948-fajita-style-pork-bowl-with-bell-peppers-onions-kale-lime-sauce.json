@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fajita-Style Pork Bowl with Bell Peppers, Onions, Kale & Lime Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fajita-style-pork-bowl-bell-peppers-onions-kale-lime-sauce/18948",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2198/presentation_11f179b3-152b-4029-abf3-baa01269182c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tsp chili powder",
+    "2 tsp cumin, ground",
+    "1 tsp garlic powder",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 red bell peppers",
+    "1 bunch kale",
+    "1 lime",
+    "1 medium red onion",
+    "4 pork chops, boneless",
+    "2 tbsp extra virgin olive oil",
+    "2 (15 oz) cans black beans",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "1 cup plain Greek yogurt",
+    "2 tsp water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a small bowl and stir to combine the spice mix; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, seed, and slice bell peppers into thin strips; divide between two baking sheet pans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ¼-inch thick strips; add to the baking sheets with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels and place on a cutting board; thinly slice crosswise into bite-sized strips. Add to the baking sheets, sprinkle with ⅔ of the spice mix, then drizzle with oil; toss to combine and spread out in an even layer. (Reserve remaining spice mix for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven and roast until veggies start to soften, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Add beans to the bowl with the kale along with oil and salt; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add kale and beans to the baking sheets; toss to combine, then return to the oven and continue to bake until kale is tender and pork is cooked through, 6-7 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lime into the bowl with the remaining spice mix; add yogurt and water, then stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork, beans, and veggies between bowls; drizzle with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Craving some hearty veggies? This zesty fajita bowl has you covered",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.24 kcal",
+    "carbohydrateContent": "53.37 g",
+    "cholesterolContent": "88.61 mg",
+    "fatContent": "32.62 g",
+    "fiberContent": "18.75 g",
+    "proteinContent": "51.15 g",
+    "saturatedFatContent": "8.36 g",
+    "sodiumContent": "664.67 mg",
+    "sugarContent": "9.54 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "5.34 g"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salisbury Steak with Cauliflower Mash & Tomato-Onion Gravy",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salisbury-steak-cauliflower-mash-tomato-onion-gravy/9084",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1046/presentation_6ba283b8-6d4d-40b5-8595-e2b0c963bba3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 ½ lb lean ground beef",
+    "2 eggs",
+    "2 tbsp almond meal/flour",
+    "2 tsp onion powder",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium yellow onion",
+    "2 tbsp tomato paste",
+    "4 tsp Dijon mustard",
+    "4 tsp soy sauce",
+    "8 fl oz (1 cup) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan with about 1-inch of hot water from the tap; cover and place over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves; roughly chop into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, add cauliflower, reduce heat to medium, and cook until tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine ground beef, eggs, almond meal, and spices in a medium bowl and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Form ground beef mixture into 4 equal-sized, approximately 1-inch thick, patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the patties in the skillet and cook until they are well done, 4-5 minutes per side. Once done, transfer the patties to a clean plate and cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower is cooked, drain in a colander, transfer to a blender, and add butter, salt, and pepper; purée until smooth. Transfer to a medium bowl, cover with aluminum foil, and set aside. Reserve blender for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat. Add butter and onion; cook, stirring occasionally, until golden, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato paste, Dijon, soy sauce, and broth to the skillet. Bring to a boil and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the onion gravy into the blender and process until smooth, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower mash and Salisbury steak between plates. Top with gravy and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "647.77 kcal",
+    "carbohydrateContent": "14.7 g",
+    "cholesterolContent": "243.92 mg",
+    "fatContent": "47.92 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "40.82 g",
+    "saturatedFatContent": "21.98 g",
+    "sodiumContent": "217.41 mg",
+    "sugarContent": "5.45 g",
+    "transFatContent": "2.19 g",
+    "unsaturatedFatContent": "2.42 g"
+  }
+}

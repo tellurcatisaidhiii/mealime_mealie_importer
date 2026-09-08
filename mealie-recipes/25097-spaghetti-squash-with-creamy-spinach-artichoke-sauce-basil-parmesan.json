@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti Squash with Creamy Spinach-Artichoke Sauce, Basil & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-squash-creamy-spinach-artichoke-sauce-basil-parmesan/25097",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2816/presentation_b7499bf0-0c6c-40b2-a9ef-575a89bebd14.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 medium spaghetti squash",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (16 oz) jar Alfredo sauce",
+    "1 (16oz) bag frozen chopped spinach",
+    "1 tsp Italian seasoning",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 small pkg fresh basil",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F and place rack in the center position. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim each squash, then halve lengthwise, and scrape out the seeds. Rub the inside of the squash with oil, then season with salt and pepper. Arrange halves, cut-side down, on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash in the oven (it doesn't have to be fully heated) and roast until tender, so a knife can easily pierce through the flesh, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place Alfredo sauce, spinach, and spices in a medium saucepan. Bring to a simmer over medium-high heat, stirring occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce comes to a simmer, drain and roughly chop artichoke hearts. Add to the pan with the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add Parmesan and half of the basil to the pan, then stir to combine. Remove from heat and cover to keep warm. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the squash is done, remove from the oven and allow to cool slightly, about 5 minutes. Scrape the inside of the squash with a fork to separate into spaghetti-like strands. (Use an oven mitt or towel to hold it with your other hand.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spaghetti squash between plates or bowls; top with spinach-artichoke sauce, additional Parmesan, and reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "578.43 kcal",
+    "carbohydrateContent": "58.86 g",
+    "cholesterolContent": "72.23 mg",
+    "fatContent": "32.34 g",
+    "fiberContent": "17.06 g",
+    "proteinContent": "24 g",
+    "saturatedFatContent": "16.9 g",
+    "sodiumContent": "1495.85 mg",
+    "sugarContent": "19.6 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.81 g"
+  }
+}

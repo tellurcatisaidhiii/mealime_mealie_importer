@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Chickpea Sandwich with Sprouts, Tomato & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-chickpea-sandwich-sprouts-tomato-side-salad/28289",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3198/presentation_c2384f1c-49fd-480d-a19b-2aab300dddad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "1 head butter (Boston) lettuce",
+    "2 tomatoes",
+    "1 (3 oz) pkg alfalfa sprouts",
+    "2 cloves garlic",
+    "½ cup mayonnaise",
+    "2 tsp Dijon mustard",
+    "2 tsp oregano, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "8 sun-dried tomatoes, oil-packed",
+    "¼ cup Kalamata olives, pitted",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "¼ tsp oregano, dried",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (6 oz) jar artichoke hearts, marinated",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the lemon along with mayo, Dijon, and spices. Whisk until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; add to the bowl with the mayo dressing. Using a fork or potato masher, roughly mash chickpeas until semi-smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop sun-dried tomatoes and olives. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl, stir to combine the chickpea salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, and spices in a large bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop artichokes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces. Add to the bowl and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the chickpea salad between half of the slices and spread out in an even layer. Layer with tomato and sprouts, then close sandwiches with remaining slices of bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice sandwiches in half and divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.31 kcal",
+    "carbohydrateContent": "72.12 g",
+    "cholesterolContent": "18.27 mg",
+    "fatContent": "39.3 g",
+    "fiberContent": "17.17 g",
+    "proteinContent": "21.55 g",
+    "saturatedFatContent": "5.55 g",
+    "sodiumContent": "873.95 mg",
+    "sugarContent": "9.2 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "16.27 g"
+  }
+}

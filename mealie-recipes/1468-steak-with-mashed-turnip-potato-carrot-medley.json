@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak with Mashed Turnip, Potato & Carrot Medley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-mashed-turnip-potato-carrot-medley/1468",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/47/presentation_3abd2618-ad5a-49d8-9d15-e55a6451fa2f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "about 7 cups water",
+    "2 turnips",
+    "4 medium yellow potatoes",
+    "4 medium carrots",
+    "1 small pkg fresh basil",
+    "2 tbsp virgin coconut oil",
+    "1 ½ lb ribeye steak",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash turnips, potatoes, and carrots. Peel, large dice, and add to saucepan. Once boiling, cook until vegetables are tender, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry basil. Pick leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Season steak with salt and pepper on both sides. Place in the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain vegetables and return back to saucepan. Add broth, oil, ½ of the basil (save the rest for garnishing), salt, and pepper. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place mash on a plate, add steak slices, and sprinkle with remaining basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "751.21 kcal",
+    "carbohydrateContent": "44.44 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "48.61 g",
+    "fiberContent": "8.14 g",
+    "proteinContent": "37.49 g",
+    "saturatedFatContent": "27.03 g",
+    "sodiumContent": "221.57 mg",
+    "sugarContent": "7.76 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "2.14 g"
+  }
+}

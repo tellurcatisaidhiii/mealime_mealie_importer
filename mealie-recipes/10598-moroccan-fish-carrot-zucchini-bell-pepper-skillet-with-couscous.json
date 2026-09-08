@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Moroccan Fish, Carrot, Zucchini & Bell Pepper Skillet with Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/moroccan-fish-carrot-zucchini-bell-pepper-skillet-couscous/10598",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1246/presentation_73fb7e49-c2d9-4af0-919d-1d3fee647961.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 cups whole wheat couscous",
+    "1 ½ lb tilapia fillet",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp all-purpose flour",
+    "1 tbsp extra virgin olive oil",
+    "2 red bell peppers",
+    "2 medium carrots",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "1 lemon",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tsp paprika",
+    "1 tsp cumin",
+    "1 tsp salt",
+    "½ tsp chili powder",
+    "½ tsp turmeric",
+    "⅛ tsp crushed red pepper",
+    "1 (14.5 oz) can diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tbsp tomato paste",
+    "1 tsp brown sugar",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes. Uncover couscous and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour over both sides of each fillet and press gently to adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add fish to the skillet and cook until opaque and cooked through, about 3 minutes per side. Remove to a plate and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and slice bell peppers into thin strips. Peel, halve, and thinly slice onion. Peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add the bell pepper, onion, and garlic; cook, stirring occasionally, until softened, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and thinly slice carrots. Trim and thinly slice zucchini. Add both to the skillet along with the spices. Cook, stirring constantly, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in the tomatoes, broth, tomato paste, and sugar. Increase temperature to high and bring to a boil; then reduce heat to medium and let simmer, stirring occasionally, until slightly thickened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add half of the cilantro to the skillet (reserve the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place fish fillets in the skillet over the vegetables, spooning a thin layer of sauce over the top to cover. Cover with a lid and let simmer until veggies are soft and fish is warmed through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous and vegetable-fish sauté between plates or bowls. Garnish with cilantro and lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.34 kcal",
+    "carbohydrateContent": "97.33 g",
+    "cholesterolContent": "85.05 mg",
+    "fatContent": "14.31 g",
+    "fiberContent": "18.52 g",
+    "proteinContent": "55.42 g",
+    "saturatedFatContent": "2.88 g",
+    "sodiumContent": "236.1 mg",
+    "sugarContent": "14.27 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "2.42 g"
+  }
+}

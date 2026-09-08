@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Cajun Chicken with Bell Pepper & Kale Sauté ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-cajun-chicken-bell-pepper-kale-saute/12638",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1479/presentation_099c3610-b0d1-46b1-8402-57817131d4c6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 bunch kale",
+    "2 red bell peppers",
+    "2 green bell peppers",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup butter, unsalted",
+    "2 tbsp butter, unsalted",
+    "2 (14.5 oz) cans diced tomatoes",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp paprika",
+    "½ tsp cayenne pepper",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp thyme, dried",
+    "½ (8 oz) block cream cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the skillet and pan-fry, flipping once, until golden brown and cooked through, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, using a clean cutting board, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to a medium bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken is done, remove to a plate and cover with foil. Return skillet to medium-high heat, add more butter, and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peppers to the skillet and cook, stirring occasionally, until starting to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, broth, and spices to the skillet. Stir to combine and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once simmering, reduce heat to medium. Add cream cheese, a few pieces at a time, and stir until melted and combined, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return chicken to the skillet and turn to coat in the sauce. Continue to cook, until heated through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "556.77 kcal",
+    "carbohydrateContent": "20.94 g",
+    "cholesterolContent": "199.24 mg",
+    "fatContent": "33.32 g",
+    "fiberContent": "7.39 g",
+    "proteinContent": "45.72 g",
+    "saturatedFatContent": "18.08 g",
+    "sodiumContent": "230.2 mg",
+    "sugarContent": "10.87 g",
+    "transFatContent": "1.06 g",
+    "unsaturatedFatContent": "2.37 g"
+  }
+}

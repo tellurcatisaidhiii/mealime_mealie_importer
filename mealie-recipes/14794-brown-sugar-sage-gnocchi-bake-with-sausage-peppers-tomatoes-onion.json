@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brown Sugar-Sage Gnocchi Bake with Sausage, Peppers, Tomatoes & Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brown-sugar-sage-gnocchi-bake-sausage-peppers-tomatoes-onion/14794",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1723/presentation_b84eb4d7-5d54-4f40-88ab-f5b74bbec19f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 yellow bell peppers",
+    "2 pints grape tomatoes",
+    "1 medium red onion",
+    "2 (16 oz) pkg potato gnocchi",
+    "4 tsp extra virgin olive oil",
+    "1 ½ tsp brown sugar",
+    "1 tsp salt",
+    "½ tsp sage, dried",
+    "¼ tsp black pepper",
+    "4 pork sausages"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, seed, and medium dice bell peppers. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes. Add to the bowl with the pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add gnocchi, oil, sugar, and spices to the bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer veggies and gnocchi to a large baking sheet pan and spread out in a single layer. Add sausages to the baking sheet, nestling them into the veggies and gnocchi."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast until sausages are cooked through and gnocchi is golden brown, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Transfer sausages to a cutting board and slice crosswise into 1-inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide gnocchi, veggies, and sausage between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This dish is full of delicious savory and hearty flavors, and baked on a sheet pan to guarantee you a stress free evening",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "710.41 kcal",
+    "carbohydrateContent": "52.39 g",
+    "cholesterolContent": "113.74 mg",
+    "fatContent": "44.97 g",
+    "fiberContent": "5.27 g",
+    "proteinContent": "25.21 g",
+    "saturatedFatContent": "17.82 g",
+    "sodiumContent": "1370.93 mg",
+    "sugarContent": "11.87 g",
+    "transFatContent": "0.67 g",
+    "unsaturatedFatContent": "4.68 g"
+  }
+}

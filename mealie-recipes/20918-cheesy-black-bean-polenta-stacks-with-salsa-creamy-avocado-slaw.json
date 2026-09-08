@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Black Bean-Polenta Stacks with Salsa & Creamy Avocado Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-black-bean-polenta-stacks-salsa-creamy-avocado-slaw/20918",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2395/presentation_e534fc3d-9877-444a-8c0c-08cd64d03b3d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (18 oz) tubes polenta, pre-cooked",
+    "2 (15 oz) cans black beans",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "1 cup shredded cheese, Mexican blend",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 cup guacamole",
+    "½ cup plain Greek yogurt",
+    "2 (14 oz) bags shredded cabbage (coleslaw mix)",
+    "⅔ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice polenta crosswise into ½-inch thick rounds. Transfer to the baking sheet, arranging the slices in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place polenta in the oven (it doesn't have to be fully heated) while you prepare the beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; place in a medium bowl, season with chili powder and salt, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Spoon seasoned beans over the polenta slices, then top with cheese. (Reserve bowl for the coleslaw.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and bake until polenta stacks are warmed through and cheese is melted, 5-7 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and shave cilantro leaves off the stems; discard stems and mince the leaves. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lime into the reserved bowl. Add guacamole, yogurt, and salt; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cabbage to the bowl with the dressing and stir to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta stacks and slaw between plates. Top polenta stacks with salsa and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "These Mexican inspired polenta stacks are super quick and easy to put together, and perfect for a busy weeknight",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.17 kcal",
+    "carbohydrateContent": "97.43 g",
+    "cholesterolContent": "27.94 mg",
+    "fatContent": "21.52 g",
+    "fiberContent": "27.38 g",
+    "proteinContent": "28.28 g",
+    "saturatedFatContent": "6.55 g",
+    "sodiumContent": "2137.65 mg",
+    "sugarContent": "9.05 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

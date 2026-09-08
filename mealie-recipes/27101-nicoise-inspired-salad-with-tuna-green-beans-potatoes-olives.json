@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Niçoise\" Inspired Salad with Tuna, Green Beans, Potatoes & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/nicoise-inspired-salad-tuna-green-beans-potatoes-olives/27101",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3049/presentation_4993dec9-b8d0-469c-90f1-5561b7ade334.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "½ lb green beans",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "1 tsp salt",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (6 oz) cans chunk light tuna in water",
+    "½ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes. Once the water in the saucepan is boiling, add potatoes and salt. Reduce heat to medium and simmer until starting to soften, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, trim and cut green beans crosswise into 1-inch pieces. Once the potatoes start to soften, add green beans to the pan and continue to cook until veggies are tender, 2-3 minutes more. Drain and rinse under cold water to cool. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallot. Place in a medium bowl along with oil, vinegar, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and add to the bowl; break into chunks with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooled potatoes and green beans to the bowl, then stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Quick, easy, and satisfying - what's not to love?",
+  "recipeCategory": "Snack",
+  "recipeCuisine": "French",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "268.73 kcal",
+    "carbohydrateContent": "24.99 g",
+    "cholesterolContent": "21.6 mg",
+    "fatContent": "12.7 g",
+    "fiberContent": "4.88 g",
+    "proteinContent": "15.15 g",
+    "saturatedFatContent": "1.16 g",
+    "sodiumContent": "465.16 mg",
+    "sugarContent": "3.8 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.05 g"
+  }
+}

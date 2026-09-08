@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Tilapia with Couscous & Orange Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-tilapia-couscous-orange-avocado-salad/19758",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2253/presentation_21846bf1-d9a7-4039-9dc1-785cd850270e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp coriander, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup whole wheat couscous",
+    "2 oranges",
+    "2 yellow bell peppers",
+    "1 small bunch green onions (scallions)",
+    "1 small pkg fresh basil",
+    "2 avocados",
+    "4 tsp extra virgin olive oil",
+    "2 tsp white wine vinegar",
+    "¼ tsp black pepper",
+    "⅛ tsp cayenne pepper",
+    "1 ½ lb tilapia fillet",
+    "2 tsp cumin, ground",
+    "1 tsp turmeric, ground",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth and spices to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest oranges into a medium bowl, then add oil, vinegar, and spices; whisk to combine the dressing. (Reserve oranges for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from the oranges; slice between the membranes to release segments. Cut each segment crosswise into bite-sized pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers crosswise, then slice into thin strips; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat tilapia dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tilapia and cook, flipping once, until fish is crispy and easily flakes with a fork, about 6 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the bowl with orange and bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out with a spoon and small dice the flesh. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous, tilapia, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Tender and flaky tilapia fillets seasoned to perfection and pan-fried to a golden brown makes the perfect pairing to a fresh and vibrant orange avocado salad",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.46 kcal",
+    "carbohydrateContent": "58.99 g",
+    "cholesterolContent": "85.05 mg",
+    "fatContent": "30.71 g",
+    "fiberContent": "15.74 g",
+    "proteinContent": "46.44 g",
+    "saturatedFatContent": "5.06 g",
+    "sodiumContent": "145.76 mg",
+    "sugarContent": "10.77 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.03 g"
+  }
+}

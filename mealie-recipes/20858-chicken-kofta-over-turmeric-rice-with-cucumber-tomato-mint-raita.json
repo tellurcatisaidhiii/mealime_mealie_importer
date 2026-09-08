@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Kofta over Turmeric Rice with Cucumber, Tomato & Mint Raita",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-kofta-over-turmeric-rice-cucumber-tomato-mint-raita/20858",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2392/presentation_b67cfe10-904f-4144-90e1-124d937b606c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "½ tsp turmeric, ground",
+    "2 (1 inch) pieces ginger root",
+    "1 lemon",
+    "1 small pkg fresh mint",
+    "1 English cucumber",
+    "2 tomatoes",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "1 lb ground chicken",
+    "¼ cup panko bread crumbs",
+    "2 tsp garam masala",
+    "2 tsp curry powder",
+    "1 tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "1 ⅓ cups plain Greek yogurt",
+    "½ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and turmeric, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, peel, halve, and mince onion. Divide between two medium bowls (set one bowl aside for the raita)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add both to the remaining bowl along with the chicken, bread crumbs, and spices. Using your hands, mix until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a ¼-cup measure, form the chicken mixture into 12 short, sausage-like shapes, approximately 4-inches long; place kofta on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add kofta and pan-fry, rotating every 2-3 minutes, until browned and cooked through, 10-12 minutes. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into the bowl that was set aside for the raita."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, salt, and pepper to the bowl; stir to combine the raita."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, kofta, and raita between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "581.16 kcal",
+    "carbohydrateContent": "56.29 g",
+    "cholesterolContent": "125.42 mg",
+    "fatContent": "21.58 g",
+    "fiberContent": "3.97 g",
+    "proteinContent": "43.25 g",
+    "saturatedFatContent": "5.04 g",
+    "sodiumContent": "192.25 mg",
+    "sugarContent": "7.72 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "3.56 g"
+  }
+}

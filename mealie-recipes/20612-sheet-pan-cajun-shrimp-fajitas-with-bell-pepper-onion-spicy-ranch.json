@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Cajun Shrimp Fajitas with Bell Pepper, Onion & Spicy Ranch",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-cajun-shrimp-fajitas-bell-pepper-onion-spicy-ranch/20612",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2372/presentation_e29c1cd1-6a1a-4f6d-8054-ac818a602690.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "2 yellow bell peppers",
+    "1 lime",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 tsp Cajun seasoning",
+    "1 tsp salt",
+    "½ cup ranch dressing",
+    "1 tsp Cajun seasoning",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into thin pieces; add to the baking sheet with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil, toss to combine, and spread out in an even layer. Place baking sheet in the oven (it doesn't have to be fully heated) and bake until veggies have softened slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, if using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Arrange shrimp over the veggies, then sprinkle with Cajun seasoning and salt; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to bake until veggies are tender and shrimp are cooked through, 5-7 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place ranch dressing and additional Cajun seasoning in a small bowl; stir to combine the spicy ranch."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates and fill with shrimp and veggies; drizzle with spicy ranch and serve with a squeeze of lime. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These perfectly spiced shrimp fajitas only take 10 minutes in the oven. Perfect after a long Saturday at the beach!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.14 kcal",
+    "carbohydrateContent": "56.37 g",
+    "cholesterolContent": "222.2 mg",
+    "fatContent": "27.95 g",
+    "fiberContent": "3.99 g",
+    "proteinContent": "31.73 g",
+    "saturatedFatContent": "4.93 g",
+    "sodiumContent": "2889.59 mg",
+    "sugarContent": "11 g",
+    "transFatContent": "1.12 g",
+    "unsaturatedFatContent": "10.28 g"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Honey Mustard-Miso Salmon with Mixed Veggie & Almond Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-honey-mustard-miso-salmon-mixed-veggie-almond-slaw/20720",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2382/presentation_a72a94de-2cda-434c-9764-cecdc76cc3fd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 (1 inch) pieces ginger root",
+    "2 red bell peppers",
+    "1 English cucumber",
+    "1 small bunch green onions (scallions)",
+    "¼ cup miso paste, white",
+    "¼ cup honey mustard dressing",
+    "¼ cup water",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb salmon fillet",
+    "1 (12 oz) pkg broccoli slaw",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking dish with a thin layer of oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; place in a medium bowl along with miso, dressing, water, and oil. Whisk to combine the glaze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with paper towels, place in the baking dish, and drizzle with half of the glaze. (Reserve bowl with remaining glaze for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until salmon is cooked through, about 10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add additional dressing and oil to the bowl with the remaining glaze; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw and almonds to the bowl, then toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon and slaw between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Dress up your salmon with a sweet and salty honey-mustard miso glaze",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.86 kcal",
+    "carbohydrateContent": "25.92 g",
+    "cholesterolContent": "85.33 mg",
+    "fatContent": "33.78 g",
+    "fiberContent": "6.29 g",
+    "proteinContent": "44.38 g",
+    "saturatedFatContent": "5.11 g",
+    "sodiumContent": "829.96 mg",
+    "sugarContent": "11.58 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "13.85 g"
+  }
+}

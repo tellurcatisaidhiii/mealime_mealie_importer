@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai-Inspired Turkey Burgers with Napa Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-inspired-turkey-burgers-napa-cabbage-slaw/3121",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/390/presentation_b2521e61-c87e-4caa-970b-ea79ece87b8e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head napa cabbage",
+    "4 medium carrots",
+    "2 jalapeño peppers",
+    "2 limes",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 ½ lb ground turkey",
+    "1 tbsp soy sauce",
+    "2 tbsp virgin coconut oil",
+    "2 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "2 tsp honey",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the ground turkey in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the turkey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add ½ of the cilantro to the turkey mixture and the other ½ to a large salad bowl (that will be used for the slaw)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes; pour ½ into the bowl with the turkey mixture and the other ½ into the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger; add to the turkey mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan / skillet heats up, add soy sauce to the turkey mixture and mix the ingredients until well combined. Form the turkey mixture into 4 patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan / skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the patties in the pan / skillet; cook until they are cooked through and browned, 3 to 5 minutes per side. Once done, transfer the patties to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, rice vinegar, sesame oil, and honey to the salad bowl; whisk the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; quarter the cabbage lengthwise, then thinly slice crosswise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Using a box grater, coarsely grate the carrots and add to the salad bowl. Toss the salad until well coated with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the burger buns (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the bottom half of a bun on a plate, top with a patty and some of the slaw, and close with the top half of the bun. Serve with the remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "528.7 kcal",
+    "carbohydrateContent": "37.53 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "24.36 g",
+    "fiberContent": "8.13 g",
+    "proteinContent": "43.84 g",
+    "saturatedFatContent": "10.12 g",
+    "sodiumContent": "373.81 mg",
+    "sugarContent": "14.03 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "6.03 g"
+  }
+}

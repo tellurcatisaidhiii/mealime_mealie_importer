@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Pork Chop with Warm Ranch-Tossed Radishes & Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-pork-chop-warm-ranch-tossed-radishes-snap-peas/24569",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2763/presentation_2671bb2c-a0d5-4d03-85c3-a0789cdfdd28.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 bunches radish",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "⅓ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve radishes. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry snap peas. Add to the baking sheet with the radishes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with spices; toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies are charred and fork-tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven and let cool slightly, about 5 minutes. Drizzle with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Simple and delicious, this juicy seared pork chop pairs perfectly with crunchy ranch-tossed radishes and snap peas",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "561.05 kcal",
+    "carbohydrateContent": "14.95 g",
+    "cholesterolContent": "91.46 mg",
+    "fatContent": "40.72 g",
+    "fiberContent": "5.15 g",
+    "proteinContent": "35.15 g",
+    "saturatedFatContent": "9.66 g",
+    "sodiumContent": "374.39 mg",
+    "sugarContent": "7.75 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "10.21 g"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Burger Lettuce Wrap with Special Sauce, Blue Cheese & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-burger-lettuce-wrap-special-sauce-blue-cheese-mushrooms/23486",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2653/presentation_e5411039-9563-44d3-948a-393281c448c9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "⅓ cup white wine vinegar",
+    "1 ½ tsp brown sugar",
+    "1 tsp salt",
+    "1 medium red onion",
+    "1 ½ lb ground turkey",
+    "2 eggs",
+    "2 tsp Worcestershire sauce",
+    "½ tsp black pepper",
+    "1 lb cremini mushrooms",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ cup mayonnaise",
+    "4 tsp ketchup",
+    "2 tsp Dijon mustard",
+    "⅛ tsp cayenne pepper",
+    "2 tsp white wine vinegar",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 heads butter (Boston) lettuce",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, sugar, and salt in a small bowl; whisk to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place turkey, eggs, Worcestershire, salt, and pepper in a medium bowl; mix with your hands until well combined. Form the turkey mixture into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the mushrooms, salt, and pepper; cook, stirring occasionally, until mushrooms are soft, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, place mayo, ketchup, Dijon, and cayenne in another small bowl. Whisk to combine the special sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the mushrooms are done, add additional vinegar and cook until dry, 15-30 seconds. Transfer to a plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels, then return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Add burger patties and cook, undisturbed, until golden underneath, about 5 minutes; flip patties, and cook an additional 5-6 minutes, until cooked through. Add burgers to the plate with the mushrooms and re-cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place additional oil, vinegar, salt, and pepper in a clean medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and separate lettuce into leaves. Set aside two leaves per burger and chop (or tear) remaining leaves into bite-sized pieces. Add to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pile lettuce leaves, in stacks of two per wrap, on each plate; top with special sauce, burgers, mushrooms, blue cheese, and pickled onions. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "656.22 kcal",
+    "carbohydrateContent": "14.79 g",
+    "cholesterolContent": "229.53 mg",
+    "fatContent": "46.48 g",
+    "fiberContent": "2.34 g",
+    "proteinContent": "46.91 g",
+    "saturatedFatContent": "12.87 g",
+    "sodiumContent": "251.95 mg",
+    "sugarContent": "7.46 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "12.22 g"
+  }
+}

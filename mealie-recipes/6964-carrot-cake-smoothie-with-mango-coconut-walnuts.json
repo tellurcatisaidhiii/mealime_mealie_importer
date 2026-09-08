@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Carrot Cake Smoothie with Mango, Coconut & Walnuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/carrot-cake-smoothie-mango-coconut-walnuts/6964",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/791/presentation_ff7e4dd5-690c-4eb8-974a-787eeba85c65.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "1 (1 inch) piece ginger root",
+    "4 bananas",
+    "20 fl oz (2 ½ cups) almond milk, unsweetened",
+    "1 cup plain Greek yogurt",
+    "2 cup frozen mangoes",
+    "½ cup walnuts",
+    "1 tsp cinnamon",
+    "¼ cup shredded unsweetened coconut",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and trim off the ends of the carrots. Chop into 1-inch chunks and add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and slice ginger; add to blender. (If you have a high powered blender, you can put the peeled chunk in whole)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks and add to blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add almond milk, yogurt, mango, walnuts, coconut, cinnamon, and 8 ice cubes to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses, top with shredded coconut and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "356.43 kcal",
+    "carbohydrateContent": "51.82 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "14.15 g",
+    "fiberContent": "8.2 g",
+    "proteinContent": "10.32 g",
+    "saturatedFatContent": "3.98 g",
+    "sodiumContent": "184.98 mg",
+    "sugarContent": "31.02 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "6.5 g"
+  }
+}

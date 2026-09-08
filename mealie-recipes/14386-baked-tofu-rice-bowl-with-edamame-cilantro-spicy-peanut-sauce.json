@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Tofu Rice Bowl with Edamame, Cilantro & Spicy Peanut Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-tofu-rice-bowl-edamame-cilantro-spicy-peanut-sauce/14386",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1684/presentation_5ec0233f-9f5b-444d-9546-c35f113a4034.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 tbsp toasted sesame oil",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cumin, ground",
+    "½ tsp turmeric, ground",
+    "¼ tsp cinnamon, ground",
+    "¼ cup natural peanut butter",
+    "¼ cup soy sauce",
+    "¼ cup water",
+    "2 tbsp rice vinegar",
+    "4 tsp chili-garlic sauce",
+    "2 red bell peppers",
+    "2 medium carrots",
+    "½ small bunch cilantro",
+    "1 shallot",
+    "2 cups edamame"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, place oil and spices in a medium bowl; stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu, add to the bowl with the spice paste, and gently toss to coat. Transfer tofu to a large baking sheet and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, tossing halfway through, until tofu is golden brown, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place peanut butter, soy sauce, water, vinegar, oil, and chili-garlic sauce in the reserved bowl. Whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the plate with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallot lengthwise; add to the plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between bowls; top with baked tofu, bell pepper, carrot, shallot, edamame, and cilantro. Drizzle with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Simple but loaded with plenty of nutritious goods, a tasty tofu rice bowl is essential in every dinner rotation",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.48 kcal",
+    "carbohydrateContent": "61.99 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "36.71 g",
+    "fiberContent": "10.01 g",
+    "proteinContent": "36.34 g",
+    "saturatedFatContent": "4.64 g",
+    "sodiumContent": "53.21 mg",
+    "sugarContent": "8.48 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "11.16 g"
+  }
+}

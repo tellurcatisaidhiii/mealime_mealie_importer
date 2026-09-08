@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chop & Pinto Bean Salad (Cowboy Caviar) with Cilantro Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chop-pinto-bean-salad-cowboy-caviar-cilantro-dressing/21308",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2423/presentation_3c16a606-1d4e-4d96-8434-9a69cc351361.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 jalapeño pepper",
+    "1 green bell pepper",
+    "2 tomatoes",
+    "1 avocado",
+    "2 (15 oz) cans pinto beans",
+    "4 tsp extra virgin olive oil",
+    "2 tsp honey",
+    "1 tsp chili powder",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "4 pork chops, boneless",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 shallots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a medium bowl. Add oil, honey, and spices; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate. Season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl, along with the beans, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and bean salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "'Pork & Beans' are re-imagined with this seared pork chop & cilantro-dressed pinto bean salad",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.91 kcal",
+    "carbohydrateContent": "43.83 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "37.11 g",
+    "fiberContent": "13.4 g",
+    "proteinContent": "42.82 g",
+    "saturatedFatContent": "9.02 g",
+    "sodiumContent": "414.77 mg",
+    "sugarContent": "8.19 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "5.38 g"
+  }
+}

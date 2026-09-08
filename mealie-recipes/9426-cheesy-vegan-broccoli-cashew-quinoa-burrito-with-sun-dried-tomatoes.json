@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Vegan Broccoli & Cashew Quinoa Burrito with Sun-dried Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-vegan-broccoli-cashew-quinoa-burrito-sun-dried-tomatoes/9426",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1081/presentation_94670ef4-ec48-4fb1-9b36-e76da83b68ba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ⅓ cup water",
+    "⅔ cup cashews, roasted unsalted",
+    "⅔ cup quinoa",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 sticks celery",
+    "2 crowns broccoli",
+    "16 sun-dried tomatoes, oil-packed",
+    "8 fl oz (1 cup) almond milk, unsweetened",
+    "½ cup nutritional yeast flakes",
+    "4 tsp Dijon mustard",
+    "4 tsp white wine vinegar",
+    "1 tsp salt",
+    "½ tsp onion powder",
+    "¼ cup pumpkin seeds",
+    "4 large flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Boil water in a kettle. (If you do not have a kettle, boil water in a saucepan, starting with hot tap water.) In a small bowl, pour boiling water over cashews and set aside to soak."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and water. Bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat. Add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions and garlic to the skillet and sauté until the onions are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and medium dice celery and broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the sun-dried tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Increase the heat to medium-high and add the celery, broccoli, and sun-dried tomatoes to the skillet. Sauté until broccoli is tender, about 8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the cashews and transfer them to a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic. Add to the blender along with almond milk, nutritional yeast, Dijon, vinegar, salt, and onion powder. Blend until smooth; add water, 1 tbsp at a time, if needed, to make a thick sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cooked quinoa, pumpkin seeds, and sauce to the vegetables in the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay the tortillas on a flat surface and divide vegetable mixture between them. Roll tightly to close, folding in the ends."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet or a grill pan to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place wraps on the grill and flip every 1-2 minutes, until tortilla is crispy and golden."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut wraps on an angle and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.43 kcal",
+    "carbohydrateContent": "78.06 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "28.27 g",
+    "fiberContent": "12.37 g",
+    "proteinContent": "26.67 g",
+    "saturatedFatContent": "4.92 g",
+    "sodiumContent": "562.7 mg",
+    "sugarContent": "10.88 g",
+    "transFatContent": "0.77 g",
+    "unsaturatedFatContent": "6.09 g"
+  }
+}

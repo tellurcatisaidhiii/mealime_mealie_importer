@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cottage Cheese Apricot Bites with Almonds, Sesame, Honey & Cinnamon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cottage-cheese-apricot-bites-almonds-sesame-honey-cinnamon/30308",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3377/presentation_c1be8f90-bfdd-48a4-af63-0c9e27e99294.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT18M",
+  "recipeIngredient": [
+    "12 apricots",
+    "1 ⅓ cups cottage cheese",
+    "⅔ cup almonds",
+    "1 tsp sesame seeds",
+    "3 tbsp honey",
+    "½ tsp cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve apricots lengthwise (around the pit); twist halves to separate, then remove and discard pits. Arrange on a baking sheet pan or platter, cut-side facing up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top each apricot half with 1 tablespoon of cottage cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop almonds. Sprinkle almonds and sesame seeds over the apricots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide apricots between plates. Drizzle with honey and sprinkle with cinnamon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "Middle Eastern",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "331.81 kcal",
+    "carbohydrateContent": "36.32 g",
+    "cholesterolContent": "12.87 mg",
+    "fatContent": "16.17 g",
+    "fiberContent": "5.98 g",
+    "proteinContent": "15.57 g",
+    "saturatedFatContent": "2.32 g",
+    "sodiumContent": "241.12 mg",
+    "sugarContent": "28.78 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "3.34 g"
+  }
+}

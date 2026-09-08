@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roast Sweet Potato Bowl with Crispy Kale, Hummus, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roast-sweet-potato-bowl-crispy-kale-hummus-olives-feta/22151",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2515/presentation_f052a66c-c466-458f-b14d-9bfe56b03b41.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 pint grape tomatoes",
+    "½ cup Kalamata olives, pitted",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "2 cups hummus",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry sweet potatoes. Peel and cut each potato lengthwise into 4-6 wedges, depending on size, then transfer to a large baking sheet pan. Drizzle with oil, season with spices, and toss to coat. Spread wedges out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until potatoes begin to soften, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and halve tomatoes lengthwise. Place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise. Add to the plate with the tomatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place kale in a large bowl, drizzle with oil, and season with spices. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove sweet potatoes from the oven and flip using tongs. Add kale to the baking sheet, spreading it out over the sweet potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until kale is crispy and potatoes can be pierced easily with a fork, 8-10 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted sweet potatoes and crispy kale between bowls; top with hummus, tomatoes, olives, and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Oven baked crispy kale with roasted sweet potato mingled together with creamy hummus and salty olives & feta",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.93 kcal",
+    "carbohydrateContent": "69.18 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "40.85 g",
+    "fiberContent": "14.23 g",
+    "proteinContent": "19.13 g",
+    "saturatedFatContent": "8.29 g",
+    "sodiumContent": "1217.5 mg",
+    "sugarContent": "13.42 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "7.8 g"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Chicken Soba Noodle Bowl with Broccoli, Carrots & Miso Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-chicken-soba-noodle-bowl-broccoli-carrots-miso-dressing/23426",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2648/presentation_fcbacf93-a180-42ca-b006-292f779e4447.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 (18 oz) bag broccoli florets",
+    "10 oz soba (buckwheat) noodles",
+    "½ tsp salt",
+    "1 lime",
+    "¼ cup miso paste, white",
+    "¼ cup rice vinegar",
+    "2 tbsp water",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp soy sauce",
+    "1 small bunch green onions (scallions)",
+    "1 (10 oz) bag shredded carrots",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add broccoli, noodles, and salt; cook until broccoli and noodles are tender, about 5 minutes. Once done, drain and rinse thoroughly under warm water (from the tap); set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and juice lime into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add miso paste, vinegar, water, oil, and soy sauce to the bowl with the lime juice. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and cut green onions crosswise into thin pieces. Add to the bowl with the dressing along with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces. Add to the bowl, along with the broccoli and noodles, then toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles, chicken, and veggies between bowls; sprinkle with sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Miso is our secret weapon when it comes to flavor. Here, it stars in a rotisserie chicken & veggie noodle bowl",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.15 kcal",
+    "carbohydrateContent": "75.56 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "19.48 g",
+    "fiberContent": "7.25 g",
+    "proteinContent": "53.93 g",
+    "saturatedFatContent": "3.8 g",
+    "sodiumContent": "1682.9 mg",
+    "sugarContent": "7.29 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "5.79 g"
+  }
+}

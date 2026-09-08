@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Red Curry Chicken & Broccoli with Sesame Corn on the Cob",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-red-curry-chicken-broccoli-sesame-corn-on-the-cob/21572",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2441/presentation_b995d8ee-1ec4-4c1f-b283-a2a70df1f016.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp toasted sesame oil",
+    "2 tbsp Thai curry paste, red",
+    "4 tsp soy sauce",
+    "2 lb chicken thighs, boneless skinless",
+    "1 (18 oz) bag broccoli florets",
+    "4 ears corn",
+    "2 tbsp toasted sesame oil",
+    "2 tsp soy sauce",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a large baking sheet pan with aluminum foil to make clean-up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, curry paste, and soy sauce in a large bowl. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and add to the bowl with the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli to the bowl and toss to coat. Transfer chicken and broccoli to the baking sheet, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing broccoli and flipping chicken halfway through, until cooked through, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Once boiling, reduce heat to medium."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken and broccoli are almost done, uncover the pot and use tongs to lower the corn into the water. Cook until just tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place additional oil, soy sauce, and sesame seeds in a small bowl. Whisk to combine the sesame oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, broccoli, and corn between plates; drizzle corn with sesame oil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love this simple meal that brings the flavor, and we suspect you will too",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.71 kcal",
+    "carbohydrateContent": "30.31 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "29.49 g",
+    "fiberContent": "5.61 g",
+    "proteinContent": "52.59 g",
+    "saturatedFatContent": "5.57 g",
+    "sodiumContent": "487.03 mg",
+    "sugarContent": "8.6 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "10.4 g"
+  }
+}

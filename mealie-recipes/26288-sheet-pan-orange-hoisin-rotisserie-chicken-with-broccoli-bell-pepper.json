@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Orange-Hoisin Rotisserie Chicken with Broccoli & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-orange-hoisin-rotisserie-chicken-broccoli-bell-pepper/26288",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2953/presentation_bf966a10-6964-4862-a3b3-24893d9a8433.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 yellow bell peppers",
+    "1 (18 oz) bag broccoli florets",
+    "3 tbsp toasted sesame oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 oranges",
+    "⅔ cup hoisin sauce",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; slice lengthwise into ½-inch thick strips. Transfer to a large baking sheet pan along with broccoli. Drizzle with oil, then season with salt and pepper; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until veggies soften, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and juice oranges into a medium bowl. Add hoisin sauce and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones; separate the meat into shred-like pieces. Add chicken to the bowl with the sauce and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, remove from the oven. Add chicken and sauce to the baking sheet; stir to combine with the veggies, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the baking sheet to the oven and continue to bake until veggies are tender and chicken is warmed through, 5-6 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken-veggie bake between plates or bowls and sprinkle with sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Rotisserie chicken + hoisin + broccoli + sheet pan = match made in heaven!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "554.25 kcal",
+    "carbohydrateContent": "45.94 g",
+    "cholesterolContent": "150.51 mg",
+    "fatContent": "24.2 g",
+    "fiberContent": "7.95 g",
+    "proteinContent": "43.67 g",
+    "saturatedFatContent": "4.48 g",
+    "sodiumContent": "1294.29 mg",
+    "sugarContent": "27.84 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.77 g"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Grilled Chicken with Tomato-Cilantro Salsa & Mexican Corn Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-grilled-chicken-tomato-cilantro-salsa-mexican-corn-salad/26621",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3015/presentation_9f903a6f-bb10-458a-a7e9-3b79089c9d91.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp hot sauce",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp honey",
+    "2 tsp garlic powder",
+    "1 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "4 ears corn",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 pints grape tomatoes",
+    "1 orange bell pepper",
+    "½ medium red onion",
+    "1 tsp chili powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup plain Greek yogurt",
+    "3 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place hot sauce, oil, honey, and spices in a medium bowl. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the bowl with the marinade, stir to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, remove husks and silks from corn. Using your hands, snap each ear in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add corn cobs and grill, rotating occasionally, until slightly charred, 4-5 minutes. Remove to a plate and allow to cool slightly. (Reserve pan for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice limes into another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and mince onion. Add to the bowl, along with the spices, and stir to combine the lime dressing. Transfer half of the dressing to a third medium bowl, then set both bowls aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the grill pan to medium-high heat. Once the pan is hot, add chicken and grill until charred and cooked through, 3-4 minutes per side. Once done, add to the plate with the corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter tomatoes. Trim, seed, and medium dice bell pepper. Add both to one of the bowls with the dressing, stir to combine the salsa, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working over the bowl with the remaining lime dressing, coarsely grate corn off of the cob, catching all of the kernels and juices in the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta, yogurt, and mayo to the bowl with the corn. Stir to combine the corn salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, corn salad, and tomato salsa between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.22 kcal",
+    "carbohydrateContent": "43.94 g",
+    "cholesterolContent": "246.71 mg",
+    "fatContent": "32.94 g",
+    "fiberContent": "5.5 g",
+    "proteinContent": "57.98 g",
+    "saturatedFatContent": "9.48 g",
+    "sodiumContent": "845.36 mg",
+    "sugarContent": "24.2 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "8.57 g"
+  }
+}

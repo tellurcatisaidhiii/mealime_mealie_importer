@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon & Avocado-Grapefruit Salsa with Lime Cilantro Rice Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salmon-avocado-grapefruit-salsa-lime-cilantro-rice-pilaf/2193",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/251/presentation_33bd43e5-ed24-4a70-8f81-9ea98bcb835d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "1 tbsp extra virgin olive oil",
+    "2 tsp extra virgin olive oil",
+    "½ tsp paprika",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) water",
+    "2 avocados",
+    "2 grapefruits",
+    "1 small bunch cilantro",
+    "juice of 1 lime",
+    "⅛ tsp crushed red pepper",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 limes"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add ½ of the onion (save the rest for the salsa) and cook until softened, 4-5 minutes. Transfer remaining onion to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together olive oil, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place salmon in a baking dish and rub with spice mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until salmon is opaque in the centre, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once onion has softened, add rice and water to saucepan; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15 to 18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out the flesh, small dice, and add to bowl with onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice off top and bottom from grapefruits, then cut off the skin and white pith from the sides so you can see the pink flesh. Cut in between the membranes to release the segments. Cut segments crosswise into medium pieces and transfer to bowl with onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the cilantro (save the rest for the rice pilaf), lime juice, crushed red pepper, salt, and pepper to salsa bowl; gently toss to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining cilantro, lime juice, olive oil, salt, and pepper to rice; stir to mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve salmon with rice pilaf on the side and spoon salsa over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "735.43 kcal",
+    "carbohydrateContent": "64.77 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "34.64 g",
+    "fiberContent": "10.71 g",
+    "proteinContent": "43.97 g",
+    "saturatedFatContent": "5.68 g",
+    "sodiumContent": "99.17 mg",
+    "sugarContent": "11.29 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "6.35 g"
+  }
+}

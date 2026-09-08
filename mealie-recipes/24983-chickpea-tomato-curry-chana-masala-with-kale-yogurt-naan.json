@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea-Tomato Curry (Chana Masala) with Kale, Yogurt & Naan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-tomato-curry-chana-masala-kale-yogurt-naan/24983",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2803/presentation_ad4c8662-c76e-49d3-b2d1-b84ad8661319.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 (1 inch) pieces ginger root",
+    "2 tsp virgin coconut oil",
+    "4 tsp curry powder",
+    "2 tsp garam masala",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 cup water",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "4 flatbreads or naan",
+    "½ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, wash, dry, peel, and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add ginger and spices; cook, stirring constantly, until fragrant, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas, tomatoes, and water to the pot; stir to combine the curry and bring to a simmer. Once simmering, reduce heat to low and cook until chickpeas start to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the pot in handfuls, waiting for the kale to wilt slightly before adding the next handful. Reduce heat to low and continue to cook, stirring occasionally, until chickpeas and kale are tender, 5 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast naan if desired, then cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chickpea curry between bowls and top with yogurt. Serve with naan on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.61 kcal",
+    "carbohydrateContent": "100.62 g",
+    "cholesterolContent": "38.76 mg",
+    "fatContent": "22.2 g",
+    "fiberContent": "15.98 g",
+    "proteinContent": "27.61 g",
+    "saturatedFatContent": "11.03 g",
+    "sodiumContent": "762.79 mg",
+    "sugarContent": "9.39 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "2.54 g"
+  }
+}

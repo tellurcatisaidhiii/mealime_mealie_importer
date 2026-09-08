@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Southwestern Black Bean Cakes with Guacamole & Corn",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/southwestern-black-bean-cakes-guacamole-corn/2080",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/190/presentation_cddf1a50-d037-4359-af39-8da2bbb4104d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 (15 oz) cans black beans",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "2 eggs",
+    "½ cup panko bread crumbs",
+    "1 tsp cumin",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 avocados",
+    "juice of 1 lime",
+    "¼ tsp black pepper",
+    "2 cups frozen corn",
+    "1 tbsp virgin coconut oil",
+    "2 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 limes",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry jalapeños and cilantro. Seed and mince jalapeño. Shave cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer beans to a large bowl and mash with a fork. Add eggs, jalapeños, ½ of the cilantro (save the rest for the guacamole), bread crumbs, cumin, salt, and pepper. Mix until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out the flesh into a medium bowl. Add remaining cilantro, lime juice, salt, and pepper. Mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add corn and cook until heated through, 2-3 minutes. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shape black bean mixture into 12-16 patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once corn has been transferred, wipe skillet and coat with more oil. Working in batches, add patties and cook until browned and crisp, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add garlic, lime juice, salt, and pepper to corn; mix to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve black bean cakes with guacamole and corn. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southwestern",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "569.24 kcal",
+    "carbohydrateContent": "65.91 g",
+    "cholesterolContent": "81.84 mg",
+    "fatContent": "29.2 g",
+    "fiberContent": "23.1 g",
+    "proteinContent": "19.27 g",
+    "saturatedFatContent": "12.12 g",
+    "sodiumContent": "603.59 mg",
+    "sugarContent": "4.25 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "3.51 g"
+  }
+}

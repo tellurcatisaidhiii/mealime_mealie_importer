@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Mexican-Style Ground Beef Frittata with Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-mexican-style-ground-beef-frittata-pico-de-gallo/21983",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2500/presentation_7870d520-ff43-4bad-82cf-ff5e95fa658a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "4 tomatoes",
+    "1 jalapeño pepper",
+    "1 lime",
+    "2 green bell peppers",
+    "1 medium yellow onion",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "1 tbsp chili powder",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "12 eggs",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and mince onion; place half in a medium bowl. Set remaining onion aside for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl, then add salt and pepper. Stir to combine the pico de gallo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add reserved onion, garlic, ground beef, and spices to the skillet. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers. Add to the skillet and continue to cook until the pepper starts to soften, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bell pepper is cooking, place eggs, salt, and pepper in a large bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bell pepper is tender, reduce heat to medium-low; pour the egg mixture into the skillet. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but top is still runny, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle mozzarella over the frittata. Place skillet in the oven and broil until top of the frittata is set and cheese is melted, 3-4 minutes; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and divide between plates; top with pico de gallo. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.42 kcal",
+    "carbohydrateContent": "15.44 g",
+    "cholesterolContent": "629.12 mg",
+    "fatContent": "45.33 g",
+    "fiberContent": "4.5 g",
+    "proteinContent": "57.37 g",
+    "saturatedFatContent": "17.73 g",
+    "sodiumContent": "498.09 mg",
+    "sugarContent": "7.29 g",
+    "transFatContent": "1.66 g",
+    "unsaturatedFatContent": "3.82 g"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Lemony Chicken & Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-lemony-chicken-potatoes/4598",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/684/presentation_73428f62-9f02-4053-80d0-d618d706e7c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 lb new potatoes",
+    "2 lemons",
+    "2 tsp salt",
+    "2 tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "1 lb chicken thighs, boneless skinless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup extra virgin olive oil",
+    "¼ cup honey",
+    "2 tsp oregano",
+    "4 cloves garlic",
+    "¼ cup Dijon mustard",
+    "1 medium red onion",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F and position the rack in the center. Line a baking sheet pan with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the new potatoes and cut the cauliflower into florets. Toss in a bowl with olive oil, salt, and pepper. Arrange in a single layer on the baking sheet pan and bake for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the chicken with salt and pepper on both sides, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate all of the zest from the lemons, then juice the lemons into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic, add to bowl with the lemon juice and zest. Add olive oil, mustard, honey, and oregano and whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter and thinly slice the red onion. Remove the sheet pan from the oven and add onions on top, dispersing evenly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay the chicken on top of the vegetables and drizzle evenly with the lemon sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the sheet pan to the oven and bake until chicken is golden brown and cooked through, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and vegetables between plates and top with sauce from pans. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "540.57 kcal",
+    "carbohydrateContent": "50.18 g",
+    "cholesterolContent": "106.59 mg",
+    "fatContent": "26.84 g",
+    "fiberContent": "7.34 g",
+    "proteinContent": "28.52 g",
+    "saturatedFatContent": "4.42 g",
+    "sodiumContent": "175.03 mg",
+    "sugarContent": "23.76 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.57 g"
+  }
+}

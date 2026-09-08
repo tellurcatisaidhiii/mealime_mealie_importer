@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Skillet Eggplant, Beef & Feta Moussaka with Lemon Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/skillet-eggplant-beef-feta-moussaka-lemon-arugula-salad/3008",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/423/presentation_b2f836ac-0e4a-41f7-b73a-4ee7528917e3.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 eggplants",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg baby arugula",
+    "1 medium yellow onion",
+    "1 ½ lb lean ground beef",
+    "4 cloves garlic",
+    "1 tbsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "2 tsp cinnamon",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet warms up, peel and small dice the onion into ¼-inch pieces; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet; cook, breaking apart with a spoon, until crumbly and browned, 2 to 4 minutes. Once done, transfer the beef to a bowl and leave the juices in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef cooks, peel and mince the garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beef has been transferred, add the onion to the skillet; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, trim and discard the ends of the eggplants; medium dice the eggplants into ½-inch cubes and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet, followed by the garlic, eggplant, and diced tomatoes; season with cinnamon, salt, and pepper. Cook, stirring occasionally, until the eggplant is tender, 8 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggplant cooks, shave the parsley leaves off the stems; discard the stems and roughly chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, Dijon, salt, and pepper to the lemon juice; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the ground beef to the skillet and stir in half of the parsley (save the rest for garnishing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the moussaka on a plate, sprinkle with the feta and remaining parsley, and season with additional salt and pepper to taste. Add the arugula on the side and drizzle with the dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "669.38 kcal",
+    "carbohydrateContent": "32.77 g",
+    "cholesterolContent": "140.81 mg",
+    "fatContent": "43.18 g",
+    "fiberContent": "16.15 g",
+    "proteinContent": "42.11 g",
+    "saturatedFatContent": "15.6 g",
+    "sodiumContent": "418.51 mg",
+    "sugarContent": "15.51 g",
+    "transFatContent": "1.78 g",
+    "unsaturatedFatContent": "2.56 g"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Thai-Inspired Meatball Salad with Kale, Peppers & Fresh Herbs ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-thai-inspired-meatball-salad-kale-peppers-fresh-herbs/20726",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2383/presentation_0b28a5c7-22ec-4a19-a623-1c485ccd04b2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "2 limes",
+    "2 bunches kale",
+    "2 red chili peppers",
+    "2 yellow bell peppers",
+    "1 avocado",
+    "1 ½ lb lean ground beef",
+    "1 tsp coriander, ground",
+    "1 tsp turmeric, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 cloves garlic",
+    "2 tbsp toasted sesame oil",
+    "4 tsp fish sauce",
+    "4 tsp brown sugar",
+    "2 tsp soy sauce",
+    "1 shallot"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; pick mint leaves off the stems. Discard stems and mince the leaves. Divide herbs between two large bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and spices to one of the bowls with the herbs (set the other bowl aside for the dressing); use your hands to combine the beef mixture. Using a scant tablespoon, form the mixture into mini meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add meatballs and cook, turning occasionally, until cooked through, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; add to the second bowl with the herbs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl, then add oil, fish sauce, sugar, soy sauce, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces and add to the bowl with the dressing. Using your hands, massage kale with the dressing until wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve chili peppers lengthwise; seed and remove ribs with a spoon. Thinly slice and add to the bowl. (Be careful with chilis; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers crosswise, then slice into thin strips; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot into thin half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl and gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with meatballs and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Loaded withs spices and fresh herbs like cilantro and mint, this salad is perfectly crisp and punchy",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.06 kcal",
+    "carbohydrateContent": "28.96 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "45.51 g",
+    "fiberContent": "7.75 g",
+    "proteinContent": "38.05 g",
+    "saturatedFatContent": "12.57 g",
+    "sodiumContent": "169.18 mg",
+    "sugarContent": "11.54 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "6.85 g"
+  }
+}

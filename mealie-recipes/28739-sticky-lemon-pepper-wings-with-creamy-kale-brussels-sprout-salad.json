@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sticky Lemon-Pepper Wings with Creamy Kale & Brussels Sprout Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sticky-lemon-pepper-wings-creamy-kale-brussels-sprout-salad/28739",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3230/presentation_01c8cc80-d0b3-4425-a0fb-60cd6e20ad97.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 lb chicken wings, split with tips removed",
+    "4 tsp cornstarch",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 lemon",
+    "1 bunch kale",
+    "1 lb Brussels sprouts",
+    "⅓ cup mayonnaise",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ cup honey",
+    "1 tsp black pepper",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and place in a medium bowl. Sprinkle with cornstarch, salt, and pepper, then toss to coat. Transfer to the baking sheet and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wings in the oven (it doesn't have to be fully heated) and bake, turning once, until cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a clean medium bowl. Juice lemon into another medium bowl and set aside for the wing sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, oil, Dijon, salt and pepper to the bowl with the lemon zest; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice Brussels sprouts. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using your hands, massage the greens with dressing until wilted, 1-2 minutes. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add honey, pepper, and salt to the bowl with the lemon juice, then whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, remove from the oven. Add to the bowl with the sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "613.71 kcal",
+    "carbohydrateContent": "36.6 g",
+    "cholesterolContent": "170.19 mg",
+    "fatContent": "40.89 g",
+    "fiberContent": "5.62 g",
+    "proteinContent": "30.38 g",
+    "saturatedFatContent": "9.2 g",
+    "sodiumContent": "212.06 mg",
+    "sugarContent": "21.3 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "14.51 g"
+  }
+}

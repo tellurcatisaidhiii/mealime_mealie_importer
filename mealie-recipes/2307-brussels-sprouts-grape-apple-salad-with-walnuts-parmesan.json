@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brussels Sprouts, Grape & Apple Salad with Walnuts & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brussels-sprouts-grape-apple-salad-walnuts-parmesan/2307",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/257/presentation_03c475b2-26f6-4507-817d-eaadd114e0ac.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "juice of 1 lemon",
+    "8 tbsp extra virgin olive oil",
+    "4 tbsp balsamic vinegar",
+    "1 tsp pure maple syrup",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb brussels sprouts",
+    "1 lb red grapes",
+    "2 Gala apples",
+    "1 cup walnuts",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, prepare dressing by whisking together lemon juice, olive oil, vinegar, maple syrup, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash brussels sprouts and trim rough ends. Shred by slicing thinly or using a mandoline slicer; transfer to salad bowl and toss with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash grapes and apples. Halve and add grapes to salad bowl. Core, medium dice, and add apples to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts; add to salad bowl. Grate ½ cup of Parmesan; add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss salad until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve salad on a plate and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mandoline slicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.83 kcal",
+    "carbohydrateContent": "62.06 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "48.4 g",
+    "fiberContent": "13.57 g",
+    "proteinContent": "17.73 g",
+    "saturatedFatContent": "7.87 g",
+    "sodiumContent": "65.43 mg",
+    "sugarContent": "36.49 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "15.21 g"
+  }
+}

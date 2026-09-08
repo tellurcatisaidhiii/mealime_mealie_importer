@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Chicken, Zucchini & Bell Pepper Bake with Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-chicken-zucchini-bell-pepper-bake-cauliflower-rice/24959",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2800/presentation_93f389b2-4d2e-4f9c-8e7b-fce27b1d0dab.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "2 orange bell peppers",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup barbecue sauce",
+    "2 tbsp extra virgin olive oil",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "1 tsp garlic powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and halve zucchini lengthwise, then slice crosswise into ¼-inch thick half-moons. Transfer to a large baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; large dice. Add to the dish with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and cut into bite-sized pieces. Add to the dish along with oil, salt, and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake until veggies start to soften and chicken is partly cooked through, 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "After 10 minutes of baking, remove dish from the oven. Add barbecue sauce, stir to combine, and return baking dish to the oven. Continue to bake until veggies are fork-tender and chicken is cooked through, 6-7 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add riced cauliflower and spices; cook, stirring occasionally, until tender, 5-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice and BBQ chicken bake between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This tangy BBQ number perfectly delicious and won't complicate your evening",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "552.48 kcal",
+    "carbohydrateContent": "44.17 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "19.84 g",
+    "fiberContent": "5.68 g",
+    "proteinContent": "50.36 g",
+    "saturatedFatContent": "4.11 g",
+    "sodiumContent": "985.44 mg",
+    "sugarContent": "31.77 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.31 g"
+  }
+}

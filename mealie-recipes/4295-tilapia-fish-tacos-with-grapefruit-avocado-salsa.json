@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tilapia Fish Tacos with Grapefruit-Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tilapia-fish-tacos-grapefruit-avocado-salsa/4295",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/632/presentation_b5592bf5-4b36-43a1-b026-0b0d8743b5ba.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 grapefruits",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "2 shallots",
+    "1 ½ lb tilapia fillet",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp cumin",
+    "16 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice off a piece from both grapefruit ends, then place it flat on one of the ends and slice off the peel (from top to bottom), exposing the flesh. Working over a bowl to catch the juices, cut out the segments of flesh from between the membranes, then cut them into ½-inch pieces. Transfer the pieces (and any leftover juice) to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and medium dice the flesh into ½-inch cubes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and mince the shallots. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the fish dry with paper towels and place on a plate; rub with olive oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the fish and cook until opaque and cooked through, 2 to 3 minutes per side. Once done, transfer to a plate and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salsa with olive oil and season with cumin, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the flaked tilapia among the tortillas and top with the salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "665.43 kcal",
+    "carbohydrateContent": "69.04 g",
+    "cholesterolContent": "85.05 mg",
+    "fatContent": "27.48 g",
+    "fiberContent": "16.19 g",
+    "proteinContent": "43.54 g",
+    "saturatedFatContent": "4.55 g",
+    "sodiumContent": "151.39 mg",
+    "sugarContent": "11.9 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.59 g"
+  }
+}

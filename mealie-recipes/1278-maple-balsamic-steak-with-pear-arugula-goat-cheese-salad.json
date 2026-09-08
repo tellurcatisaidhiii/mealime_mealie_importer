@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Balsamic Steak with Pear, Arugula & Goat Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-balsamic-steak-pear-arugula-goat-cheese-salad/1278",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/192/presentation_cc8dc3fc-3005-4490-beb1-d5dd6e6507ea.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "6 tbsp balsamic vinegar",
+    "3 tbsp pure maple syrup",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "2 pears",
+    "1 medium red onion",
+    "about 2 tbsp virgin coconut oil",
+    "1 (5 oz) pkg baby arugula",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, whisk together vinegar, maple syrup, Dijon, salt, and pepper. Transfer ½ to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place steak in large bowl and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and cut pears into thin wedges. Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add pear and onion slices; cook until lightly browned and tender, 2-3 minutes per side. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add steak to grill/skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Add to bowl with pears and onion and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place steak and salad on a plate, sprinkle with goat cheese, and drizzle with remaining sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.1 kcal",
+    "carbohydrateContent": "31.77 g",
+    "cholesterolContent": "128.66 mg",
+    "fatContent": "47.28 g",
+    "fiberContent": "3.87 g",
+    "proteinContent": "38.25 g",
+    "saturatedFatContent": "25.03 g",
+    "sodiumContent": "208.31 mg",
+    "sugarContent": "23.27 g",
+    "transFatContent": "2.32 g",
+    "unsaturatedFatContent": "2.07 g"
+  }
+}

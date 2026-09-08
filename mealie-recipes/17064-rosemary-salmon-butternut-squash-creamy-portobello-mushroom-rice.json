@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rosemary Salmon, Butternut Squash & Creamy Portobello Mushroom Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rosemary-salmon-butternut-squash-creamy-portobello-mushroom-rice/17064",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2004/presentation_94e85270-c35a-42bf-a2fe-85f2e96fac47.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ small pkg fresh rosemary",
+    "2 small butternut squash",
+    "2 caps portobello mushrooms",
+    "1 lemon",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 shallots",
+    "1 cup basmati rice",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "1 tsp extra virgin olive oil",
+    "1 ½ lb salmon fillet",
+    "1 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide rosemary leaves off the stems; discard the stems and mince the leaves. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the rosemary along with oil, vinegar, salt, and pepper; stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel each squash. Halve lengthwise, scrape out seeds, and cut into 1-inch cubes; transfer to a large baking sheet pan. Spoon half of the marinade over the squash (reserving the rest for the salmon), toss to coat, and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until squash is golden and fork-tender, about 25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallots and additional garlic; place in another small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a box grater, coarsely grate the mushrooms; add to the bowl with the shallot and garlic. (Alternatively, you can mince the mushrooms.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, using a strainer or colander, rinse the rice under cold, running water, then set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add oil and swirl to coat the bottom. Add shallot, garlic, mushroom, salt, and pepper; cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add rice and broth to the pan, stir to combine, and bring to a boil over high heat. Once the broth comes to a boil, cover the pan and reduce heat to low. Cook mushroom-rice until liquid is mostly absorbed, 15-18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coat another baking sheet with a thin layer of oil. Pat salmon dry with paper towels and place, skin-side down, on the baking sheet; drizzle with remaining marinade. Add salmon to the oven and roast until flakey and cooked through, about 12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon is roasting, cut lemon into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. When the mushroom-rice is done, add Parmesan to the pan and stir until creamy and combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide squash, creamy mushroom-rice, and salmon between plates; serve with lemon wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "It's never a bad day to get your omega-3's in, especially when you get to enjoy these warm and earthly flavors!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.04 kcal",
+    "carbohydrateContent": "72.59 g",
+    "cholesterolContent": "81.36 mg",
+    "fatContent": "24.25 g",
+    "fiberContent": "9.91 g",
+    "proteinContent": "50.15 g",
+    "saturatedFatContent": "5.33 g",
+    "sodiumContent": "156.2 mg",
+    "sugarContent": "8.74 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "5.02 g"
+  }
+}

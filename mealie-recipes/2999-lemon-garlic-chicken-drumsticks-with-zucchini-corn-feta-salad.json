@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Garlic Chicken Drumsticks with Zucchini, Corn & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-garlic-chicken-drumsticks-zucchini-corn-feta-salad/2999",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/416/presentation_0ba70a35-f71b-4240-9e6b-3db810c86589.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 ears corn",
+    "4 medium zucchini squash",
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "6 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp salt",
+    "2 tsp black pepper",
+    "2 ½ lb chicken drumsticks",
+    "1 tbsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 500°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; divide between two large bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemons and divide between the two bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the parsley leaves off the stems; discard the stems and mince the leaves. Divide the minced parsley between the two bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, salt, and pepper to both of the bowls (divide the amounts between the two)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken drumsticks to one of the bowls and toss to coat in the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange the drumsticks in a baking dish and place in the oven (even if it is not fully heated yet). Bake, turning halfway through cooking time, until cooked through, 25-30 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shuck the corn to remove the leaves and silk threads; stand the corn vertically in a large, empty bowl and slice the kernels off the cob."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the zucchini, medium dice the zucchini and add to the bowl with the corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the corn and zucchini to the skillet; cook, stirring occasionally, until the vegetables are lightly browned and softened, 4 to 6 minutes. Once done, return the vegetables to the bowl to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the feta into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the zucchini and corn to the other bowl with the dressing and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the chicken drumsticks and salad on a plate and sprinkle the salad with the feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "717.96 kcal",
+    "carbohydrateContent": "21.93 g",
+    "cholesterolContent": "285.96 mg",
+    "fatContent": "43.77 g",
+    "fiberContent": "3.93 g",
+    "proteinContent": "60.24 g",
+    "saturatedFatContent": "12.97 g",
+    "sodiumContent": "593.88 mg",
+    "sugarContent": "10.03 g",
+    "transFatContent": "0.45 g",
+    "unsaturatedFatContent": "7.28 g"
+  }
+}

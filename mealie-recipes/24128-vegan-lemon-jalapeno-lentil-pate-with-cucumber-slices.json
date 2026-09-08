@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan Lemon-Jalapeño Lentil Pâté with Cucumber Slices",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-lemon-jalapeno-lentil-pate-cucumber-slices/24128",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2700/presentation_8f4b44c0-ecc8-480b-9736-15d4b7fbcc1c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 jalapeño pepper",
+    "1 English cucumber",
+    "2 (15 oz) cans lentils",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp cumin, ground",
+    "¼ tsp garlic powder",
+    "¼ tsp onion powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse lentils in a colander. Using the back of a spoon, gently press on the lentils to remove excess liquid, then transfer to a medium bowl. Use a fork or potato masher to crush the lentils until they are broken down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the lentils."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, Dijon, and spices to the bowl. Stir to combine the lentil pâté."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice cucumber crosswise into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lentil pâté and cucumber slices between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Transform your snack game with this zesty pâté spread made with wholesome lentils, zippy jalapeño, and bright lemon zest, served alongside refreshing cucumber slices",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "226.94 kcal",
+    "carbohydrateContent": "29.84 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "7.67 g",
+    "fiberContent": "11.22 g",
+    "proteinContent": "12.21 g",
+    "saturatedFatContent": "1.07 g",
+    "sodiumContent": "299.95 mg",
+    "sugarContent": "4.03 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.02 g"
+  }
+}

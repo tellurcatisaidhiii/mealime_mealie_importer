@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Avocado Toast with Crispy Prosciutto",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/avocado-toast-crispy-prosciutto/24134",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2701/presentation_5a7aa8cf-a973-470c-9639-755c157856ea.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 tsp extra virgin olive oil",
+    "4 slices prosciutto",
+    "4 slices whole grain bread",
+    "2 avocados",
+    "¼ tsp onion powder",
+    "¼ tsp garlic powder",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Lay prosciutto in the skillet and cook until it browns slightly, about 1 minute per side. Remove to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, halve, and pit avocados; using a spoon, scoop out the flesh and place in a medium bowl. Mash with a fork or potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spices to the bowl with the avocado, then mash once more to combine the spread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide avocado spread between toast slices and smooth out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates; crumble crispy prosciutto over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Elevate your breakfast game with our Avocado Toast topped with crispy prosciutto",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "283.03 kcal",
+    "carbohydrateContent": "23.1 g",
+    "cholesterolContent": "9.94 mg",
+    "fatContent": "18.75 g",
+    "fiberContent": "8.73 g",
+    "proteinContent": "9.56 g",
+    "saturatedFatContent": "3.28 g",
+    "sodiumContent": "412.9 mg",
+    "sugarContent": "2.57 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.46 g"
+  }
+}

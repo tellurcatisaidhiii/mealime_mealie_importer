@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Tuna Sushi Stack with Sticky Rice & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-tuna-sushi-stack-sticky-rice-avocado/6473",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/716/presentation_f1cde728-c6c7-45ea-aed8-13aa71c9c905.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 cups jasmine rice",
+    "4 cup water",
+    "1 English cucumber",
+    "2 avocados",
+    "1 red bell pepper",
+    "2 tsp soy sauce",
+    "1 tsp toasted sesame oil",
+    "2 tsp sesame seeds",
+    "2 tbsp rice vinegar",
+    "½ tsp salt",
+    "2 (6 oz) cans chunk light tuna in water",
+    "2 tsp chili-garlic sauce",
+    "¼ cup mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the cucumber; halve the cucumber lengthwise, then cut in ½-inch cubes. Add to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell pepper into quarters lengthwise; remove and discard the seeds and white membranes. Small dice the pepper. Add to a bowl with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season vegetables with soy sauce and sesame oil. Add sesame seeds and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado; cube the flesh into ½-inch cubes while still in the skin. Scoop out the flesh and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork. Add vinegar and salt and stir to combine. Spread out rice on a baking sheet to cool, about 5-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to a new bowl, and flake with a fork. Add chili-garlic sauce and mayo and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a 1 cup measure, fill up to the ⅓ mark with veggies and avocado, then to the ½ way mark with tuna, and finally the rest of the way with rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the stack is complete, flip the measuring cup onto a large plate. Tap on the bottom of the cup to loosen the stack. If the rice is sticking, run a knife around the edge before flipping. Serve immediately, 2-stacks per person. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.21 kcal",
+    "carbohydrateContent": "88.22 g",
+    "cholesterolContent": "30.74 mg",
+    "fatContent": "29.56 g",
+    "fiberContent": "9.78 g",
+    "proteinContent": "21.85 g",
+    "saturatedFatContent": "4.59 g",
+    "sodiumContent": "194.56 mg",
+    "sugarContent": "3.81 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "9.52 g"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Buffalo Cauliflower & Chickpea Pita Pockets with Ranch Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/buffalo-cauliflower-chickpea-pita-pockets-ranch-sauce/8558",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/964/presentation_ebfc9f91-ed6f-4350-9637-7d8aedcefd61.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 (5 oz) pkg baby spinach",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp white wine vinegar",
+    "4 tsp Dijon mustard",
+    "2 tsp chili-garlic sauce",
+    "2 tbsp tomato paste",
+    "⅓ cup mayonnaise",
+    "1 tsp dill",
+    "¼ tsp parsley flakes",
+    "¼ tsp garlic powder",
+    "¼ tsp onion powder",
+    "⅛ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 whole grain pitas",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reserve ½ cup of the chickpea liquid and place in a medium bowl, then drain and rinse the chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half the chickpeas to the bowl with the bean liquid and mash well; stir in remaining chickpeas, leaving them whole."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, Dijon, chili-garlic sauce, and tomato paste to the chickpea mixture; stir to combine. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make the ranch dressing, combine mayonnaise and spices in a small bowl; whisk to combine. Add additional water (1 tsp at a time) as needed to reach a drizzling consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove leaves and thick stems from cauliflower; cut into bite-sized florets. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion and carrots; add to the bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower, onion, carrot, and garlic to the skillet and cook, stirring occasionally, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpea mixture, salt, and pepper to the skillet and continue to cook until cauliflower is tender, about 5 minutes. Taste the chickpea mixture and add more garlic-chili sauce (½ tsp at a time) to reach desired spiciness."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pita in half and carefully open the pita pockets."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide spinach, bean-cauliflower mixture, and celery between pita pockets. Top with ranch dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "Stir-Fries",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.82 kcal",
+    "carbohydrateContent": "83.08 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "30.09 g",
+    "fiberContent": "19 g",
+    "proteinContent": "20.99 g",
+    "saturatedFatContent": "4.48 g",
+    "sodiumContent": "717.34 mg",
+    "sugarContent": "9 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "12.53 g"
+  }
+}

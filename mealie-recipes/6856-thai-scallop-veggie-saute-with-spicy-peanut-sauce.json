@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Scallop & Veggie Sauté with Spicy Peanut Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-scallop-veggie-saute-spicy-peanut-sauce/6856",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/778/presentation_8a90701c-4c24-41a4-9a50-4c65cd8f4a71.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cups basmati rice",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 crowns broccoli",
+    "2 medium zucchini squash",
+    "2 medium carrots",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "¼ cup natural peanut butter",
+    "2 tbsp soy sauce",
+    "2 tbsp water",
+    "½ tsp crushed red pepper",
+    "1 ½ lb sea scallops",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice cooks, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the zucchini into ¼-inch rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the carrots into ¼-inch rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onions into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a medium bowl. Peel and mince the garlic and ginger and add them to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot add the broccoli, zucchini, carrot, and onion. Cook, stirring occasionally, until the vegetables are crisp-tender; 7-9 minutes. Once done, transfer to a medium bowl or large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While veggies cook, finish preparing the dressing by whisking the peanut butter, soy sauce, water, and crushed red pepper into the bowl with the garlic, ginger, and lime juice. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the scallops dry with a paper towel. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to the heat, add the oil, and carefully add the scallops in a single layer; cook until they develop a nice sear and are opaque throughout, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice into bowls. Top with sautéed vegetables and scallops; drizzle with peanut sauce and sprinkle with sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Pan-Fried",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "734.25 kcal",
+    "carbohydrateContent": "105.43 g",
+    "cholesterolContent": "40.82 mg",
+    "fatContent": "17.49 g",
+    "fiberContent": "7.98 g",
+    "proteinContent": "41.74 g",
+    "saturatedFatContent": "2.91 g",
+    "sodiumContent": "808.62 mg",
+    "sugarContent": "9.11 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "4.37 g"
+  }
+}

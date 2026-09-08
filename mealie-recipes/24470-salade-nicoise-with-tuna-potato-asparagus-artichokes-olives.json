@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Salade Niçoise\" with Tuna, Potato, Asparagus, Artichokes & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/salade-nicoise-tuna-potato-asparagus-artichokes-olives/24470",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2726/presentation_d631d5c9-8603-4986-ba9c-cf5c1490f464.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "2 small bunches asparagus",
+    "1 bunch radish",
+    "2 lemons",
+    "6 eggs",
+    "1 tsp salt",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 cup Kalamata olives, pitted",
+    "1 shallot",
+    "⅓ cup extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (6 oz) cans chunk light tuna in water",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp capers"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, halve potatoes. Place in a large pot, along with salt, and cover with hot water (from the tap). Bring to a boil, reduce heat to medium, and simmer until starting to soften, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, snap (or cut) off the woody ends of asparagus; cut spears in half crosswise. Once the potatoes start to soften, add asparagus to the pot and continue to cook until veggies are tender, 2-3 minutes more. Drain and rinse under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, trim and halve radishes lengthwise. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain artichokes. Add to the plate with the radish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise and add to the plate. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into the bowl with the shallot. Add oil, Dijon, salt, and pepper, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When potatoes and asparagus are cool, return to the pot and drizzle with half of the dressing. Gently toss to coat and set aside. (Reserve remaining dressing for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, place in another small bowl, and flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve eggs. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tuna, eggs, potatoes, asparagus, radishes, artichokes, and olives between plates or bowls. Top with capers, drizzle with remaining dressing, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "577.19 kcal",
+    "carbohydrateContent": "36.76 g",
+    "cholesterolContent": "267.12 mg",
+    "fatContent": "37.78 g",
+    "fiberContent": "9.78 g",
+    "proteinContent": "26.93 g",
+    "saturatedFatContent": "5.2 g",
+    "sodiumContent": "1021.41 mg",
+    "sugarContent": "6.59 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.86 g"
+  }
+}

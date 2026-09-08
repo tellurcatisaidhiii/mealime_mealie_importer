@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cajun Chicken & Avocado Burger with Baby Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cajun-chicken-avocado-burger-baby-spinach-salad/1054",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/189/presentation_520a967e-d86a-4c90-8932-b6002748fa74.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ tsp cumin",
+    "½ tsp coriander",
+    "½ tsp paprika",
+    "¼ tsp oregano",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "about 2 tbsp virgin coconut oil",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "¼ tsp Dijon mustard",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (5 oz) pkg baby spinach",
+    "2 tomatoes",
+    "2 avocados",
+    "4 whole grain buns or rolls",
+    "1 lb chicken breasts, boneless skinless",
+    "coriander, ground",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare cajun rub by mixing together cumin, coriander, paprika, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Rub with spice mixture on all sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken fillets and cook until golden brown and cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. Save a small handful of leaves for the burgers; add the rest to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice tomatoes into rounds. Halve and pit avocados; thinly slice while still in skin and scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns on grill/skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread some Dijon on buns. Top with remaining spinach leaves, chicken, and slices of tomato and avocado. Serve with spinach salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "579.27 kcal",
+    "carbohydrateContent": "31.29 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "36.75 g",
+    "fiberContent": "11.45 g",
+    "proteinContent": "34.82 g",
+    "saturatedFatContent": "10.55 g",
+    "sodiumContent": "294.26 mg",
+    "sugarContent": "7.43 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "4.59 g"
+  }
+}

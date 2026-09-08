@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fried Cauliflower Rice with Bacon, Spinach, Mushrooms & Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fried-cauliflower-rice-bacon-spinach-mushrooms-eggs/21695",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2480/presentation_9b49e4aa-2040-4537-be10-42e1bdcac9cf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 lb cremini mushrooms",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "1 (5 oz) pkg baby spinach",
+    "8 slices bacon",
+    "2 tsp toasted sesame oil",
+    "4 cloves garlic",
+    "3 tbsp soy sauce",
+    "2 tsp pure maple syrup",
+    "4 tsp toasted sesame oil",
+    "8 eggs",
+    "¼ tsp salt",
+    "¼ cup sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove crispy bacon to a paper towel-lined plate; set aside. (Reserve skillet with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower and place in a medium bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium-high heat. Add mushrooms and cook, stirring occasionally, until softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut green onions crosswise into thin pieces. Add half to the bowl with the cauliflower and set the other half aside for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the mushrooms are soft, add cauliflower, green onion, and oil to the skillet. Cook, stirring occasionally, until cauliflower is soft and beginning to brown, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Place both in a small bowl along with soy sauce and maple syrup; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower is done, add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Add sauce, stir to combine, and continue to cook until heated through, about 30 seconds. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat another large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add additional oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice and eggs between plates. Garnish rice with crispy bacon, reserved green onion, and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Because even our low carb Mealimers need a little \"fried rice\" in their life",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.91 kcal",
+    "carbohydrateContent": "22.83 g",
+    "cholesterolContent": "364.32 mg",
+    "fatContent": "44.18 g",
+    "fiberContent": "6.46 g",
+    "proteinContent": "28.62 g",
+    "saturatedFatContent": "12.3 g",
+    "sodiumContent": "585.68 mg",
+    "sugarContent": "8.79 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "10.83 g"
+  }
+}

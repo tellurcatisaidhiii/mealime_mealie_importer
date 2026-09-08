@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Parmesan Polenta with Lemony Kale-Corn Sauté & Fried Egg",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/parmesan-polenta-lemony-kale-corn-saute-fried-egg/26024",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2930/presentation_a68a7bf6-a8be-4035-91f3-9b857fef0e38.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 ½ cups polenta (cornmeal)",
+    "½ tsp salt",
+    "2 bunches kale",
+    "2 cloves garlic",
+    "2 cups frozen corn",
+    "1 tbsp extra virgin olive oil",
+    "1 lemon",
+    "¼ tsp salt",
+    "4 oz Parmesan cheese",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "4 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated; add salt. Cover and cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and thinly slice garlic. Add to the bowl with the kale along with corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add kale, corn, and garlic to the skillet in handfuls, waiting for kale to wilt before adding the next handful. Cook, stirring often, until the kale is tender and corn is warmed through, 1-2 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon into the skillet. Season with salt, then stir to combine. Return veggies to the bowl, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is done, add Parmesan, oil, and pepper to the pan; stir to combine. If the polenta is too firm, add hot water, 1 tablespoon at a time, until you reach a desired consistency. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta between plates or bowls; top with kale-corn sauté and eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.78 kcal",
+    "carbohydrateContent": "65.71 g",
+    "cholesterolContent": "182.96 mg",
+    "fatContent": "29.38 g",
+    "fiberContent": "4.97 g",
+    "proteinContent": "31.25 g",
+    "saturatedFatContent": "8.85 g",
+    "sodiumContent": "215.69 mg",
+    "sugarContent": "4.49 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "3.82 g"
+  }
+}

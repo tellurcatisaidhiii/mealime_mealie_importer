@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kale Caesar Burger with Crisp Apple & Parmesan Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kale-caesar-burger-crisp-apple-parmesan-salad/16047",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1893/presentation_e07b0c01-2831-4c6b-bb3d-bc456503d919.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 Gala apples",
+    "2 bunches kale",
+    "4 cloves garlic",
+    "4 anchovy fillets, packed in oil",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "3 tbsp mayonnaise",
+    "2 tsp extra virgin olive oil",
+    "1 oz Parmesan cheese",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; mince anchovy fillets. Divide both evenly between two large bowls; set one bowl aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, salt, and pepper to the first bowl with garlic and anchovy. Use your hands to thoroughly combine. Form into 4 equal-sized patties, place on a plate, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the second bowl with garlic and anchovy. Add mayo and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter and core apples, then thinly slice each quarter; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces, add to the bowl with the dressing, and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Place burger patties on the grill and cook, undisturbed, for 5 minutes; flip patties, and grill an additional 3-4 minutes, until cooked through. Once done, transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns on the grill pan (if desired)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place a burger on the bottom half of each bun; top with half the Parmesan and a small portion of salad. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide burgers and remaining salad between plates. Top salad with remaining Parmesan and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Make a classic 'dine out' meal right from your kitchen",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.54 kcal",
+    "carbohydrateContent": "40.83 g",
+    "cholesterolContent": "130.74 mg",
+    "fatContent": "40.71 g",
+    "fiberContent": "6.85 g",
+    "proteinContent": "44.14 g",
+    "saturatedFatContent": "13.08 g",
+    "sodiumContent": "521.62 mg",
+    "sugarContent": "15.23 g",
+    "transFatContent": "1.91 g",
+    "unsaturatedFatContent": "7.2 g"
+  }
+}

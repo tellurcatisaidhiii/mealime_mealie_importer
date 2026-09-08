@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Pork Meatballs with Yogurt Sauce & Ranch-Baked Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-pork-meatballs-yogurt-sauce-ranch-baked-broccoli/28151",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3190/presentation_93b468f6-be96-4ddb-aa62-d19b0d50987a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "⅔ cup ranch dressing",
+    "2 (18 oz) bags broccoli florets",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb lean ground pork",
+    "½ cup panko bread crumbs",
+    "1 tsp salt",
+    "¼ tsp crushed red pepper",
+    "½ cup plain Greek yogurt",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat two baking sheet pans with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place ⅔ of the dressing in a large bowl. Place remaining dressing in a small bowl and set aside for the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli to the large bowl with the dressing along with salt and pepper. Stir to coat, then transfer broccoli to one of the baking sheets and spread out in an even layer. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork, bread crumbs, and spices in the reserved bowl. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the pork mixture into rounded meatballs. Arrange on the other baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and bake, tossing broccoli and turning meatballs halfway through, until meatballs are cooked and broccoli is fork-tender, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add yogurt, salt, and pepper to the small bowl with the dressing. Stir to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sauce and broccoli between plates; top sauce with meatballs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.37 kcal",
+    "carbohydrateContent": "26.86 g",
+    "cholesterolContent": "127.7 mg",
+    "fatContent": "48.98 g",
+    "fiberContent": "7.09 g",
+    "proteinContent": "42.5 g",
+    "saturatedFatContent": "11.94 g",
+    "sodiumContent": "630.7 mg",
+    "sugarContent": "7.7 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "14.61 g"
+  }
+}

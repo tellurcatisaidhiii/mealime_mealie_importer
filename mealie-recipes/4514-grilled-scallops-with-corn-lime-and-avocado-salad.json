@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Scallops with Corn, Lime and Avocado Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-scallops-corn-lime-avocado-salad/4514",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/663/presentation_b0736103-cc8f-4a97-a278-7bef17f4004e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tbsp virgin coconut oil",
+    "2 limes",
+    "2 avocados",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 tbsp extra virgin olive oil",
+    "4 ears corn",
+    "2 shallots",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp cumin",
+    "1 ½ lb sea scallops",
+    "1 tsp salt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lightly oil grates or pan. Remove husks and silks from corn. Grill corn, turning occasionally until corn begins to char (8-10 min). Set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the corn cooks, peel and finely chop the shallot. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into the medium bowl; add olive oil, cumin, salt, and pepper and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat scallops dry with paper towel.   (If using an outdoor grill, thread scallops, side by side onto skewers so that scallops lie flat.) Drizzle scallops with olive oil, salt, and pepper. Grill scallops until grill marks appear, about 2-3 minutes; flip and cook other side, about 2 minutes. Cook in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working one ear at a time, hold the corn vertically inside a large bowl and slice the kernels away from the cob; discard the cob. Add the kernels to the salad dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocado and remove pit. Thinly slice the flesh while still in the skin and then scoop out the slices using a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, toss lettuce with corn mixture and avocado, arrange on a plate and top with grilled scallops. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.75 kcal",
+    "carbohydrateContent": "40.15 g",
+    "cholesterolContent": "40.82 mg",
+    "fatContent": "51.58 g",
+    "fiberContent": "10.92 g",
+    "proteinContent": "27.53 g",
+    "saturatedFatContent": "12.49 g",
+    "sodiumContent": "714.51 mg",
+    "sugarContent": "9.19 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "5.66 g"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegan Beet \"Poke\" Bowl with Edamame, Snap Peas, Carrots & Sesame Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vegan-beet-poke-bowl-edamame-snap-peas-carrots-sesame-mayo/11747",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1371/presentation_4a593b89-dc40-4924-832a-bc466c73b64d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ tsp salt",
+    "6 medium beets",
+    "4 medium carrots",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 avocado",
+    "1 small pkg chives",
+    "2 (1 inch) pieces ginger root",
+    "4 tsp toasted sesame oil",
+    "¼ tsp black pepper",
+    "2 cups edamame",
+    "⅓ cup vegan mayonnaise",
+    "¼ cup water",
+    "2 tbsp tahini",
+    "⅛ tsp salt",
+    "2 cloves garlic",
+    "2 tbsp apple cider vinegar",
+    "4 tsp soy sauce",
+    "2 tsp pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and cut beets into ½-inch cubes. Transfer to a large baking sheet pan, drizzle with oil, season with salt and pepper, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread beets out in an even layer; place in the oven (it doesn't have to be fully heated), and roast, stirring halfway through, until fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place edamame in a colander and rinse under hot, running water (from the tap) to defrost; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate carrots; transfer to a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut snap peas crosswise into ¼-inch pieces at an angle; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in skin, then scoop out onto the plate. Set veggies aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, water, tahini, and salt in a small bowl. Whisk to combine the sesame mayo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince chives. Peel and mince ginger and garlic. Place in a medium bowl along with vinegar, soy sauce, and maple syrup. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer roasted beets to the bowl with the dressing and toss to combine the \"poke.\""
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between bowls. Arrange beet \"poke,\" edamame, and veggies on top. Drizzle with sesame mayo and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.44 kcal",
+    "carbohydrateContent": "76.88 g",
+    "cholesterolContent": "12.39 mg",
+    "fatContent": "37.67 g",
+    "fiberContent": "15.75 g",
+    "proteinContent": "20.14 g",
+    "saturatedFatContent": "4.77 g",
+    "sodiumContent": "281.85 mg",
+    "sugarContent": "18.01 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "18.17 g"
+  }
+}

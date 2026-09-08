@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Saucy Italian Veggie-Chickpea Skillet with Basil & Garlic Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/saucy-italian-veggie-chickpea-skillet-basil-garlic-toast/14204",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1670/presentation_ab762a76-0864-43d2-a832-4ab992bf132b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "1 lb white mushrooms",
+    "2 medium zucchini squash",
+    "1 small pkg fresh basil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "¼ tsp Italian seasoning",
+    "¼ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "2 (8 oz) cans tomato sauce",
+    "2 tbsp white wine vinegar",
+    "6 slices whole grain bread",
+    "2 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers. Peel and medium dice onion; transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, garlic, and spices to the skillet; cook, stirring occasionally, until starting to soften, about 5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice mushrooms and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into thin half-moons; add to the bowl with the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms, zucchini, and chickpeas to the skillet with the other veggies and continue to cook, stirring occasionally, until softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic and place in a small bowl. Add oil and spices; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce and vinegar to the skillet. Stir to combine and cook until heated through, 3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, spread garlic oil on the bread and transfer to a large baking sheet pan. Place in the oven and broil until toasted, 1-2 minutes. Remove from the oven and cut toasts in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide veggie-chickpea skillet between plates or bowls; sprinkle with basil and Parmesan. Serve with garlic toast on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "583.15 kcal",
+    "carbohydrateContent": "70.43 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "23.9 g",
+    "fiberContent": "16.65 g",
+    "proteinContent": "27.49 g",
+    "saturatedFatContent": "5.06 g",
+    "sodiumContent": "519.5 mg",
+    "sugarContent": "15.12 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "4.02 g"
+  }
+}

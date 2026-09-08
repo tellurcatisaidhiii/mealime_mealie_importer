@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Butter Lettuce Salad with Tuna, Potato, Orange, Avocado & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/butter-lettuce-salad-tuna-potato-orange-avocado-olives/20798",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2388/presentation_5f1a2f74-f257-4976-85ab-c9b0768899c3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "1 lemon",
+    "2 oranges",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 avocados",
+    "2 heads butter (Boston) lettuce",
+    "¼ cup mayonnaise",
+    "4 tsp extra virgin olive oil",
+    "2 tsp pure maple syrup",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 shallot",
+    "⅔ cup Kalamata olives, pitted",
+    "4 (6 oz) cans chunk light tuna in water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and place in a medium saucepan; cover with hot water (from the tap) and bring to a boil over high heat. Once boiling, reduce heat to medium and cook until fork-tender, 8-10 minutes. Drain and rinse with cold water to cool, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lemon into a large bowl; add mayo, oil, maple syrup, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallot into thin half-moons; add to the bowl with the dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel oranges, separate into segments, and roughly chop the flesh; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, flake with a fork, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out with a spoon and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces, add to the bowl, along with the potatoes, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Soft butter lettuce topped with hearty tuna and potato, finished with bright and juicy citrus",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "612.71 kcal",
+    "carbohydrateContent": "43.23 g",
+    "cholesterolContent": "52.34 mg",
+    "fatContent": "38.72 g",
+    "fiberContent": "12.77 g",
+    "proteinContent": "29.82 g",
+    "saturatedFatContent": "4.93 g",
+    "sodiumContent": "751.34 mg",
+    "sugarContent": "12.11 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "9.25 g"
+  }
+}

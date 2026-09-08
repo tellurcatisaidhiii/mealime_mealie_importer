@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Pesto Drumsticks with Balsamic-Roasted Asparagus & Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-pesto-drumsticks-balsamic-roasted-asparagus-tomatoes/18291",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2122/presentation_2d6271d9-e5cf-4d3c-8ff4-472640933432.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 ½ lb chicken drumsticks",
+    "½ cup basil pesto",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 small bunches asparagus",
+    "2 pints grape tomatoes",
+    "2 tbsp balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a baking sheet pan. Drizzle with pesto, sprinkle with salt and pepper, then toss to coat; spread drumsticks out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven (it doesn't have to be fully heated), and bake, turning once, until cooked through, 30-35 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and snap (or cut) off woody ends of the asparagus; transfer to a large baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes; add to the baking sheet with the asparagus. Drizzle veggies with vinaigrette, sprinkle with salt and pepper, then toss to combine; spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the oven and roast, tossing halfway through, until the asparagus is fork-tender and tomatoes start to burst, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "An easy sheet pan dinner for those nights you just need to kick your feet up and relax",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.77 kcal",
+    "carbohydrateContent": "14.34 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "40.61 g",
+    "fiberContent": "4.86 g",
+    "proteinContent": "58.26 g",
+    "saturatedFatContent": "9.54 g",
+    "sodiumContent": "573.46 mg",
+    "sugarContent": "8.47 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "7.81 g"
+  }
+}

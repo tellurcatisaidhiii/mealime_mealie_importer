@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hearty Chicken Soup with Gnocchi, Bell Pepper, Spinach & Thyme",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hearty-chicken-soup-gnocchi-bell-pepper-spinach-thyme/19872",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2260/presentation_f2094b58-ac9d-4d7a-ab66-4c8b46f8b1a1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "2 sticks celery",
+    "2 yellow bell peppers",
+    "1 small pkg fresh thyme",
+    "2 (5 oz) pkgs baby spinach",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "2 (16 oz) pkg potato gnocchi",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and small dice celery; place in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add veggies and cook, stirring occasionally, until soft, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slide thyme leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add shredded chicken, thyme, broth, gnocchi, salt, and pepper to the pot; bring the soup to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is boiling, reduce heat to medium-low; continue to cook, stirring occasionally, until flavors blend and gnocchi are soft, 8 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, add spinach to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "We all know someone who gives really good hugs. This soup gives really good hugs.",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.93 kcal",
+    "carbohydrateContent": "57.07 g",
+    "cholesterolContent": "186.35 mg",
+    "fatContent": "30.76 g",
+    "fiberContent": "6.5 g",
+    "proteinContent": "54.65 g",
+    "saturatedFatContent": "12.53 g",
+    "sodiumContent": "1363.56 mg",
+    "sugarContent": "7.75 g",
+    "transFatContent": "0.67 g",
+    "unsaturatedFatContent": "3.22 g"
+  }
+}

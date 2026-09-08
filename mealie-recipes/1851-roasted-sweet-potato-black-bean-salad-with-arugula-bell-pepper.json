@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Sweet Potato & Black Bean Salad with Arugula & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-sweet-potato-black-bean-salad-arugula-bell-pepper/1851",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/97/presentation_e4342b07-bf14-4bf2-bcdc-5d4beba30a06.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb sweet potatoes",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans black beans",
+    "2 cloves garlic",
+    "juice of 1 lime",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "1 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp cumin",
+    "1 (5 oz) pkg baby arugula",
+    "2 red bell peppers",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and medium dice potatoes. Transfer to a baking sheet pan. Drizzle with olive oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lime juice, olive oil, vinegar, Dijon, honey, cumin, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, seed, and medium dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of arugula on a plate, top with potatoes, beans, and bell pepper. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "522.12 kcal",
+    "carbohydrateContent": "64.6 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "24.25 g",
+    "fiberContent": "18.99 g",
+    "proteinContent": "14.19 g",
+    "saturatedFatContent": "3.36 g",
+    "sodiumContent": "573.4 mg",
+    "sugarContent": "10.14 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "3.24 g"
+  }
+}

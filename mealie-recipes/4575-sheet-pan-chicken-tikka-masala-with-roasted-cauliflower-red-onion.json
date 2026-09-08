@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Chicken Tikka Masala with Roasted Cauliflower & Red Onion",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-chicken-tikka-masala-roasted-cauliflower-red-onion/4575",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/673/presentation_51b48ec0-9c8e-49b6-915a-5c775bba7f58.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "4 cloves garlic",
+    "⅔ cup plain Greek yogurt",
+    "1 tbsp tomato paste",
+    "1 tsp cumin",
+    "½ tsp paprika",
+    "½ tsp cayenne pepper",
+    "1 tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "1 medium head cauliflower",
+    "1 medium red onion",
+    "¼ cup extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 tsp paprika",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger. Peel and mince or press the garlic. Set half of the garlic aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine ginger, tomato paste, cumin, paprika, cayenne, and salt, with half of the garlic, and yogurt. Add chicken and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash cauliflower and cut off the leaves. Separate into small florets and cut the thick stems into smaller pieces; transfer to a sheet pan. Peel and cut onion into ½-inch pieces; add to the sheet pan with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss cauliflower and onion on the pan with oil and season with salt and pepper. Arrange in a single layer and place in the oven.  Roast until the cauliflower is fork-tender (about 18-20 minutes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the chicken to a sheet pan, spreading the pieces out in a single layer. Place the pan in the oven and roast until cooked through (18- 20minutes)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine olive oil, paprika, cumin, salt, and remaining yogurt and garlic in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Once cooked, remove the cauliflower from the oven and toss with fresh parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the chicken and vegetables on plates, and top chicken with a dollop of yogurt sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "535.05 kcal",
+    "carbohydrateContent": "17.45 g",
+    "cholesterolContent": "217.27 mg",
+    "fatContent": "26.61 g",
+    "fiberContent": "4.56 g",
+    "proteinContent": "57.11 g",
+    "saturatedFatContent": "5.07 g",
+    "sodiumContent": "301.96 mg",
+    "sugarContent": "7.46 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "4.03 g"
+  }
+}

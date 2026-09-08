@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Orange & Dried Cranberry Oatmeal with Pistachios",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/orange-dried-cranberry-oatmeal-pistachios/7066",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/806/presentation_498f8217-db7c-4491-8c62-8820c8f4dd4a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 oranges",
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "2 cup oats, quick cooking",
+    "1 cup dried cranberries",
+    "1 tsp cinnamon",
+    "4 tsp pure maple syrup",
+    "½ cup pistachios, unsalted",
+    "8 fl oz (1 cup) whole milk",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and juice oranges into a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and water to the saucepan, cover, and bring to a boil over high heat. Once boiling, stir in oats, cranberries, cinnamon, and maple syrup; reduce heat to medium-low. Cover and let simmer for 3-5 minutes or until oats reach desired consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the pistachios."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oats between bowls and top with pistachios and milk. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "422.07 kcal",
+    "carbohydrateContent": "72.71 g",
+    "cholesterolContent": "6.1 mg",
+    "fatContent": "12.04 g",
+    "fiberContent": "9.29 g",
+    "proteinContent": "11.17 g",
+    "saturatedFatContent": "2.47 g",
+    "sodiumContent": "31.45 mg",
+    "sugarContent": "34.53 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.34 g"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cranberry Pecan Breakfast Cookies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cranberry-pecan-breakfast-cookies/8255",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/905/presentation_510c5791-7add-4fcd-9d2a-459a831e95ba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT22M",
+  "recipeIngredient": [
+    "2 bananas",
+    "2 eggs",
+    "2 tbsp honey",
+    "½ cup pecans, dry roasted",
+    "2 ⅔ cup oats, quick cooking",
+    "1 tsp cinnamon",
+    "½ cup dried cranberries",
+    "½ cup pecan halves",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 350°F and place the rack in the center position. Line a sheet pan with parchment paper (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into the bowl and add honey. Use a fork or potato masher to mash the ingredients together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the pecans and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oats, cinnamon, and cranberries to the bowl. Stir until all ingredients are well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use a ¼ cup measure to evenly scoop the batter onto the sheet pan. Press each cookie flat with your fingertips. Place in the oven and bake for 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Allow to cool for a few minutes before transferring to plates, enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "468.74 kcal",
+    "carbohydrateContent": "74.19 g",
+    "cholesterolContent": "81.84 mg",
+    "fatContent": "16.26 g",
+    "fiberContent": "9.56 g",
+    "proteinContent": "11.29 g",
+    "saturatedFatContent": "2.17 g",
+    "sodiumContent": "35.59 mg",
+    "sugarContent": "27.08 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.64 g"
+  }
+}

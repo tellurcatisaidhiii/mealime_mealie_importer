@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Ginger-Soy Rice Bowl with Tofu, Mushrooms & Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-ginger-soy-rice-bowl-tofu-mushrooms-brussels-sprouts/23816",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2678/presentation_eaa6cf0d-b0b1-490b-8222-34098df1512d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 (1 inch) pieces ginger root",
+    "1 lb Brussels sprouts",
+    "1 lb cremini mushrooms",
+    "2 leeks",
+    "½ cup soy sauce",
+    "3 tbsp chili-garlic sauce",
+    "2 tbsp toasted sesame oil",
+    "1 tbsp pure maple syrup",
+    "4 tsp toasted sesame oil",
+    "½ tsp salt",
+    "½ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Place in a medium bowl along with soy sauce, chili-garlic sauce, oil, and maple syrup. Whisk to combine the marinade. Transfer half of the marinade to a small bowl and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tofu, add to the medium bowl with the marinade, and gently stir to coat. Set aside. (Wipe baking sheet dry with paper towels and reserve for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice Brussels sprouts crosswise. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and add to the baking sheet with the Brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces. Add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt. Toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer tofu to the reserved baking sheet and spread out in an even layer. Drizzle with any leftover marinade in the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven and roast, stirring halfway through, until veggies are tender and tofu is golden, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop cashews."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies and tofu are done, remove from the oven. Sprinkle cashews over veggies and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, tofu, and veggies between plates or bowls; drizzle with remaining marinade. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A no fuss, no stress veggie tofu bowl perfect for any night of the week",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.17 kcal",
+    "carbohydrateContent": "75.72 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "30.55 g",
+    "fiberContent": "8.64 g",
+    "proteinContent": "33.43 g",
+    "saturatedFatContent": "4.36 g",
+    "sodiumContent": "66.38 mg",
+    "sugarContent": "12.35 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.57 g"
+  }
+}

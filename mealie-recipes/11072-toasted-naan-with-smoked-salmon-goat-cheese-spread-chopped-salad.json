@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Toasted Naan with Smoked Salmon-Goat Cheese Spread & Chopped Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/toasted-naan-smoked-salmon-goat-cheese-spread-chopped-salad/11072",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1287/presentation_97b6313f-0161-4110-a14b-a656a67ead9c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "½ small bunch fresh dill",
+    "½ small bunch green onions (scallions)",
+    "1 English cucumber",
+    "1 bunch radish",
+    "1 pint grape tomatoes",
+    "1 (4 oz) pkg smoked salmon",
+    "1 (4 oz) log goat cheese",
+    "½ cup plain Greek yogurt",
+    "⅛ tsp crushed red pepper",
+    "4 flatbreads or naan",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp pure maple syrup",
+    "½ tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a small bowl, then juice it into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add half of the dill to each bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop salmon into ¼-inch pieces and add to the small bowl with the lemon zest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl with the salmon. Add yogurt and crushed red pepper; mash with a fork to combine the spread and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange naan on a large baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake, flipping halfway through, until crispy, about 10 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Add to the medium bowl with the lemon juice, along with oil, maple syrup, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions; cut crosswise into ¼-inch pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice the cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard tops and root ends of radishes; thinly slice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salmon-goat cheese spread between toasted naan and smooth out in an even layer. Cut into quarters."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide naan and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "628.03 kcal",
+    "carbohydrateContent": "66.87 g",
+    "cholesterolContent": "58.25 mg",
+    "fatContent": "29.07 g",
+    "fiberContent": "5.19 g",
+    "proteinContent": "26.18 g",
+    "saturatedFatContent": "14.05 g",
+    "sodiumContent": "1140.39 mg",
+    "sugarContent": "10.36 g",
+    "transFatContent": "0.73 g",
+    "unsaturatedFatContent": "2.27 g"
+  }
+}

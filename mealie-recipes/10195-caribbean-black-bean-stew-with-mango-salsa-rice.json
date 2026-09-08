@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caribbean Black Bean Stew with Mango Salsa & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caribbean-black-bean-stew-mango-salsa-rice/10195",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1181/presentation_61d03284-4c8b-4ce1-b0fe-4b2eedcdc695.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "1 lb sweet potato",
+    "2 mangoes",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "1 jalapeño pepper",
+    "2 limes",
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 tsp salt",
+    "½ tsp cinnamon",
+    "¼ tsp cayenne pepper",
+    "¼ tsp cumin",
+    "cinnamon, ground",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion, garlic, and bell pepper; cook, stirring occasionally, until veggies begin to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and chop sweet potatoes into ½-inch pieces. Add to the pot with the veggies along with the beans, broth, and spices. Stir and bring to a boil over high heat. Reduce heat to a simmer and cook, stirring occasionally, until potatoes are fork-tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice the flesh away from the pit, starting with the flat sides; small dice and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and mince green onions; add to the bowl with the mango."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl and stir to combine the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, stew, and mango salsa between bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Caribbean",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.78 kcal",
+    "carbohydrateContent": "133.73 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "10.59 g",
+    "fiberContent": "23.63 g",
+    "proteinContent": "24.19 g",
+    "saturatedFatContent": "1.83 g",
+    "sodiumContent": "656.74 mg",
+    "sugarContent": "33.53 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "1.99 g"
+  }
+}

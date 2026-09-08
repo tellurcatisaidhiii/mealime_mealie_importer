@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Dijon Chicken Wings with Bacon, Blue Cheese & Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-dijon-chicken-wings-bacon-blue-cheese-spinach-salad/18015",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2103/presentation_0b483c66-6dcd-44b8-b92b-f7ec6f9e98a5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 medium carrots",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby spinach",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken wings, split with tips removed",
+    "8 slices bacon",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 475°F. Line a large baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a large bowl, then add oil, Dijon, salt, and pepper; whisk to combine the marinade. (Set lemon aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and add to the bowl with the marinade; toss to coat and spread out on the baking sheet in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wings in the oven (it doesn't have to be fully heated) and bake, turning once, until cooked through, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove crispy bacon to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bacon is cooking, juice reserved lemon into a medium bowl; add Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, add drippings from the skillet to the bowl with the lemon juice and Dijon; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, trim, and coarsely grate carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Right before serving, add crispy bacon, spinach, and blue cheese to the bowl with the dressing and veggies; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Game night? Bring you're favorite pub food home!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.31 kcal",
+    "carbohydrateContent": "9.75 g",
+    "cholesterolContent": "214.64 mg",
+    "fatContent": "54.14 g",
+    "fiberContent": "2.81 g",
+    "proteinContent": "39.89 g",
+    "saturatedFatContent": "19.16 g",
+    "sodiumContent": "540.37 mg",
+    "sugarContent": "4.08 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "8.56 g"
+  }
+}

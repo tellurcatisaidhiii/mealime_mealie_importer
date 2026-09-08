@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Deli Turkey Sandwich with Sun-Dried Tomato Aioli & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/deli-turkey-sandwich-sun-dried-tomato-aioli-side-salad/21392",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2429/presentation_360dfc84-0bb8-4e63-a4c9-a589b266c1c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 red bell pepper",
+    "1 English cucumber",
+    "2 heads butter (Boston) lettuce",
+    "2 tomatoes",
+    "8 slices whole grain bread",
+    "½ cup sun-dried tomato pesto",
+    "¼ cup mayonnaise",
+    "16 oz oven roasted turkey breast, sliced",
+    "½ cup balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and roughly chop bell pepper; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce leaves; set aside two leaves per sandwich and chop or tear remaining leaves into bite-sized pieces. Add chopped lettuce to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pesto and mayo in a small bowl; stir to combine the aioli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread aioli over each bread slice; layer half of the slices with lettuce, tomato, and turkey. Close sandwiches with remaining bread slices, then slice in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinaigrette to the bowl with the veggies and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Everything quick and easy we love about a sandwich, with a tasty little sun-dried tomato aioli to kick things up a notch",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "617.5 kcal",
+    "carbohydrateContent": "42.96 g",
+    "cholesterolContent": "64.7 mg",
+    "fatContent": "37.5 g",
+    "fiberContent": "6.97 g",
+    "proteinContent": "29.37 g",
+    "saturatedFatContent": "6.41 g",
+    "sodiumContent": "1794.5 mg",
+    "sugarContent": "11.99 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "8.8 g"
+  }
+}

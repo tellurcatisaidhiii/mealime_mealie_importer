@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Chops with Peach-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-chops-peach-cucumber-salad/3925",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/560/presentation_48765a3d-32dd-4983-919d-94a7f5862d0b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 peaches",
+    "1 English cucumber",
+    "1 lime",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 pork chops, bone-in",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine and mix together olive oil, paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the pork chops dry with paper towels and place on a plate; rub with the spice mixture on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork chops in the grill pan / skillet and sear until they develop a nice crust, 2 to 3 minutes per side. Then, reduce the heat to medium and cook the chops, flipping occasionally, until they are cooked through (test using a thermometer or cut into a chop with a knife), another 3 to 5 minutes. Once done, transfer the pork to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lime juice, add olive oil, honey, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the peaches lengthwise (around the pit) and twist the quarters to separate, then remove and discard the pit; cut each quarter lengthwise into thin wedges and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; halve the cucumber lengthwise, then slice crosswise into ¼-inch-thick half-rounds at an angle. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds. Add to the salad bowl and toss the salad to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pork chops and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "524.2 kcal",
+    "carbohydrateContent": "22.36 g",
+    "cholesterolContent": "116.58 mg",
+    "fatContent": "29.51 g",
+    "fiberContent": "3.91 g",
+    "proteinContent": "43.14 g",
+    "saturatedFatContent": "5.76 g",
+    "sodiumContent": "117.51 mg",
+    "sugarContent": "16.64 g",
+    "transFatContent": "0.16 g",
+    "unsaturatedFatContent": "2.86 g"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Ranch Wraps with Balsamic Tomatoes & Cucumbers",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-ranch-wraps-balsamic-tomatoes-cucumbers/8486",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/956/presentation_b1987696-8a29-4925-833c-f03c6d5389ef.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 English cucumber",
+    "2 tomatoes",
+    "½ cup balsamic vinegar",
+    "⅓ cup mayonnaise",
+    "1 tsp dill",
+    "¼ tsp parsley flakes",
+    "¼ tsp garlic powder",
+    "¼ tsp onion powder",
+    "¼ tsp salt",
+    "½ (8 oz) block mozzarella cheese",
+    "1 (5 oz) pkg baby spinach",
+    "4 large flour tortillas",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Pat dry with paper towel and season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the grill pan or skillet is hot, drizzle with oil and add fillets. Grill until cooked through, about 3-4 minutes per side. When the chicken is done, set aside on a plate and cover with aluminum foil. Wipe out and reserve pan for use later."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the cucumber and tomatoes. Cut the tomatoes into wedges and the cucumber into thin, half moons; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar to a small saucepan and bring to a boil over medium-high heat. Once boiling, reduce to medium-low and continue to simmer, uncovered, until reduced by half, 5-7 minutes; remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine mayonnaise and spices in a small bowl; whisk to combine the ranch dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. (Skip if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the cooked chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Lay the tortillas on a flat surface and divide spinach, chicken, grated cheese, and ranch dressing between them. Roll tightly to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill pan or regular skillet to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wraps on the grill and cook, rotating every 1-2 minutes, until tortilla is crispy and golden. Cut each wrap in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wraps and veggies between plates. Drizzle veggies with balsamic reduction and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "710.75 kcal",
+    "carbohydrateContent": "45.44 g",
+    "cholesterolContent": "160.29 mg",
+    "fatContent": "34.58 g",
+    "fiberContent": "3.99 g",
+    "proteinContent": "52.11 g",
+    "saturatedFatContent": "8.81 g",
+    "sodiumContent": "767.26 mg",
+    "sugarContent": "11.37 g",
+    "transFatContent": "1.01 g",
+    "unsaturatedFatContent": "11.85 g"
+  }
+}

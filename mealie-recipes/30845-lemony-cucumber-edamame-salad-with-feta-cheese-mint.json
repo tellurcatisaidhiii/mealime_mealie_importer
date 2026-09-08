@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony Cucumber-Edamame Salad with Feta Cheese & Mint",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-cucumber-edamame-salad-feta-cheese-mint/30845",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3454/presentation_7aaaba83-1466-47c4-80cf-757b560b8983.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 lemon",
+    "1 English cucumber",
+    "½ small pkg fresh mint",
+    "2 ½ cups edamame",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp honey",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp onion powder",
+    "¼ tsp garlic powder",
+    "¼ tsp oregano, dried",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl. Add oil, honey, Dijon, and spices, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl along with edamame and feta. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "276.64 kcal",
+    "carbohydrateContent": "15.69 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "18.13 g",
+    "fiberContent": "6.35 g",
+    "proteinContent": "16.34 g",
+    "saturatedFatContent": "5.82 g",
+    "sodiumContent": "268.37 mg",
+    "sugarContent": "6.39 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "3.04 g"
+  }
+}

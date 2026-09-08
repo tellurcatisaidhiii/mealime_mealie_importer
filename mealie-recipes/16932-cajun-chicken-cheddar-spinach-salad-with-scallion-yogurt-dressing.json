@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cajun Chicken, Cheddar & Spinach Salad with Scallion-Yogurt Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cajun-chicken-cheddar-spinach-salad-scallion-yogurt-dressing/16932",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1994/presentation_1ba95700-5296-427b-9709-b77318ff6f3e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "1 pint grape tomatoes",
+    "1 avocado",
+    "2 (5 oz) pkgs baby spinach",
+    "1 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅔ cup plain Greek yogurt",
+    "4 tsp extra virgin olive oil",
+    "2 tsp water",
+    "1 tsp white wine vinegar",
+    "¼ tsp garlic powder",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ tsp garlic powder",
+    "1 ½ tsp paprika",
+    "1 tsp oregano, dried",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ tsp cayenne pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "½ (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, trim green onions and place on a plate. Drizzle with oil and season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, add the green onions. Cook, turning once, until tender and lightly charred, about 5 minutes; return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place yogurt, oil, water, vinegar, and spices in a small bowl; whisk to combine the dressing and set aside. (Add additional water, a few teaspoons at a time, if necessary, to reach a drizzling consistency.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in another small bowl and stir to combine the spice mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken thighs dry with paper towels and place on another plate; season with the spice mix on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the green onions are done, return grill pan to medium-high heat and coat with oil. Add chicken and grill, flipping once, until charred and cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, mince the grilled onions and add to the bowl with the dressing. Stir to combine and set aside. (Reserve plate for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheese and place on the reserved plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the plate with the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide spinach between plates or bowls; top with cheese, tomatoes, avocado, and chicken. Serve with dressing on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Nothing says summer like Cajun chicken on the grill",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.97 kcal",
+    "carbohydrateContent": "15.43 g",
+    "cholesterolContent": "244.17 mg",
+    "fatContent": "37.38 g",
+    "fiberContent": "7.17 g",
+    "proteinContent": "60.14 g",
+    "saturatedFatContent": "10.63 g",
+    "sodiumContent": "482.89 mg",
+    "sugarContent": "4.63 g",
+    "transFatContent": "0.4 g",
+    "unsaturatedFatContent": "4.82 g"
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon Oregano Chicken, Feta Mashed Potatoes & Cucumber-Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-oregano-chicken-feta-mashed-potatoes-cucumber-tomato-salad/14698",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1714/presentation_6d07e434-353d-4b80-af82-a8ff94e45e54.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 English cucumber",
+    "2 pints grape tomatoes",
+    "4 medium red potatoes",
+    "1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 shallot",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp oregano, dried",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "4 fl oz (½ cup) whole milk",
+    "4 tsp extra virgin olive oil",
+    "½ tsp onion powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallot. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and halve cucumber lengthwise; slice crosswise into half-moons. Halve tomatoes. Add both to the bowl and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); add salt, cover with a lid, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and chop potatoes into ½-inch cubes. Add to the pot and cook until very tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the potatoes are cooking, pat chicken dry with paper towels and place on a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle chicken with oil and season with spices on both sides; arrange in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil the chicken for 5 minutes (the chicken will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove baking sheet from the oven. Using tongs, flip the chicken and place a lemon slice on top of each thigh. Return to the oven and continue to broil until chicken is golden brown and cooked through, 5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are tender, drain in a colander and return to the pot. Add feta, milk, oil, and spices; blend or mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, salad, and mashed potatoes between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love an easy weeknight staple that tastes great with minimal effort",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.73 kcal",
+    "carbohydrateContent": "47.93 g",
+    "cholesterolContent": "241.38 mg",
+    "fatContent": "31.92 g",
+    "fiberContent": "6.73 g",
+    "proteinContent": "55.74 g",
+    "saturatedFatContent": "9.49 g",
+    "sodiumContent": "538.2 mg",
+    "sugarContent": "11.32 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "4.2 g"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted BBQ Chicken Drumsticks & Potatoes with Sautéed Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-bbq-chicken-drumsticks-potatoes-sauteed-broccoli/23396",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2645/presentation_968458e2-bdff-4f5f-8241-cdfa7571c842.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lb new potatoes",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tsp extra virgin olive oil",
+    "2 ½ lb chicken drumsticks",
+    "½ cup barbecue sauce",
+    "1 (18 oz) bag broccoli florets"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil to make clean-up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve potatoes; transfer to the baking sheet. Drizzle with oil, then season with salt and pepper. Toss to coat and spread out on one half of the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the other half of the baking sheet with a thin layer of oil. Arrange chicken on the oiled half of the baking sheet and drizzle with barbecue sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing potatoes and flipping chicken halfway through, until potatoes are fork-tender and chicken is cooked through, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is almost done, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add additional oil and swirl to coat the bottom. Add broccoli and salt to the skillet; cook, stirring occasionally, until tender-crisp, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken, potatoes, and broccoli between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These juicy roasted BBQ chicken drumsticks are an easy crowd pleaser",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "708.35 kcal",
+    "carbohydrateContent": "40.75 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "34.88 g",
+    "fiberContent": "6.38 g",
+    "proteinContent": "57.05 g",
+    "saturatedFatContent": "8.27 g",
+    "sodiumContent": "715.81 mg",
+    "sugarContent": "14.94 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "6.64 g"
+  }
+}

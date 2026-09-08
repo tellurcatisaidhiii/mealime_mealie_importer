@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Vegetable Pasta Salad with Herbs & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-vegetable-pasta-salad-herbs-goat-cheese/11849",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1379/presentation_dab4bf60-5046-4710-84af-8aab3b98c401.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "2 small bunches asparagus",
+    "4 tomatoes",
+    "1 small pkg fresh basil",
+    "1 small pkg fresh mint",
+    "2 medium red onions",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup extra virgin olive oil",
+    "¼ cup white wine vinegar",
+    "4 tsp honey",
+    "1 tsp salt",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter tomatoes and add to the bowl with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onions into rings. Add to the bowl along with oil, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add veggies in a single layer. Cook until tender and charred, turning occasionally, 6-8 minutes. Return grilled veggies to the bowl and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, combine oil, vinegar, honey, and salt in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies have cooled slightly, cut into bite-sized pieces and return to the bowl. Add dressing and herbs; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain and rinse under cold water; add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble cheese and add to the bowl; toss gently to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads",
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "616.97 kcal",
+    "carbohydrateContent": "74.31 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "28.11 g",
+    "fiberContent": "7.84 g",
+    "proteinContent": "19.29 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "125.33 mg",
+    "sugarContent": "15.73 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "2.93 g"
+  }
+}

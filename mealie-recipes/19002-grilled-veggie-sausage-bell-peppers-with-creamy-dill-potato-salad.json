@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Veggie Sausage & Bell Peppers with Creamy Dill Potato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-veggie-sausage-bell-peppers-creamy-dill-potato-salad/19002",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2203/presentation_1b6f762d-2b58-4c07-896e-691f626b9c7f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "4 orange bell peppers",
+    "2 sticks celery",
+    "1 small bunch fresh dill",
+    "1 tsp salt",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup mayonnaise",
+    "2 tbsp apple cider vinegar",
+    "2 tsp Dijon mustard",
+    "1 shallot",
+    "4 pre-cooked vegan sausage"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice potatoes; place in a medium saucepan, along with salt, and cover with hot water (from the tap). Bring to a boil, reduce heat to low, and simmer until fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, seed, and quarter bell peppers. Place in a large bowl along with oil, salt, and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add peppers (reserve bowl for the next step) and cook, turning occasionally, until soft, 7-8 minutes. Transfer peppers to a plate and cover with aluminum foil (reserve grill pan for later use)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, vinegar, Dijon, salt, and pepper in the reserved bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return grill pan to medium heat. Once the pan is hot, coat with oil; add sausages and cook, turning occasionally, until warmed through, about 5 minutes (or cook according to package instructions). Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and rinse under cold water to cool. Add potatoes to the bowl with the dressing and veggies; stir to combine the potato salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice cooked peppers into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide potato salad, peppers, and sausages between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "For all your backyard grilling party needs, vegetarian edition",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "590.22 kcal",
+    "carbohydrateContent": "52.03 g",
+    "cholesterolContent": "9.14 mg",
+    "fatContent": "34.61 g",
+    "fiberContent": "9.82 g",
+    "proteinContent": "25.71 g",
+    "saturatedFatContent": "5.46 g",
+    "sodiumContent": "969.08 mg",
+    "sugarContent": "10.11 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "16.25 g"
+  }
+}

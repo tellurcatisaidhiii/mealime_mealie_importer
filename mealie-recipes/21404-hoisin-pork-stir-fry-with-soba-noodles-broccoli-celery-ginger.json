@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hoisin Pork Stir-Fry with Soba Noodles, Broccoli, Celery & Ginger",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hoisin-pork-stir-fry-soba-noodles-broccoli-celery-ginger/21404",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2430/presentation_e8b63741-88fd-4f66-b015-88cd3181e475.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "4 sticks celery",
+    "10 oz soba (buckwheat) noodles",
+    "4 pork chops, boneless",
+    "4 tsp toasted sesame oil",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "1 (18 oz) bag broccoli florets",
+    "⅓ cup hoisin sauce",
+    "⅓ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add noodles and cook according to package directions, about 5 minutes. Once done, drain and rinse thoroughly under cold water; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the noodles are cooking, peel and mince ginger. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise; add to the bowl with the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery crosswise; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork dry with paper towels and slice crosswise into ½-inch thick strips. Add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, pork, garlic powder, and salt; stir-fry until the meat is browned and cooked through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli, hoisin sauce, and water to the skillet; stir to combine and cover with a lid. Continue to cook, stirring occasionally, until broccoli is tender and sauce is warmed through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles, stir-fry, and sauce between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Savory pork stir fry with crunchy broccoli and a little kick of ginger",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.37 kcal",
+    "carbohydrateContent": "78.23 g",
+    "cholesterolContent": "86.37 mg",
+    "fatContent": "25.47 g",
+    "fiberContent": "5.58 g",
+    "proteinContent": "46.34 g",
+    "saturatedFatContent": "7.49 g",
+    "sodiumContent": "1203.24 mg",
+    "sugarContent": "10.9 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "5.72 g"
+  }
+}

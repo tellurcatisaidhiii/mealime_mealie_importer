@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Southern-Style Tomato Sandwich with Parmesan & Pine Nut Kale Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/southern-style-tomato-sandwich-parmesan-pine-nut-kale-salad/16347",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1918/presentation_80e19597-630d-4224-b4a0-539b7723afe8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "¼ cup pine nuts",
+    "4 tomatoes",
+    "1 lemon",
+    "2 bunches kale",
+    "4 tsp extra virgin olive oil",
+    "2 tsp red wine vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "⅛ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "8 slices whole grain bread",
+    "⅓ cup mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 375°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pine nuts on a large baking sheet pan and spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and toast, stirring every 2-3 minutes, until golden brown, 5-8 minutes. Remove from oven and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, salt, and pepper in a baking dish; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into ¼-inch thick rounds; add to the dish with the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the garlic. Add oil, Dijon, maple syrup, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Finely chop leaves and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Turn oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the broiler heats up, finely grate Parmesan and add to the bowl with the kale."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop toasted pine nuts. Add to the bowl and toss to combine the salad; set aside. (Reserve baking sheet for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on the baking sheet. Place in the oven and toast, flipping once, until golden brown, 1-2 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread each slice of toast with a thick layer of mayo. Top half of the slices with marinated tomatoes, then close with remaining toast slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tomato sandwiches and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh marinated tomatoes in a classically simply sandwich to send off tomato season",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.98 kcal",
+    "carbohydrateContent": "46.09 g",
+    "cholesterolContent": "23.34 mg",
+    "fatContent": "41.07 g",
+    "fiberContent": "7.46 g",
+    "proteinContent": "18.44 g",
+    "saturatedFatContent": "7.63 g",
+    "sodiumContent": "379.9 mg",
+    "sugarContent": "10.03 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "15.23 g"
+  }
+}

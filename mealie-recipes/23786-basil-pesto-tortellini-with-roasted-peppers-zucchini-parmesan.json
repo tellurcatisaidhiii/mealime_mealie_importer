@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Basil Pesto Tortellini with Roasted Peppers, Zucchini & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/basil-pesto-tortellini-roasted-peppers-zucchini-parmesan/23786",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2675/presentation_9ef5261e-4888-4679-82b0-974909cc4093.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 medium red onions",
+    "1 (12 oz) jar roasted red bell peppers",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp oregano, dried",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "18 oz cheese tortellini, fresh or frozen",
+    "⅔ cup basil pesto",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and medium dice zucchini. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onions lengthwise into thin pieces. Add to the baking sheet with the zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop roasted peppers, then add to the baking sheet. Drizzle veggies with oil and season with spices; stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until zucchini are golden and fork-tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add tortellini, and stir for a few seconds. Cook, stirring occasionally, until just tender, about 5 minutes (or cook according to package instructions)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tortellini is done, drain and return to the pot. Cover and set aside to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven. Add roasted veggies and pesto to the pot with the tortellini; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and top with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Herbaceous and cheesy, this hearty pasta is an easy weeknight win you won't have to sweat over in the kitchen",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian-American",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "668.03 kcal",
+    "carbohydrateContent": "65.75 g",
+    "cholesterolContent": "50.83 mg",
+    "fatContent": "34.21 g",
+    "fiberContent": "5.78 g",
+    "proteinContent": "25.78 g",
+    "saturatedFatContent": "10.05 g",
+    "sodiumContent": "946.97 mg",
+    "sugarContent": "13.8 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "4.2 g"
+  }
+}

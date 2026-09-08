@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Steak-Tomato Skewers with Steamed Cauliflower & Tzatziki",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-steak-tomato-skewers-steamed-cauliflower-tzatziki/23654",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2666/presentation_fbc95032-274d-4344-a38a-2eb7eca18c32.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "1 ½ lb striploin (New York strip) steak",
+    "¼ cup balsamic vinaigrette",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (10 oz) bags cauliflower florets",
+    "4 tsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "¼ tsp salt",
+    "1 shallot",
+    "1 cup tzatziki sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and cut into 1-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread the steak and tomatoes onto skewers, alternating ingredients; place on a plate. Drizzle with vinaigrette and season with salt and pepper. (If you don't have skewers, you can cook the steak and tomatoes directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add the skewers. Cook, turning occasionally, until the steak reaches desired doneness and tomatoes are starting to burst, 6-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot with about 1-inch of hot water (from the tap). Cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add cauliflower. Re-cover and cook until tender, about 5 minutes; drain and return to the pot. Drizzle with oil, season with spices, and toss to combine; cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel and mince shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide skewers and cauliflower between plates, then sprinkle with shallots; serve with tzatziki on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Bring your local Greek restaurant to your dinner table with these simple steak skewers paired with cooling tzatziki sauce",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.81 kcal",
+    "carbohydrateContent": "17.42 g",
+    "cholesterolContent": "108.05 mg",
+    "fatContent": "36.4 g",
+    "fiberContent": "5 g",
+    "proteinContent": "43.4 g",
+    "saturatedFatContent": "12.16 g",
+    "sodiumContent": "460.37 mg",
+    "sugarContent": "9.78 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "2.18 g"
+  }
+}

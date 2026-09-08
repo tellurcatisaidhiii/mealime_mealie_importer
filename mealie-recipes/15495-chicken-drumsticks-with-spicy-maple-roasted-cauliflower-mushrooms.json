@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Drumsticks with Spicy Maple-Roasted Cauliflower & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-drumsticks-spicy-maple-roasted-cauliflower-mushrooms/15495",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1812/presentation_f12788bf-3700-473d-94d5-e8eb6f06c1ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 ½ lb chicken drumsticks",
+    "4 tsp extra virgin olive oil",
+    "1 tsp paprika",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium head cauliflower",
+    "1 lb white mushrooms",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp pure maple syrup",
+    "4 tsp soy sauce",
+    "2 tsp chili-garlic sauce",
+    "½ tsp paprika"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F. Line a baking sheet pan with aluminum foil to make cleanup easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in a medium bowl, drizzle with oil, season with spices, and toss to coat. Transfer to the baking sheet and arrange in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, turning once, until the chicken is cooked through and golden, 30-35 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place maple syrup, oil, soy sauce, chili-garlic sauce, and paprika in a large bowl; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off leaves from the cauliflower, separate into small florets, and cut the thick stems into smaller pieces; add to the bowl with the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter mushrooms, add to the bowl, and toss to combine. Transfer veggies to a large baking dish and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add baking dish to the oven and roast, tossing halfway through, until the veggies are fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are roasting, trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and veggies between plates; top with green onions and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.38 kcal",
+    "carbohydrateContent": "21.86 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "36.23 g",
+    "fiberContent": "5.36 g",
+    "proteinContent": "58.89 g",
+    "saturatedFatContent": "8.52 g",
+    "sodiumContent": "357.71 mg",
+    "sugarContent": "12.06 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "6.87 g"
+  }
+}

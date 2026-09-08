@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Arugula Salad with Lentils, Tomato, Cucumber, Avocado & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-arugula-salad-lentils-tomato-cucumber-avocado-feta/24743",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2779/presentation_79420d21-1c31-4245-a451-2472a8100077.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "2 (15 oz) cans lentils",
+    "2 pints grape tomatoes",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 avocados",
+    "2 (5 oz) pkgs baby arugula",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup balsamic vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse lentils. Add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add feta and vinaigrette to the bowl, then stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula between plates or bowls; top with the lentil salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Eat the rainbow with this fully loaded fresh arugula salad!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "543.81 kcal",
+    "carbohydrateContent": "51.61 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "31.3 g",
+    "fiberContent": "21.46 g",
+    "proteinContent": "21.78 g",
+    "saturatedFatContent": "7.6 g",
+    "sodiumContent": "893.41 mg",
+    "sugarContent": "13.85 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "2.61 g"
+  }
+}

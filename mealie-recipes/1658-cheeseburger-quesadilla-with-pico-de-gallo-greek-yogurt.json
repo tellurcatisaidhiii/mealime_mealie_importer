@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheeseburger Quesadilla with Pico de Gallo & Greek Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheeseburger-quesadilla-pico-de-gallo-greek-yogurt/1658",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/73/presentation_5ad7c4fd-cd55-4f11-be9a-33bef33d9f3e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "2 jalapeño peppers",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "1 tbsp virgin coconut oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "1 tsp chili powder",
+    "1 tsp cumin",
+    "1 (8 oz) block cheddar cheese",
+    "4 large flour tortillas",
+    "½ cup plain Greek yogurt",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the tomatoes and transfer to a medium bowl (that will hold the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add ½ of the onion to the salsa bowl and leave the rest on the cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining diced onion to the skillet; cook, stirring frequently, until softened, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and pepper; mix together and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground beef to the skillet and season with chili powder, cumin, salt, and pepper. Cook, breaking apart with a spoon, until the beef is browned and crumbly, 3 to 4 minutes. Once done, transfer the mixture to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef cooks, coarsely grate 2 cups of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beef mixture has been transferred, remove any leftover bits from the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the tortillas on a flat surface. Layer one half of each tortilla with ⅛ of the cheese, ¼ of the beef mixture, and another ⅛ of the cheese. Fold tortillas over to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place 2 of the quesadillas in the skillet, straight edges next to each other. Cook until golden brown on both sides and the cheese is melted, 2-4 minutes per side. Once done, transfer the quesadillas to a cutting board. Repeat with the remaining 2 quesadillas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut each quesadilla into 4 wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the quesadillas between plates and serve with the pico de gallo and Greek yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "881.23 kcal",
+    "carbohydrateContent": "44.72 g",
+    "cholesterolContent": "175.08 mg",
+    "fatContent": "53.06 g",
+    "fiberContent": "4.82 g",
+    "proteinContent": "55.67 g",
+    "saturatedFatContent": "24.8 g",
+    "sodiumContent": "934.01 mg",
+    "sugarContent": "9.47 g",
+    "transFatContent": "2.89 g",
+    "unsaturatedFatContent": "2.72 g"
+  }
+}

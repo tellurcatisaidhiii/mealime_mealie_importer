@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Paprika Chicken Thighs with Carrots & Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-paprika-chicken-thighs-carrots-potatoes/1329",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/120/presentation_2aa7526a-3ae6-4f7a-aea9-d890c3dd04c9.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "6 medium carrots",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "¼ tsp paprika",
+    "¼ tsp salt",
+    "about 2 tbsp virgin coconut oil",
+    "½ small pkg fresh thyme"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash potatoes and carrots. Large dice the potatoes. Halve carrots lengthwise, then cut crosswise into thirds. Transfer to a sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with oil and season with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and roast while you prepare the chicken, 5-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season chicken with paprika, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until browned, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove sheet from oven and place chicken in the middle. Return to oven and roast until chicken is cooked through and vegetables are tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry thyme. Slide leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove sheet from oven and sprinkle with thyme; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken and vegetables on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "East European",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.22 kcal",
+    "carbohydrateContent": "44.2 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "23.68 g",
+    "fiberContent": "8.78 g",
+    "proteinContent": "49.46 g",
+    "saturatedFatContent": "9.54 g",
+    "sodiumContent": "314.03 mg",
+    "sugarContent": "6.85 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.23 g"
+  }
+}

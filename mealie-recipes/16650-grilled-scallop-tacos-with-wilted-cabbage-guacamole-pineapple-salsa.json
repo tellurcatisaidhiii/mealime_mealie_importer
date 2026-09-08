@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Scallop Tacos with Wilted Cabbage, Guacamole & Pineapple Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-scallop-tacos-wilted-cabbage-guacamole-pineapple-salsa/16650",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1970/presentation_01b9e46f-0c30-4656-ab4c-8c09a5838ec3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 avocados",
+    "2 limes",
+    "1 small pineapple",
+    "1 red bell pepper",
+    "1 small bunch cilantro",
+    "1 small head red cabbage",
+    "2 cloves garlic",
+    "¼ tsp salt",
+    "1 shallot",
+    "½ tsp salt",
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb sea scallops",
+    "½ tsp chili powder",
+    "¼ tsp black pepper",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados. Scoop out into a small bowl and mash with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl with the avocado; add salt, stir to combine the guacamole, and set aside. (Reserve remaining lime for the salsa.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple, core, and small dice. Trim, seed, and small dice bell peppers; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the pineapple and bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice remaining lime into the bowl; add salt, stir to combine the pineapple salsa, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, quarter the cabbage lengthwise, then cut out and discard the core; slice crosswise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Add cabbage and cook, stirring frequently, until softened, 4-5 minutes. Transfer cabbage to a plate and cover with aluminum foil to keep warm. (Reserve pan for the next step)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cabbage is cooking, pat scallops dry with paper towels and place on another plate; rub with oil and season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pan to medium-high heat. Working in batches if necessary, add scallops in a single layer; cook until they develop a nice sear and are opaque throughout, 1½-2 minutes per side. Once done, add to the plate with the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread tortillas with guacamole and top with scallops (cutting them in half if necessary); garnish with wilted cabbage and pineapple salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Imagine... you're on the beach with a grilled scallop taco in hand, your SPF has been applied and you're sipping an ice cold margarita",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.1 kcal",
+    "carbohydrateContent": "88.95 g",
+    "cholesterolContent": "40.82 mg",
+    "fatContent": "26.4 g",
+    "fiberContent": "14.95 g",
+    "proteinContent": "33.04 g",
+    "saturatedFatContent": "4.42 g",
+    "sodiumContent": "1302.27 mg",
+    "sugarContent": "23.57 g",
+    "transFatContent": "1.04 g",
+    "unsaturatedFatContent": "3.96 g"
+  }
+}

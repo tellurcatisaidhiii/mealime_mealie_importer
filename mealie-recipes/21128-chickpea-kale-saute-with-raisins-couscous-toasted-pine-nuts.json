@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea-Kale Sauté with Raisins, Couscous & Toasted Pine Nuts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-kale-saute-raisins-couscous-toasted-pine-nuts/21128",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2412/presentation_69c0596e-072c-43c2-a34b-60e8e8d7aaeb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "½ cup pine nuts",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 bunches kale",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup raisins",
+    "½ tsp rosemary, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Once boiling, remove from heat, add couscous, and stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add pine nuts and cook, stirring often, until golden and fragrant, about 2 minutes. Transfer toasted nuts to a small bowl. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onion crosswise into half-moons. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and garlic; cook, stirring occasionally, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion is cooking, drain and rinse chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the onion is soft, add chickpeas to the skillet. Cook, stirring occasionally, until the chickpeas are golden and warmed through, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry kale. Fold leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, raisins, and spices to the skillet. Continue to cook, stirring occasionally, until raisins have softened and sauce has thickened, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar to the skillet, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous and chickpea-kale sauté between plates or bowls; sprinkle with pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Getting in your greens has never tasted so good.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "618.05 kcal",
+    "carbohydrateContent": "86.72 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "23.97 g",
+    "fiberContent": "16.55 g",
+    "proteinContent": "23.98 g",
+    "saturatedFatContent": "2.53 g",
+    "sodiumContent": "368.31 mg",
+    "sugarContent": "9.63 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "8.34 g"
+  }
+}

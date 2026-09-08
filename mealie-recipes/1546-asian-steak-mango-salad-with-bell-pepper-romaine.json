@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Steak & Mango Salad with Bell Pepper & Romaine",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-steak-mango-salad-bell-pepper-romaine/1546",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/57/presentation_da405792-e786-482d-ba87-2595017ffba7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 ½ lb ribeye steak",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "3 tsp extra virgin olive oil",
+    "1 lime",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "2 tsp soy sauce",
+    "1 head romaine lettuce",
+    "2 mangoes",
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "1 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, peel, and mince ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lime into a small bowl. Add ginger, oil, honey, and soy sauce. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry mangoes, bell peppers, and green onions. Peel, cut flesh away from the pit, julienne (cut into thin strips), and add mangoes to bowl with lettuce. Seed, julienne, and add peppers to bowl. Trim and discard root ends, chop green onions, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate and top with steak slices. Drizzle with dressing and sprinkle with sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.35 kcal",
+    "carbohydrateContent": "40.97 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "45.58 g",
+    "fiberContent": "8.13 g",
+    "proteinContent": "36.1 g",
+    "saturatedFatContent": "16.54 g",
+    "sodiumContent": "107.44 mg",
+    "sugarContent": "31.09 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "3.14 g"
+  }
+}

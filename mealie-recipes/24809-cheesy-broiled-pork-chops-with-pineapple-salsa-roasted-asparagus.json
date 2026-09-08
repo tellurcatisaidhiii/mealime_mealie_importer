@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Broiled Pork Chops with Pineapple Salsa & Roasted Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-broiled-pork-chops-pineapple-salsa-roasted-asparagus/24809",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2786/presentation_d83d8c78-bfdd-4dfc-ac3d-6e27b4aaddd7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 cup shredded cheese, Mexican blend",
+    "2 small bunches asparagus",
+    "2 tsp extra virgin olive oil",
+    "1 small pineapple",
+    "1 cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and cook until golden brown, about 2 minutes per side (they will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chops are done, transfer to one half of a large baking sheet pan, sprinkle with cheese, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry asparagus. Snap (or cut) off woody ends and arrange on the other half of the baking sheet. Drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until the chops are cooked through, cheese is melted, and asparagus softens slightly, 3-4 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and cut off skin from pineapple; quarter, core, and small dice the flesh. Place in a medium bowl, along with the salsa, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, asparagus, and pineapple salsa between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These cheesy broiled pork chops make for a savory and satisfying dinner option, topped with a sweet and tangy pineapple salsa to keep things bright and fresh!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "566.99 kcal",
+    "carbohydrateContent": "28.16 g",
+    "cholesterolContent": "111.96 mg",
+    "fatContent": "34.07 g",
+    "fiberContent": "6.26 g",
+    "proteinContent": "42.13 g",
+    "saturatedFatContent": "12.14 g",
+    "sodiumContent": "1035.88 mg",
+    "sugarContent": "14 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "4.04 g"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Shrimp Burrito (Chimichanga) with Tomatoes, Cilantro & Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-shrimp-burrito-chimichanga-tomatoes-cilantro-yogurt/16620",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1967/presentation_51b2876e-b6a3-4547-9021-b63b06d1611c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "4 tomatoes",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 tsp extra virgin olive oil",
+    "½ (8 oz) block cheddar cheese",
+    "½ (8 oz) block cream cheese",
+    "1 tsp chili powder",
+    "½ tsp cumin, ground",
+    "½ tsp paprika",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 large flour tortillas",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the bell pepper. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; peel and small dice onion. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, jalapeño, garlic, and onion; cook, stirring occasionally, until veggies soften, 4-5 minutes. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, coarsely grate cheddar; cut cream cheese into small pieces. Place cheeses in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp, half of the cilantro (reserve remaining cilantro for garnish), and spices to the skillet; cook until shrimp are opaque, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to low and add the cheeses. Continue to cook, stirring occasionally, until cheeses melt and combine, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and divide shrimp filling down the center of each one. Fold in sides of tortillas and roll tightly to complete."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add more oil and swirl to coat the bottom. Working in batches if necessary, lay burritos, seam-side down, and cook, rotating every 2-3 minutes, until golden brown and crispy on all sides. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut burritos in half and divide between plates. Top with tomatoes, reserved cilantro, and yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Just like Bubba Blue famously said about shrimp, you can barbecue it, boil it, broil it, bake it, saute it... and of course have it in a delicious burrito too",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "678.37 kcal",
+    "carbohydrateContent": "49.61 g",
+    "cholesterolContent": "272.69 mg",
+    "fatContent": "35.22 g",
+    "fiberContent": "5.84 g",
+    "proteinContent": "41.08 g",
+    "saturatedFatContent": "14.07 g",
+    "sodiumContent": "1686.1 mg",
+    "sugarContent": "11.84 g",
+    "transFatContent": "1.47 g",
+    "unsaturatedFatContent": "3.44 g"
+  }
+}

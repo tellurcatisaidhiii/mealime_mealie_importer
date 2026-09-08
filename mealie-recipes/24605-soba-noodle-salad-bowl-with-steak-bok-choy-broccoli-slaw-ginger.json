@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Soba Noodle Salad Bowl with Steak, Bok Choy, Broccoli Slaw & Ginger",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/soba-noodle-salad-bowl-steak-bok-choy-broccoli-slaw-ginger/24605",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2767/presentation_73785f1d-6729-45d2-abe8-234b8a2cc7ba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "1 lime",
+    "2 (1 inch) pieces ginger root",
+    "6 baby bok choy",
+    "1 bunch radish",
+    "1 small pkg fresh mint",
+    "10 oz soba (buckwheat) noodles",
+    "¼ cup soy sauce",
+    "2 tsp chili-garlic sauce",
+    "1 tsp toasted sesame oil",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp black pepper",
+    "2 tsp toasted sesame oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); add salt, cover with a lid, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, add the noodles. Cook noodles according to package directions, about 5 minutes. Once done, drain and rinse thoroughly under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lime into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Add to the bowl with the lime juice along with soy sauce, chili-garlic sauce, and oil. Stir to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, about 5 minutes. (Reserve skillet with cooking juices for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, trim and cut bok choy in half lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with cooking juices) to medium-high heat. Add bok choy, salt, and pepper; cook, flipping occasionally, until tender, 5-6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice radishes. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add half to the bowl along with the cooled noodles and broccoli slaw. Toss to combine the noodle salad. (Reserve remaining mint for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodle salad between bowls; top with steak and bok choy. Sprinkle with reserved mint and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.58 kcal",
+    "carbohydrateContent": "67.29 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "27.61 g",
+    "fiberContent": "5.39 g",
+    "proteinContent": "53.58 g",
+    "saturatedFatContent": "10.41 g",
+    "sodiumContent": "796.93 mg",
+    "sugarContent": "4.93 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "3.17 g"
+  }
+}

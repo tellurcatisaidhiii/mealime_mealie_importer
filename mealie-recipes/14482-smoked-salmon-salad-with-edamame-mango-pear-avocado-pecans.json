@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Smoked Salmon Salad with Edamame, Mango, Pear, Avocado & Pecans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/smoked-salmon-salad-edamame-mango-pear-avocado-pecans/14482",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1694/presentation_884d850f-bc95-48c9-92f3-98ddeb04c65c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 mangoes",
+    "2 avocados",
+    "2 pears",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 cups edamame",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup pecans, dry roasted",
+    "2 (4 oz) pkgs smoked salmon",
+    "½ cup pecan halves"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl. Add oil, vinegar, Dijon, maple syrup, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice flesh away from the pit, starting with the flat sides; medium dice and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; slice crosswise while still in the skin and scoop out with a spoon. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and medium dice pears; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop pecans and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear salmon into bite-sized pieces and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and edamame to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Eat the rainbow with this light and refreshing salad",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.25 kcal",
+    "carbohydrateContent": "61.77 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "39.39 g",
+    "fiberContent": "19.1 g",
+    "proteinContent": "25.84 g",
+    "saturatedFatContent": "5.18 g",
+    "sodiumContent": "1167.02 mg",
+    "sugarContent": "37.53 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "7.93 g"
+  }
+}

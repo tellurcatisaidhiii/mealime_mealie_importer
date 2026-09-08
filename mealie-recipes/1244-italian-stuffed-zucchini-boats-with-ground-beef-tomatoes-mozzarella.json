@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Stuffed Zucchini Boats with Ground Beef, Tomatoes & Mozzarella",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-stuffed-zucchini-boats-ground-beef-tomatoes-mozzarella/1244",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/75/presentation_dfa9a429-e29e-4f71-a64c-f54d2fefdec1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 zucchini",
+    "about 1 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "½ lb white mushrooms",
+    "2 tomatoes",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "1 tbsp virgin coconut oil",
+    "1 ½ lb lean ground beef",
+    "2 (8 oz) cans tomato sauce",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "½ (8 oz) block mozzarella cheese",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 medium zucchini squash"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and halve zucchini lengthwise. Scrape out and discard the soft flesh from the middle of each half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place zucchini halves in a baking dish cut side up. Rub with a little olive oil and season with a little salt and pepper. Place in the oven and bake while you prepare the filling, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and small dice mushrooms. Wash and dice tomatoes. Peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onion, garlic, and mushrooms. Stirring frequently, cook until vegetables are softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef and, breaking apart with a spoon, cook until browned and crumbly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add diced tomatoes, tomato sauce, Italian seasoning, salt, and pepper. Cook until most of the liquid has evaporated, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 1 cup of mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove dish from oven. Fill zucchini halves with beef mixture and sprinkle with cheese. Place back in the oven and bake until cheese melts, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place zucchini boats on a plate and garnish with parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stuffed Vegetables"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "594.34 kcal",
+    "carbohydrateContent": "21.32 g",
+    "cholesterolContent": "138.08 mg",
+    "fatContent": "37.88 g",
+    "fiberContent": "6.18 g",
+    "proteinContent": "44.84 g",
+    "saturatedFatContent": "16.86 g",
+    "sodiumContent": "334.42 mg",
+    "sugarContent": "13.18 g",
+    "transFatContent": "1.62 g",
+    "unsaturatedFatContent": "1.63 g"
+  }
+}

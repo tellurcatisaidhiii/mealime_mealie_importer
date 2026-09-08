@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Mushroom Bacon Soup with Pear & Mixed Greens Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-mushroom-bacon-soup-pear-mixed-greens-salad/2813",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/321/presentation_9c8a0eba-3591-4e3e-8bbd-9f60b5dad5e8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lb white mushrooms",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "½ tsp thyme",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "8 slices bacon",
+    "2 tbsp cornstarch",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "4 fl oz (½ cup) heavy cream",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "2 pears",
+    "4 tbsp extra virgin olive oil",
+    "4 fl oz heavy whipping cream",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice the mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in a medium saucepan over medium heat. Add the mushrooms, onion, and garlic. Season with thyme, salt, and pepper. Cook, stirring occasionally, until tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop the bacon into smaller pieces. Add to the skillet and cook until crispy, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle cornstarch over the mushrooms and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour in the broth and cream. Stir well and bring the soup to a simmer. Cook until thickened, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the greens."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and thinly slice the pears."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Purée the soup with an immersion (hand) blender or regular blender if desired. Otherwise, leave as is."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange a bed of greens on a plate, top with pear slices, and drizzle with olive oil. Pour soup into a bowl and sprinkle with bacon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.95 kcal",
+    "carbohydrateContent": "29.4 g",
+    "cholesterolContent": "93.19 mg",
+    "fatContent": "54.55 g",
+    "fiberContent": "5.33 g",
+    "proteinContent": "16.32 g",
+    "saturatedFatContent": "20.33 g",
+    "sodiumContent": "458.6 mg",
+    "sugarContent": "14.23 g",
+    "transFatContent": "0.76 g",
+    "unsaturatedFatContent": "6.24 g"
+  }
+}

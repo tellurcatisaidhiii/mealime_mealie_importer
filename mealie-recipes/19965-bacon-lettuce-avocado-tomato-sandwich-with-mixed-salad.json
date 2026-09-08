@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bacon, Lettuce, Avocado & Tomato Sandwich with Mixed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bacon-lettuce-avocado-tomato-sandwich-mixed-salad/19965",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2299/presentation_1f44f694-7c3d-441b-a631-7f7a7261aeb0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 medium carrots",
+    "1 head romaine lettuce",
+    "2 tomatoes",
+    "1 avocado",
+    "8 slices bacon",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "8 slices whole grain bread",
+    "3 tbsp mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, turning occasionally, until crispy, 6-8 minutes. Using tongs, transfer bacon to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into a medium bowl; add oil, Dijon, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce leaves; set aside 1 leaf per sandwich and chop or tear remaining leaves into bite-sized pieces. Add chopped lettuce to the bowl, along with broccoli slaw, and toss to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes into thin rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; cut crosswise while still in the skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo over each bread slice; layer half of the slices with lettuce, tomato, avocado, and bacon. Place remaining slices on top to close sandwiches."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Because we never met a BLT we didn't like",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.66 kcal",
+    "carbohydrateContent": "51.56 g",
+    "cholesterolContent": "43.81 mg",
+    "fatContent": "46.04 g",
+    "fiberContent": "14 g",
+    "proteinContent": "21.63 g",
+    "saturatedFatContent": "11.12 g",
+    "sodiumContent": "748.73 mg",
+    "sugarContent": "13.36 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "11.36 g"
+  }
+}

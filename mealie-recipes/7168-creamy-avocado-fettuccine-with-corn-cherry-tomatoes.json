@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Avocado Fettuccine with Corn & Cherry Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-avocado-fettuccine-corn-cherry-tomatoes/7168",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/822/presentation_dbe5034e-b544-48c9-aaed-528761abe8a0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz fettuccine pasta",
+    "1 cup frozen corn",
+    "2 small pkgs fresh basil",
+    "1 lemon",
+    "2 avocados",
+    "1 pint grape tomatoes",
+    "4 cloves garlic",
+    "4 oz Parmesan cheese",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Add the frozen corn within the last 4 minutes of cooking. When the pasta and corn are finished, drain, return to pot, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems and place in the blender. Reserve several leaves for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemons into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve avocados and remove pits; scoop the flesh into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the garlic and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan and add to the blender along with the olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend the ingredients until smooth, 30-60 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sauce from the blender into the pot with the pasta and corn; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and add to the pasta, stir once more to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the pasta mixture between bowls, garnish with reserved basil, and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "648.75 kcal",
+    "carbohydrateContent": "74.48 g",
+    "cholesterolContent": "19.28 mg",
+    "fatContent": "30.52 g",
+    "fiberContent": "10.92 g",
+    "proteinContent": "23.73 g",
+    "saturatedFatContent": "8.01 g",
+    "sodiumContent": "18.95 mg",
+    "sugarContent": "5.87 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "3.36 g"
+  }
+}

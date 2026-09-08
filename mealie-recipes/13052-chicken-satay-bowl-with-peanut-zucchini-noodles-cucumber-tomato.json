@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Satay Bowl with Peanut-Zucchini Noodles, Cucumber & Tomato",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-satay-bowl-peanut-zucchini-noodles-cucumber-tomato/13052",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1516/presentation_9646ac19-0e54-48d4-81dd-0f0d6dfaa8e8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 tsp toasted sesame oil",
+    "1 small bunch cilantro",
+    "2 limes",
+    "4 medium zucchini squash",
+    "1 English cucumber",
+    "2 tomatoes",
+    "4 cloves garlic",
+    "2 (1 inch) pieces ginger root",
+    "¼ cup natural peanut butter",
+    "¼ cup soy sauce",
+    "2 tbsp rice vinegar",
+    "4 tsp chili-garlic sauce",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tsp toasted sesame oil",
+    "¼ cup peanuts, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add half to the bowl (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl. Add peanut butter, soy sauce, vinegar, and chili-garlic sauce; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken thighs dry with paper towels, cut into bite-sized pieces, and place on the baking sheet. Spoon half of the sauce over the chicken, toss to coat, and spread out in an even layer. (Reserve remaining sauce for later.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven and bake until golden brown and cooked through, about 12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim zucchini ends and use a julienne (or regular) peeler to make noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add zucchini and remaining sauce; cook, stirring constantly, until just tender, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and large dice cucumber. Large dice tomatoes; set both aside on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop peanuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini noodles between bowls; top with chicken, veggies, peanuts, and reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Fresh ginger and cilantro balance perfectly with the peanut sauce in this dish to bring you a perfect mingling of flavors",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "576.22 kcal",
+    "carbohydrateContent": "23.26 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "30.04 g",
+    "fiberContent": "6.9 g",
+    "proteinContent": "56.52 g",
+    "saturatedFatContent": "5.55 g",
+    "sodiumContent": "249.35 mg",
+    "sugarContent": "10.17 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "8.81 g"
+  }
+}

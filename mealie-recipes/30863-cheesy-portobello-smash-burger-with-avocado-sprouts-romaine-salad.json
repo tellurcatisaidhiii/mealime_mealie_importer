@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Portobello \"Smash\" Burger with Avocado, Sprouts & Romaine Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-portobello-smash-burger-avocado-sprouts-romaine-salad/30863",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3457/presentation_d3ffa71f-8156-4103-82de-53ec4693770a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "¼ cup mayonnaise",
+    "2 tbsp ketchup",
+    "½ tsp smoked paprika",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 caps portobello mushrooms",
+    "1 head romaine lettuce",
+    "4 tomatoes",
+    "2 avocados",
+    "1 (3 oz) pkg alfalfa sprouts",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "⅔ (8 oz) block mozzarella cheese",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, ketchup, and spices in a small bowl. Whisk to combine the special sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, remove stems from portobello mushrooms. Place on a plate, drizzle with oil, and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add mushrooms, cap-side down. Cook until starting to soften, about 3 minutes. Flip and continue to cook, occasionally pressing down with the bottom of a spatula, until golden underneath, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, place oil, vinegar, Dijon, honey, and salt in a medium bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the mushrooms are golden underneath, flip once more and top with cheese. Continue to cook until cheese melts and mushrooms are fork-tender, 3-4 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop (or tear) lettuce into bite-sized pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice two tomatoes crosswise into thin rounds; medium dice remaining tomatoes. Place slices on a clean plate and add diced tomato to the bowl with the lettuce and dressing; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and slice lengthwise into thin slices. Add to the plate with the tomato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread special sauce over the bottom half of each bun; top with cheesy portobellos, then layer with tomato, avocado, and sprouts. Close with the top half of each bun. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.61 kcal",
+    "carbohydrateContent": "46.79 g",
+    "cholesterolContent": "39.02 mg",
+    "fatContent": "46.45 g",
+    "fiberContent": "16.22 g",
+    "proteinContent": "22.05 g",
+    "saturatedFatContent": "10.7 g",
+    "sodiumContent": "575.81 mg",
+    "sugarContent": "17.5 g",
+    "transFatContent": "0.64 g",
+    "unsaturatedFatContent": "11.03 g"
+  }
+}

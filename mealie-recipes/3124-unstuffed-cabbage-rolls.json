@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Unstuffed Cabbage Rolls",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/unstuffed-cabbage-rolls/3124",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/368/presentation_2c664234-b920-49d3-a4bf-7f0da5a77af6.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "¼ tsp salt",
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 ½ lb lean ground beef",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 tsp salt",
+    "1 tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low, stir, and cover. Cook until liquid is absorbed, 10 to 15 minutes. Remove from the heat and let it stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; quarter the cabbage lengthwise, then cut crosswise into 1-inch pieces and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beef, onion, and garlic to the skillet; cook, breaking apart the meat into smaller pieces, until the beef is browned and the onion is tender, 3 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the diced tomatoes and cabbage and season with salt and pepper. If the cabbage doesn't fit, cook it down and add the rest after. Reduce heat to medium and cover. Cook until the cabbage is softened, 10 to 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the stem ends and peel the carrots; discard the trimmings and coarsely grate the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cabbage is softened, add the grated carrots and rice to the skillet; stir to combine. Cook until the carrots are softened, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the lazy cabbage rolls between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "East European",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "630.42 kcal",
+    "carbohydrateContent": "57.74 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "26.89 g",
+    "fiberContent": "8.56 g",
+    "proteinContent": "39.9 g",
+    "saturatedFatContent": "10 g",
+    "sodiumContent": "177.52 mg",
+    "sugarContent": "10.9 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "1.23 g"
+  }
+}

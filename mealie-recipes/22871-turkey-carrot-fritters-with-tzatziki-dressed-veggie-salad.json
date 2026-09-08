@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey & Carrot Fritters with Tzatziki-Dressed Veggie Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-carrot-fritters-tzatziki-dressed-veggie-salad/22871",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2577/presentation_bd8ebe46-5afb-49f6-b70c-6fca7ff246ba.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb ground turkey",
+    "1 (10 oz) bag shredded carrots",
+    "½ cup panko bread crumbs",
+    "2 eggs",
+    "2 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 pints grape tomatoes",
+    "2 (8 oz) pkg sugar snap peas",
+    "½ cup Kalamata olives, pitted",
+    "½ cup tzatziki sauce",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place turkey, carrots, bread crumbs, eggs, and spices in a medium bowl. Use your hands to combine the turkey mixture. Using a ¼-cup measure, form the mixture into ½-inch thick fritters and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add fritters to the skillet and cook, flipping once, until golden and cooked through, about 10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry tomatoes. Halve lengthwise and place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and cut snap peas crosswise into ½-inch pieces. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl along with the tzatziki and salt. Stir to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fritters and salad between plates; top fritters with additional tzatziki. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "These turkey fritters are super filling and dare we say 'moist' (sorry)",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "581.75 kcal",
+    "carbohydrateContent": "30.43 g",
+    "cholesterolContent": "203.49 mg",
+    "fatContent": "31.76 g",
+    "fiberContent": "7.32 g",
+    "proteinContent": "45.64 g",
+    "saturatedFatContent": "6.41 g",
+    "sodiumContent": "722.68 mg",
+    "sugarContent": "13.96 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "5.74 g"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Peruvian Roast Chicken with Sweet Potatoes & Cilantro-Feta Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-peruvian-roast-chicken-sweet-potatoes-cilantro-feta-salsa/11705",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1367/presentation_9bffe067-592a-4290-8b4c-39801a0cdf54.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "2 limes",
+    "2 jalapeño peppers",
+    "2 small bunches cilantro",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 ½ tsp brown sugar",
+    "1 ½ tsp cumin",
+    "½ tsp oregano",
+    "½ tsp cayenne pepper",
+    "½ tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 tsp brown sugar",
+    "1 tsp cumin",
+    "cumin, ground",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F. Position racks in the upper and lower thirds of the oven. Line a large baking sheet pan with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice sweet potatoes into ½-inch thick rounds. Place in a large bowl, drizzle with oil, and season with salt and pepper. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange sweet potatoes on the baking sheet in a single layer. Place on the lower rack of the oven and bake, flipping halfway through, until fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice one lime into the bowl used for the sweet potatoes. Set remaining lime aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl along with oil, sugar, and spices. Stir to combine the spice paste."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken thighs dry with paper towels and add to the bowl with the spice paste; turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken in a single layer, and cook on one side until golden brown and caramelized, about 5 minutes. Flip and cook for 1 minute more, then remove from heat (the chicken will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the skillet to the upper rack of the oven and roast until chicken is cooked through, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice remaining lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the lime juice. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic. Add to the bowl along with feta, oil, sugar, cumin, and salt. Stir to combine the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sweet potatoes and chicken between plates. Spoon salsa over chicken and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "South American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "703.56 kcal",
+    "carbohydrateContent": "55.28 g",
+    "cholesterolContent": "238.33 mg",
+    "fatContent": "29.76 g",
+    "fiberContent": "8.56 g",
+    "proteinContent": "53.65 g",
+    "saturatedFatContent": "8.69 g",
+    "sodiumContent": "622.75 mg",
+    "sugarContent": "14.55 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "3.87 g"
+  }
+}

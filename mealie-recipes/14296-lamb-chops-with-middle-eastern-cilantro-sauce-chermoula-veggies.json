@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lamb Chops with Middle Eastern Cilantro Sauce (Chermoula) & Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lamb-chops-middle-eastern-cilantro-sauce-chermoula-veggies/14296",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1676/presentation_4899d984-6473-4c54-a526-10965db707dc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small bunch cilantro",
+    "1 lemon",
+    "4 medium carrots",
+    "4 medium zucchini squash",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp cumin, ground",
+    "1 tsp paprika",
+    "¼ tsp cayenne pepper",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "8 lamb loin chops",
+    "1 tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl. Add oil and spices; stir to combine the chermoula and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and thinly slice carrots into ¼-inch thick rounds. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise; cut crosswise into ½-inch thick half-moons and add to the baking sheet with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt and pepper. Toss to combine and spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are fork-tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the lamb chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, add lamb chops and cook, flipping once, until cooked through, 5-6 minutes. Remove to a plate, cover loosely with aluminum foil, and rest 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lamb chops and roasted veggies between plates; drizzle with chermoula and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Made with fresh herbs, garlic, lemon, and warm spices, Chermoula sauce is the perfect finishing touch to these tender lamb chops",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.82 kcal",
+    "carbohydrateContent": "15.47 g",
+    "cholesterolContent": "130.64 mg",
+    "fatContent": "48.91 g",
+    "fiberContent": "4.76 g",
+    "proteinContent": "35.81 g",
+    "saturatedFatContent": "14.89 g",
+    "sodiumContent": "164.13 mg",
+    "sugarContent": "8.38 g",
+    "transFatContent": "1.17 g",
+    "unsaturatedFatContent": "4.69 g"
+  }
+}

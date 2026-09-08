@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pear & Pecan Ricotta Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pear-pecan-ricotta-toast/7048",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/803/presentation_5f008f43-da36-4070-b817-e1859a7d4558.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT5M",
+  "recipeIngredient": [
+    "2 pears",
+    "4 slices whole grain bread",
+    "¼ cup pecans, dry roasted",
+    "½ (15 oz) pkg ricotta cheese",
+    "4 tsp honey",
+    "⅛ tsp cinnamon",
+    "¼ cup pecan halves",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and thinly slice the pears."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bread toasts, roughly chop the pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread the ricotta onto the bread, drizzle with honey, and top with pear, pecans, and a sprinkle of cinnamon."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "294.6 kcal",
+    "carbohydrateContent": "35.74 g",
+    "cholesterolContent": "27.09 mg",
+    "fatContent": "13.25 g",
+    "fiberContent": "5.38 g",
+    "proteinContent": "10.96 g",
+    "saturatedFatContent": "5.09 g",
+    "sodiumContent": "191.48 mg",
+    "sugarContent": "17.34 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "2.21 g"
+  }
+}

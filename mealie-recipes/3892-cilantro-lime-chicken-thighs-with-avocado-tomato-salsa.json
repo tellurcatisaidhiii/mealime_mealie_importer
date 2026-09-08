@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cilantro-Lime Chicken Thighs with Avocado-Tomato Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cilantro-lime-chicken-thighs-avocado-tomato-salsa/3892",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/557/presentation_32317056-9022-41f2-8dfe-da2807cdbea0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "2 avocados",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 lb chicken thighs, boneless skinless",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the chicken dry with paper towels and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes; add half of the juice to the bowl with the chicken and the other half to a separate medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add half to each bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the garlic; peel and mince or press the garlic. Add to the bowl with the chicken."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the bowl with the chicken, add olive oil, salt, and pepper. Turn the chicken until well coated with the marinade. Set aside for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken marinates, halve the grape tomatoes crosswise. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan / skillet is hot, add the chicken and cook until it is golden brown and cooked through, 3 to 5 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and small dice the flesh. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, salt, and pepper to the salad bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken between plates and top with the salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "593.95 kcal",
+    "carbohydrateContent": "17.75 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "37.89 g",
+    "fiberContent": "8.87 g",
+    "proteinContent": "48.28 g",
+    "saturatedFatContent": "6.53 g",
+    "sodiumContent": "238.5 mg",
+    "sugarContent": "4.27 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "5.47 g"
+  }
+}

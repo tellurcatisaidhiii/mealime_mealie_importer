@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Caramelized Banana & Walnut Oatmeal",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/caramelized-banana-walnut-oatmeal/6946",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/788/presentation_dc3f3ce3-8e55-4a0f-b9bf-eb9b4f20130d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "½ cup walnuts",
+    "4 bananas",
+    "⅛ tsp salt",
+    "3 ½ cup water",
+    "2 cup oats, quick cooking",
+    "2 tsp cinnamon",
+    "2 tbsp virgin coconut oil",
+    "2 tbsp pure maple syrup",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a nonstick skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the skillet. Toast, stirring often, until fragrant, 2-3 minutes. Set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice the bananas into ¼-inch rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add salt and water to a large pot and bring to a boil over high heat. Once boiling, stir in oats, cinnamon, and half of the bananas; reduce heat to medium. Cover and let simmer for 3-5 minutes or until oats reach desired consistency and banana has softened."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat and add oil and maple syrup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the remaining banana slices flat side down in the skillet. Cook until golden brown, 2-3 minutes and then flip and continue cooking for 1-2 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oatmeal between bowls, top with walnuts and bananas, and drizzle with maple syrup. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "456.16 kcal",
+    "carbohydrateContent": "70.74 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "18.14 g",
+    "fiberContent": "8.73 g",
+    "proteinContent": "7.33 g",
+    "saturatedFatContent": "7.2 g",
+    "sodiumContent": "5.3 mg",
+    "sugarContent": "27.26 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.05 g"
+  }
+}

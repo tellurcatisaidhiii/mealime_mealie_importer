@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Beef Stroganoff\" Mushroom Burgers with Honey-Parsley Roasted Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-stroganoff-mushroom-burgers-honey-parsley-roasted-carrots/15837",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1874/presentation_93a1bfe2-a605-4cd3-a335-dff8b359b722.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 medium carrots",
+    "2 lb cremini mushrooms",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 tsp extra virgin olive oil",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb lean ground beef",
+    "1 tsp Worcestershire sauce",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "2 tsp all-purpose flour",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "¼ cup plain Greek yogurt",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim carrots. Slice in half crosswise, then lengthwise into ½-inch thick sticks. Place in a large bowl along with oil, honey, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer carrots to a large baking sheet pan and spread out in a single layer. Place in the oven (it doesn't have to be fully heated) and roast until fork-tender, 20-25 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, mince half the mushrooms and place in the reserved bowl. Thinly slice remaining mushrooms, place in a small bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beef, Worcestershire, salt, and pepper to the bowl with the minced mushrooms; mix with your hands until well combined. Form the mixture into 4 equal-sized patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the burger patties and cook, undisturbed, for 5 minutes. Flip patties and continue to cook until cooked through, 4-5 minutes more. Transfer to a clean plate, loosely cover with aluminum foil, and set aside. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and thinly slice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat; add oil and swirl to coat the bottom. Add onion, garlic, and salt; cook, stirring occasionally, until the onion begins to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sliced mushrooms to the skillet and cook, stirring occasionally, until they begin to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle flour into the skillet and stir to combine. Add broth and bring to a simmer; continue to cook, stirring often, until the sauce thickens, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce has thickened, remove from the heat. Add yogurt, Worcestershire, and half the parsley (reserving the rest for the carrots); stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the carrots are done, remove from the oven, sprinkle with reserved parsley, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bottom half of each bun on a plate, then top with burgers and mushroom sauce. Close with the top half of the bun and serve with roasted carrots on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "This juicy burger is double stacked with mushrooms and smothered in a rich, creamy sour cream sauce",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.5 kcal",
+    "carbohydrateContent": "49.71 g",
+    "cholesterolContent": "116.43 mg",
+    "fatContent": "34.94 g",
+    "fiberContent": "8.81 g",
+    "proteinContent": "47.92 g",
+    "saturatedFatContent": "11.24 g",
+    "sodiumContent": "476.93 mg",
+    "sugarContent": "19.16 g",
+    "transFatContent": "1.84 g",
+    "unsaturatedFatContent": "2.74 g"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sautéed Kale \"Caesar\" Penne with Almonds, Bread Crumbs & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sauteed-kale-caesar-penne-almonds-bread-crumbs-parmesan/21833",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2489/presentation_83dc2497-a6b5-4fe6-a483-ae56eb2c9feb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "2 cloves garlic",
+    "½ cup almonds",
+    "1 lemon",
+    "4 tsp extra virgin olive oil",
+    "⅔ cup panko bread crumbs",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "2 bunches kale",
+    "6 anchovy fillets, packed in oil",
+    "2 tbsp extra virgin olive oil",
+    "4 oz Parmesan cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap); cover and bring to a boil over high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve a ½-cup cooking water before draining and set aside.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop almonds. Add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, and zest lemon into the bowl with the garlic and almonds. (Reserve lemon for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic, almonds, lemon zest, bread crumbs, and spices. Cook, stirring often, until golden and toasted, about 4 minutes. Remove from heat and return to the bowl. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets. Peel and mince additional garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add anchovies, garlic, salt, and pepper; cook, stirring often, until garlic is fragrant and golden, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful. Continue to cook, stirring occasionally, until tender, 1-2 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice reserved lemon into the skillet. Add pasta, reserved pasta water, and Parmesan. Continue to cook, stirring occasionally, until sauce has thickened slightly and Parmesan has melted, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls and top with the bread crumb mixture. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "One bite and you're going to wonder where this salad has been your entire life",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "678.75 kcal",
+    "carbohydrateContent": "74.96 g",
+    "cholesterolContent": "24.38 mg",
+    "fatContent": "30.48 g",
+    "fiberContent": "6.76 g",
+    "proteinContent": "29.14 g",
+    "saturatedFatContent": "7.44 g",
+    "sodiumContent": "334.22 mg",
+    "sugarContent": "4.72 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "4.62 g"
+  }
+}

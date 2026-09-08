@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Soba Noodles with Garlicky Green Sauce, Scallion Oil & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/soba-noodles-garlicky-green-sauce-scallion-oil-avocado/27332",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3097/presentation_550702e3-76f2-446b-81ec-35515e1bf32f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ tsp salt",
+    "2 (5 oz) pkgs baby spinach",
+    "1 lime",
+    "2 small bunches green onions (scallions)",
+    "2 avocados",
+    "10 oz soba (buckwheat) noodles",
+    "¼ cup nutritional yeast flakes",
+    "¼ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "1 tsp garlic powder",
+    "¼ cup toasted sesame oil",
+    "½ tsp crushed red pepper",
+    "¼ tsp salt",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); add salt, cover with a lid, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, add spinach and cook until bright green and just tender, about 15 seconds. Using tongs, transfer spinach to the colander, and set aside to drain (reserve boiling water in pot for the next step)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the noodles to the pot and cook according to package directions, about 5 minutes. Once done, drain in the colander. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the noodles are cooking, transfer drained spinach to a blender. (Reserve colander for the noodles.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add nutritional yeast, soy sauce, oil, and garlic powder to the blender. Blend on high until sauce is smooth, adding water, 1 teaspoon at a time, if needed to reach a drizzling consistency. Set green sauce aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice green onions crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the pot used for the noodles clean with paper towels and return to medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add green onions, crushed red pepper, and salt; cook, stirring frequently, until bright green and just tender, about 30 seconds. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer drained noodles to a medium bowl. Add green sauce, then stir to coat noodles; add additional water, a tablespoon at a time, if necessary, to coat the noodles in sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin pieces. Season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles and avocado between plates or bowls; top noodles with scallion oil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.12 kcal",
+    "carbohydrateContent": "73.03 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "36.8 g",
+    "fiberContent": "11.77 g",
+    "proteinContent": "20.77 g",
+    "saturatedFatContent": "5.26 g",
+    "sodiumContent": "637.02 mg",
+    "sugarContent": "2.43 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "10.85 g"
+  }
+}

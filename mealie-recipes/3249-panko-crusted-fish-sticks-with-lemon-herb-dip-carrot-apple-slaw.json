@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Panko-Crusted Fish Sticks with Lemon-Herb Dip & Carrot-Apple Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/panko-crusted-fish-sticks-lemon-herb-dip-carrot-apple-slaw/3249",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/397/presentation_ba8ed606-c7b4-47ad-80cf-81cebeaf9fa7.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 eggs",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cups panko bread crumbs",
+    "2 tbsp extra virgin olive oil",
+    "1 ½ lb cod fillet",
+    "2 Granny Smith apples",
+    "4 medium carrots",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "½ cup raisins",
+    "½ cup mayonnaise",
+    "½ cup plain Greek yogurt",
+    "2 tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the center position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack the eggs into a shallow bowl and season with salt and pepper, then beat with a whisk or fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "On a large plate, combine bread crumbs and olive oil; mix together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the fish fillets crosswise into ½-inch-wide strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line a baking sheet with parchment paper or foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches, dip the fish in the egg mixture (allowing excess to drip back into bowl), then coat with the bread crumbs (pressing gently to help them adhere); transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the fish sticks in the oven and bake until the bread crumbs are golden brown and the fish is opaque in the middle, 15 to 18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the fish cooks, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the apples, then cut out the core and stem from each section. Using a box grater, coarsely grate the apple sections and transfer to a medium salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Using a box grater, coarsely grate the carrots and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the parsley leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Transfer ½ of the parsley to the salad bowl and the other ½ to a medium bowl (that will be used for the dip and salad dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the raisins and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and pour into the medium bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, yogurt, Dijon, salt, and pepper to the bowl with the parsley and lemon juice; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reserve half of the sauce as a dip for the fish sticks and transfer the rest to the salad bowl; toss the salad to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the fish sticks and slaw on a plate and serve with the remaining dip. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.87 kcal",
+    "carbohydrateContent": "58.23 g",
+    "cholesterolContent": "181.33 mg",
+    "fatContent": "34.24 g",
+    "fiberContent": "6.65 g",
+    "proteinContent": "38.14 g",
+    "saturatedFatContent": "5.83 g",
+    "sodiumContent": "889.19 mg",
+    "sugarContent": "26.95 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "14.88 g"
+  }
+}

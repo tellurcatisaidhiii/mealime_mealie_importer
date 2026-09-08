@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Sausage Tacos with Spicy Charred Pepper & Pineapple Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-sausage-tacos-spicy-charred-pepper-pineapple-salsa/11276",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1303/presentation_cffbd1e2-7daf-4363-8212-a4a0e8989a26.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "2 small bunches green onions (scallions)",
+    "1 small pineapple",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "1 tsp cumin",
+    "⅛ tsp chili powder",
+    "4 pork sausages",
+    "12 small corn tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers into quarters lengthwise; remove and discard the seeds. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of the green onions; add to the bowl. Drizzle with oil and season with spices. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place veggies on the grill. Cook until tender and charred, 2-3 minutes per side. Return grilled veggies to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sausages on the grill and reduce heat to medium. Cook, turning occasionally, until sausages are cooked through, 12-15 minutes. Once done, transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, small dice grilled bell peppers, jalapeños, and half of the green onions (set aside the other half for garnish). Return chopped veggies to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple, core, and small dice. Add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the bowl and stir to combine the salsa. Cut remaining lime into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in the grill pan, oven, or microwave (optional), 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slice sausages into ½-inch thick rounds, at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, fill tortillas with sausage, salsa, and whole grilled green onion. Divide tacos and lime wedges between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.59 kcal",
+    "carbohydrateContent": "57.89 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "35.39 g",
+    "fiberContent": "9.63 g",
+    "proteinContent": "24.6 g",
+    "saturatedFatContent": "9.66 g",
+    "sodiumContent": "736.96 mg",
+    "sugarContent": "16.55 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "5.31 g"
+  }
+}

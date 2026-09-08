@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Barbecue Pinto Bean-Zucchini Tacos with Romaine, Pepper & Ranch Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/barbecue-pinto-bean-zucchini-tacos-romaine-pepper-ranch-salad/24755",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2780/presentation_eb5df46c-78be-45c3-949b-51b5d1adac88.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 medium zucchini squash",
+    "2 hearts romaine hearts",
+    "2 yellow bell peppers",
+    "2 (15 oz) cans pinto beans",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp onion powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "¼ cup ranch dressing",
+    "12 small flour tortillas",
+    "½ cup barbecue sauce",
+    "1 cup shredded cheese, Mexican blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, drain and rinse the beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add zucchini, beans, and spices; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the lettuce, along with dressing, and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini and beans are done, add barbecue sauce to the skillet and stir to combine. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates and fill with bean mixture, cheese, and a small portion of the salad. Serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "These BBQ bean tacos are fun and tasty, but the best part? They come together in only 15 minutes",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.26 kcal",
+    "carbohydrateContent": "93.64 g",
+    "cholesterolContent": "30.35 mg",
+    "fatContent": "25.72 g",
+    "fiberContent": "12.16 g",
+    "proteinContent": "25.3 g",
+    "saturatedFatContent": "7.98 g",
+    "sodiumContent": "1523.47 mg",
+    "sugarContent": "23.16 g",
+    "transFatContent": "1.06 g",
+    "unsaturatedFatContent": "6.28 g"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry & Black Bean Quinoa Bowl with Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-black-bean-quinoa-bowl-feta/4307",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/534/presentation_f57e494e-7e4c-435c-a3a4-a653dfdcd7a1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (15 oz) cans black beans",
+    "1 (16 oz) pkg strawberries",
+    "2 jalapeño peppers",
+    "1 lime",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine the quinoa and broth; bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the black beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the quinoa for 15 minutes. Once done, remove the quinoa from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a large bowl (that will be used to mix the strawberries and jalapeño pepper)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the lime juice, add olive oil, honey, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the stem ends of the strawberries; medium dice the strawberries and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the strawberries; toss with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the quinoa and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange the quinoa, black beans, strawberry- jalapeño mixture, and feta in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "532.99 kcal",
+    "carbohydrateContent": "73.8 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "17.27 g",
+    "fiberContent": "19.1 g",
+    "proteinContent": "24.02 g",
+    "saturatedFatContent": "5.83 g",
+    "sodiumContent": "797.51 mg",
+    "sugarContent": "10.42 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.25 g"
+  }
+}

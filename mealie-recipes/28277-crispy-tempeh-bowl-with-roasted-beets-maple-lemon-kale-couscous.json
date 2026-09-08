@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Tempeh Bowl with Roasted Beets, Maple-Lemon Kale & Couscous",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-tempeh-bowl-roasted-beets-maple-lemon-kale-couscous/28277",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3197/presentation_63194615-39cc-4cf5-8d73-fd852ae74f2b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium beets",
+    "1 lemon",
+    "1 bunch kale",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (8 oz) packages tempeh",
+    "2 tsp soy sauce",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp black pepper",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "⅓ cup mayonnaise",
+    "2 tsp Dijon mustard",
+    "2 tsp pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim beets; halve lengthwise, then slice into ¼-inch thick wedges. Transfer to one half of a large baking sheet pan, drizzle with oil, then season with salt and pepper. Toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tempeh crosswise into ½-inch thick strips. Add to the other half of the baking sheet, then drizzle with soy sauce and oil. Season with pepper, then toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring each halfway through, until beets are tender and tempeh is crisp, about 20 minutes. Remove baking sheet from oven; season tempeh with additional soy sauce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a medium saucepan, bring broth to a boil. Remove from heat, add couscous, and stir. Cover and let stand for 10 minutes, then fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the couscous is cooking, juice lemon into a small bowl, then add mayo, oil, Dijon, maple syrup, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fold kale leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the dressing to the bowl with the kale and, using your hands, massage kale with the dressing until wilted, 1-2 minutes. (Reserve remaining dressing for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide couscous between bowls; top with kale, beets, and crispy tempeh. Drizzle with reserved dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "694.41 kcal",
+    "carbohydrateContent": "60.11 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "40.04 g",
+    "fiberContent": "8.89 g",
+    "proteinContent": "34.62 g",
+    "saturatedFatContent": "7.22 g",
+    "sodiumContent": "180.33 mg",
+    "sugarContent": "8.89 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "15.99 g"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Chicken with Sautéed Sugar Snap Peas & Sweet Potato Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-chicken-sauteed-sugar-snap-peas-sweet-potato-mash/2627",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/301/presentation_be1d5f9c-27c7-4cff-886b-30d68701463c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 (8 oz) pkg sugar snap peas",
+    "1 lemon",
+    "6 cloves garlic",
+    "1 lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and medium dice the sweet potatoes; add to the saucepan. Once the water is boiling, cook until the potatoes are very tender when pierced with a fork, 10-15 minutes. Drain and return to saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the snap peas and lemon. Cut the lemon into wedges. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in the skillet. Add the minced garlic and cook until fragrant, 15-30 seconds. Add the chicken and cook until golden brown and cooked through, 3-4 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more butter to the skillet, followed by the sugar snap peas. Cook, stirring occasionally, until bright green and tender-crisp, 2-3 minutes. Season with salt and pepper and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining butter to the potatoes and season with salt and pepper. Mash with a potato masher (or a fork) until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise on an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the mashed potatoes, sautéed peas, and chicken on a plate. Garnish with the lemon wedges and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "495.63 kcal",
+    "carbohydrateContent": "45.49 g",
+    "cholesterolContent": "129.2 mg",
+    "fatContent": "20.86 g",
+    "fiberContent": "8.33 g",
+    "proteinContent": "31.94 g",
+    "saturatedFatContent": "11.82 g",
+    "sodiumContent": "153.09 mg",
+    "sugarContent": "12.01 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "1.28 g"
+  }
+}

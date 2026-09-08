@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Italian Tuna Salad Lettuce Wraps with Cannellini Beans & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/italian-tuna-salad-lettuce-wraps-cannellini-beans-olives/10213",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1183/presentation_c7eeb52c-8bcf-432f-8ca2-24ada6a228ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lemon",
+    "4 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 head butter (Boston) lettuce",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 shallots",
+    "10 sun-dried tomatoes, oil-packed",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "½ cup Kalamata olives, pitted",
+    "½ (8 oz) block mozzarella cheese",
+    "2 (6 oz) cans chunk light tuna in water",
+    "2 tbsp mayonnaise",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots; add to the bowl with the lemon and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim celery and thinly slice crosswise at an angle; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice sun-dried tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cheese into small cubes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Add most of the parsley to the bowl (reserve a small amount for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and flake tuna. Add to the bowl along with beans, mayo, and pepper. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Top with tuna salad and garnish with reserved parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "474.02 kcal",
+    "carbohydrateContent": "44.69 g",
+    "cholesterolContent": "48.58 mg",
+    "fatContent": "20.34 g",
+    "fiberContent": "12.88 g",
+    "proteinContent": "32.24 g",
+    "saturatedFatContent": "5.25 g",
+    "sodiumContent": "1127.8 mg",
+    "sugarContent": "9.49 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "4.19 g"
+  }
+}

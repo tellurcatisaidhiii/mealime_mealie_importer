@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Zucchini Egg Nests with Bacon & Tomato",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-zucchini-egg-nests-bacon-tomato/20235",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2317/presentation_4b51e140-c5e3-4a3d-8452-bb07482f71f6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "4 medium zucchini squash",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 eggs",
+    "1 pint grape tomatoes",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat two skillets over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillets are hot, divide bacon between them and cook until crispy, 3-5 minutes per side. Remove bacon to a paper towel-lined plate. (Reserve both skillets with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and trim zucchini; use a julienne (or regular) peeler to make noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return both skillets (with drippings) to medium-high heat; divide the zucchini noodles and spices between them. Cook, stirring occasionally, until starting to soften, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini noodles are soft, reduce heat to medium-low. Using a spatula, divide and shape noodles into 8 flattened mounds (4 mounds per skillet), making an indent at the center of each to create a \"nest.\""
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack an egg into each \"nest.\" Cover each skillet with a lid and cook until the tops of the whites are set but the yolks are still runny, 3-4 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide zucchini egg nests, bacon, and tomatoes between plates; season eggs with salt and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Eggs and bacon Picasso style!",
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "406.64 kcal",
+    "carbohydrateContent": "10.49 g",
+    "cholesterolContent": "364.32 mg",
+    "fatContent": "31.39 g",
+    "fiberContent": "2.96 g",
+    "proteinContent": "21.17 g",
+    "saturatedFatContent": "10.39 g",
+    "sodiumContent": "515.43 mg",
+    "sugarContent": "7.81 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "5.54 g"
+  }
+}

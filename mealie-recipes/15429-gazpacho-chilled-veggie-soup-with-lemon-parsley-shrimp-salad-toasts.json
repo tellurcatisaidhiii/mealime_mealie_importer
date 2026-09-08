@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gazpacho (Chilled Veggie Soup) with Lemon-Parsley Shrimp Salad Toasts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/gazpacho-chilled-veggie-soup-lemon-parsley-shrimp-salad-toasts/15429",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1805/presentation_569c94f4-fb0e-4d96-abe0-256c7ac138e7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 English cucumber",
+    "1 yellow bell pepper",
+    "4 tomatoes",
+    "1 lemon",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 slices whole grain bread",
+    "2 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp red wine vinegar",
+    "1 tsp onion powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 tbsp capers",
+    "⅓ cup mayonnaise",
+    "¼ tsp crushed red pepper",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice bread and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and large dice cucumber; add to the bowl with the bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and large dice bell pepper. Large dice tomatoes; add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and roughly chop garlic; add to the bowl along with broth, oil, vinegar, and spices; stir to combine the soup mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches, transfer the soup mixture to a blender; blend on high until semi-smooth. Once blended, transfer gazpacho to a container with a lid and refrigerate until ready to serve. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer shrimp to a large baking sheet pan lined with aluminum foil; drizzle with oil and season with salt and pepper. Place baking sheet in the oven and broil, flipping once, until shrimp are opaque and cooked through, 3-4 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the shrimp are cooking, mince capers. Place in the reserved bowl along with mayo and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the capers and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl (reserving a small handful for serving)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully remove cooked shrimp from the baking sheet by lifting the corners of the foil and transferring the foil sheet to a flat surface. Arrange additional bread slices on the baking sheet, place in the oven, and broil until toasted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop the cooked shrimp; add to the bowl with the lemon-mayo mixture and stir to combine. Divide shrimp salad between toast slices and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide gazpacho between bowls; drizzle with additional oil and sprinkle with reserved parsley. Serve with shrimp salad toasts on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.65 kcal",
+    "carbohydrateContent": "49.6 g",
+    "cholesterolContent": "228.03 mg",
+    "fatContent": "37.31 g",
+    "fiberContent": "8.29 g",
+    "proteinContent": "37.23 g",
+    "saturatedFatContent": "6.01 g",
+    "sodiumContent": "1410.63 mg",
+    "sugarContent": "10.49 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "13.23 g"
+  }
+}

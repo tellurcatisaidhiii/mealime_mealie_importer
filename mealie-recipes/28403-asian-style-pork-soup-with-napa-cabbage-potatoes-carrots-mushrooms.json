@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian-Style Pork Soup with Napa Cabbage, Potatoes, Carrots & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-style-pork-soup-napa-cabbage-potatoes-carrots-mushrooms/28403",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3209/presentation_b6b67acc-151c-415c-a1f0-08af989fb668.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow potatoes",
+    "2 medium carrots",
+    "1 lb cremini mushrooms",
+    "1 medium head napa cabbage",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground pork",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp coriander, ground",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "¼ cup soy sauce",
+    "2 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice potatoes. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and small dice carrots. Add to the bowl with the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add pork and spices; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the pot. Continue to cook, stirring occasionally, until slightly softened, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard root end of cabbage; halve lengthwise, then slice crosswise into 1-inch wide strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add cabbage, broth, soy sauce, and chili-garlic sauce to the pot; stir to combine the soup, then bring to a boil over high heat. Once boiling, reduce heat to low and simmer, stirring occasionally, until veggies are tender, 12-15 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "662.14 kcal",
+    "carbohydrateContent": "42.78 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "35.67 g",
+    "fiberContent": "7.56 g",
+    "proteinContent": "49.99 g",
+    "saturatedFatContent": "10.09 g",
+    "sodiumContent": "331.96 mg",
+    "sugarContent": "9.76 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "4.94 g"
+  }
+}

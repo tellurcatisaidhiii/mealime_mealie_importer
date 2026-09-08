@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Shrimp, Onion & Tomato Pizza with Lemon-Parsley Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-shrimp-onion-tomato-pizza-lemon-parsley-mixed-greens/19338",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2227/presentation_a837e641-8acf-47b7-a5e4-1efc55b5f37d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 medium red onions",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 flatbreads or naan",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 tsp oregano, dried",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer shrimp to a plate; drizzle with oil and season with spices on both sides, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, peel, halve, and cut onions lengthwise into 1-inch wide wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, working in batches if necessary, add shrimp and onion; cook, turning occasionally, until the shrimp are cooked through and onion is tender, 4-5 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl, then add oil, Dijon, salt, and pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide flatbreads between two baking sheet pans; top with grilled shrimp and onion, tomatoes, and feta. Sprinkle with oregano and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven and bake until the cheese starts to melt, about 5 minutes. Remove from oven and cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pizza and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We can at least pretend we're eating and drinking white wine in the Mediterranean right?",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.9 kcal",
+    "carbohydrateContent": "68.17 g",
+    "cholesterolContent": "276.69 mg",
+    "fatContent": "29.68 g",
+    "fiberContent": "5.46 g",
+    "proteinContent": "40.32 g",
+    "saturatedFatContent": "14.32 g",
+    "sodiumContent": "1675.91 mg",
+    "sugarContent": "8.58 g",
+    "transFatContent": "0.85 g",
+    "unsaturatedFatContent": "2.55 g"
+  }
+}

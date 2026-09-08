@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Shrimp, Broccoli, Zucchini, Garlic & Feta Medley over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-shrimp-broccoli-zucchini-garlic-feta-medley-over-rice/13208",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1530/presentation_9ef570b4-f1f7-4abc-9c07-7bb2cbe5bb01.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 crowns broccoli",
+    "2 medium zucchini squash",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "4 cloves garlic",
+    "1 tsp salt",
+    "1 tsp Italian seasoning",
+    "½ tsp onion powder",
+    "¼ tsp black pepper",
+    "¼ cup butter, unsalted",
+    "2 (4 oz) pkgs crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into thin half rounds. Add to the baking sheet with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the baking sheet, reserving a small amount for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon over the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the baking sheet along with shrimp and spices; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces. Sprinkle feta over the shrimp and veggies; dot with butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and bake until veggies are tender and shrimp is cooked through, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, shrimp, and veggies between plates. Top with reserved parsley and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Finish your day on a satisfying and tasty note with this dish that is the perfect balance of light but filling",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.96 kcal",
+    "carbohydrateContent": "54.27 g",
+    "cholesterolContent": "295.55 mg",
+    "fatContent": "27.28 g",
+    "fiberContent": "4.57 g",
+    "proteinContent": "41.43 g",
+    "saturatedFatContent": "16.74 g",
+    "sodiumContent": "1567.97 mg",
+    "sugarContent": "6.92 g",
+    "transFatContent": "1.13 g",
+    "unsaturatedFatContent": "1.67 g"
+  }
+}

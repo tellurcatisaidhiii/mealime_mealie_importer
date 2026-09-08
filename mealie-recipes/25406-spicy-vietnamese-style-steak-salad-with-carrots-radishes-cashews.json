@@ -1,0 +1,155 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Vietnamese-Style Steak Salad with Carrots, Radishes & Cashews",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-vietnamese-style-steak-salad-carrots-radishes-cashews/25406",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2873/presentation_6c505f58-6ff9-4804-b4d6-607e0a7f7e17.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 limes",
+    "4 medium carrots",
+    "1 bunch radish",
+    "2 heads butter (Boston) lettuce",
+    "1 small bunch cilantro",
+    "1 small pkg fresh mint",
+    "1 shallot",
+    "2 cloves garlic",
+    "2 tbsp fish sauce",
+    "2 tbsp soy sauce",
+    "4 tsp brown sugar",
+    "1 tsp crushed red pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp toasted sesame oil",
+    "½ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot and garlic. Add both to the bowl with the lime juice along with fish sauce, soy sauce, sugar, and crushed red pepper. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and trim carrots; run the peeler along each carrot to make long, noodle-like strips. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes. Add to the bowl with the carrot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce leaves into bite-sized pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick cilantro and mint leaves off the stems; discard stems and roughly chop the leaves. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop cashews. Add to the bowl, gently toss to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salad and steak between plates or bowls. Drizzle with dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Vietnamese",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.36 kcal",
+    "carbohydrateContent": "25.82 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "33.67 g",
+    "fiberContent": "5.67 g",
+    "proteinContent": "42.93 g",
+    "saturatedFatContent": "11.68 g",
+    "sodiumContent": "161.89 mg",
+    "sugarContent": "11.72 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "3.75 g"
+  }
+}

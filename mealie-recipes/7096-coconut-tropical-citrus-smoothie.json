@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Coconut Tropical Citrus Smoothie",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/coconut-tropical-citrus-smoothie/7096",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/811/presentation_de10bc1a-79fb-4aee-bd79-61b907df9c7d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT10M",
+  "recipeIngredient": [
+    "2 oranges",
+    "1 small pineapple",
+    "2 cup frozen mangoes",
+    "1 (13.5 fl oz) can coconut milk"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the oranges and cut into quarters; place in blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut skin off pineapple, core, and cut into large pieces; place in blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the mango, coconut milk, and 4 ice cubes to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the smoothie into glasses and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "325.87 kcal",
+    "carbohydrateContent": "38.8 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "20.23 g",
+    "fiberContent": "5.05 g",
+    "proteinContent": "3.27 g",
+    "saturatedFatContent": "17.55 g",
+    "sodiumContent": "12.56 mg",
+    "sugarContent": "31.36 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "0.28 g"
+  }
+}

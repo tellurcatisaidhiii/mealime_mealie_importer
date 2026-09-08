@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Salmon with Garlic Buttered Leeks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-salmon-garlic-buttered-leeks/2373",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/267/presentation_4d340b73-bd44-4978-a5c9-f408dbafae01.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "juice of ½ lemon",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "6 leeks",
+    "6 cloves garlic",
+    "6 tbsp butter, unsalted",
+    "1 tsp thyme",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F and position rack in the centre."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat salmon dry with a paper towel and place, skin-side down, on a baking sheet. Rub with olive oil, drizzle with lemon juice, and season with salt and freshly ground pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash leeks and trim ends. Slice on the diagonal into ¼ inch thick pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place salmon in the oven and roast until it's opaque, 10-15 minutes (depending on thickness)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in skillet. Add garlic and stir until fragrant, 15-30 seconds. Add leeks and season with thyme, salt, and freshly ground pepper; stir to coat in the butter. Reduce heat to low and cook, stirring occasionally, until leeks are tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve salmon with buttered leeks on the side. Drizzle with juice from remaining ¼ lemon and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "515.45 kcal",
+    "carbohydrateContent": "21.55 g",
+    "cholesterolContent": "122.96 mg",
+    "fatContent": "30.36 g",
+    "fiberContent": "2.69 g",
+    "proteinContent": "39.34 g",
+    "saturatedFatContent": "13.62 g",
+    "sodiumContent": "109.02 mg",
+    "sugarContent": "5.57 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "4.53 g"
+  }
+}

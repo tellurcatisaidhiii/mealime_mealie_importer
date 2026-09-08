@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Salmon Salad with Tomato, Olives, Yogurt Dressing & Breadsticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-salmon-salad-tomato-olives-yogurt-dressing-breadsticks/27197",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3056/presentation_ee19d108-c2fa-4fb0-8c06-730f64bc1db4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tsp extra virgin olive oil",
+    "2 flatbreads or naan",
+    "½ tsp garlic powder",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 small bunch fresh dill",
+    "1 lemon",
+    "1 English cucumber",
+    "1 pint grape tomatoes",
+    "2 heads romaine lettuce",
+    "1 shallot",
+    "½ cup plain Greek yogurt",
+    "2 tbsp water",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup Kalamata olives, pitted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over flatbread, season with spices, and cut into 1½-inch wide strips; transfer to a baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake until crispy, 8-10 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the salmon dry with paper towels and place, skin-side down, on a plate. Season with spices on the top-side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add salmon, skin-side down, and cook until skin is crispy and flesh is opaque, 3-4 minutes per side. Transfer to a clean plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon is cooking, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the dill."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl along with yogurt, water, salt, and pepper; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) lettuce into bite-sized pieces. Add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a fork or your hands, flake the salmon into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salad between plates or bowls and top with salmon. Serve with breadsticks on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.89 kcal",
+    "carbohydrateContent": "48.09 g",
+    "cholesterolContent": "96.69 mg",
+    "fatContent": "32.72 g",
+    "fiberContent": "9.97 g",
+    "proteinContent": "50.78 g",
+    "saturatedFatContent": "7.93 g",
+    "sodiumContent": "628.23 mg",
+    "sugarContent": "10.22 g",
+    "transFatContent": "0.27 g",
+    "unsaturatedFatContent": "5.45 g"
+  }
+}

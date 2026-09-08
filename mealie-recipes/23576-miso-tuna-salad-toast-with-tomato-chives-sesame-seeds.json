@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Miso Tuna Salad Toast with Tomato, Chives & Sesame Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/miso-tuna-salad-toast-tomato-chives-sesame-seeds/23576",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2661/presentation_9771491f-2979-43bf-936a-44e42a79f3e9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "¼ cup mayonnaise",
+    "2 tbsp miso paste, white",
+    "1 tsp rice vinegar",
+    "½ tsp brown sugar",
+    "½ tsp garlic powder",
+    "¼ tsp black pepper",
+    "1 stick celery",
+    "1 pint grape tomatoes",
+    "1 small pkg chives",
+    "2 (6 oz) cans chunk light tuna in water",
+    "4 slices whole grain bread",
+    "1 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, miso paste, vinegar, sugar, garlic powder, and pepper in a medium bowl. Stir to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to the bowl, and flake with a fork. Stir to combine the tuna salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve tomatoes lengthwise. Chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tuna salad between toast slices and spread out in an even layer. Top with tomatoes, chives, and sesame seeds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tuna salad toast between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This umami-rich snack is quick, simple & so satisfying to eat!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "274.87 kcal",
+    "carbohydrateContent": "20.35 g",
+    "cholesterolContent": "30.74 mg",
+    "fatContent": "14.17 g",
+    "fiberContent": "3.69 g",
+    "proteinContent": "17.95 g",
+    "saturatedFatContent": "2.36 g",
+    "sodiumContent": "619.42 mg",
+    "sugarContent": "4.82 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "7.61 g"
+  }
+}

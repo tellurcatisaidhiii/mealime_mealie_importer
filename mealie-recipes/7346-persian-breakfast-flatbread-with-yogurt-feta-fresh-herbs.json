@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Persian Breakfast Flatbread with Yogurt, Feta & Fresh Herbs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/persian-breakfast-flatbread-yogurt-feta-fresh-herbs/7346",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/845/presentation_cbd6dd2f-4ea0-433d-ae92-9c96bb17e240.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 tomatoes",
+    "1 English cucumber",
+    "½ small pkg fresh mint",
+    "½ small bunch Italian (flat-leaf) parsley",
+    "2 flatbreads or naan",
+    "1 clove garlic",
+    "2 cups plain Greek yogurt",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 tbsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the tomatoes; transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel cucumber, then trim off and discard the ends. Medium dice the cucumber and add to the plate with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and roughly chop the leaves. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add the flatbreads to the hot grill pan and cook, turning halfway through, until lightly toasted, about 5 minutes per flatbread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and yogurt to a medium bowl and stir to combine. Spoon garlicky yogurt over the warm flatbreads."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Top the flatbread with tomato, cucumber, feta, herbs, and a drizzle of oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the flatbreads into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "429.66 kcal",
+    "carbohydrateContent": "38.46 g",
+    "cholesterolContent": "49.88 mg",
+    "fatContent": "20.9 g",
+    "fiberContent": "3.13 g",
+    "proteinContent": "23.24 g",
+    "saturatedFatContent": "9.67 g",
+    "sodiumContent": "527.24 mg",
+    "sugarContent": "9.33 g",
+    "transFatContent": "0.57 g",
+    "unsaturatedFatContent": "1.5 g"
+  }
+}

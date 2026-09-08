@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brown Butter Pumpkin Mac & Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brown-butter-pumpkin-mac-cheese/4656",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/688/presentation_05b58df8-e83e-4df5-8232-d2f7c58ea685.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "12 oz macaroni (elbow) pasta",
+    "2 tsp salt",
+    "2 tbsp butter, unsalted",
+    "2 tbsp all-purpose flour",
+    "10 fl oz (1 ¼ cups) whole milk",
+    "½ small pkg fresh thyme",
+    "½ (15 oz) can pure pumpkin purée",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "1 (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add pasta and salt, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While pasta is cooking, melt butter in a medium saucepan over medium-high heat. Stir, cooking until butter has browned, 3-4 minutes. Watch it carefully so that it does not burn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove saucepan from heat, stir in flour, whisking constantly, 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return saucepan to heat, gradually stir in milk. Bring to a simmer and cook for 1 minute, stirring constantly, until thickened."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry thyme. Slide leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in pumpkin, salt, pepper, and most of the thyme (reserve some for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate cheese and add to saucepan. Cook, stirring occasionally, until cheese is melted."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When macaroni is done cooking, drain in a colander and return to the pot. Add the cheese sauce to the pot and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the macaroni and cheese between plates or bowls and sprinkle with fresh thyme. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "680.43 kcal",
+    "carbohydrateContent": "76.2 g",
+    "cholesterolContent": "80.98 mg",
+    "fatContent": "29.04 g",
+    "fiberContent": "4.91 g",
+    "proteinContent": "28.4 g",
+    "saturatedFatContent": "16.45 g",
+    "sodiumContent": "408.99 mg",
+    "sugarContent": "8.07 g",
+    "transFatContent": "1 g",
+    "unsaturatedFatContent": "1.7 g"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Seared Scallops with Pea Purée & Grapefruit-Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-seared-scallops-pea-puree-grapefruit-arugula-salad/4212",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/620/presentation_62c56d7f-afb4-451e-86f1-27ba8ed1dfac.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby arugula",
+    "2 grapefruits",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp red wine vinegar",
+    "1 tsp honey",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp salt",
+    "3 cups frozen peas",
+    "2 tbsp butter, unsalted",
+    "1 ½ lb sea scallops",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, combine and whisk together olive oil, vinegar, honey, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice off a piece from both grapefruit ends, then place it flat on one of the ends and slice off the peel (from top to bottom), exposing the flesh; cut out the segments of flesh from between the membranes. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the arugula to the salad bowl and toss until the salad is thoroughly coated with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, season with salt and add the peas. Cook until the peas are bright green and tender, 2 to 3 minutes. Drain the peas in a colander, reserving ½ cup of the cooking water, and return to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the butter, garlic, and reserved cooking water to the peas. Using a hand blender, purée the mixture until smooth. Alternatively, use a potato masher to mash the peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the scallops dry with paper towels and place on a plate; rub with olive oil and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, carefully add the scallops in a single layer; cook until they develop a nice sear and are opaque throughout, 1 ½ to 2 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pea purée between plates, then top with the salad and scallops. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand blender or potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "407.4 kcal",
+    "carbohydrateContent": "36.27 g",
+    "cholesterolContent": "56.07 mg",
+    "fatContent": "17.59 g",
+    "fiberContent": "7.29 g",
+    "proteinContent": "27.89 g",
+    "saturatedFatContent": "5.39 g",
+    "sodiumContent": "787.22 mg",
+    "sugarContent": "16.05 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "1.85 g"
+  }
+}

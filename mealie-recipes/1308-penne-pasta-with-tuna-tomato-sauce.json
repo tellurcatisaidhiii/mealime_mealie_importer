@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Penne Pasta with Tuna & Tomato Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/penne-pasta-tuna-tomato-sauce/1308",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/152/presentation_11b2d549-6187-4331-8155-438f2b4431af.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (4 ½ cups) penne pasta",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "about 2 tbsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "2 (6 oz) cans chunk light tuna in water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onion and, stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and pepper; cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, Italian seasoning, salt, and pepper; bring to a boil. Reduce heat to a simmer and cook until sauce begins to thicken, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and stir into the sauce. Cook for an additional 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta in a bowl and sprinkle with Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "504.86 kcal",
+    "carbohydrateContent": "74.66 g",
+    "cholesterolContent": "26.42 mg",
+    "fatContent": "11.13 g",
+    "fiberContent": "7.27 g",
+    "proteinContent": "27.45 g",
+    "saturatedFatContent": "2.56 g",
+    "sodiumContent": "176.38 mg",
+    "sugarContent": "8.78 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "1.64 g"
+  }
+}

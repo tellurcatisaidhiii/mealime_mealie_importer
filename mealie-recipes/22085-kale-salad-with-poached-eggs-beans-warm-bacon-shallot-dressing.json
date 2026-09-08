@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kale Salad with Poached Eggs, Beans & Warm Bacon-Shallot Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/kale-salad-poached-eggs-beans-warm-bacon-shallot-dressing/22085",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2508/presentation_23a00a35-44c4-42af-adda-beda0fee55d9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 bunches kale",
+    "¼ tsp salt",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 shallots",
+    "8 slices bacon",
+    "2 tbsp white wine vinegar",
+    "8 eggs",
+    "4 tsp extra virgin olive oil",
+    "½ tsp black pepper",
+    "3 tbsp white wine vinegar",
+    "2 tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Stack leaves on top of one another, then cut crosswise into thin (shred-like) ribbons. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle salt into the bowl with the kale. Using your hands, massage kale until slightly wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander. Add to the bowl with the wilted kale and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallots. Place in a small bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook, stirring occasionally, until crispy, 4-5 minutes. Using a slotted spoon, remove crispy bacon to a paper towel-lined plate; set aside. (Reserve skillet with drippings for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill a large pot about halfway with hot water (from the tap); add vinegar, cover with a lid, and bring to a boil over medium-high heat. Once the water in the pot is boiling, reduce heat to medium-low."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack eggs into additional small bowls (two eggs per bowl)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Adjust the heat of the pot as necessary so that the water is simmering. Working in batches if necessary, gently tip bowls into the pot, sliding the eggs carefully into the water. Cook until whites are set but yolks are still soft, 2½-3 minutes. Using the slotted spoon, transfer eggs to the plate with the bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium heat. Add oil, shallot, pepper, and salt; cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the shallot has softened, remove from the heat. Whisk in the vinegar and Dijon, scraping the bottom of the skillet to incorporate any browned bits. Drizzle warm dressing into the bowl with the kale and beans. Toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Top with crispy bacon and poached eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Calling all breakfast lovers, poached eggs are the perfect rich and creamy addition to this hearty winter salad",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.75 kcal",
+    "carbohydrateContent": "40.69 g",
+    "cholesterolContent": "364.32 mg",
+    "fatContent": "37.3 g",
+    "fiberContent": "9.52 g",
+    "proteinContent": "31.88 g",
+    "saturatedFatContent": "11.16 g",
+    "sodiumContent": "810.41 mg",
+    "sugarContent": "8.08 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "6.34 g"
+  }
+}

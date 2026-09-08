@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cornmeal-Crusted Fish Tacos with Bell Pepper, Onion & Avocado Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cornmeal-crusted-fish-tacos-bell-pepper-onion-avocado-slaw/23792",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2676/presentation_c902ef2c-85d5-49d6-8184-4430d8e76f1f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 orange bell peppers",
+    "2 limes",
+    "1 avocado",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "½ tsp salt",
+    "1 ½ lb cod fillet",
+    "¼ cup polenta (cornmeal)",
+    "2 tsp extra virgin olive oil",
+    "¼ cup ranch dressing",
+    "¼ tsp salt",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "12 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ¼-inch thick pieces. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers crosswise, then slice into thin strips. Add to the baking sheet with the onion. Drizzle with oil and season with chili powder and salt; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until veggies start to soften, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat cod dry with paper towels. Cut into 1-inch thick fingers and place on a plate. Sprinkle with cornmeal, additional chili powder, and salt on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the veggies are soft, remove from the oven, stir, and push to one side of the baking sheet. Arrange cod fingers on the other side of the baking sheet, then drizzle with more oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to bake until veggies are fork-tender and cod is cooked through, 8-10 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, juice one lime into a medium bowl. Cut remaining lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add dressing and additional salt to the bowl with the lime juice; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and small dice. Add to the bowl with the dressing, along with the cabbage, and stir to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide tortillas between plates and fill with roasted veggies, fish, and a small portion of slaw. Serve with remaining slaw on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Because everyone needs a good fish taco recipe in their back pocket",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.57 kcal",
+    "carbohydrateContent": "73.3 g",
+    "cholesterolContent": "83.88 mg",
+    "fatContent": "28.2 g",
+    "fiberContent": "10.65 g",
+    "proteinContent": "37.66 g",
+    "saturatedFatContent": "4.75 g",
+    "sodiumContent": "1254.87 mg",
+    "sugarContent": "15.98 g",
+    "transFatContent": "1.07 g",
+    "unsaturatedFatContent": "7.33 g"
+  }
+}

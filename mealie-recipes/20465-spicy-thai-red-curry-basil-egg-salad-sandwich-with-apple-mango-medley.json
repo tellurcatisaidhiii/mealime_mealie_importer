@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Thai Red Curry-Basil Egg Salad Sandwich with Apple Mango Medley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-thai-red-curry-basil-egg-salad-sandwich-apple-mango-medley/20465",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2331/presentation_658662e6-5ba4-48e2-9052-01497de69a03.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 lime",
+    "2 mangoes",
+    "2 Gala apples",
+    "½ small pkg fresh basil",
+    "⅓ cup mayonnaise",
+    "4 tsp Thai curry paste, red",
+    "1 tbsp rice vinegar",
+    "1 tsp honey",
+    "½ tsp salt",
+    "12 hard-cooked eggs, peeled",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lime into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mangoes and slice flesh away from the pits, starting with the flat sides. Medium dice and add to the bowl with the lime."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and medium dice apples; add to the bowl and stir to combine the fruit medley. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, curry paste, vinegar, honey, and salt in another medium bowl. Stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop eggs and add to the bowl with the dressing. Using a potato masher, mash and combine the egg salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl with the egg salad and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place half of the bread slices on a flat surface and divide egg salad between them; cover with remaining slices and press gently to adhere. Cut sandwiches in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and fruit medley between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "We love a classic, but this spicy twist on our old favorite is currently the apple of our eye",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.87 kcal",
+    "carbohydrateContent": "70.95 g",
+    "cholesterolContent": "489.28 mg",
+    "fatContent": "33.57 g",
+    "fiberContent": "8.84 g",
+    "proteinContent": "26.03 g",
+    "saturatedFatContent": "7.53 g",
+    "sodiumContent": "640.64 mg",
+    "sugarContent": "38.66 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "12.64 g"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Breast with Greek Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-breast-greek-salad/1486",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/205/presentation_9df7a12f-bbfd-481c-bb7c-2828d8509317.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp Italian seasoning",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "1 pint grape tomatoes",
+    "1 medium red onion",
+    "½ cup Kalamata olives, pitted",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with Italian seasoning, salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, oil, vinegar, oregano, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cucumber, bell peppers, and tomatoes. Medium dice cucumber. Seed and medium dice peppers. Halve tomatoes. Peel and medium dice onion. Add everything to bowl with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olives to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken and greek salad on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "431.72 kcal",
+    "carbohydrateContent": "13.95 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "23.47 g",
+    "fiberContent": "3.77 g",
+    "proteinContent": "40.47 g",
+    "saturatedFatContent": "5.46 g",
+    "sodiumContent": "375.61 mg",
+    "sugarContent": "6.82 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.01 g"
+  }
+}

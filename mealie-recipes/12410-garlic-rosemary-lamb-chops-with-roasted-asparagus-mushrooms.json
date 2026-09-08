@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Rosemary Lamb Chops with Roasted Asparagus & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-rosemary-lamb-chops-roasted-asparagus-mushrooms/12410",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1456/presentation_88a38708-b7c8-4494-a05f-f68c12b5201b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small pkg fresh rosemary",
+    "2 small bunches asparagus",
+    "4 caps portobello mushrooms",
+    "4 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "8 lamb loin chops"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide rosemary leaves off the sprigs; discard sprigs and mince the leaves. Add to the bowl with the garlic, along with oil, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat lamb chops dry with paper towels, place on a plate, and coat both sides with half the garlic-rosemary oil; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off woody ends of the asparagus. Transfer spears to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems and slice mushrooms into ¼-inch pieces; add to the baking sheet with the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle remaining garlic-rosemary oil over the veggies, toss to coat, and place in the oven. Bake, tossing once, until fork-tender, about 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add chops and cook, flipping once, until desired doneness, 4-5 minutes for medium-rare. Transfer to a clean plate and cover loosely with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and lamb chops between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "569.83 kcal",
+    "carbohydrateContent": "10.53 g",
+    "cholesterolContent": "130.64 mg",
+    "fatContent": "42.92 g",
+    "fiberContent": "4.74 g",
+    "proteinContent": "36.83 g",
+    "saturatedFatContent": "14.18 g",
+    "sodiumContent": "106.93 mg",
+    "sugarContent": "4.39 g",
+    "transFatContent": "1.16 g",
+    "unsaturatedFatContent": "3.97 g"
+  }
+}

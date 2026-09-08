@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Garlic-Miso Steak Bites with Pepper & Onion Cauliflower Rice ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-garlic-miso-steak-bites-pepper-onion-cauliflower-rice/24350",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2717/presentation_e3842430-8cb0-45c9-8b94-c2809322cb4d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "3 tbsp miso paste, red",
+    "4 tsp soy sauce",
+    "4 tsp brown sugar",
+    "½ tsp crushed red pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp butter, unsalted",
+    "4 tsp butter, unsalted",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "2 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Place in a medium bowl along with miso paste, soy sauce, sugar, and crushed red pepper. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels, then cut into 1-inch cubes. Add to the bowl with the marinade, stir to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Using a clean cutting board, trim, seed, and medium dice. Place in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, trim, and cut green onions crosswise into thin pieces. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add steak and cook, stirring occasionally, until desired doneness, 3-4 minutes for medium. Transfer to a plate, cover with aluminum foil, and set aside. (Reserve skillet with drippings for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with drippings) to medium-high heat, add more butter, and swirl to coat the bottom. Add bell pepper, green onions, and cauliflower; cook, stirring occasionally, until tender, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower rice is done, remove from heat, add additional soy sauce, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice and steak bites between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Spice up your dinner with these garlic-miso steak bites!",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.05 kcal",
+    "carbohydrateContent": "23.19 g",
+    "cholesterolContent": "129.55 mg",
+    "fatContent": "33.98 g",
+    "fiberContent": "6.16 g",
+    "proteinContent": "43.27 g",
+    "saturatedFatContent": "16.21 g",
+    "sodiumContent": "559.78 mg",
+    "sugarContent": "11.67 g",
+    "transFatContent": "1.75 g",
+    "unsaturatedFatContent": "2.01 g"
+  }
+}

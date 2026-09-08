@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rotisserie Chicken, Butternut Squash & Bell Pepper Stir-Fry with Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rotisserie-chicken-butternut-squash-bell-pepper-stir-fry-rice/24785",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2784/presentation_74e8ec1a-6776-4937-a1a7-6b9eb17fb6e4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "4 cup frozen butternut squash, pieces",
+    "1 medium yellow onion",
+    "2 tbsp toasted sesame oil",
+    "½ cup stir-fry sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers. Using a clean cutting board, trim, seed, and halve crosswise; slice each half into thin strips. Place in another medium bowl along with the butternut squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the bell pepper and squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, cover with a lid, and cook, stirring occasionally, until just tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add chicken and stir-fry sauce to the skillet. Continue to cook, stirring occasionally, until chicken and sauce are warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This no-fuss chicken stir-fry is a tasty weeknight meal that you can easily put together after a long day",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "636.73 kcal",
+    "carbohydrateContent": "76.14 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "18 g",
+    "fiberContent": "4.07 g",
+    "proteinContent": "45.35 g",
+    "saturatedFatContent": "3.56 g",
+    "sodiumContent": "865.89 mg",
+    "sugarContent": "23.69 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.43 g"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Lime Shrimp with Black Bean, Corn, Pepper, Tomato & Feta Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-lime-shrimp-black-bean-corn-pepper-tomato-feta-salad/29906",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3351/presentation_0b6f47c0-9134-4727-ac91-955f4af9538d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 limes",
+    "4 tomatoes",
+    "1 orange bell pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp pure maple syrup",
+    "1 tsp oregano, dried",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp crushed red pepper",
+    "2 (15 oz) cans black beans",
+    "2 cups frozen corn",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest limes into a medium bowl and set aside for later use. Juice limes into a large bowl, then add oil, maple syrup, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse corn under hot water (from the tap) to thaw, then add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the bowl with the lime zest, season with salt and pepper, then stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, thread shrimp onto the skewers and place on a plate. (If you don't have skewers, you can cook the shrimp directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with oil. Working in batches if necessary, add skewers to the pan and cook, turning occasionally, until shrimp are cooked through, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice tomatoes. Add to the bowl with the beans and corn."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell pepper. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shrimp skewers and salad between plates. Top salad with feta and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "625.82 kcal",
+    "carbohydrateContent": "64.29 g",
+    "cholesterolContent": "239.46 mg",
+    "fatContent": "24.41 g",
+    "fiberContent": "17.62 g",
+    "proteinContent": "41.97 g",
+    "saturatedFatContent": "7.01 g",
+    "sodiumContent": "1738.83 mg",
+    "sugarContent": "11.7 g",
+    "transFatContent": "0.35 g",
+    "unsaturatedFatContent": "3.26 g"
+  }
+}

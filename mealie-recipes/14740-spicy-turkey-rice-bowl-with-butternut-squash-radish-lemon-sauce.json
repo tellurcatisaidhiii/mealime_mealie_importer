@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Turkey Rice Bowl with Butternut Squash, Radish & Lemon Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-turkey-rice-bowl-butternut-squash-radish-lemon-sauce/14740",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1719/presentation_2b0de398-ab21-4dac-84e6-2d2081451648.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small butternut squash",
+    "2 bunches radish",
+    "1 lemon",
+    "1 small bunch green onions (scallions)",
+    "1 cup basmati rice",
+    "2 cup water",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp apple cider vinegar",
+    "1 tsp pure maple syrup",
+    "½ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "⅛ tsp coriander, ground",
+    "⅔ cup plain Greek yogurt",
+    "1 tsp garlic powder",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb ground turkey",
+    "⅔ cup water",
+    "2 tbsp chili powder",
+    "½ tsp cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan; add water, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel squash; halve lengthwise, scrape out seeds, and small dice the flesh. Add to the saucepan with the rice (do not stir). Bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place vinegar, maple syrup, and spices in a medium bowl; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, cover the saucepan, and reduce heat to low. Cook rice and squash until liquid is fully absorbed and squash is tender, about 18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice and squash are cooking, trim off and discard tops and root ends of radishes; thinly slice and add to the bowl with the marinade. Toss to coat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a small bowl; add yogurt and spices. Whisk to combine the lemon sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add ground turkey and cook, breaking apart with a spoon, until browned and crumbly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and thinly slice green onions crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water and spices to the skillet with the turkey; continue to cook, stirring often, until sauce is reduced by half, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and squash between bowls; top with turkey, marinated radishes, and green onion. Drizzle with lemon sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Balanced and nutritious, this rice bowl is perfect for lunch, dinner, or meal prep!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.6 kcal",
+    "carbohydrateContent": "61.88 g",
+    "cholesterolContent": "119.41 mg",
+    "fatContent": "19.05 g",
+    "fiberContent": "8.64 g",
+    "proteinContent": "44.06 g",
+    "saturatedFatContent": "4.4 g",
+    "sodiumContent": "171.95 mg",
+    "sugarContent": "8.09 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "4.79 g"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Cauliflower & Black Bean Burrito Bowl with Cilantro Lime Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-cauliflower-black-bean-burrito-bowl-cilantro-lime-rice/7720",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/871/presentation_f8f8e83c-88d4-4acf-823a-03f6b47bda02.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 medium head cauliflower",
+    "2 tomatoes",
+    "1 small bunch cilantro",
+    "2 avocados",
+    "2 limes",
+    "1 tbsp chili powder",
+    "½ tsp cumin",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp cayenne pepper",
+    "1 tsp salt",
+    "2 tbsp extra virgin olive oil",
+    "1 medium yellow onion",
+    "1 (15 oz) can black beans",
+    "1 cup frozen corn",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove leaves and thick stems from cauliflower; cut into bite-sized florets and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, combine the spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the cauliflower on the baking sheet. Drizzle with oil and sprinkle with half of the seasoning mixture; toss to coat. Spread out in a single layer. Place in the oven and roast for 20 minutes, flipping once halfway through."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over medium heat. Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion to the skillet; cook, stirring frequently, until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the black beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the black beans, corn, and the rest of the seasoning mixture to the skillet and cook, stirring frequently, until the corn is softened, 3-4 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Slice thinly while still in skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. When the rice is finished, add half of the cilantro to the rice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime into the rice and stir to combine. Slice the other lime into wedges for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the rice between bowls. Top with cauliflower, bean mixture, diced tomatoes, cilantro, avocado slices, and lime wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés",
+    "Bowls",
+    "Baked",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "669.48 kcal",
+    "carbohydrateContent": "87.52 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "31.22 g",
+    "fiberContent": "20.49 g",
+    "proteinContent": "18.76 g",
+    "saturatedFatContent": "4.73 g",
+    "sodiumContent": "355.79 mg",
+    "sugarContent": "8.31 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "4.25 g"
+  }
+}

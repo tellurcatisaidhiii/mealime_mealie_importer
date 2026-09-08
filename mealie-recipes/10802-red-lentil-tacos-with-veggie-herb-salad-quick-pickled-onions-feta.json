@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Red Lentil Tacos with Veggie-Herb Salad, Quick Pickled Onions & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/red-lentil-tacos-veggie-herb-salad-quick-pickled-onions-feta/10802",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1266/presentation_591970bd-44f0-4fbc-804c-282c4665d707.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow onions",
+    "4 cloves garlic",
+    "¼ cup white wine vinegar",
+    "½ tsp salt",
+    "2 tsp extra virgin olive oil",
+    "1 cup red lentils",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 lemons",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 small bunch fresh dill",
+    "½ (5 oz) pkg baby arugula",
+    "1 English cucumber",
+    "4 tomatoes",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ cup Kalamata olives, pitted",
+    "1 tsp paprika",
+    "8 small flour tortillas",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "red lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice one onion into thin half-rings. Small dice remaining onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sliced onion in a small bowl along with vinegar and salt. Toss to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat. Once the pan is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add diced onion and garlic to the pan; cook, stirring frequently, until onion begins to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and add to the pan along with the broth. Bring to a boil over high heat, then reduce heat to a simmer and cook until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemons into a large bowl. Add olive oil and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop arugula and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber and tomatoes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once lentils are done, drain off excess liquid and return to pan. Add paprika and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates and fill with lentils. Top with salad, pickled onions, and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "647.67 kcal",
+    "carbohydrateContent": "79.79 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "26.66 g",
+    "fiberContent": "10.74 g",
+    "proteinContent": "26.82 g",
+    "saturatedFatContent": "7.05 g",
+    "sodiumContent": "1022.09 mg",
+    "sugarContent": "12.16 g",
+    "transFatContent": "1.03 g",
+    "unsaturatedFatContent": "2.96 g"
+  }
+}

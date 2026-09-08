@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Egg & Walnut Caesar Salad with Parmesan Crisps & Creamy Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/egg-walnut-caesar-salad-parmesan-crisps-creamy-dressing/2543",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/289/presentation_d2cb5232-c0d2-45fd-8086-9584f9d2690c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 eggs",
+    "2 oz Parmesan cheese",
+    "1 oz Parmesan cheese",
+    "2 cloves garlic",
+    "juice of ½ lemon",
+    "8 tbsp mayonnaise",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "1 tsp Worcestershire sauce",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 cup walnuts",
+    "2 heads romaine lettuce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggs in a medium saucepan, cover with water, and bring to a full, rolling boil. Once boiling, remove the pan from the heat, cover, and let sit for 10 minutes. Drain and cover with cold water or ice to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate 1 cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line a baking sheet with parchment paper. Measure out 1 tbsp of the grated Parmesan and place in a pile on the sheet. Repeat with remaining cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until lightly browned, 5-7 minutes. Once done, remove from the oven and let them sit for a couple of minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare the dressing by whisking together the grated Parmesan, minced garlic, lemon juice, mayo, olive oil, Dijon, Worcestershire, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the walnuts and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the lettuce. Halve lengthwise, then chop crosswise into 1 inch strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter the eggs. Gently peel the Parmesan crisps off of the parchment paper. Slice remaining ½ lemon into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of romaine on a plate, add eggs, walnuts, and Parmesan crisps. Drizzle with dressing and lemon juice and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "758.09 kcal",
+    "carbohydrateContent": "17.5 g",
+    "cholesterolContent": "360.09 mg",
+    "fatContent": "67.51 g",
+    "fiberContent": "8.4 g",
+    "proteinContent": "26.82 g",
+    "saturatedFatContent": "13.42 g",
+    "sodiumContent": "227.06 mg",
+    "sugarContent": "5.86 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "28.41 g"
+  }
+}

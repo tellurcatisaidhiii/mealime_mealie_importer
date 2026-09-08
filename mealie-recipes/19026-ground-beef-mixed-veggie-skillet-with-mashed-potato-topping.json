@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ground Beef & Mixed Veggie Skillet with Mashed Potato Topping",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ground-beef-mixed-veggie-skillet-mashed-potato-topping/19026",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2205/presentation_3ee332d6-943c-4c75-95db-f97878169125.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "4 medium carrots",
+    "4 sticks celery",
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 tsp rosemary, dried",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "8 fl oz (1 cup) whole milk",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp all-purpose flour",
+    "2 (8 oz) cans tomato sauce",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 cup frozen peas",
+    "4 tsp Worcestershire sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice potatoes; place in a medium saucepan and cover with hot water (from the tap). Cover and bring to a boil over high heat; once boiling, reduce to a simmer and cook until soft, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice carrots; trim and small dice celery. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add beef and cook, breaking it apart with a spoon, until just browned, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef cooks, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the carrot and celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add veggies and spices to the skillet; continue to cook, stirring occasionally, until veggies soften, 4-5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high and position rack about 6-inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain in a colander and return to the saucepan. Add milk, salt, and pepper; using a potato masher, mash until smooth. Cover to keep warm and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add flour and cook, stirring frequently, 1 minute more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, broth, peas, and Worcestershire to the skillet; stir to combine the beef filling and bring to a simmer. Once simmering, remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon mashed potatoes over the beef filling; using a fork, evenly spread mashed potatoes over the top, creating ridges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until the top is set and lightly golden, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the skillet between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.78 kcal",
+    "carbohydrateContent": "62.91 g",
+    "cholesterolContent": "121.77 mg",
+    "fatContent": "31.2 g",
+    "fiberContent": "11.59 g",
+    "proteinContent": "43.26 g",
+    "saturatedFatContent": "11.5 g",
+    "sodiumContent": "373.57 mg",
+    "sugarContent": "16.44 g",
+    "transFatContent": "1.55 g",
+    "unsaturatedFatContent": "1.6 g"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tofu & Soba Noodle Stir Fry with Spinach & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tofu-soba-noodle-stir-fry-spinach-mushrooms/1183",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/193/presentation_18276587-ea9a-405b-a513-52d942af6969.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (1 quarter coin = 2 oz) soba (buckwheat) noodles",
+    "2 (12 oz) pkgs extra firm tofu",
+    "2 tbsp soy sauce",
+    "1 (5 oz) pkg baby spinach",
+    "1 lb white mushrooms",
+    "1 small bunch green onions (scallions)",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "about 2 tbsp virgin coconut oil",
+    "1 tsp toasted sesame oil",
+    "1 tsp honey",
+    "¼ tsp crushed red pepper",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water and bring to a boil. Add salt and noodles and stir for a few seconds. Cook according to package directions. Drain and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and medium dice tofu; place on paper towels and pat dry. Transfer to a large bowl, drizzle with soy sauce, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach, mushrooms, and green onions. Thinly slice the mushrooms. Trim root ends and chop onions. Peel and mince garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add tofu and, stirring occasionally, cook until browned, 3-4 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare sauce by whisking together soy sauce, sesame oil, and honey."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add garlic, ginger, and crushed red pepper. Cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms and cook until just tender, 2-3 minutes. Add spinach and gently stir until wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return tofu to skillet. Add soba noodles, green onions, and sauce. Stir to combine and cook until heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place stir fry in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles",
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.01 kcal",
+    "carbohydrateContent": "77.15 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.21 g",
+    "fiberContent": "3.52 g",
+    "proteinContent": "35.67 g",
+    "saturatedFatContent": "13.27 g",
+    "sodiumContent": "726.71 mg",
+    "sugarContent": "5.45 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "2.16 g"
+  }
+}

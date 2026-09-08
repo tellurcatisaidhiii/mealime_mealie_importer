@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "New Potato, Asparagus & Egg Salad with Lemon-Mustard Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/new-potato-asparagus-egg-salad-lemon-mustard-vinaigrette/3013",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/388/presentation_59782e20-05c8-4d09-98f5-eb0d69673609.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "12 eggs",
+    "2 small bunches asparagus",
+    "1 ½ lb new potatoes",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 lemon",
+    "4 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "¼ cup almonds, sliced",
+    "2 tbsp capers"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat the oven to 450°F and position rack in the center."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the eggs in a small saucepan and fill with enough water to cover the eggs by about 1 inch. Cover the saucepan and bring to a full rolling boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the potatoes lengthwise into 4 wedges and transfer to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 1-inch pieces and add to the potatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the potatoes and asparagus with olive oil and season with salt and pepper; toss to coat, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the sheet in the oven and roast until the vegetables are tender, 10 to 15 minutes. Once done, remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan in boiling, remove the pan from the heat, cover, and let it sit for 8 minutes. Drain and place the saucepan under cold running water for 1 to 2 minutes to allow the eggs to cool. Alternatively, add ice to the saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a large bowl, then add olive oil, Dijon, salt, and pepper; whisk together. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve lengthwise, then thinly slice the shallots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the almonds and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the capers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the roasted vegetables to the bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and quarter the eggs lengthwise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates and place the egg wedges overtop. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "559.89 kcal",
+    "carbohydrateContent": "37.4 g",
+    "cholesterolContent": "491.04 mg",
+    "fatContent": "36.24 g",
+    "fiberContent": "8.13 g",
+    "proteinContent": "23.94 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "220.41 mg",
+    "sugarContent": "6.4 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "5.56 g"
+  }
+}

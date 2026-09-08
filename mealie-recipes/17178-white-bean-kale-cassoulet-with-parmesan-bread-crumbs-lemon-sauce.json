@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "White Bean-Kale \"Cassoulet\" with Parmesan Bread Crumbs & Lemon Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/white-bean-kale-cassoulet-parmesan-bread-crumbs-lemon-sauce/17178",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2016/presentation_5d3536be-e46d-4512-a9e0-934083be67d4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 leeks",
+    "4 medium carrots",
+    "2 sticks celery",
+    "1 bunch kale",
+    "1 lemon",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "1 tsp rosemary, dried",
+    "1 tsp parsley flakes",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "2 oz Parmesan cheese",
+    "1 cup panko bread crumbs",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp black pepper",
+    "¼ cup mayonnaise",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Thinly slice crosswise and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and medium dice carrots; trim and thinly slice celery. Add both to the bowl with the leek."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic; add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and salt to the skillet; cook, stirring occasionally, until softened, 3-4 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies have softened, add kale, beans, broth, and spices to the skillet; stir to combine and bring to a simmer. Once simmering, reduce heat to medium and cook, stirring occasionally, until beans and kale are tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince additional garlic; finely grate Parmesan. Place both in the reserved bowl along with bread crumbs, oil, and pepper; use your hands to combine the bread crumb mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beans and kale are tender, remove from the heat, and top with an even layer of the bread crumb mixture. (Reserve bowl for lemon sauce.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until bread crumbs are golden brown and crisp, about 1 minute. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wipe the reserved bowl clean with paper towels. Zest and juice lemon into the bowl, then add mayo, parsley flakes, and salt; whisk to combine the lemon sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide \"cassoulet\" between plates or bowls and drizzle with lemon sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Need a new meatless Monday idea? This is our new favorite",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.13 kcal",
+    "carbohydrateContent": "60.59 g",
+    "cholesterolContent": "18.77 mg",
+    "fatContent": "29.67 g",
+    "fiberContent": "12.07 g",
+    "proteinContent": "22.25 g",
+    "saturatedFatContent": "6.37 g",
+    "sodiumContent": "523.6 mg",
+    "sugarContent": "12.13 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "8.68 g"
+  }
+}

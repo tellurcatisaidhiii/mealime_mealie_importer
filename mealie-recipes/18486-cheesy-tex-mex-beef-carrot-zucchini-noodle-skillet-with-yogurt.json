@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Tex-Mex Beef, Carrot & Zucchini Noodle Skillet with Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-tex-mex-beef-carrot-zucchini-noodle-skillet-yogurt/18486",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2166/presentation_e6c23ea7-60aa-47c8-a675-993c5d9e84a1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 medium zucchini squash",
+    "2 medium carrots",
+    "2 yellow bell peppers",
+    "2 tomatoes",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "4 tsp chili powder",
+    "2 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp crushed red pepper",
+    "½ (8 oz) block cheddar cheese",
+    "½ cup water",
+    "2 (8 oz) cans tomato sauce",
+    "¼ cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and carrots; use a julienne (or regular) peeler to make noodles. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl with the veggie noodles and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add onion, garlic, beef, and spices. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, grate cheddar and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add veggie noodles, bell pepper, and water to the skillet; continue to cook, stirring occasionally, until the liquid has evaporated and veggies are tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are tender, add tomato and tomato sauce to the skillet; stir to combine and bring to a simmer. Once simmering, remove from heat and sprinkle with cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until cheese is melted and golden, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skillet between plates or bowls and top with a dollop of yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.87 kcal",
+    "carbohydrateContent": "27.13 g",
+    "cholesterolContent": "145.37 mg",
+    "fatContent": "41.71 g",
+    "fiberContent": "7.42 g",
+    "proteinContent": "46.12 g",
+    "saturatedFatContent": "16.23 g",
+    "sodiumContent": "357.54 mg",
+    "sugarContent": "17 g",
+    "transFatContent": "1.81 g",
+    "unsaturatedFatContent": "2.3 g"
+  }
+}

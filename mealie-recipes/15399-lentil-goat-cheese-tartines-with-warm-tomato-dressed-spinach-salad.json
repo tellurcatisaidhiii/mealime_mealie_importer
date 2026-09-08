@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lentil & Goat Cheese Tartines with Warm Tomato-Dressed Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lentil-goat-cheese-tartines-warm-tomato-dressed-spinach-salad/15399",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1802/presentation_54ff69cc-525c-4dfc-996b-e426bfba6fcc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup brown lentils, dried",
+    "3 cup water",
+    "½ tsp salt",
+    "1 pint grape tomatoes",
+    "2 sticks celery",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg baby spinach",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "2 tbsp red wine vinegar",
+    "½ tsp cumin, ground",
+    "8 sun-dried tomatoes, oil-packed",
+    "1 (4 oz) log goat cheese",
+    "2 fl oz (¼ cup) heavy whipping cream",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse lentils under cold water; drain and transfer to a medium saucepan. Add water and salt, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook until tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; halve grape tomatoes. Transfer both to a baking dish, drizzle with oil, and season with spices. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and roast until tomatoes have softened and released their juices, 10-12 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and slice shallot into thin half-moons. Peel and mince additional garlic. Place both in a medium bowl along with vinegar and spices; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery crosswise into thin pieces. Add to the bowl with the shallot and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice sun-dried tomatoes into thin strips and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the roasted tomatoes are done, add cream to the baking dish, and stir to combine the warm tomato dressing. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are done, drain in a colander. Add to the bowl with the goat cheese mixture and stir until creamy and combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread in the oven or toaster (if desired). Divide lentil mixture between bread slices, spreading it out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lentil tartines and spinach between plates. Spoon the warm tomato dressing over the spinach and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "From start to finish this meal is packed full of ingredients to make you feel your best",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "571.92 kcal",
+    "carbohydrateContent": "67.72 g",
+    "cholesterolContent": "33.37 mg",
+    "fatContent": "22.43 g",
+    "fiberContent": "12.21 g",
+    "proteinContent": "28.31 g",
+    "saturatedFatContent": "9.22 g",
+    "sodiumContent": "479.13 mg",
+    "sugarContent": "8 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "2.64 g"
+  }
+}

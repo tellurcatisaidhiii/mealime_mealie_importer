@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quinoa Black Bean Chili with Parmesan-Date Kale Salad & Dijon Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quinoa-black-bean-chili-parmesan-date-kale-salad-dijon-dressing/15067",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1773/presentation_ac47f731-5657-4f01-bd59-3c48ef9d4f34.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (15 oz) cans black beans",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "1 cup frozen corn",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 cup quinoa",
+    "1 cup water",
+    "2 tbsp chili powder",
+    "1 tsp salt",
+    "2 tsp apple cider vinegar",
+    "1 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 bunch kale",
+    "¼ cup medjool dates, pitted",
+    "¼ cup pumpkin seeds",
+    "2 oz Parmesan cheese",
+    "1 cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add the onion and garlic; cook, stirring occasionally, until softened, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, corn, tomatoes, quinoa, water, chili powder, and salt to the pot. Stir to combine the chili and bring to a boil over high heat; reduce heat to low, cover, and cook until the liquid is absorbed and quinoa is tender, about 20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chili is cooking, place oil, vinegar, Dijon, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale; fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice dates and add to the bowl along with the pumpkin seeds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate or shave Parmesan with a vegetable peeler and add to the bowl with the kale; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chili between bowls and top with a dollop of yogurt; serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "We love chili as a staple because it's hearty, easy to make, and perfect for meal prep, which is why we always welcome a new rendition",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.28 kcal",
+    "carbohydrateContent": "97.5 g",
+    "cholesterolContent": "12.7 mg",
+    "fatContent": "21.8 g",
+    "fiberContent": "25.25 g",
+    "proteinContent": "35.34 g",
+    "saturatedFatContent": "4.98 g",
+    "sodiumContent": "563.83 mg",
+    "sugarContent": "21.64 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "5.36 g"
+  }
+}

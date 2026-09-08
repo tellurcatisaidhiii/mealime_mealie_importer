@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean & Pineapple Hawaiian Pita Pizza",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-pineapple-hawaiian-pita-pizza/6898",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/781/presentation_1119a0c5-3e16-4048-9a6e-7e0195c0f061.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "1 small pineapple",
+    "1 (15 oz) can black beans",
+    "2 cloves garlic",
+    "2 (8 oz) cans tomato sauce",
+    "¼ tsp crushed red pepper",
+    "¼ tsp paprika",
+    "¼ tsp onion powder",
+    "¼ tsp black pepper",
+    "1 (8 oz) block mozzarella cheese",
+    "8 whole grain pitas",
+    "1 small bunch cilantro"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice the onion into thin half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the pineapple. Cut skin off pineapple, core, and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine garlic, tomato sauce, and spices. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble, top the pitas with a thin layer of tomato sauce, cheese, red onion, pineapple, and black beans. Place on a baking sheet and cook in the oven for 2-3 minutes, until the cheese melts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from oven and top with cilantro leaves. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked",
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.83 kcal",
+    "carbohydrateContent": "113.64 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "17.06 g",
+    "fiberContent": "20.72 g",
+    "proteinContent": "33.27 g",
+    "saturatedFatContent": "8.13 g",
+    "sodiumContent": "1196.58 mg",
+    "sugarContent": "18.59 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "2.32 g"
+  }
+}

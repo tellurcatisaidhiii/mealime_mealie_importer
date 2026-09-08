@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Egg Toast with Lemony Dill, Spinach, Radish, & Mixed Pea Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-egg-toast-lemony-dill-spinach-radish-mixed-pea-salad/13271",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1566/presentation_5e2df3f5-019d-4014-b825-e8dd720ae6e9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "6 eggs",
+    "1 lemon",
+    "1 bunch radish",
+    "4 sticks celery",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 small bunch fresh dill",
+    "1 (5 oz) pkg baby spinach",
+    "1 cup frozen peas",
+    "2 cloves garlic",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup mayonnaise",
+    "¼ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place peas in a colander and run under cold water to thaw; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallot. Add both to the bowl with the lemon, along with oil, honey, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes and celery; add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut sugar snap peas crosswise into ½-inch pieces; add to the bowl, toss to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince additional garlic; place in a medium bowl along with mayo, salt, and pepper. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and coarsely grate eggs. Coarsely grate cheese; add both to the bowl with the mayo and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split rolls in half and arrange, cut-side up, on a large baking sheet pan. Place in the oven and broil until lightly toasted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove toasted rolls from the oven and spread with cheesy egg mixture. Return to the oven and broil until warmed through and cheese is melted, 1-2 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl with the veggies, along with thawed peas and spinach; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cheesy egg toasts and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "An easy way to kickstart your day with delicious greens and eggs like you've never had them before",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.69 kcal",
+    "carbohydrateContent": "39.01 g",
+    "cholesterolContent": "283.6 mg",
+    "fatContent": "36.28 g",
+    "fiberContent": "8.85 g",
+    "proteinContent": "26.66 g",
+    "saturatedFatContent": "10.77 g",
+    "sodiumContent": "637.25 mg",
+    "sugarContent": "14.75 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "10.03 g"
+  }
+}

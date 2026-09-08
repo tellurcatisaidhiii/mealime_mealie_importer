@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Avocado White Bean Toast with Cheddar",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/avocado-white-bean-toast-cheddar/7592",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/868/presentation_645e945d-e4f7-422d-8ea5-6c3d9c6c0e72.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "1 (15 oz) can cannellini (white kidney) beans",
+    "2 avocados",
+    "1 lemon",
+    "2 tomatoes",
+    "2 cloves garlic",
+    "½ tsp thyme",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ (8 oz) block cheddar cheese",
+    "4 slices whole grain bread",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados. Cut into chunks while still in the skin, then scoop out into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl with the avocado."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the same bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans and spices to the bowl with the avocado; mash until well combined but still slightly chunky."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates, top with cheese, avocado-bean mix, and tomatoes. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "398.13 kcal",
+    "carbohydrateContent": "40.6 g",
+    "cholesterolContent": "14.47 mg",
+    "fatContent": "21.52 g",
+    "fiberContent": "13.2 g",
+    "proteinContent": "15.42 g",
+    "saturatedFatContent": "5.26 g",
+    "sodiumContent": "386.16 mg",
+    "sugarContent": "6.56 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "2.72 g"
+  }
+}

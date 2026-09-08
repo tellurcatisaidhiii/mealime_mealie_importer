@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork-Stuffed Pita with Creamy Apple Chutney & Parmesan Zucchini Spears",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-stuffed-pita-creamy-apple-chutney-parmesan-zucchini-spears/19296",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2223/presentation_1717066e-36f8-415c-9b7a-574db0b5567c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 Gala apples",
+    "6 medium zucchini squash",
+    "2 cloves garlic",
+    "2 shallots",
+    "2 tsp extra virgin olive oil",
+    "1 oz Parmesan cheese",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tsp apple cider vinegar",
+    "1 tsp brown sugar",
+    "½ tsp coriander, ground",
+    "4 pork chops, boneless",
+    "½ tsp black pepper",
+    "½ cup plain Greek yogurt",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger, garlic, and shallots; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter, core, and small dice apples; add to the bowl with the ginger, garlic, and shallot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add ginger, garlic, shallot, and apple. Cook, stirring occasionally, until golden and soft, 5-6 minutes. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchini and quarter lengthwise, then halve crosswise; arrange on a large baking sheet pan. Drizzle with oil, season with spices, and sprinkle with Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until zucchini is fork-tender, 12-15 minutes; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the apple is soft, add broth, vinegar, sugar, and spices to the skillet; stir to combine the chutney and bring to a simmer over medium-high heat. Once simmering, reduce heat to low and cook, stirring occasionally, until thickened, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chutney is done, transfer to the reserved bowl and set aside. Wipe the skillet clean with paper towels and return to medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a cutting board; thinly slice crosswise into bite-sized strips, then season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add pork and stir-fry until browned and cooked through, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add yogurt to the chutney and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, cut pitas in half and carefully open the pockets; stuff each pocket with creamy chutney and pork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas and zucchini between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Sweet and savory, creamy and crunchy, these hearty pitas are guaranteed to hit the spot",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.1 kcal",
+    "carbohydrateContent": "64.82 g",
+    "cholesterolContent": "91.9 mg",
+    "fatContent": "30.87 g",
+    "fiberContent": "10.8 g",
+    "proteinContent": "48.3 g",
+    "saturatedFatContent": "9.22 g",
+    "sodiumContent": "461.95 mg",
+    "sugarContent": "20.87 g",
+    "transFatContent": "0.19 g",
+    "unsaturatedFatContent": "4.84 g"
+  }
+}

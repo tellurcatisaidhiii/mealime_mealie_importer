@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Cod with Dill-Scented Couscous & Caper Ranch Veggie Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-cod-dill-scented-couscous-caper-ranch-veggie-salad/26693",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3019/presentation_31f83b69-f04a-40f9-ba03-8667aec4cc18.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup whole wheat couscous",
+    "1 tsp dill, dried",
+    "½ tsp salt",
+    "1 ½ lb cod fillet",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 pints grape tomatoes",
+    "4 tbsp capers",
+    "1 (10 oz) bag shredded carrots",
+    "⅔ cup ranch dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil over medium-high heat. Once boiling, remove from heat, add couscous, dill, and salt, then stir to combine. Cover and let stand for 10 minutes; fluff with a fork right before serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat cod dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add cod and pan-fry until golden and cooked through, 3-4 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and quarter tomatoes. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop capers. Add to the bowl with the tomatoes along with the carrots and dressing. Stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cod, salad, and couscous between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "558.25 kcal",
+    "carbohydrateContent": "50.63 g",
+    "cholesterolContent": "90.45 mg",
+    "fatContent": "24.82 g",
+    "fiberContent": "9.54 g",
+    "proteinContent": "36.69 g",
+    "saturatedFatContent": "3.95 g",
+    "sodiumContent": "978 mg",
+    "sugarContent": "9.26 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "11.66 g"
+  }
+}

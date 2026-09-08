@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Ribeye with Ginger-Cilantro Cucumber Salad & Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-ribeye-ginger-cilantro-cucumber-salad-cauliflower-rice/20501",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2334/presentation_c675aabe-9288-44df-b3de-86d906d551be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 English cucumber",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp toasted sesame oil",
+    "2 cloves garlic",
+    "4 tsp rice vinegar",
+    "¼ tsp salt",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower and place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces; add to the bowl with the cauliflower and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat steak dry with paper towels and cut into portions; season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak and cook until desired doneness, 2-5 minutes per side. Remove to a plate, loosely cover with aluminum foil, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince ginger and garlic; place both in another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the ginger and garlic; add oil, vinegar, and salt. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl, stir to combine the salad, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, return the skillet to medium-high heat; add more oil and swirl to coat the bottom. Add cauliflower, green onion, and salt; cook, stirring occasionally, until cauliflower is soft, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cauliflower rice, steak, and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.99 kcal",
+    "carbohydrateContent": "15.37 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "48.48 g",
+    "fiberContent": "5.29 g",
+    "proteinContent": "35.77 g",
+    "saturatedFatContent": "17.08 g",
+    "sodiumContent": "146.36 mg",
+    "sugarContent": "5.14 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "7.46 g"
+  }
+}

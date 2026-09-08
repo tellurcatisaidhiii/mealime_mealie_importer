@@ -1,0 +1,137 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic-Parmesan Chicken Tenders with Green Beans & Honey Mustard Dip",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-parmesan-chicken-tenders-green-beans-honey-mustard-dip/23762",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2674/presentation_5e8ec919-8fb0-47cd-9b59-a6b898806844.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "¼ cup mayonnaise",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "⅔ cup Parmesan cheese, shredded",
+    "½ cup panko bread crumbs",
+    "½ tsp paprika",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 ½ lb green beans",
+    "4 tsp extra virgin olive oil",
+    "½ cup honey mustard dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, garlic powder, and salt in a medium bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place Parmesan, bread crumbs, and paprika in another medium bowl. Stir to combine the coating."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and slice into ¾-inch tenders. Add to the bowl with the mayo mixture and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches, dredge tenders in the bread crumb coating, pressing to adhere. Transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until tenders start to turn golden, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tenders are baking, wash, dry, and using a clean cutting board, trim green beans. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is golden, flip and continue to bake until cooked through, 6-8 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add green beans and salt; cook, stirring occasionally, until tender-crisp, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide chicken tenders and green beans between plates. Serve with a side of dressing for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "It would be irresponsible if we didn't recommend you make extra...",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.07 kcal",
+    "carbohydrateContent": "26.06 g",
+    "cholesterolContent": "155.44 mg",
+    "fatContent": "40.87 g",
+    "fiberContent": "5.24 g",
+    "proteinContent": "50.01 g",
+    "saturatedFatContent": "8.63 g",
+    "sodiumContent": "643.15 mg",
+    "sugarContent": "11.28 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "15.28 g"
+  }
+}

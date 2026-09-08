@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Pork Tacos with Fresh Peach-Lime Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-pork-tacos-fresh-peach-lime-salsa/11114",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1292/presentation_63b5f9c4-9633-4423-a39e-19c458614bf0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "4 peaches",
+    "2 limes",
+    "1 tsp chili powder",
+    "½ tsp cumin",
+    "½ tsp salt",
+    "⅛ tsp garlic powder",
+    "⅛ tsp onion powder",
+    "⅛ tsp black pepper",
+    "4 pork chops, boneless",
+    "4 tsp extra virgin olive oil",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "12 small flour tortillas",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine spices in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, pat the pork chops dry with paper towels and season with spice mixture on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add pork and cook, flipping occasionally, until cooked through, about 8 minutes. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and small dice onion. Peel and mince garlic. Place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Finely dice and add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard the stems and mince leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit peaches. Working in batches if necessary, add peach halves to the grill pan, cut-side down, and cook until the flesh is soft and charred, about 4 minutes. Once done, transfer to a cutting board, medium dice, and add to the bowl with the cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl, season with salt, and stir to combine the salsa."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in the grill pan, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, thinly slice the pork chops crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates and fill with pork and salsa. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.14 kcal",
+    "carbohydrateContent": "64.06 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "29.7 g",
+    "fiberContent": "5.83 g",
+    "proteinContent": "39.89 g",
+    "saturatedFatContent": "8.47 g",
+    "sodiumContent": "707.59 mg",
+    "sugarContent": "18.35 g",
+    "transFatContent": "1.15 g",
+    "unsaturatedFatContent": "4.88 g"
+  }
+}

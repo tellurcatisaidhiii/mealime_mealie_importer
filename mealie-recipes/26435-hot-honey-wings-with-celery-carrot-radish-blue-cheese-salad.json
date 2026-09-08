@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hot Honey Wings with Celery, Carrot, Radish & Blue Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hot-honey-wings-celery-carrot-radish-blue-cheese-salad/26435",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2996/presentation_e7cafbc1-aabc-48d3-9a24-ac8705209d18.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tsp extra virgin olive oil",
+    "2 lb chicken wings, split with tips removed",
+    "4 tsp cornstarch",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "¼ cup honey",
+    "2 tbsp hot sauce",
+    "6 sticks celery",
+    "4 medium carrots",
+    "1 bunch radish",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 shallot",
+    "¼ cup extra virgin olive oil",
+    "3 tbsp rice vinegar",
+    "½ tsp salt",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and place in a medium bowl. Sprinkle with cornstarch and spices, then toss to coat. Transfer to the baking sheet and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place wings in the oven (it doesn't have to be fully heated) and bake, turning once, until cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place honey and hot sauce in a clean medium bowl. Whisk to combine the hot honey and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Place in another medium bowl along with oil, vinegar, salt, and pepper, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim carrots; run the peeler along each carrot to make long, noodle-like strips. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl, along with blue cheese, and gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, remove from the oven and add to the bowl with the hot honey. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide wings and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Better than the wings at your local bar, we pair them with a crunchy, zingy salad for the perfect combo",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "645.94 kcal",
+    "carbohydrateContent": "33.65 g",
+    "cholesterolContent": "177.68 mg",
+    "fatContent": "43.23 g",
+    "fiberContent": "4.94 g",
+    "proteinContent": "33 g",
+    "saturatedFatContent": "13.31 g",
+    "sodiumContent": "443.31 mg",
+    "sugarContent": "23.44 g",
+    "transFatContent": "0.32 g",
+    "unsaturatedFatContent": "6.22 g"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Chili Salmon Sandwich with Avocado & Ginger-Tahini Dressed Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-chili-salmon-sandwich-avocado-ginger-tahini-dressed-salad/21140",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2414/presentation_804fa9f5-ca0d-4eed-a75c-3dd04ca7d87c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "3 tbsp rice vinegar",
+    "3 tbsp brown sugar",
+    "2 tbsp water",
+    "1 tsp chili-garlic sauce",
+    "¼ tsp salt",
+    "1 tbsp cornstarch",
+    "1 ½ lb salmon fillet",
+    "⅛ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 (1 inch) pieces ginger root",
+    "1 bunch radish",
+    "1 English cucumber",
+    "1 avocado",
+    "2 heads butter (Boston) lettuce",
+    "3 tbsp tahini",
+    "3 tbsp soy sauce",
+    "2 tbsp toasted sesame oil",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, sugar, water, chili-garlic sauce, and salt in a small saucepan; whisk to combine. Set over medium-high heat and bring to a boil, whisking occasionally."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, in a small bowl, make a slurry by whisking water with cornstarch until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is boiling, add cornstarch slurry to the pan in a steady stream while whisking quickly. Cook, whisking constantly, until the sweet chili sauce thickens, about 30 seconds. Remove from heat, cover, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat salmon dry with paper towels and place skin-side down on a plate; season the top side with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add salmon, skin-side down, and cook, flipping once, until skin is crispy and flesh is opaque, 3-4 minutes per side. Transfer to a clean plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger; place in a large bowl. Add tahini, vinegar, soy sauce, oil, and chili-garlic sauce. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and thinly slice. Add to the plate with the salmon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce leaves; set aside two leaves per sandwich. Chop or tear remaining leaves into bite-sized pieces, then add to the bowl with the dressing and veggies. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the bottom half of a bun on each plate. Top with salmon, sweet chili sauce, avocado, and reserved lettuce leaves; close with the top half of each bun. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.05 kcal",
+    "carbohydrateContent": "45.4 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "34.65 g",
+    "fiberContent": "10.39 g",
+    "proteinContent": "48.57 g",
+    "saturatedFatContent": "5.78 g",
+    "sodiumContent": "330.97 mg",
+    "sugarContent": "18.38 g",
+    "transFatContent": "0.36 g",
+    "unsaturatedFatContent": "11.23 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Jerk Chicken Drumsticks with Sweet & Savory Piña Colada Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/jerk-chicken-drumsticks-sweet-savory-pina-colada-salad/12836",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1496/presentation_80648497-ca15-476d-9801-6d36f3b87969.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 limes",
+    "1 small bunch green onions (scallions)",
+    "½ small pkg fresh mint",
+    "1 small pineapple",
+    "1 red bell pepper",
+    "4 cloves garlic",
+    "2 shallots",
+    "2 tbsp soy sauce",
+    "2 tsp extra virgin olive oil",
+    "1 tsp thyme, dried",
+    "½ tsp salt",
+    "¼ tsp cinnamon, ground",
+    "¼ tsp crushed red pepper",
+    "2 ½ lb chicken drumsticks",
+    "½ cup shredded unsweetened coconut"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger, garlic, and shallots. Place in a medium bowl along with soy sauce, oil, and spices; stir to combine the rub."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and add to the bowl with the rub; turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add chicken and grill, turning occasionally, until cooked through, 15-20 minutes. Remove to a plate and cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into another medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions; cut crosswise into ¼-inch pieces at an angle. Add to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple, core, and cut into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice bell pepper; add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread coconut on a baking sheet pan, place in the oven, and toast until golden, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and salad between plates. Sprinkle salad with toasted coconut and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "If you can't take a vacation at least your salad can.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Caribbean",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "673.61 kcal",
+    "carbohydrateContent": "29.03 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "37.85 g",
+    "fiberContent": "5.83 g",
+    "proteinContent": "55 g",
+    "saturatedFatContent": "13.63 g",
+    "sodiumContent": "316.25 mg",
+    "sugarContent": "15.72 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "6.29 g"
+  }
+}

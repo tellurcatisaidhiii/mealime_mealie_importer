@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Green Curry Chicken with Snap Peas, Bell Pepper, Cilantro & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-green-curry-chicken-snap-peas-bell-pepper-cilantro-rice/23510",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2655/presentation_7df3f665-c3fb-41fb-ad11-0992a15b3ca8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "¼ cup Thai curry paste, green",
+    "2 tsp fish sauce",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 (8 oz) pkg sugar snap peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces; place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place broth, coconut milk, curry paste, fish sauce, and salt in a large pot; stir to combine. Bring the curry to a simmer over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the curry heats up, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim, seed, and medium dice bell peppers. Add to the bowl with the chicken along with the snap peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the curry is simmering, add chicken and veggies to the pot; stir to combine. Return curry to a simmer and continue to cook until chicken is warmed through and veggies are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the curry, stir to combine, and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rice and curry between plates or bowls; serve with lime wedges for squeezing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This Thai-inspired green curry proves that rotisserie chicken can go in anything!",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "675.2 kcal",
+    "carbohydrateContent": "57.25 g",
+    "cholesterolContent": "149.05 mg",
+    "fatContent": "30.74 g",
+    "fiberContent": "5.22 g",
+    "proteinContent": "46.2 g",
+    "saturatedFatContent": "20.19 g",
+    "sodiumContent": "1256.91 mg",
+    "sugarContent": "10.11 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "1.81 g"
+  }
+}

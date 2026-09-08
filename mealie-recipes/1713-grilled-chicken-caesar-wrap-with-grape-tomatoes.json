@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken Caesar Wrap with Grape Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-caesar-wrap-grape-tomatoes/1713",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/98/presentation_574dfdd3-a861-4906-8cf3-41a8d77582cc.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "zest and juice from 1 lemon",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "2 tbsp virgin coconut oil",
+    "1 head romaine lettuce",
+    "1 oz Parmesan cheese",
+    "juice of ½ lemon",
+    "¼ cup plain Greek yogurt",
+    "4 tbsp extra virgin olive oil",
+    "½ tsp Dijon mustard",
+    "½ tsp Worcestershire sauce",
+    "4 large flour tortillas",
+    "½ lemon",
+    "2 pints grape tomatoes",
+    "2 lemons"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Grate 2 tsp of lemon zest. In a medium bowl, prepare marinade by whisking together ½ of the garlic (save the rest for the dressing), lemon zest and juice, olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Add to marinade and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ¼ cup of Parmesan. In a medium bowl, prepare dressing by whisking together remaining garlic, Parmesan, lemon juice, yogurt, olive oil, Dijon, Worcestershire, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour dressing into bowl with lettuce and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface, add lettuce to the middle, and top with chicken. Tightly roll to close. Place on the grill/skillet seam side down and toast until golden brown, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice remaining lemon into wedges. Wash tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place chicken wraps on a plate, add tomatoes on the side, and garnish with lemon wedges. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.46 kcal",
+    "carbohydrateContent": "46.2 g",
+    "cholesterolContent": "88.37 mg",
+    "fatContent": "37.34 g",
+    "fiberContent": "6.64 g",
+    "proteinContent": "38.07 g",
+    "saturatedFatContent": "11.76 g",
+    "sodiumContent": "510.17 mg",
+    "sugarContent": "9.57 g",
+    "transFatContent": "0.84 g",
+    "unsaturatedFatContent": "4.09 g"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mushroom Sandwich with Avocado-Mayo Spread, Arugula, Tomato & Carrot ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mushroom-sandwich-avocado-mayo-spread-arugula-tomato-carrot/13004",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1513/presentation_d6510def-dec7-40b0-a945-b542c3adadbc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 caps portobello mushrooms",
+    "1 avocado",
+    "2 tomatoes",
+    "2 medium carrots",
+    "1 (5 oz) pkg baby arugula",
+    "¼ cup extra virgin olive oil",
+    "4 tsp soy sauce",
+    "4 tsp balsamic vinegar",
+    "2 tsp pure maple syrup",
+    "½ tsp paprika",
+    "⅛ tsp black pepper",
+    "½ cup nutritional yeast flakes",
+    "⅓ cup mayonnaise",
+    "½ tsp garlic powder",
+    "⅛ tsp salt",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, soy sauce, vinegar, maple syrup, paprika, and pepper in a small bowl. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove mushroom stems and carefully scrape out the gills. Transfer to a baking sheet pan, drizzle with marinade, and turn to coat. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven and roast until tender, 10-12 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocado. Slice thinly while still in skin, then scoop out into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add nutritional yeast, mayo, and spices to the bowl with the avocado; mash with a potato masher or fork until smooth. Set avocado mayo aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice tomatoes. Peel, trim, and coarsely grate the carrots. Transfer both to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mushrooms into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place bread slices on a flat surface and spread evenly with avocado mayo. Top half the slices with mushrooms, tomato, carrot, and arugula. Cover sandwiches with remaining bread slices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Move over deli meat- roasted portobellos are taking center stage in this fresh and delicious sandwich. Best served with a napkin!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "641.34 kcal",
+    "carbohydrateContent": "51.56 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "41.68 g",
+    "fiberContent": "14.4 g",
+    "proteinContent": "21.24 g",
+    "saturatedFatContent": "6.26 g",
+    "sodiumContent": "389.43 mg",
+    "sugarContent": "12.27 g",
+    "transFatContent": "0.13 g",
+    "unsaturatedFatContent": "13.35 g"
+  }
+}

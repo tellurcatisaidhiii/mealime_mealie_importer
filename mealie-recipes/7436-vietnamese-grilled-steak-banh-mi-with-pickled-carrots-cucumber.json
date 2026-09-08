@@ -1,0 +1,183 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vietnamese Grilled Steak Banh Mi with Pickled Carrots & Cucumber",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/vietnamese-grilled-steak-banh-mi-pickled-carrots-cucumber/7436",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/857/presentation_0f217592-1603-4f6e-a349-afb9779c0742.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 shallot",
+    "4 cloves garlic",
+    "2 tbsp fish sauce",
+    "4 tsp pure maple syrup",
+    "½ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 medium carrots",
+    "1 English cucumber",
+    "1 jalapeño pepper",
+    "½ small bunch cilantro",
+    "1 head butter (Boston) lettuce",
+    "½ cup rice vinegar",
+    "1 tsp salt",
+    "4 tsp extra virgin olive oil",
+    "4 whole grain buns or rolls",
+    "¼ cup mayonnaise"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shallot, garlic, fish sauce, maple syrup, and pepper to a medium bowl; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the steak into 3-inch sections, then thinly slice each section against the grain into ¼-inch strips; add to the bowl with the marinade. Turn to coat and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the carrots and cucumber. Using a julienne (or regular) peeler, peel the carrots and cucumber into thin noodle-like sticks. Transfer the carrots to a medium saucepan and the cucumber to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice the jalapeño into rounds; add to the saucepan with the carrots. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, maple syrup, and salt to the saucepan with carrots and jalapeño. Bring to a boil over high heat; immediately remove from heat, stir in 4 ice cubes (or ½ cup water) and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan (or skillet) over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the lettuce head lengthwise, then chop crosswise into thick, bite-sized, pieces; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill with oil. Working in batches, place steak on the grill and cook until desired doneness, about 1½ minutes per side for medium-rare. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice rolls in half. Place on grill, cut side down, and toast until browned, about 2 minutes. Alternatively, you can toast the rolls in a toaster."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems. Add cilantro to the bowl with the cucumber. Reserving the pickling liquid, remove carrots and jalapeño from the saucepan using tongs or a fork, and add them to the bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the sandwiches, spread mayonnaise on bottom slices of rolls; top with steak, some of the pickled carrots, cucumber, jalapeño, and cilantro. Close sandwiches with tops of the rolls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lettuce to the bowl with carrots, cucumber, jalapeño, and cilantro; drizzle with ⅓ cup of the reserved pickling liquid, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Vietnamese",
+  "keywords": [
+    "BBQ & Grilling",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "682.79 kcal",
+    "carbohydrateContent": "36.89 g",
+    "cholesterolContent": "112.9 mg",
+    "fatContent": "40.4 g",
+    "fiberContent": "5.8 g",
+    "proteinContent": "44.11 g",
+    "saturatedFatContent": "12.5 g",
+    "sodiumContent": "342.66 mg",
+    "sugarContent": "16.88 g",
+    "transFatContent": "1.78 g",
+    "unsaturatedFatContent": "9.11 g"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mini Glazed Meatloaves with Mashed Potatoes & Roasted Carrots",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mini-glazed-meatloaves-mashed-potatoes-roasted-carrots/10694",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1255/presentation_5eaaff38-b9d5-415a-8369-e590e22392be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "1 ½ lb lean ground beef",
+    "2 eggs",
+    "4 fl oz (½ cup) whole milk",
+    "½ cup panko bread crumbs",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "3 tbsp ketchup",
+    "2 tsp Dijon mustard",
+    "1 tsp brown sugar",
+    "2 medium yellow potatoes",
+    "6 medium carrots",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 tsp butter, unsalted",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground beef, eggs, milk, bread crumbs, salt, and pepper to the bowl with the onions. Mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place ketchup, Dijon, and brown sugar in a small bowl; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide meatloaf mixture between 12 muffin cups and top with ketchup glaze. Place in the oven and bake until cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, peel, and medium dice potatoes. Transfer to a medium saucepan, cover with hot water (from the tap), and bring to a boil. Reduce heat to medium and cook until potatoes can be easily pierced with a fork, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, trim, and peel carrots. Slice lengthwise into quarters. Place on a baking sheet pan, drizzle with oil, and season with salt and pepper. Place in the oven and bake until golden and fork-tender, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain, and return to the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, butter, salt, and pepper to the potatoes. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the meatloaves, roasted carrots, and mashed potatoes between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "muffin pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.78 kcal",
+    "carbohydrateContent": "41.59 g",
+    "cholesterolContent": "213.92 mg",
+    "fatContent": "38.99 g",
+    "fiberContent": "6.28 g",
+    "proteinContent": "40.62 g",
+    "saturatedFatContent": "14.83 g",
+    "sodiumContent": "411.85 mg",
+    "sugarContent": "13.95 g",
+    "transFatContent": "1.71 g",
+    "unsaturatedFatContent": "2.26 g"
+  }
+}

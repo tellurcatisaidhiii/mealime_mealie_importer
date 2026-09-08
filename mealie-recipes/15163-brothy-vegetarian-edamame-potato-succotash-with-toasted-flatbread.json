@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brothy Vegetarian Edamame & Potato Succotash with Toasted Flatbread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/brothy-vegetarian-edamame-potato-succotash-toasted-flatbread/15163",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1781/presentation_78a6851a-50dc-4a04-9ddd-ee143e3d2a10.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 medium yellow potatoes",
+    "2 red bell peppers",
+    "4 sticks celery",
+    "1 pint grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 tbsp butter, unsalted",
+    "1 tsp paprika",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp thyme, dried",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "2 cups edamame",
+    "1 cup frozen corn",
+    "1 tsp brown sugar",
+    "2 flatbreads or naan",
+    "4 fl oz (½ cup) heavy whipping cream"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice potatoes; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; add to the bowl with the potato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut celery crosswise into ¼-inch thick pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and thinly slice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom. Add the onion and spices to the pot; cook, stirring often, until starting to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies, broth, edamame, corn, and sugar to the pot with the onion. Stir to combine the succotash and bring to a boil over high heat. Once boiling, reduce heat to medium and simmer, stirring occasionally, until veggies are tender, 8-10 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the succotash is cooking, halve tomatoes and place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the tomatoes and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast flatbread if desired (optional), then slice into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the succotash is done, add tomatoes, parsley, and cream to the pot; stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide succotash between bowls and enjoy with warm flatbread on the side!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Originating from Indigenous American culture, succotash brings together corn and shelled beans (traditionally lima but we use edamame in this recipe) making a hearty vegetable medley",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Southern",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "641.18 kcal",
+    "carbohydrateContent": "74.21 g",
+    "cholesterolContent": "74.84 mg",
+    "fatContent": "30.27 g",
+    "fiberContent": "12.39 g",
+    "proteinContent": "24.32 g",
+    "saturatedFatContent": "15.84 g",
+    "sodiumContent": "354.09 mg",
+    "sugarContent": "13.46 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "3.41 g"
+  }
+}

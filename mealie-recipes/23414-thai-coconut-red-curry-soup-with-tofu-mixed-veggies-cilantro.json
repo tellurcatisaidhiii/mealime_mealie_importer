@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Coconut Red Curry Soup with Tofu, Mixed Veggies & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-coconut-red-curry-soup-tofu-mixed-veggies-cilantro/23414",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2647/presentation_0396dbd0-b91f-426b-9993-e602510f69d5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 yellow bell peppers",
+    "2 medium zucchini squash",
+    "1 small bunch cilantro",
+    "1 (18 oz) bag broccoli florets",
+    "4 tsp toasted sesame oil",
+    "¼ cup Thai curry paste, red",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 (13.5 fl oz) can coconut milk",
+    "2 tsp brown sugar",
+    "1 tsp salt",
+    "2 tbsp rice vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the long side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and roughly chop bell peppers. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, halve zucchini lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the bell pepper along with the broccoli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add curry paste and veggies; cook, stirring frequently, until veggies start to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, coconut milk, sugar, and salt to the pot. Stir to combine the soup and bring to a simmer over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the soup is heating, medium dice tofu."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the soup is simmering, add tofu and reduce heat to medium-low. Cook, stirring occasionally, until veggies are fork-tender and tofu is warmed through, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, remove from heat. Add cilantro and vinegar, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This satisfying curry soup is so quick to make and so delicious, you'll be slurping up every last drop of the creamy broth",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "559.26 kcal",
+    "carbohydrateContent": "35.73 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "37.53 g",
+    "fiberContent": "6.93 g",
+    "proteinContent": "31.62 g",
+    "saturatedFatContent": "20.02 g",
+    "sodiumContent": "624.74 mg",
+    "sugarContent": "15.72 g",
+    "transFatContent": "0.07 g",
+    "unsaturatedFatContent": "3.77 g"
+  }
+}

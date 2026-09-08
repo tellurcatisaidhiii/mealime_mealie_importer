@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Taco Beef Lettuce Wraps with Fajita Peppers, Onions & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-taco-beef-lettuce-wraps-fajita-peppers-onions-avocado/23474",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2652/presentation_433fe60a-7edc-4cab-8926-ba4862718788.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 yellow bell peppers",
+    "2 green bell peppers",
+    "1 lime",
+    "2 avocados",
+    "1 head butter (Boston) lettuce",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "2 tbsp chili powder",
+    "2 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp garlic powder",
+    "¼ tsp crushed red pepper",
+    "½ cup water"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the beef and cook, breaking it apart with a spoon, until browned and crumbly, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beef is done, add onion, bell pepper, and spices to the skillet. Continue to cook, stirring occasionally, until veggies start to soften, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, cut lime into wedges and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add water to the skillet. Cook, stirring occasionally, until sauce is thickened, 1-2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill each wrap with beef, veggies, and avocado. Serve with lime wedges and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "628.38 kcal",
+    "carbohydrateContent": "22.23 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "45.79 g",
+    "fiberContent": "10.94 g",
+    "proteinContent": "36.31 g",
+    "saturatedFatContent": "12.68 g",
+    "sodiumContent": "126.76 mg",
+    "sugarContent": "7.27 g",
+    "transFatContent": "1.47 g",
+    "unsaturatedFatContent": "3.48 g"
+  }
+}

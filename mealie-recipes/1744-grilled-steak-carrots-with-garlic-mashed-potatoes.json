@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak & Carrots with Garlic Mashed Potatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-carrots-garlic-mashed-potatoes/1744",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/84/presentation_c5d07ffd-2eb5-4e6d-b10e-9488cc7de8a0.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 medium yellow potatoes",
+    "8 medium carrots",
+    "2 tsp extra virgin olive oil",
+    "½ tsp parsley flakes",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "6 cloves garlic",
+    "1 small pkg chives",
+    "1 ½ lb ribeye steak",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "1 tbsp virgin coconut oil",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, peel, and large dice potatoes. Transfer to a medium saucepan, cover with water, and bring to a boil. Reduce heat to medium and cook until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and return to saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash carrots. Halve crosswise then halve or quarter lengthwise. Transfer to a medium bowl. Drizzle with olive oil and season with parsley flakes, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash and chop chives."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Place steak on grill/skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once steak has been transferred, place carrots on grill/skillet. Cook until tender-crisp, 4-5 minutes per side. Cook in two batches if all the carrots won't fit on grill/skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, oil, garlic, chives, salt, and pepper to potatoes. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange steak, carrots, and mashed potatoes on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "756.75 kcal",
+    "carbohydrateContent": "47.96 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "47.55 g",
+    "fiberContent": "8.91 g",
+    "proteinContent": "37.81 g",
+    "saturatedFatContent": "24.38 g",
+    "sodiumContent": "223.97 mg",
+    "sugarContent": "8.49 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "2.36 g"
+  }
+}

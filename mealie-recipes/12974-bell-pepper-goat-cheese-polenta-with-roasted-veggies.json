@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bell Pepper-Goat Cheese Polenta with Roasted Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bell-pepper-goat-cheese-polenta-roasted-veggies/12974",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1510/presentation_0f0d2ab2-1f33-490a-9e8e-67051cc80283.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "2 crowns broccoli",
+    "1 red bell pepper",
+    "1 small pkg chives",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "40 fl oz (5 cups) chicken or vegetable broth",
+    "1 cup polenta (cornmeal)",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a large baking sheet pan with parchment paper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice sweet potatoes; transfer to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice onion; add to the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over veggies and season with salt and pepper; toss to coat, then spread out in an even layer. Place in the oven and bake until veggies are fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth into a medium saucepan, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, seed, and mince bell pepper; add to the pan with the boiling broth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to low and gradually add polenta to the pan in a thin steady stream, while whisking constantly, until the polenta is incorporated into the broth. Cook, stirring occasionally, until grains are soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, crumble goat cheese into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the polenta is done, add oil, goat cheese, and half of the chives to the pan and stir until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta and veggies between bowls. Top with remaining chives and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This creamy polenta will win you over with the first bite.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.29 kcal",
+    "carbohydrateContent": "84.1 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "22.66 g",
+    "fiberContent": "11.54 g",
+    "proteinContent": "20.44 g",
+    "saturatedFatContent": "6.74 g",
+    "sodiumContent": "355.68 mg",
+    "sugarContent": "14.37 g",
+    "transFatContent": "0.28 g",
+    "unsaturatedFatContent": "2.34 g"
+  }
+}

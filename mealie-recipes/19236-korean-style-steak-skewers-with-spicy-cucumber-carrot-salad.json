@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Korean-Style Steak Skewers with Spicy Cucumber & Carrot Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/korean-style-steak-skewers-spicy-cucumber-carrot-salad/19236",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2220/presentation_6e4d9ab2-6eae-46e0-8caf-3cdc047c12b4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "2 English cucumbers",
+    "2 red bell peppers",
+    "2 medium carrots",
+    "2 cloves garlic",
+    "⅓ cup rice vinegar",
+    "¼ cup soy sauce",
+    "4 tsp honey",
+    "4 tsp fish sauce",
+    "2 tsp toasted sesame oil",
+    "2 tsp chili-garlic sauce",
+    "1 ½ lb striploin (New York strip) steak",
+    "4 tsp soy sauce",
+    "4 tsp toasted sesame oil",
+    "2 tsp rice vinegar",
+    "2 tsp sesame seeds",
+    "1 tsp honey",
+    "1 tsp chili powder",
+    "⅛ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions; mince half and place in a medium bowl. Slice the other half crosswise into ¼-inch pieces, place in a large bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; add to the bowl with the minced green onions, along with vinegar, soy sauce, honey, fish sauce, oil, and chili-garlic sauce. Whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and cut into 1-inch cubes; add to the bowl with the marinade, turn to coat, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, oil, vinegar, sesame seeds, honey, chili powder, and cayenne to the bowl with the sliced green onion; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and halve cucumbers lengthwise, then slice crosswise into thin half-moons; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers; peel, trim, and coarsely grate carrots. Add both to the bowl and stir to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, thread steak onto skewers and place on a plate, reserving marinade for later use. (If you don't have skewers, you can cook the steak directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; working in batches if necessary, add the skewers and cook, turning occasionally, until the steak is cooked through, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pour reserved marinade into a small saucepan. Bring to a simmer over medium-high heat, then reduce heat to low, and simmer until sauce is slightly thickened, 3-4 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skewers and salad between plates; drizzle skewers with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Easy on the carbs, big on the flavor",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Korean",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.85 kcal",
+    "carbohydrateContent": "25.3 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "35.99 g",
+    "fiberContent": "5.42 g",
+    "proteinContent": "41.26 g",
+    "saturatedFatContent": "11.59 g",
+    "sodiumContent": "109.68 mg",
+    "sugarContent": "15.16 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "6.63 g"
+  }
+}

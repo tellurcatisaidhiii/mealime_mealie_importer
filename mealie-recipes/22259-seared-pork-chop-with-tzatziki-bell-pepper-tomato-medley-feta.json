@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Pork Chop with Tzatziki, Bell Pepper-Tomato Medley & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-pork-chop-tzatziki-bell-pepper-tomato-medley-feta/22259",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2524/presentation_fca1b638-a8b0-4829-a63f-67bf88b7b589.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 green bell peppers",
+    "2 pints grape tomatoes",
+    "2 medium red onions",
+    "3 tbsp balsamic vinaigrette",
+    "1 tsp oregano, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, bone-in",
+    "4 tsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 cup tzatziki sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; slice lengthwise into ½-inch thick strips. Divide between two baking sheet pans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry tomatoes. Add to the baking sheets with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onions lengthwise. Add to the baking sheets, drizzle with vinaigrette, and season with spices. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast, tossing once, until veggies are tender and tomatoes start to burst, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from oven. Sprinkle with feta and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chops and veggies between plates. Spoon tzatziki over the chops and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "651.91 kcal",
+    "carbohydrateContent": "20.86 g",
+    "cholesterolContent": "146.01 mg",
+    "fatContent": "40.6 g",
+    "fiberContent": "4.96 g",
+    "proteinContent": "50.98 g",
+    "saturatedFatContent": "11.25 g",
+    "sodiumContent": "683.17 mg",
+    "sugarContent": "12.62 g",
+    "transFatContent": "0.46 g",
+    "unsaturatedFatContent": "3.18 g"
+  }
+}

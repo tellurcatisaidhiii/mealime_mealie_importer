@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Miso-Hoisin Rice Noodles with Chicken, Bok Choy & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/miso-hoisin-rice-noodles-chicken-bok-choy-bell-pepper/25736",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2907/presentation_650bf463-315b-4c50-b035-4acc139610a5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "6 baby bok choy",
+    "1 red bell pepper",
+    "4 sticks celery",
+    "4 tsp toasted sesame oil",
+    "1 lb ground chicken",
+    "2 tbsp miso paste, red",
+    "1 tsp onion powder",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup hoisin sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, remove from heat and add the rice noodles. Soak for 10 minutes, or according to package directions, then drain in a colander and rinse under cold water; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut bok choy crosswise into thin (shred-like) strips. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell pepper crosswise, then slice into thin strips. Add to the bowl with the bok choy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim and slice celery crosswise into thin pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies, chicken, miso paste, and spices. Cook, breaking the meat apart with a spoon, until cooked through and the veggies are tender, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained noodles and hoisin sauce to the skillet. Continue to cook, tossing occasionally, until noodles and sauce are warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy noodles, chicken, and veggies between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "648.56 kcal",
+    "carbohydrateContent": "82.11 g",
+    "cholesterolContent": "122.43 mg",
+    "fatContent": "19.59 g",
+    "fiberContent": "5.65 g",
+    "proteinContent": "35.99 g",
+    "saturatedFatContent": "4.65 g",
+    "sodiumContent": "1231.49 mg",
+    "sugarContent": "14.36 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "5.44 g"
+  }
+}

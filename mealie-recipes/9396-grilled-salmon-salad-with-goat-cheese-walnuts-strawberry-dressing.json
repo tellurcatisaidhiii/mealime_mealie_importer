@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Salmon Salad with Goat Cheese, Walnuts & Strawberry Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-salmon-salad-goat-cheese-walnuts-strawberry-dressing/9396",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1078/presentation_280d5f65-e0c0-4320-b779-c5cf13c3cc42.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "1 lemon",
+    "2 (5 oz) pkgs baby spinach",
+    "¼ cup red wine vinegar",
+    "2 tsp honey",
+    "2 tsp Dijon mustard",
+    "1 ½ lb salmon fillet",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp water",
+    "½ cup walnuts",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice the strawberries; place in a medium saucepan, reserving a small handful for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, honey, and Dijon to the saucepan; bring to a boil over medium-high heat. Reduce heat to a simmer and cook, stirring occasionally, until berries have softened and mixture thickens, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan or skillet is hot, coat with oil. Add salmon and cook until opaque, 4-5 minutes per side. Transfer to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest the lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add lemon zest, salt, pepper, and water to the saucepan with the strawberries and remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a hand or regular blender, purée the dressing until smooth, adding additional water, 1 tbsp at a time, to reach drizzling consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lemon into wedges and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the spinach between plates. Top with grilled salmon, walnuts, goat cheese, and reserved strawberries. Place lemon wedges on the side and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "537.88 kcal",
+    "carbohydrateContent": "17.23 g",
+    "cholesterolContent": "89.54 mg",
+    "fatContent": "31.85 g",
+    "fiberContent": "4.89 g",
+    "proteinContent": "46.91 g",
+    "saturatedFatContent": "8.06 g",
+    "sodiumContent": "242.3 mg",
+    "sugarContent": "9.45 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "10.48 g"
+  }
+}

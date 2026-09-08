@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Turkey Meatballs with Spicy Tomato Sauce & Blue Cheese Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-turkey-meatballs-spicy-tomato-sauce-blue-cheese-slaw/25103",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2817/presentation_904503e1-d3cd-4159-a803-19cad88915bf.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (8 oz) cans tomato sauce",
+    "3 tbsp hot sauce",
+    "1 ½ lb ground turkey",
+    "⅔ cup panko bread crumbs",
+    "2 tsp extra virgin olive oil",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "1 small bunch green onions (scallions)",
+    "4 sticks celery",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "½ cup blue cheese dressing",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tomato sauce and hot sauce in a baking dish. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place turkey, bread crumbs, oil, garlic powder, and salt in a medium bowl. Using your hands, mix well to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a scant ¼-cup measure, form the turkey mixture into rounded meatballs. Transfer to the baking dish with the sauce and turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and bake, stirring meatballs once, until golden and cooked through, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and thinly slice green onions crosswise. Place half in a clean medium bowl. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and thinly slice celery crosswise. Add to the bowl with the green onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cabbage, dressing, and almonds to the bowl. Stir to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide saucy meatballs and slaw between plates. Top meatballs with reserved green onions and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "561.01 kcal",
+    "carbohydrateContent": "25.31 g",
+    "cholesterolContent": "126.76 mg",
+    "fatContent": "34.79 g",
+    "fiberContent": "6.82 g",
+    "proteinContent": "39.93 g",
+    "saturatedFatContent": "6.72 g",
+    "sodiumContent": "733.87 mg",
+    "sugarContent": "10.31 g",
+    "transFatContent": "0.59 g",
+    "unsaturatedFatContent": "13.48 g"
+  }
+}

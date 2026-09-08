@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cold Soba Noodle, Edamame & Veggie Salad with Curried Coconut Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cold-soba-noodle-edamame-veggie-salad-curried-coconut-dressing/20930",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2396/presentation_3d4e7324-2517-43e8-b52b-536cf0171bf6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "2 limes",
+    "1 red bell pepper",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "1 (13.5 fl oz) can coconut milk",
+    "2 tbsp brown sugar",
+    "2 tsp curry powder",
+    "10 oz soba (buckwheat) noodles",
+    "2 cups edamame",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "1 (10 oz) bag shredded carrots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with hot water (from the tap); add salt, cover with a lid, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice limes into a small bowl. Add coconut milk, sugar, curry powder, and salt; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, add the noodles and edamame; cook noodles according to package directions, about 5 minutes. Once done, drain and rinse thoroughly under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, seed, and halve bell pepper crosswise, then slice into thin strips. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add noodles, edamame, cabbage, and carrots to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; drizzle with dressing and enjoy. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Packed with colorful ingredients, this crunchy and refreshing noodle salad is perfect for a hot day",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.18 kcal",
+    "carbohydrateContent": "92.2 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25 g",
+    "fiberContent": "11.84 g",
+    "proteinContent": "24.32 g",
+    "saturatedFatContent": "18.22 g",
+    "sodiumContent": "660.07 mg",
+    "sugarContent": "22.29 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "2.22 g"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Noodle Casserole with Peas & Creamy Mushroom Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-noodle-casserole-peas-creamy-mushroom-sauce/1405",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/151/presentation_99f827f4-6a0d-4d31-bbf4-f0de40dc211e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (4 ½ cups) penne pasta",
+    "1 medium yellow onion",
+    "1 lb white mushrooms",
+    "4 tbsp butter, unsalted",
+    "2 oz Parmesan cheese",
+    "2 tbsp all-purpose flour",
+    "16 fl oz (2 cups) whole milk",
+    "2 (6 oz) cans chunk light tuna in water",
+    "2 cups frozen peas",
+    "2 tsp paprika",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Wash and slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in pan. Add onion and mushrooms. Stirring frequently, cook until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle onion and mushrooms with flour; stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, and stirring constantly, cook until slightly thickened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tuna, peas, Parmesan, paprika, salt, and pepper. Stir until well combined. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pasta and toss to coat. Place in the oven and broil until golden, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Baked",
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.83 kcal",
+    "carbohydrateContent": "88.95 g",
+    "cholesterolContent": "74.38 mg",
+    "fatContent": "22.03 g",
+    "fiberContent": "7.89 g",
+    "proteinContent": "39.68 g",
+    "saturatedFatContent": "12.5 g",
+    "sodiumContent": "287.94 mg",
+    "sugarContent": "15.44 g",
+    "transFatContent": "0.71 g",
+    "unsaturatedFatContent": "1.81 g"
+  }
+}

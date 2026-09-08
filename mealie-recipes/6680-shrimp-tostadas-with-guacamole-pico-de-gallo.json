@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp Tostadas with Guacamole & Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-tostadas-guacamole-pico-de-gallo/6680",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/762/presentation_f538575c-49c0-49fe-aa6a-19738cc64e18.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "12 small corn tortillas",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "2 tsp chili powder",
+    "1 tsp cumin, ground",
+    "1 tsp oregano, dried",
+    "1 tsp garlic powder",
+    "1 tsp onion powder",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 jalapeño pepper",
+    "4 tomatoes",
+    "2 cloves garlic",
+    "2 shallots"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water until there are no more ice chunks; set aside to drain. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle both sides of the tortillas with oil and sprinkle with salt; place on two baking sheets. Bake for 10-15 minutes, flipping halfway through, until the tortillas are crispy and lightly browned on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, combine the spices and oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss shrimp in spice mixture and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to a medium bowl. Halve avocados and remove pit; scoop out the flesh into the bowl with garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add half to the bowl with avocado and the other half to another medium bowl for the pico de gallo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the the lime into the bowl with avocado; add salt and pepper and mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the shallots; small dice the tomatoes. Add both to the bowl with the cilantro for the pico de gallo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño pepper lengthwise; seed and remove ribs of the jalapeño with a spoon. Finely dice and add to the pico de gallo. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.) Season with salt and pepper and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot add shrimp; cook until opaque, 1-2 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the tortillas between plates, top with guacamole, shrimp, and pico de gallo.  Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Pan-Fried",
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "554.08 kcal",
+    "carbohydrateContent": "54.19 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "26.09 g",
+    "fiberContent": "14.83 g",
+    "proteinContent": "31.83 g",
+    "saturatedFatContent": "3.95 g",
+    "sodiumContent": "1023.34 mg",
+    "sugarContent": "6.33 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "4.33 g"
+  }
+}

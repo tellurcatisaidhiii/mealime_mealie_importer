@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Tacos with Bell Pepper, Lettuce, Guacamole & Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-tacos-bell-pepper-lettuce-guacamole-salsa/22187",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2519/presentation_404c550c-9b7f-4b62-98e2-1c4d1c9c76a6.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 hearts romaine hearts",
+    "2 red bell peppers",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tsp extra virgin olive oil",
+    "3 tbsp taco seasoning",
+    "½ tsp salt",
+    "12 small corn tortillas",
+    "1 cup guacamole",
+    "½ cup salsa"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Place in a medium bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; halve crosswise, then slice into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat steak dry with paper towels, then slice crosswise into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell peppers, steak, taco seasoning, and salt. Cook, stirring occasionally, until bell peppers are soft and steak is cooked through, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates. Fill with steak, peppers, guacamole, salsa, and lettuce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Ready in just 15 minutes, sometimes a simple taco is the cure to a long day",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.05 kcal",
+    "carbohydrateContent": "50.44 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "35.99 g",
+    "fiberContent": "12.79 g",
+    "proteinContent": "43.62 g",
+    "saturatedFatContent": "11.58 g",
+    "sodiumContent": "1186.25 mg",
+    "sugarContent": "4.98 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "3.59 g"
+  }
+}

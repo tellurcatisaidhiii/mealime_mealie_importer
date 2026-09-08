@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek Mushroom Burger with Olive Mayo & Creamy Sun-Dried Tomato Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-mushroom-burger-olive-mayo-creamy-sun-dried-tomato-salad/15705",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1861/presentation_f3337c4a-a0ba-48f1-a8e7-366ac55aef07.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 caps portobello mushrooms",
+    "1 lemon",
+    "1 English cucumber",
+    "2 tomatoes",
+    "1 head butter (Boston) lettuce",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup Kalamata olives, pitted",
+    "⅓ cup mayonnaise",
+    "½ tsp garlic powder",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 (4 oz) pkgs crumbled feta cheese",
+    "8 sun-dried tomatoes, oil-packed",
+    "¼ cup plain Greek yogurt",
+    "2 tsp extra virgin olive oil",
+    "½ tsp oregano, dried",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ cup pine nuts",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top. Line a baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove stems from the mushrooms and carefully scrape out the gills. Place on the baking sheet, rub both sides with oil, season with salt and pepper, and arrange gill-side down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mushrooms in the oven and broil until tops are soft, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, mince olives and place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into the bowl with the olives (reserve lemon for later use); add mayo and spices. Stir to combine the olive mayo and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tops of the mushrooms are soft, remove from the oven and flip. Fill mushrooms with half the feta (setting remaining feta aside for the dressing), return to the oven, and continue to broil until tender and cheese is golden, 4 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, juice reserved lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince sun-dried tomatoes and add to the bowl with the lemon juice. Add reserved feta, yogurt, oil, and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and medium dice cucumber; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice one tomato and add to the bowl. Thinly slice the remaining tomato and set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce leaves. Set aside 1 leaf per burger and chop or tear remaining leaves into bite-sized pieces. Add chopped lettuce to the bowl, along with pine nuts, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread olive mayo over the bottom half of each bun; top with feta-stuffed mushrooms, tomato, and reserved lettuce. Close with the top half of each bun."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide mushroom burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Bite into this juicy portobello mushroom burger and forget about all your problems. Your only problem will be, \"Where has this been all my life?\"",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "679.75 kcal",
+    "carbohydrateContent": "36.18 g",
+    "cholesterolContent": "64.75 mg",
+    "fatContent": "52.78 g",
+    "fiberContent": "7.27 g",
+    "proteinContent": "21.55 g",
+    "saturatedFatContent": "13.51 g",
+    "sodiumContent": "948.47 mg",
+    "sugarContent": "14.65 g",
+    "transFatContent": "1.06 g",
+    "unsaturatedFatContent": "17.73 g"
+  }
+}

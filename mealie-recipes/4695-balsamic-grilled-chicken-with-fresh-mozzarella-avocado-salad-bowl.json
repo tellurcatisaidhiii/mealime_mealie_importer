@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Grilled Chicken with Fresh Mozzarella & Avocado Salad Bowl",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-grilled-chicken-fresh-mozzarella-avocado-salad-bowl/4695",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/697/presentation_cd13c62f-83c4-4b38-9816-2ad505cdc21d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 heads romaine lettuce",
+    "2 pints grape tomatoes",
+    "1 avocado",
+    "1 small pkg fresh basil",
+    "4 cloves garlic",
+    "½ cup balsamic vinegar",
+    "¼ cup extra virgin olive oil",
+    "2 tsp pure maple syrup",
+    "2 tsp basil",
+    "2 tsp salt",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tbsp virgin coconut oil",
+    "½ (8 oz) pkg fresh mozzarella cheese",
+    "basil, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To finish the marinade, add balsamic vinegar, olive oil, maple syrup, dried basil, and salt to the bowl with the garlic; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chicken to a shallow bowl. Pour half of the marinade over the chicken and stir until well coated. Set the remaining untouched marinade aside to use as salad dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and cook until cooked through, 4-5 minutes per side. Transfer to a plate and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop romaine crosswise into strips and divide between bowls. Halve grape tomatoes and add to the bowls with the romaine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the fresh mozzarella into bite-sized pieces and add to the bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in skin, then scoop out and add to the bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips and add to the bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick leaves off the basil stems, roll up crosswise and thinly slice into ribbons and sprinkle over top of the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle with remaining dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "713.49 kcal",
+    "carbohydrateContent": "29.79 g",
+    "cholesterolContent": "235.6 mg",
+    "fatContent": "41.5 g",
+    "fiberContent": "11.95 g",
+    "proteinContent": "57.63 g",
+    "saturatedFatContent": "12.34 g",
+    "sodiumContent": "439.34 mg",
+    "sugarContent": "14.97 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "5.42 g"
+  }
+}

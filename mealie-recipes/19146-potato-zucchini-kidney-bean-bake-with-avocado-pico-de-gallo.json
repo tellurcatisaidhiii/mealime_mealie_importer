@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Potato, Zucchini & Kidney Bean Bake with Avocado Pico de Gallo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/potato-zucchini-kidney-bean-bake-avocado-pico-de-gallo/19146",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2214/presentation_374d49fb-3a26-417c-99c2-81682d45b95e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "4 medium zucchini squash",
+    "1 lime",
+    "1 small bunch cilantro",
+    "1 jalapeño pepper",
+    "2 tomatoes",
+    "2 avocados",
+    "4 tsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp cayenne pepper",
+    "2 (15 oz) cans kidney beans",
+    "1 tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "1 cup plain Greek yogurt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter potatoes and transfer to a large baking sheet pan; drizzle with oil and season with spices. Toss to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until potatoes start to soften, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and large dice zucchini; add to the bowl with the beans. Drizzle with oil, season with spices, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes have softened, remove from oven; add beans and zucchini to the baking sheet. Toss to combine and spread out in an even layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until veggies are fork-tender, 10-12 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Peel and mince garlic. Add both to the bowl with the lime juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; scoop out with a spoon and small dice the flesh. Add to the bowl and stir to combine the pico de gallo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted veggies and beans between plates or bowls; top with yogurt and pico de gallo. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Topped with creamy greek yogurt and fresh avocado pico de gallo, this hearty veggie bowl is the perfect meal to keep you full and energized!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.73 kcal",
+    "carbohydrateContent": "78.07 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "26.9 g",
+    "fiberContent": "22.18 g",
+    "proteinContent": "25.55 g",
+    "saturatedFatContent": "3.99 g",
+    "sodiumContent": "363.51 mg",
+    "sugarContent": "16.83 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "3.51 g"
+  }
+}

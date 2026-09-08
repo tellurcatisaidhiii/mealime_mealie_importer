@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Orzo Skillet Bake with Zucchini, Bell Pepper, Basil & Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-orzo-skillet-bake-zucchini-bell-pepper-basil-eggs/27356",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3099/presentation_036f27c2-c47f-4f4f-abd9-3e9fe9a47660.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz orzo pasta",
+    "2 medium zucchini squash",
+    "2 red bell peppers",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "⅔ (8 oz) block mozzarella cheese",
+    "2 (8 oz) cans tomato sauce",
+    "8 eggs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and orzo, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice zucchini. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the zucchini and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add onion, garlic, and spices to the skillet. Cook, stirring frequently, until onion begins to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and bell pepper to the skillet. Continue to cook, stirring often, until veggies are tender, 5-6 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, coarsely grate cheese. Place in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked orzo, tomato sauce, and half of the basil to the skillet (reserve remaining basil for serving). Cook, stirring occasionally, until sauce is warmed through, 2-3 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a stirring spoon, make a well for each egg in the orzo. Crack an egg into each well."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until egg whites are just set, 3-4 minutes. Top with cheese and continue to broil until melted, 1 minute more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide orzo and eggs between plates or bowls; top with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "638.79 kcal",
+    "carbohydrateContent": "71.47 g",
+    "cholesterolContent": "372.72 mg",
+    "fatContent": "24.88 g",
+    "fiberContent": "7.13 g",
+    "proteinContent": "32.27 g",
+    "saturatedFatContent": "11.59 g",
+    "sodiumContent": "387.93 mg",
+    "sugarContent": "13.39 g",
+    "transFatContent": "0.47 g",
+    "unsaturatedFatContent": "2.5 g"
+  }
+}

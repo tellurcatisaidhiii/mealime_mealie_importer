@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Sole with Mashed Potatoes & Green Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-sole-mashed-potatoes-green-beans/4431",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/661/presentation_fd9dd96c-e1ac-4e77-9a5e-333b525e6416.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 lb green beans",
+    "4 medium yellow potatoes",
+    "1 tbsp butter, unsalted",
+    "1 ½ lb sole fillets",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the potatoes, then halve lengthwise and crosswise; transfer the quarters to a small saucepan. Cover with hot water (from the tap) by about 1 inch and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the green beans, then halve the green beans. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, reduce the heat to medium and cook until the potatoes are tender when pierced with a knife, 8 to 12 minutes. Once done, reserve about 1 cup of liquid and drain the rest. Cover the saucepan to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the sole dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the sole; cook until it is cooked through and golden brown, 2 to 4 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sole has been transferred, add the green beans to the skillet and pour in ¼ cup of water. Bring to a boil over high heat; once boiling, cook until bright green, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, butter, salt, and pepper to the green beans. Cook until the water is fully evaporated, another 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the reserved liquid, butter, salt, and pepper to the potatoes; mash with a potato masher until smooth. Add more liquid to thin out the mash if needed."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the mashed potatoes, green beans, and sole between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "408.83 kcal",
+    "carbohydrateContent": "42.73 g",
+    "cholesterolContent": "107.05 mg",
+    "fatContent": "15.29 g",
+    "fiberContent": "8.38 g",
+    "proteinContent": "27.13 g",
+    "saturatedFatContent": "8.16 g",
+    "sodiumContent": "547.71 mg",
+    "sugarContent": "6.19 g",
+    "transFatContent": "0.48 g",
+    "unsaturatedFatContent": "1.3 g"
+  }
+}

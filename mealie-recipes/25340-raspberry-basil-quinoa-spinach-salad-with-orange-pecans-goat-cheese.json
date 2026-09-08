@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Raspberry-Basil Quinoa Spinach Salad with Orange, Pecans & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/raspberry-basil-quinoa-spinach-salad-orange-pecans-goat-cheese/25340",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2867/presentation_b2dfd2a3-8d83-48cc-8285-e04bbfb26ad1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 oranges",
+    "2 (5 oz) pkgs baby spinach",
+    "1 small pkg fresh basil",
+    "2 (6 oz) pkgs raspberries",
+    "2 shallots",
+    "¼ cup extra virgin olive oil",
+    "3 tbsp red wine vinegar",
+    "2 tbsp water",
+    "2 tsp Dijon mustard",
+    "2 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "⅔ cup pecan halves",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel oranges, separate into segments, and roughly chop the flesh. Place in a large bowl along with the spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallots crosswise into thin half-moons. Add to the bowl with the orange and spinach."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems. Roll half of the basil leaves up crosswise, thinly slice into ribbons, and add to the bowl. Place remaining (whole) basil leaves in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add half of the raspberries to the bowl and set aside. Add remaining raspberries to the blender with the basil along with oil, vinegar, water, Dijon, honey, salt, and pepper. Blend on high until smooth, then set dressing aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer the cooked quinoa to a large baking sheet pan. Spread out in an even layer and let cool for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop pecans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the quinoa is cool, add to the bowl, along with the pecans, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Crumble goat cheese over top and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "621.24 kcal",
+    "carbohydrateContent": "57.45 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "37.72 g",
+    "fiberContent": "14.04 g",
+    "proteinContent": "19.85 g",
+    "saturatedFatContent": "7.77 g",
+    "sodiumContent": "204.22 mg",
+    "sugarContent": "17.78 g",
+    "transFatContent": "0.25 g",
+    "unsaturatedFatContent": "7.43 g"
+  }
+}

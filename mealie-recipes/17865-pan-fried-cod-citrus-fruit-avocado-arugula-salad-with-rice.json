@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Cod, Citrus Fruit, Avocado & Arugula Salad with Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-cod-citrus-fruit-avocado-arugula-salad-rice/17865",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2095/presentation_0839106c-0f54-4435-a804-0d76ad0d7806.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 oranges",
+    "1 lime",
+    "2 grapefruits",
+    "1 English cucumber",
+    "1 avocado",
+    "1 (5 oz) pkg baby arugula",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp honey",
+    "½ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "2 shallots",
+    "2 cloves garlic",
+    "1 ½ lb cod fillet",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and spread it out on a baking sheet pan to cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice one orange into a large bowl. (Set remaining orange aside for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the orange zest and juice. Add oil, honey, salt, and crushed red pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallots into rings; peel and mince garlic. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin and white pith from the remaining orange and the grapefruits; slice into thin rounds. Add both to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the cod dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add fish and pan-fry until golden brown and cooked through, 3-4 minutes per side. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim, halve, and slice cucumber crosswise into thin half-moons; add to the bowl with the dressing and citrus fruit."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the cod is done, use your fingers to flake the fish into bite-sized pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl and gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cooled rice between bowls and top with cod and citrus salad. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.23 kcal",
+    "carbohydrateContent": "73.5 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "22.29 g",
+    "fiberContent": "9.59 g",
+    "proteinContent": "36.29 g",
+    "saturatedFatContent": "3.36 g",
+    "sodiumContent": "572.77 mg",
+    "sugarContent": "20.26 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

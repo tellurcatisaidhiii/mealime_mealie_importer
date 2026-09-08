@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eggs Baked in Tomatoes  with Cheese, Cilantro, and Jalapeno Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/eggs-baked-in-tomatoes-cheese-cilantro-jalapeno-pepper/4520",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/666/presentation_4b9584f4-2d80-43d5-a8db-14a7905e5ab8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 small bunches cilantro",
+    "4 jalapeño peppers",
+    "2 pints grape tomatoes",
+    "4 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "2 (15 oz) cans black beans",
+    "2 (8 oz) cans tomato sauce",
+    "2 tsp oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp chili powder",
+    "1 (8 oz) block mozzarella cheese",
+    "8 eggs",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat an oven safe skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño pepper lengthwise; remove and discard the stem, seeds, and membranes. Finely dice half of the jalapeno peppers. Slice the remaining jalapeno peppers and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom. Add onion, garlic, and minced jalapeno. Stirring frequently, cook until vegetables are softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grape tomatoes and add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the black beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato sauce, black beans, oregano, chili powder and salt to the skillet; stir to combine. Reduce heat to low and continue to cook, stirring occasionally, until reduced in volume, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate mozzarella cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack the eggs into the skillet. Top with cheese and sliced jalapeno peppers. Bake until the tops of the whites are set but the yolks are still runny, 8 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide between plates, and garnish with cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "626.63 kcal",
+    "carbohydrateContent": "54.66 g",
+    "cholesterolContent": "372.19 mg",
+    "fatContent": "30.1 g",
+    "fiberContent": "20.17 g",
+    "proteinContent": "38.73 g",
+    "saturatedFatContent": "16.52 g",
+    "sodiumContent": "1017.87 mg",
+    "sugarContent": "11.37 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.39 g"
+  }
+}

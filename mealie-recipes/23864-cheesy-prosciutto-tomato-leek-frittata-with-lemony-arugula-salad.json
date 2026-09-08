@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Prosciutto, Tomato & Leek Frittata with Lemony Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-prosciutto-tomato-leek-frittata-lemony-arugula-salad/23864",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2682/presentation_0f40627a-2b1d-4703-8ca4-33370c536a9b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 pints grape tomatoes",
+    "4 leeks",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (5 oz) pkg baby arugula",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ tsp salt",
+    "3 oz Parmesan cheese",
+    "12 eggs",
+    "½ tsp black pepper",
+    "12 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the bowl with the shallot. Add oil, salt, and pepper, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes lengthwise. Add half to the bowl with the dressing and set aside. Place remaining tomatoes in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and dark green tops of the leeks, leaving only the white and pale green parts. Cut the leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tomatoes, leeks, salt, and pepper; cook, stirring occasionally, until veggies start to soften and brown, about 8 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave parsley leaves off the stems; discard stems and mince the leaves. Place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl with the parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs, salt, and pepper to the bowl. Whisk to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) prosciutto into bite-sized pieces. When the veggies are done, add to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce heat to medium and pour the egg mixture into the skillet. As eggs set around the edge of the skillet, gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but top is still runny, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and broil until the top is set, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add arugula to the bowl with the dressing and tomatoes. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut frittata into wedges and divide between plates. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "586.23 kcal",
+    "carbohydrateContent": "25.85 g",
+    "cholesterolContent": "535.32 mg",
+    "fatContent": "37.95 g",
+    "fiberContent": "4.77 g",
+    "proteinContent": "38.9 g",
+    "saturatedFatContent": "11.9 g",
+    "sodiumContent": "1012.54 mg",
+    "sugarContent": "11.06 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "4.49 g"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuscan Panzanella Salad with White Beans",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuscan-panzanella-salad-white-beans/4403",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/653/presentation_7e192bf9-8387-4c15-b708-4291e4795228.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "1 English cucumber",
+    "1 small pkg fresh basil",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp red wine vinegar",
+    "½ tsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 shallots",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "1 tbsp extra virgin olive oil",
+    "2 whole grain buns or rolls",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the garlic, add olive oil, red wine vinegar, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; quarter the cucumber lengthwise, then slice crosswise into ¼-inch-thick pieces at an angle. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise into half-rounds. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Large dice the mozzarella into ¾-inch cubes and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Large dice the buns or rolls into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add the bread cubes and cook, stirring frequently, until toasted and browned, 4 to 6 minutes. Transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the bread has been transferred, add the beans to the skillet and season with salt and pepper; cook until heated through, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beans and bread cubes to the salad bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "530.47 kcal",
+    "carbohydrateContent": "50.29 g",
+    "cholesterolContent": "44.83 mg",
+    "fatContent": "25.41 g",
+    "fiberContent": "12.03 g",
+    "proteinContent": "28.45 g",
+    "saturatedFatContent": "9.35 g",
+    "sodiumContent": "746.11 mg",
+    "sugarContent": "13.93 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

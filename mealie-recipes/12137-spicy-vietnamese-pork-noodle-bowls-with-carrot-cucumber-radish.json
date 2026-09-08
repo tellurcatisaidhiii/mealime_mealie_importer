@@ -1,0 +1,169 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Vietnamese Pork Noodle Bowls with Carrot, Cucumber & Radish",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-vietnamese-pork-noodle-bowls-carrot-cucumber-radish/12137",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1402/presentation_2ce122f4-08e1-49d8-a5e2-dc5ea6d70cfa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 red chili pepper",
+    "1 lime",
+    "1 English cucumber",
+    "2 medium carrots",
+    "1 bunch radish",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "2 tbsp rice vinegar",
+    "2 tbsp fish sauce",
+    "2 tbsp soy sauce",
+    "2 tbsp brown sugar",
+    "10 oz flat rice (pad thai) noodles",
+    "4 pork chops, boneless",
+    "4 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter chili pepper lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl with the garlic and ginger. (Be careful, with chilies, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl with the garlic and ginger. Add vinegar, fish sauce, soy sauce, and sugar; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, remove from heat and add rice noodles. Soak for 10 minutes, or according to package directions, then drain in a colander and rinse under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat pork chops dry with paper towels. Place in a baking dish and pour ⅓ of the dressing over the chops; turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add pork chops and cook until golden brown and cooked through, 3-4 minutes per side. Discard marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and halve cucumber lengthwise, then slice crosswise into half-moons. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and coarsely grate carrots; transfer to the plate with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces; add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice pork chops against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles, pork, and veggies between bowls. Drizzle with remaining dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Vietnamese",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "683.85 kcal",
+    "carbohydrateContent": "77.94 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "24.23 g",
+    "fiberContent": "4.88 g",
+    "proteinContent": "38.27 g",
+    "saturatedFatContent": "7.26 g",
+    "sodiumContent": "302.36 mg",
+    "sugarContent": "12.49 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "5.18 g"
+  }
+}

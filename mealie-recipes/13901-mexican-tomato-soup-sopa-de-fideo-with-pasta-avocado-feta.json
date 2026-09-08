@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mexican Tomato Soup (Sopa de Fideo) with Pasta, Avocado & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mexican-tomato-soup-sopa-de-fideo-pasta-avocado-feta/13901",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1615/presentation_2319da89-a295-4fb3-8ed4-21d5c5b4de8d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tomatoes",
+    "2 medium carrots",
+    "½ lb green beans",
+    "1 avocado",
+    "1 lime",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "¼ cup butter, unsalted",
+    "¼ tsp salt",
+    "6 oz spaghetti pasta",
+    "2 tbsp butter, unsalted",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "2 (8 oz) cans tomato sauce",
+    "1 tsp oregano, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp cumin, ground",
+    "1 cup frozen peas",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and large dice onion. Large dice tomatoes; place both in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel and roughly chop garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add butter and swirl to coat the bottom. Add onion, tomatoes, garlic, and salt; cook, stirring occasionally, until veggies start to soften, about 5 minutes. Remove from heat. (Reserve bowl for next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and small dice carrots. Trim and cut green beans into 1-inch pieces. Place both in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, transfer the tomato-onion mixture to a blender and blend on high until smooth; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Use your hands to break the pasta into 1-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to the stove over medium-high heat; add more butter and swirl to coat the bottom. Add the pasta and cook, stirring constantly, until it turns golden, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato-onion pureé, broth, tomato sauce, carrots, green beans, and spices to the pot. Stir to combine, bring to a boil, then reduce the heat to medium-low and cover the pot. Simmer, stirring occasionally, until pasta and vegetables are tender, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas to the soup during the last 2 minutes of cooking; continue to simmer until heated through, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocado; scoop out flesh with a spoon and medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup between bowls; top with avocado and feta. Serve with lime wedges on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "The base of this comforting traditional soup consists of tomatoes, onion, and garlic blended with broth and poured  over thin noodles that have been gently sautéed until golden brown.",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "652.36 kcal",
+    "carbohydrateContent": "68.73 g",
+    "cholesterolContent": "71.56 mg",
+    "fatContent": "34.81 g",
+    "fiberContent": "12.53 g",
+    "proteinContent": "24.33 g",
+    "saturatedFatContent": "17.33 g",
+    "sodiumContent": "461.57 mg",
+    "sugarContent": "16.65 g",
+    "transFatContent": "1.08 g",
+    "unsaturatedFatContent": "2.87 g"
+  }
+}

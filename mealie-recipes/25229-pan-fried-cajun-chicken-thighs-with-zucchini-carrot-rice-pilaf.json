@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Cajun Chicken Thighs with Zucchini & Carrot Rice Pilaf",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-cajun-chicken-thighs-zucchini-carrot-rice-pilaf/25229",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2829/presentation_1628a28c-98d6-47e2-9b65-c498fd045ae7.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 tsp butter, unsalted",
+    "1 (10 oz) bag shredded carrots",
+    "½ tsp salt",
+    "2 medium zucchini squash",
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tsp Cajun seasoning",
+    "¼ cup butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add butter and swirl to coat the bottom. Add onion, carrots, and salt. Cook, stirring occasionally, until starting to soften, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and small dice zucchini. Add to the pan and cook, stirring occasionally, until veggies are tender, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the veggies are cooking, using a strainer or colander, rinse the rice under cold, running water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are tender, add rice and broth to the pan, stir to combine, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, cover the pan and reduce heat to low. Cook rice pilaf until liquid is fully absorbed, 15-18 minutes. Once done, remove from heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a plate; sprinkle with Cajun seasoning on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add chicken and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer to a clean plate and cover with aluminum foil to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice pilaf and chicken between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Cajun",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "657.41 kcal",
+    "carbohydrateContent": "50.88 g",
+    "cholesterolContent": "254.45 mg",
+    "fatContent": "26.47 g",
+    "fiberContent": "4.03 g",
+    "proteinContent": "52.69 g",
+    "saturatedFatContent": "12.77 g",
+    "sodiumContent": "744.31 mg",
+    "sugarContent": "7.2 g",
+    "transFatContent": "0.7 g",
+    "unsaturatedFatContent": "3.12 g"
+  }
+}

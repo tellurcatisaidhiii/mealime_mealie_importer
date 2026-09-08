@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Fresh Mozzarella Sandwich with Avocado & Spinach Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-fresh-mozzarella-sandwich-avocado-spinach-salad/1135",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/197/presentation_e5f18e86-2419-41e2-892d-d0caf6c8602e.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "about 2 tbsp virgin coconut oil",
+    "2 tomatoes",
+    "2 avocados",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "4 whole grain buns or rolls",
+    "2 cloves garlic",
+    "2 tsp red wine vinegar",
+    "1 (5 oz) pkg baby spinach"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare marinade by whisking together oil, Italian seasoning, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Add to bowl with marinade and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until browned and cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice tomatoes into rounds. Halve and pit avocados; thinly slice ½ (save the rest for the salad) while still in skin and scoop out."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice mozzarella into rounds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place buns or rolls, cut side up, on a sheet pan. Top the bottom halves with avocado slices, chicken, tomato slices, and mozzarella. Leave the top halves as is so they get crusty."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and broil until cheese melts, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by combining garlic, oil, vinegar, salt, pepper, and remaining avocado. Mash together until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. Add to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place sandwiches on a plate and have with spinach salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "776.39 kcal",
+    "carbohydrateContent": "31.98 g",
+    "cholesterolContent": "127.61 mg",
+    "fatContent": "52.72 g",
+    "fiberContent": "11.27 g",
+    "proteinContent": "47.37 g",
+    "saturatedFatContent": "18.48 g",
+    "sodiumContent": "649.08 mg",
+    "sugarContent": "7.37 g",
+    "transFatContent": "0.69 g",
+    "unsaturatedFatContent": "5.35 g"
+  }
+}

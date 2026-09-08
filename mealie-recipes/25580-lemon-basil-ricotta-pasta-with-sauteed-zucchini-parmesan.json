@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Basil Ricotta Pasta with Sautéed Zucchini & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-basil-ricotta-pasta-sauteed-zucchini-parmesan/25580",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2889/presentation_3b6486a8-f2f4-44f4-9d95-d3c5d015e014.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz penne pasta",
+    "6 medium zucchini squash",
+    "1 lemon",
+    "1 small pkg fresh basil",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 oz Parmesan cheese",
+    "1 (15 oz) pkg ricotta cheese",
+    "½ tsp black pepper",
+    "¼ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil over medium-high heat. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve a ½-cup of cooking water before draining and set aside.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter zucchini lengthwise, then slice crosswise into ¼-inch thick pieces. Place in a large bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add onion and garlic. Cook, stirring frequently, until starting to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add zucchini and salt to the skillet. Continue to cook, stirring occasionally, until zucchini is tender, 6-8 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lemon into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add half to the bowl with the lemon. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add half to the bowl along with the ricotta and spices. Stir to combine. (Reserve remaining Parmesan for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is done, add pasta, reserved pasta water, and ricotta mixture to the skillet. Continue to cook, stirring occasionally, until the sauce coats the pasta and Parmesan has melted, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta between plates or bowls; top with reserved Parmesan and basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.27 kcal",
+    "carbohydrateContent": "71.03 g",
+    "cholesterolContent": "73.47 mg",
+    "fatContent": "30.12 g",
+    "fiberContent": "5.99 g",
+    "proteinContent": "35.7 g",
+    "saturatedFatContent": "14.88 g",
+    "sodiumContent": "120.72 mg",
+    "sugarContent": "13.21 g",
+    "transFatContent": "0.6 g",
+    "unsaturatedFatContent": "2.01 g"
+  }
+}

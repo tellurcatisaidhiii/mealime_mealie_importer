@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Broccoli, Bell Pepper & Chickpea Salad with Feta & Zesty Lemon Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/broccoli-bell-pepper-chickpea-salad-feta-zesty-lemon-dressing/1048",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/38/presentation_9d9cdd61-cdf8-47c4-94df-d83c7c326364.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 crowns broccoli",
+    "2 cloves garlic",
+    "2 lemons",
+    "6 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 red bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan about halfway with water, cover, and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash broccoli, separate into bite-sized florets, and cut thick stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once water is boiling, add broccoli to saucepan and cook until bright green and tender-crisp, 1-2 minutes. Drain and run under cold water. Set aside to drain excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash lemon and grate 2 tsp of zest. In a large bowl, prepare dressing by whisking together garlic, lemon zest and juice, oil, Dijon, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rinse and drain chickpeas. Place on paper towels and pat dry. Add to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers and parsley. Seed and medium dice the peppers. Shave parsley leaves off the stems; discard the stems and mince the leaves. Add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli and feta to bowl. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate or in a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "501.48 kcal",
+    "carbohydrateContent": "43.84 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "30.91 g",
+    "fiberContent": "12.04 g",
+    "proteinContent": "16.71 g",
+    "saturatedFatContent": "7.42 g",
+    "sodiumContent": "568.47 mg",
+    "sugarContent": "7.9 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "3.7 g"
+  }
+}

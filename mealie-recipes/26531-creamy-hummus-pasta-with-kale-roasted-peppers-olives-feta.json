@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Hummus Pasta with Kale, Roasted Peppers, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-hummus-pasta-kale-roasted-peppers-olives-feta/26531",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3008/presentation_3cf5450c-6a81-40a8-bd65-abc141343736.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "1 cup hummus",
+    "8 fl oz (1 cup) whole milk",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (12 oz) jar roasted red bell peppers",
+    "½ cup Kalamata olives, pitted",
+    "1 small pkg fresh basil",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until almost done, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place hummus, milk, salt, and pepper in a small saucepan. Stir to combine and bring to a simmer over medium heat. Once simmering, remove sauce from heat, cover with a lid to keep warm, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sauce is heating, drain and roughly chop roasted peppers and olives. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons. Add to the bowl with the peppers and olives, then set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is almost done, add kale to the pot and stir to combine. Continue to cook until pasta and kale are tender, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta and kale in a colander. Return to the pot along with the sauce, peppers, olives, and basil; gently stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls, then top with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "622.91 kcal",
+    "carbohydrateContent": "79.36 g",
+    "cholesterolContent": "31.24 mg",
+    "fatContent": "24.54 g",
+    "fiberContent": "7.01 g",
+    "proteinContent": "22.51 g",
+    "saturatedFatContent": "6.93 g",
+    "sodiumContent": "1121.31 mg",
+    "sugarContent": "10.62 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "4 g"
+  }
+}

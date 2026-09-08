@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Penne with Zucchini, Corn & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-penne-zucchini-corn-basil/7174",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/823/presentation_60a2a8f3-6885-4397-a06c-47804f08316b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "12 oz penne pasta",
+    "1 tsp salt",
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 medium zucchini squash",
+    "2 small pkgs fresh basil",
+    "1 cup frozen corn",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 tsp oregano",
+    "¼ tsp crushed red pepper",
+    "2 (8 oz) cans tomato sauce",
+    "2 oz Parmesan cheese",
+    "⅔ (8 oz) block mozzarella cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Once the pasta is finished, drain and return to pot and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onion and garlic to the skillet, stirring frequently, cook until slightly softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the frozen corn to the skillet, stirring frequently, cook until slightly softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim zucchinis; halve lengthwise and cut crosswise into thin half moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the zucchinis and spices to the skillet. Increase heat to medium-high and sauté, stirring frequently, until the vegetables are soft and golden, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Reduce the heat to low and stir the tomato sauce into the skillet, simmer for 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the Parmesan and mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sauce and veggies to the pot with the cooked pasta, along with the Parmesan, mozzarella, and fresh basil (reserving a small amount for garnish); stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide between plates and garnish with reserved basil; enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "636.02 kcal",
+    "carbohydrateContent": "84.5 g",
+    "cholesterolContent": "39.53 mg",
+    "fatContent": "21.32 g",
+    "fiberContent": "6.97 g",
+    "proteinContent": "28.97 g",
+    "saturatedFatContent": "8.68 g",
+    "sodiumContent": "266.51 mg",
+    "sugarContent": "11.25 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "1.99 g"
+  }
+}

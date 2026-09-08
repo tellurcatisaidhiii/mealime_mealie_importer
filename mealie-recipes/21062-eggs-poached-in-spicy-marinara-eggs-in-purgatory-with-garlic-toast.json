@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eggs Poached in Spicy Marinara (Eggs in Purgatory) with Garlic Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/eggs-poached-in-spicy-marinara-eggs-in-purgatory-garlic-toast/21062",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2406/presentation_c934bd89-c25a-4d2f-a2e7-af5456e7e3b1.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 yellow bell peppers",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp crushed red pepper",
+    "2 (24 oz) jars marinara sauce",
+    "1 small pkg fresh basil",
+    "8 eggs",
+    "½ tsp Italian seasoning",
+    "¼ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "4 whole grain buns or rolls",
+    "⅔ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince garlic. Place half in a small bowl and set aside for the garlic toast."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper, remaining garlic, and crushed red pepper. Cook, stirring occasionally, until starting to soften, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pepper is soft, increase heat to medium-high and add marinara to the skillet. Stir to combine and bring to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and pick basil leaves off the stems; roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sauce is simmering, add basil and stir to combine. Using a stirring spoon, make a well for each egg in the marinara; crack an egg into each well. Cover and cook until the egg whites are firm but yolks are still soft, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, add oil and spices to the bowl with the remaining garlic. Stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split rolls in half and arrange on a large baking sheet pan; drizzle with the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil until rolls are toasted, 1-2 minutes; remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide eggs and sauce between plates or bowls and sprinkle with Parmesan. Serve with garlic toast on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This spicy little number gives your eggs an easy glow up whether its a savory brunch or eggs for dinner kind of moment",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "565.26 kcal",
+    "carbohydrateContent": "51.5 g",
+    "cholesterolContent": "340.7 mg",
+    "fatContent": "29.26 g",
+    "fiberContent": "9.81 g",
+    "proteinContent": "29.47 g",
+    "saturatedFatContent": "8.16 g",
+    "sodiumContent": "2069.26 mg",
+    "sugarContent": "8.01 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "5.46 g"
+  }
+}

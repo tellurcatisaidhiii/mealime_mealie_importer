@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Beet & Edamame Salad with Sesame-Ginger Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-beet-edamame-salad-sesame-ginger-vinaigrette/22331",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2532/presentation_1f6031ca-aa48-434a-baba-8a6f9bddcb63.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "6 medium beets",
+    "1 (1 inch) piece ginger root",
+    "½ small pkg chives",
+    "1 tbsp toasted sesame oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cups edamame",
+    "2 cloves garlic",
+    "2 tbsp apple cider vinegar",
+    "4 tsp soy sauce",
+    "2 tsp toasted sesame oil",
+    "2 tsp pure maple syrup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and cut beets into ½-inch cubes. Transfer to a large baking sheet pan, drizzle with oil, season with salt and pepper, then toss to coat. Spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated), and roast, stirring halfway through, until beets are fork-tender, about 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place edamame in a colander and rinse under hot, running water (from the tap) to defrost; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic. Place in a medium bowl along with vinegar, soy sauce, oil, and maple syrup. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the beets are done, carefully transfer to the bowl with the dressing. Add edamame and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "217.28 kcal",
+    "carbohydrateContent": "22.58 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "10.1 g",
+    "fiberContent": "7.74 g",
+    "proteinContent": "11.99 g",
+    "saturatedFatContent": "1.35 g",
+    "sodiumContent": "102.78 mg",
+    "sugarContent": "12.21 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.18 g"
+  }
+}

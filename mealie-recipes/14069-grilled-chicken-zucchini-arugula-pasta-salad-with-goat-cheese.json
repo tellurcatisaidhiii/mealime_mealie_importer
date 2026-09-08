@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Chicken, Zucchini & Arugula Pasta Salad with Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-chicken-zucchini-arugula-pasta-salad-goat-cheese/14069",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1630/presentation_94bd341c-7448-407b-ad9c-e0f2b8852032.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz rotini pasta",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "2 medium zucchini squash",
+    "2 limes",
+    "1 (5 oz) pkg baby arugula",
+    "2 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 shallot",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "⅛ tsp black pepper",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Working in batches if necessary, add the chicken and grill until cooked through, 3-4 minutes per side; remove from heat and transfer chicken to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken cooks, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, trim and slice zucchini into ½-inch thick planks. Place on a plate, drizzle with oil, and season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the grill pan to medium-high heat; add zucchini and cook, turning occasionally, until charred and fork-tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallot; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl with the shallot; add oil, Dijon, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, drain in a colander and rinse under cold water to cool. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the zucchini is done, remove from the grill pan and cut into bite-sized pieces. Add to the bowl with the pasta, along with the arugula, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and sliced chicken between plates. Crumble goat cheese over top and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.03 kcal",
+    "carbohydrateContent": "62.26 g",
+    "cholesterolContent": "137.17 mg",
+    "fatContent": "23.64 g",
+    "fiberContent": "4.34 g",
+    "proteinContent": "55.29 g",
+    "saturatedFatContent": "6.98 g",
+    "sodiumContent": "205.23 mg",
+    "sugarContent": "7.49 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "2.71 g"
+  }
+}

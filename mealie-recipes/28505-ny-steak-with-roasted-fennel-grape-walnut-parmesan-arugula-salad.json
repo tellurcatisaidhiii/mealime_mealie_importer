@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "NY Steak with Roasted Fennel, Grape, Walnut, Parmesan & Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ny-steak-roasted-fennel-grape-walnut-parmesan-arugula-salad/28505",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3216/presentation_8396e015-882b-4bb9-b105-6009e528be15.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 fennel bulbs",
+    "1 lb red grapes",
+    "1 (5 oz) pkg baby arugula",
+    "4 tsp extra virgin olive oil",
+    "1 tsp rosemary, dried",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 shallot",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "2 tsp Dijon mustard",
+    "2 oz Parmesan cheese",
+    "¼ cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off root end and stalks of the fennel, leaving only the white bulbs. Halve fennel bulbs lengthwise, then slice crosswise into thin half-moons. Transfer to a baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add grapes to the baking sheet with the fennel; drizzle with oil and season with spices. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated); roast, stirring halfway through, until fennel and grapes are lightly browned and tender, about 20 minutes. Remove from oven and set aside to cool, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallot. Place in a large bowl along with additional oil, vinegar, Dijon, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a peeler, shave Parmesan into curls and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer cooled fennel and grapes to the bowl, along with arugula, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "700.23 kcal",
+    "carbohydrateContent": "33.52 g",
+    "cholesterolContent": "113.4 mg",
+    "fatContent": "45.03 g",
+    "fiberContent": "6.19 g",
+    "proteinContent": "45.5 g",
+    "saturatedFatContent": "14.51 g",
+    "sodiumContent": "150.64 mg",
+    "sugarContent": "23.76 g",
+    "transFatContent": "1.46 g",
+    "unsaturatedFatContent": "6.03 g"
+  }
+}

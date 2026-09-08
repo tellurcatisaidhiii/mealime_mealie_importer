@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Piña Colada\" Fruit Salad with Pineapple, Cashews & Coconut",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pina-colada-fruit-salad-pineapple-cashews-coconut/22529",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2551/presentation_01bf3d1e-8a5f-4540-82e9-ea05fe428c7b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "1 cup cashews, roasted unsalted",
+    "½ cup shredded unsweetened coconut"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and cut off skin from pineapple; quarter, core, and medium dice the flesh. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cashews and coconut to the bowl. Stir to combine the fruit salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide fruit salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Fresh and tangy, this little fruit salad will pick you up and put a smile on your face",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "323.17 kcal",
+    "carbohydrateContent": "28.84 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "22.73 g",
+    "fiberContent": "4.34 g",
+    "proteinContent": "6.58 g",
+    "saturatedFatContent": "9.1 g",
+    "sodiumContent": "10.49 mg",
+    "sugarContent": "13.88 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

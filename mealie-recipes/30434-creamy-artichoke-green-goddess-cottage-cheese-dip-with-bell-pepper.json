@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Artichoke-Green Goddess Cottage Cheese Dip with Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-artichoke-green-goddess-cottage-cheese-dip-bell-pepper/30434",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3392/presentation_b9d7ed22-febe-4717-bccd-6d757e42c863.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "½ small bunch fresh dill",
+    "1 small pkg chives",
+    "4 red bell peppers",
+    "2 cloves garlic",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "1 ½ cups cottage cheese",
+    "⅔ cup plain Greek yogurt",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and roughly chop the leaves. Trim and roughly chop chives. Place both in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain artichokes (saving the marinating liquid to thin out the dip if needed). Add artichokes to the blender with along with cottage cheese, yogurt, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Blend the mixture on high for several minutes until smooth and light green in color, scraping down the sides of the blender as needed. Add marinating liquid, 1 tablespoon at a time, if needed, to reach desired consistency. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers lengthwise, then slice into ½-inch thick strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide dip between bowls and sprinkle with sesame seeds. Serve with bell pepper on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "silicone spatula"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "183.05 kcal",
+    "carbohydrateContent": "18.89 g",
+    "cholesterolContent": "16.52 mg",
+    "fatContent": "4.95 g",
+    "fiberContent": "5.97 g",
+    "proteinContent": "16.98 g",
+    "saturatedFatContent": "1.67 g",
+    "sodiumContent": "447.95 mg",
+    "sugarContent": "9.42 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "0.5 g"
+  }
+}

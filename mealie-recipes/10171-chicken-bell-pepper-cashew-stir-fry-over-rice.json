@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Bell Pepper & Cashew Stir-Fry over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-bell-pepper-cashew-stir-fry-over-rice/10171",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1179/presentation_d0975f28-8564-4535-bbd1-7d119b6f03df.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "2 (1 inch) pieces ginger root",
+    "4 green bell peppers",
+    "1 small bunch green onions (scallions)",
+    "4 cloves garlic",
+    "½ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "4 tsp cornstarch",
+    "1 tbsp rice vinegar",
+    "1 tbsp brown sugar",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tsp toasted sesame oil",
+    "½ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place soy sauce, oil, cornstarch, vinegar, and sugar in a small bowl; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and medium dice bell peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut chicken thighs into ½-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large skillet over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken and stir-fry for 3-4 minutes. Add ginger, garlic, and bell peppers; continue to cook, stirring often, until veggies begin to soften, 3-4 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour sauce into the skillet. Reduce heat to medium-high and cook, stirring often, until the sauce thickens, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim green onions on a clean cutting board and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cashews to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between bowls; top with chicken stir-fry and green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "708.05 kcal",
+    "carbohydrateContent": "59.77 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "27.32 g",
+    "fiberContent": "4.3 g",
+    "proteinContent": "55.28 g",
+    "saturatedFatContent": "5.57 g",
+    "sodiumContent": "232.56 mg",
+    "sugarContent": "8.02 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "7.6 g"
+  }
+}

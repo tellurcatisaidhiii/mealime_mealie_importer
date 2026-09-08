@@ -1,0 +1,185 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef & Carrot Stew with Mashed Potato Topping",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-carrot-stew-mashed-potato-topping/3253",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/468/presentation_8f68b79a-085b-4ae9-b6b6-e3dc82aa3752.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "4 medium carrots",
+    "4 medium yellow potatoes",
+    "1 small pkg fresh thyme",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp butter, unsalted",
+    "2 tsp Worcestershire sauce",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp all-purpose flour",
+    "2 tbsp tomato paste",
+    "16 fl oz (2 cups) chicken or vegetable broth"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve the potatoes crosswise; transfer to a medium saucepan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cover the potatoes with hot water (from the tap) by about 1 inch; bring the water to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Medium dice the carrots (cut into ½-inch cubes) and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and add to the bowl with the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add the garlic to the bowl with the other vegetables."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the saucepan is boiling, cook the potatoes until they are tender when pierced with a knife, 10 to 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the beef dry with paper towels, then cut into 1-inch chunks; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the beef with salt and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the beef cubes to the pan in a single layer; cook, stirring occasionally, until the beef is browned but not fully cooked through, 4 to 5 minutes. Once done, transfer the beef to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beef cooks, wash and dry the cutting board and knife."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the beef has been transferred, add butter to the pan, followed by the onions, carrots, and garlic. Cook, stirring occasionally, until the carrots begin to soften, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Worcestershire sauce, salt, and pepper to the sauté pan; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the beef to the pan, then sprinkle the beef and vegetables with flour and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomato paste and broth to the pan and stir to combine; increase the heat to high and bring the liquid to a simmer. Once simmering, reduce the heat to medium, cover the pan with a lid, and cook until the carrots are tender and the liquid is reduced, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One by one, holding a sprig of thyme at its top, run you fingers down it to remove the leaves. Discard the sprigs and chop the leaves; stir about ¾ of the thyme into the stew and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the potatoes are tender, drain most of the water, but leave some for mashing. Add butter, salt, and pepper; mash with a potato masher until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the stew into a bowl, top with scoops of mashed potatoes, and garnish with the remaining thyme. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "British",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.52 kcal",
+    "carbohydrateContent": "51.55 g",
+    "cholesterolContent": "134.26 mg",
+    "fatContent": "35.59 g",
+    "fiberContent": "8.93 g",
+    "proteinContent": "44.4 g",
+    "saturatedFatContent": "17.33 g",
+    "sodiumContent": "226.45 mg",
+    "sugarContent": "8.06 g",
+    "transFatContent": "1.84 g",
+    "unsaturatedFatContent": "1.98 g"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Salmon Kabobs with Peach & Tomato Panzanella Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-salmon-kabobs-peach-tomato-panzanella-salad/7556",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/865/presentation_5e36ce2f-9e89-49e4-8581-9d7cd2a8a4ad.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb salmon fillet",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 pints grape tomatoes",
+    "4 peaches",
+    "1 small pkg fresh basil",
+    "2 tbsp extra virgin olive oil",
+    "8 slices whole grain bread",
+    "2 shallots",
+    "¼ cup red wine vinegar",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 12-16 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on a cutting board. Holding the tail end firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin); discard the skin. If you don’t have a tail end, start at one corner of the fillet and work your way in until the knife is between the skin and flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the salmon crosswise into 1-inch strips and transfer to a medium bowl; season with oil, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over both sides of the bread. Once the grill is hot, add bread and grill until charred marks appear, 2-4 minutes per side. Transfer to a plate and set aside to cool. (Leave the grill on for the salmon.). Work in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and thinly slice the shallots; add to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar, oil, salt, and pepper to the bowl with the shallots; stir together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread 1 strip of salmon onto each skewer and place on a plate. Alternatively, you can cook the salmon directly on the grill/skillet without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the grill or skillet with oil; place kabobs on the grill, rotating every 1½-2 minutes, until salmon is opaque and cooked through, 6-8 minutes. Transfer to a plate and loosely cover with foil. Work in batches if necessary."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, tear the bread into bite-sized pieces. Halve the tomatoes and add both to the bowl with the shallots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve peaches, twist to open, and remove pits. Slice each half into wedges and add to the bowl with the tomatoes and bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons. Add to the salad bowl and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon kabobs and panzanella salad between dishes. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "690.85 kcal",
+    "carbohydrateContent": "50.01 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "33.6 g",
+    "fiberContent": "8.46 g",
+    "proteinContent": "47.98 g",
+    "saturatedFatContent": "5.52 g",
+    "sodiumContent": "380.78 mg",
+    "sugarContent": "20.21 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "6.85 g"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ribeye with Spicy \"Cowboy\" Butter, Butternut Squash & Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ribeye-spicy-cowboy-butter-butternut-squash-brussels-sprouts/28889",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3240/presentation_4007cb49-82b5-45a6-9fe2-609aee57fdf2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 small butternut squash",
+    "1 lb Brussels sprouts",
+    "1 lemon",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp butter, unsalted",
+    "1 ½ lb ribeye steak",
+    "½ tsp salt",
+    "2 tsp butter, unsalted",
+    "1 shallot",
+    "2 cloves garlic",
+    "¼ cup butter, unsalted",
+    "2 tsp Dijon mustard",
+    "2 tsp parsley flakes",
+    "1 tsp smoked paprika",
+    "¼ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel squash; halve lengthwise, scrape out the seeds, and medium dice. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts lengthwise. Add to the baking sheet with the squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a small bowl (set aside for later use). Juice lemon over the veggies, then season with salt and pepper; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut butter into small pieces and sprinkle over the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until the veggies are fork-tender, 20-25 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, coat with butter. Add steak and grill until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the steak is cooking, peel and mince shallot and garlic. Add both to the bowl with the lemon zest."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut additional butter into small pieces and add to the bowl along with Dijon and spices. Mash with the back of a spoon to combine the \"cowboy\" butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates. Top steak with cowboy butter and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.34 kcal",
+    "carbohydrateContent": "26.19 g",
+    "cholesterolContent": "162.08 mg",
+    "fatContent": "52.22 g",
+    "fiberContent": "8.94 g",
+    "proteinContent": "37.02 g",
+    "saturatedFatContent": "26.1 g",
+    "sodiumContent": "124.74 mg",
+    "sugarContent": "5.84 g",
+    "transFatContent": "2.82 g",
+    "unsaturatedFatContent": "2.58 g"
+  }
+}

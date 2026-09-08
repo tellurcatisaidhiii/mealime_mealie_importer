@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Egg, Avocado & Tomato English Muffin Sandwich with Chili-Garlic Aioli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/egg-avocado-tomato-english-muffin-sandwich-chili-garlic-aioli/31073",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3479/presentation_1a2d855e-da00-43f8-94e3-381fd6c84d06.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT12M",
+  "recipeIngredient": [
+    "¼ cup plain Greek yogurt",
+    "4 tsp mayonnaise",
+    "2 tsp chili-garlic sauce",
+    "⅛ tsp salt",
+    "2 tomatoes",
+    "1 avocado",
+    "4 hard-cooked eggs, peeled",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 English muffins"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, mayo, chili-garlic sauce, and salt in a small bowl. Stir to combine the aioli and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and slice tomatoes crosswise into thin rounds. Place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and slice crosswise into thin half-moons. Add to the plate with the tomato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice eggs crosswise and add to the plate. Season tomato, avocado, and eggs with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Split and toast muffins (if desired)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the sandwiches, spread muffin halves with aioli. Layer the bottom halves with avocado, tomato, and egg, then close with the top halves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches between plates and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "American",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "343.98 kcal",
+    "carbohydrateContent": "35.79 g",
+    "cholesterolContent": "162.34 mg",
+    "fatContent": "16.89 g",
+    "fiberContent": "6.46 g",
+    "proteinContent": "14.08 g",
+    "saturatedFatContent": "3.55 g",
+    "sodiumContent": "338.79 mg",
+    "sugarContent": "5.45 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "4.02 g"
+  }
+}

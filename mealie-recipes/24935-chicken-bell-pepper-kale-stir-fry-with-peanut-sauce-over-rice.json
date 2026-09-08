@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken, Bell Pepper & Kale Stir-Fry with Peanut Sauce over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-bell-pepper-kale-stir-fry-peanut-sauce-over-rice/24935",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2798/presentation_01306719-3787-42c1-8354-316d4fcf3586.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 (1 inch) pieces ginger root",
+    "⅔ cup peanut sauce",
+    "2 tbsp rice vinegar",
+    "2 tbsp water",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 red bell peppers",
+    "4 tsp toasted sesame oil",
+    "1 lb ground chicken",
+    "1 (10 oz) bag kale, cut and ready to use"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, peel, and mince ginger. Place in a small bowl along with peanut sauce, vinegar, water, salt, and pepper. Stir to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash, dry, trim, and seed bell peppers; medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add bell pepper and chicken; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add kale to the skillet in handfuls, waiting for the kale to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sauce and continue to cook until kale is tender and sauce thickens slightly, 1-2 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Stir-fry with peanut sauce? Always an easy yes",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "627.96 kcal",
+    "carbohydrateContent": "60.59 g",
+    "cholesterolContent": "121.34 mg",
+    "fatContent": "26.46 g",
+    "fiberContent": "4.14 g",
+    "proteinContent": "38.39 g",
+    "saturatedFatContent": "5.89 g",
+    "sodiumContent": "791.08 mg",
+    "sugarContent": "10.89 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "6.83 g"
+  }
+}

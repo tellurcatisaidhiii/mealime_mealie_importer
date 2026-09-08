@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asparagus & Chickpea Rice Bowl with Almonds & Lemon Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asparagus-chickpea-rice-bowl-almonds-lemon-vinaigrette/2956",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/381/presentation_d057aaf4-060a-49f1-bc39-79c66e64c209.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "¼ tsp salt",
+    "2 small bunches asparagus",
+    "1 small bunch green onions (scallions)",
+    "1 lemon",
+    "2 shallots",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "4 tbsp extra virgin olive oil",
+    "1 tsp Dijon mustard",
+    "¼ cup almonds, sliced"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears on an angle into 2-inch pieces. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low, stir, and cover. Cook until the liquid is absorbed, 15 to 18 minutes. Remove from the heat and let the rice stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and halve the shallots lengthwise; thinly slice crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the chickpeas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shallots and chickpeas to the skillet and stir to coat in the oil; cook, stirring occasionally, until the chickpeas are lightly browned and the shallots are softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and discard the ends of the green onions; cut the onions on an angle into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the asparagus and ½ of the onions (save the rest for garnishing) to the skillet; season with salt and pepper. Cook, stirring occasionally, until the asparagus is bright green and tender, 3 to 4 minutes. Once done, remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon into a small bowl. Add the minced garlic, olive oil, Dijon, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the almonds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the rice between bowls and top with the asparagus and chickpea mixture. Sprinkle with the almonds and remaining green onions and drizzle with the dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "606.66 kcal",
+    "carbohydrateContent": "77.26 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "27.27 g",
+    "fiberContent": "12.98 g",
+    "proteinContent": "17.14 g",
+    "saturatedFatContent": "3.44 g",
+    "sodiumContent": "281.28 mg",
+    "sugarContent": "5.14 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "4.26 g"
+  }
+}

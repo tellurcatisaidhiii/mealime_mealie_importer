@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Red Lentil Coconut Curry with Peppers & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/red-lentil-coconut-curry-peppers-avocado/8594",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/969/presentation_b0b6363d-97c2-4982-8960-e2ca552bac0b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 jalapeño peppers",
+    "2 red bell peppers",
+    "2 avocados",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "½ medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp curry powder",
+    "1 tsp salt",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 (13.5 fl oz) can coconut milk",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 cup red lentils",
+    "red lentils, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic and red onion. Peel and mince or grate the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, onion, and ginger to the pot and cook, stirring occasionally, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; seed and remove ribs of the jalapeños with a spoon. Finely dice (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the bell peppers. Add the jalapeños, bell peppers, curry powder, and salt to the pot. Cook, stirring occasionally, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the diced tomatoes, coconut milk, and broth to the pot. Stir and bring to a boil over high heat, then add the red lentils. Reduce heat to medium-low and cook, stirring occasionally, until lentils are tender, 22-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the lentil curry between bowls; top with sliced avocado and minced cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls",
+    "Curries",
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "671.25 kcal",
+    "carbohydrateContent": "59.79 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "44.05 g",
+    "fiberContent": "19.04 g",
+    "proteinContent": "20.16 g",
+    "saturatedFatContent": "21.13 g",
+    "sodiumContent": "94.22 mg",
+    "sugarContent": "13.99 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "3.74 g"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Taco Salad with Romaine, Tomato, Tortilla Chips, Cheese & Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-taco-salad-romaine-tomato-tortilla-chips-cheese-salsa/20678",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2379/presentation_9dd99929-c241-40ec-9bf5-4625756b6bfe.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb lean ground beef",
+    "3 tbsp taco seasoning",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "4 hearts romaine hearts",
+    "1 pint grape tomatoes",
+    "1 small bunch green onions (scallions)",
+    "½ cup water",
+    "4 oz tortilla chips",
+    "1 cup salsa",
+    "1 cup shredded cheese, Mexican blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add beef and spices; cook, breaking the meat apart with a spoon, until almost cooked through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add water to the skillet with the beef; continue to cook, stirring occasionally, until sauce has thickened and beef is cooked through, 2-3 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine into bite-sized pieces and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl with the romaine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using your hands, crush tortilla chips into the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with beef, salsa, and shredded cheese. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Your favorite childhood taco deconstructed in a hearty salad",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "701.47 kcal",
+    "carbohydrateContent": "39.59 g",
+    "cholesterolContent": "142.08 mg",
+    "fatContent": "40.53 g",
+    "fiberContent": "8.2 g",
+    "proteinContent": "44.47 g",
+    "saturatedFatContent": "15.32 g",
+    "sodiumContent": "1624.03 mg",
+    "sugarContent": "5.23 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "3.85 g"
+  }
+}

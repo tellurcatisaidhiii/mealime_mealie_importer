@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Asian Salmon Zucchini Noodle Bowl with Carrots & Sugar Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/asian-salmon-zucchini-noodle-bowl-carrots-sugar-snap-peas/2494",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/283/presentation_38f526a8-ab66-4ee8-82a7-9fab4ef2b361.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 avocados",
+    "4 medium carrots",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "2 (8 oz) pkg sugar snap peas",
+    "4 medium zucchini squash",
+    "4 tbsp soy sauce",
+    "2 tbsp rice vinegar",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb salmon fillet",
+    "2 tbsp virgin coconut oil",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger. In a shallow dish, whisk together the ginger, soy sauce, vinegar, and sesame oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the salmon flesh-side down in the marinade and turn a few times to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to the skillet and swirl to coat bottom. Add salmon skin-side down, reserving the marinade in the dish, and cook until skin is crispy and flesh is opaque, 3-4 minutes per side depending on thickness. Transfer to a plate and allow it to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the salmon cooks, trim ends and, using a julienne peeler (or regular peeler), peel the carrots and zucchini into noodle-like sticks; transfer to a large bowl. Halve the peas on an angle and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the salmon has been removed, add carrots, zucchini, peas, and reserved marinade to the skillet. Toss and cook until the noodles have softened slightly, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon. Trim ends and chop the green onions on an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, combine noodles, peas, and avocado on a plate or in a bowl. Flake salmon over top and sprinkle with green onions and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Main-Course Salads",
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "626.52 kcal",
+    "carbohydrateContent": "32.54 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "36.18 g",
+    "fiberContent": "14.39 g",
+    "proteinContent": "47.22 g",
+    "saturatedFatContent": "10.99 g",
+    "sodiumContent": "153.79 mg",
+    "sugarContent": "13.71 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.12 g"
+  }
+}

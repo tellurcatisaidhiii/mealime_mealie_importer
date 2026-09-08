@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Portobello Salad with Pear, Edamame, Walnuts & Avocado ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-portobello-salad-pear-edamame-walnuts-avocado/10556",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1243/presentation_735414cc-d7e1-4509-b1a7-d268dc91454b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 caps portobello mushrooms",
+    "2 pears",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "2 avocados",
+    "2 cups edamame",
+    "2 cloves garlic",
+    "¼ cup nutritional yeast flakes",
+    "¼ cup extra virgin olive oil",
+    "⅓ cup apple cider vinegar",
+    "3 tbsp balsamic vinegar",
+    "2 tsp pure maple syrup",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 medium red onion",
+    "1 cup walnuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place frozen edamame in a medium bowl, cover with hot water (from the tap), and let sit 5 minutes. Drain in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large salad bowl, whisk together garlic, nutritional yeast, oil, vinegar, maple syrup, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove the mushroom stems and carefully scrape out the gills. Transfer to the salad bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice the onion into rings; add to the bowl with the mushrooms and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using tongs, transfer the mushrooms and onions to the grill pan, leaving the excess marinade in the bowl. Cook until vegetables are tender, 3-5 minutes per side. Remove from heat and transfer mushrooms to a cutting board to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, core and chop the pears; add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens, edamame, and walnuts to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocados; slice crosswise and lengthwise while still in the skin and scoop out into the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add onions to the salad and toss. Slice mushrooms into long strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad between plates and top with sliced mushrooms. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "688.48 kcal",
+    "carbohydrateContent": "48.55 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "49.84 g",
+    "fiberContent": "20.14 g",
+    "proteinContent": "22.73 g",
+    "saturatedFatContent": "6.16 g",
+    "sodiumContent": "50.04 mg",
+    "sugarContent": "19.56 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "17.03 g"
+  }
+}

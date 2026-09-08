@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bread Salad (Panzanella) with Tuna, Tomatoes, Mozzarella & Olives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bread-salad-panzanella-tuna-tomatoes-mozzarella-olives/30188",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3371/presentation_f278350b-7291-403f-af58-b97a150bd5f9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 slices sourdough bread",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 shallots",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp red wine vinegar",
+    "1 tsp Italian seasoning",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "4 (6 oz) cans chunk light tuna in water",
+    "4 tomatoes",
+    "1 English cucumber",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "½ cup Kalamata olives, pitted",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "3 tbsp capers"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut or tear bread into bite-sized pieces. Transfer to a large baking sheet pan, drizzle with oil, then season with salt and pepper. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until croutons are golden and toasted, about 10 minutes. Remove from oven and set aside to cool, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallots and garlic. Place both in a large bowl along with oil, vinegar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to the bowl with the dressing, and flake with a fork. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Large dice tomatoes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear mozzarella into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cooled croutons and capers to the bowl. Stir once more to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide panzanella salad between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.9 kcal",
+    "carbohydrateContent": "44.17 g",
+    "cholesterolContent": "88.03 mg",
+    "fatContent": "37.72 g",
+    "fiberContent": "5.01 g",
+    "proteinContent": "44.75 g",
+    "saturatedFatContent": "10.5 g",
+    "sodiumContent": "1304.05 mg",
+    "sugarContent": "9 g",
+    "transFatContent": "0.34 g",
+    "unsaturatedFatContent": "3.25 g"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Lemon Shrimp Skewers with Peach & Tomato Caprese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-lemon-shrimp-skewers-peach-tomato-caprese-salad/11348",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1309/presentation_7aae4211-8f6b-4145-9e91-04f09c9702bc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "1 lemon",
+    "4 peaches",
+    "4 tomatoes",
+    "1 pint grape tomatoes",
+    "1 small pkg fresh basil",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp white wine vinegar",
+    "1 tsp honey",
+    "⅛ tsp black pepper",
+    "1 shallot",
+    "1 (8 oz) pkg fresh mozzarella cheese",
+    "2 tbsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into the bowl with the shrimp. Add oil, salt, and pepper; toss to combine and set aside to marinate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic; place in another large bowl along with oil, vinegar, honey, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice the shallot; add to the bowl with the dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut regular tomatoes in half and slice into thick half-moons; halve the grape tomatoes. Add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, quarter the peaches (around the pit) and twist to separate, then remove and discard the pits."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, place the peaches on the pan and grill until charred, 2 minutes per side. Remove to the bowl with the tomatoes and toss gently to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the peaches are cooking, thread the shrimp onto skewers. If you don't have skewers you can cook the shrimp directly on the pan. Discard the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Working in batches if necessary, add the shrimp to the pan and grill until opaque, 1-2 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Tear mozzarella into large chunks with your hands."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shrimp and Caprese salad between plates. Drizzle with oil and sprinkle with basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "595.03 kcal",
+    "carbohydrateContent": "28.96 g",
+    "cholesterolContent": "259.15 mg",
+    "fatContent": "36.94 g",
+    "fiberContent": "5.04 g",
+    "proteinContent": "39.37 g",
+    "saturatedFatContent": "11 g",
+    "sodiumContent": "1331.5 mg",
+    "sugarContent": "20.63 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "3.55 g"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tropical Fruit & Quinoa Salad with Honey-Lime Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tropical-fruit-quinoa-salad-honey-lime-dressing/1108",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/204/presentation_cecdbcf3-e937-4bd7-a929-9086e760129f.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ cups quinoa",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "1 small pineapple",
+    "2 mangoes",
+    "2 kiwifruit",
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "1 medium red onion",
+    "2 cloves garlic",
+    "2 limes",
+    "4 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 small bunch green onions (scallions)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple, core, and cut into bite-sized pieces. Transfer to a large mixing bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash mangoes, kiwis, bell peppers, and jalapeños. Peel the mangoes, slice flesh away from pit, and medium dice. Peel and medium dice the kiwifruit. Seed and medium dice bell peppers. Seed and mince jalapeños. Peel and small dice onion. Add ingredients to bowl with pineapple."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small mixing bowl, prepare dressing by whisking together garlic, lime juice, oil, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa, fluff with a fork, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour dressing over top salad and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and top with green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.73 kcal",
+    "carbohydrateContent": "102.39 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "19.95 g",
+    "fiberContent": "12.53 g",
+    "proteinContent": "16.76 g",
+    "saturatedFatContent": "2.9 g",
+    "sodiumContent": "72.06 mg",
+    "sugarContent": "49.46 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "4.12 g"
+  }
+}

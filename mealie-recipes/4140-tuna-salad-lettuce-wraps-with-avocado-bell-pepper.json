@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna Salad Lettuce Wraps with Avocado & Bell Pepper",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-salad-lettuce-wraps-avocado-bell-pepper/4140",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/608/presentation_1ee76add-7848-4c61-80ea-a868520908c2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 heads butter (Boston) lettuce",
+    "2 red bell peppers",
+    "2 avocados",
+    "1 lime",
+    "1 small bunch cilantro",
+    "4 (6 oz) cans chunk light tuna in water",
+    "1 medium red onion",
+    "6 tbsp mayonnaise",
+    "1 tbsp Dijon mustard",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "⅛ tsp cayenne pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Separate the lettuce into leaves; wash and spin dry in a salad spinner. Alternatively, wash in a colander, then transfer to a clean towel and pat dry. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the the remaining fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the tuna and transfer to a large salad bowl; flake with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the bell peppers lengthwise; remove and discard the stem, seeds, and membranes. Small dice the peppers (cut into ¼-inch cubes) and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and small dice the flesh (cut into ¼-inch cubes). Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add about ¾ of the cilantro to the salad bowl and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayonnaise, Dijon, salt, black pepper, and cayenne pepper to the salad bowl; mix the salad until thoroughly coated in the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, make the lettuce wraps by spooning the tuna salad into the doubled up lettuce leaves, then garnishing with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "467.17 kcal",
+    "carbohydrateContent": "19.19 g",
+    "cholesterolContent": "56.71 mg",
+    "fatContent": "33.37 g",
+    "fiberContent": "10.19 g",
+    "proteinContent": "28.25 g",
+    "saturatedFatContent": "5.15 g",
+    "sodiumContent": "366.44 mg",
+    "sugarContent": "5.88 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "11.87 g"
+  }
+}

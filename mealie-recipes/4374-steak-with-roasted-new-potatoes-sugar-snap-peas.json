@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak with Roasted New Potatoes & Sugar Snap Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-roasted-new-potatoes-sugar-snap-peas/4374",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/650/presentation_c820b1c7-857f-4a39-b0b0-e5af2204e8db.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb ribeye steak",
+    "1 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 450°F and place the rack in the centre position."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the potatoes and transfer to a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the potatoes with olive oil and season with salt and pepper; toss to coat then spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the potatoes in the oven and roast, tossing halfway through cooking time, until they are tender and browned, 20 to 25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the snap peas and transfer to a bowl. Add to the baking sheet with the potatoes halfway through cooking time."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season generously with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the steak in the skillet; flipping every 15 to 30 seconds, cook the steak until desired doneness (5 to 7 minutes for medium-rare). (Use a thermometer or cut into the steak to check the doneness.) Once done, transfer the steak to a plate and let it rest for 5 to 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the steak and roasted vegetables between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.19 kcal",
+    "carbohydrateContent": "31.37 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "41.02 g",
+    "fiberContent": "5.7 g",
+    "proteinContent": "35.79 g",
+    "saturatedFatContent": "18.35 g",
+    "sodiumContent": "115.87 mg",
+    "sugarContent": "4.23 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "2.13 g"
+  }
+}

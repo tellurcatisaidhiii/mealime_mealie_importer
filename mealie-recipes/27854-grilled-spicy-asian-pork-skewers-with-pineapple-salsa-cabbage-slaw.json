@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Spicy Asian Pork Skewers with Pineapple Salsa & Cabbage Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-spicy-asian-pork-skewers-pineapple-salsa-cabbage-slaw/27854",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3136/presentation_db03ed99-83c1-498d-ae0f-34dbbce18a86.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 small pineapple",
+    "2 limes",
+    "1 medium head napa cabbage",
+    "1 small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ cup mayonnaise",
+    "1 tbsp chili-garlic sauce",
+    "½ tsp salt",
+    "4 pork chops, boneless",
+    "1 shallot",
+    "2 tbsp fish sauce",
+    "2 tbsp soy sauce",
+    "4 tsp brown sugar",
+    "2 tsp chili-garlic sauce",
+    "½ cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and slice lengthwise into thick planks. Place planks on a plate, then drizzle with oil and season with salt on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor skillet, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add the pineapple planks and grill, turning occasionally, until tender and charred in spots, about 8 minutes. Return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, chili-garlic sauce, and salt in a medium bowl, then whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the pork dry with paper towels and cut into 1-inch cubes. Add to the bowl with the marinade and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread pork onto skewers and place on another plate. Alternatively, you can cook the pork pieces directly on the grill pan without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the pan to medium-high heat; working in batches if necessary, add the pork skewers and grill, turning occasionally, until the pork is charred and cooked through, about 8 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, peel and mince shallot. Place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl with the shallot, then add fish sauce, soy sauce, sugar, and chili-garlic sauce. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice pineapple, return to the plate, and drizzle with half of the dressing. Stir to combine the salsa and set aside. (Reserve remaining dressing for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard root end of cabbage; halve lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl with the reserved dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop cashews. Add to the bowl and toss to combine the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide skewers and slaw between plates. Serve with pineapple salsa on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.66 kcal",
+    "carbohydrateContent": "38.21 g",
+    "cholesterolContent": "94.69 mg",
+    "fatContent": "43.37 g",
+    "fiberContent": "5.97 g",
+    "proteinContent": "38.64 g",
+    "saturatedFatContent": "10.53 g",
+    "sodiumContent": "185.8 mg",
+    "sugarContent": "22.08 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "11.47 g"
+  }
+}

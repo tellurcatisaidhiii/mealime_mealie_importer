@@ -1,0 +1,163 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Sweet Potato Hash with Peppers, Fried Eggs & Paprika Aioli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-sweet-potato-hash-peppers-fried-eggs-paprika-aioli/19770",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2254/presentation_06fc398a-5c7f-42a6-ab47-24ce537c1b11.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "4 green bell peppers",
+    "2 red chili peppers",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "¼ cup extra virgin olive oil",
+    "2 tsp paprika",
+    "2 tsp cumin, ground",
+    "1 tsp coriander, ground",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "¼ cup mayonnaise",
+    "4 tsp apple cider vinegar",
+    "1 tsp soy sauce",
+    "1 tsp paprika",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "8 eggs",
+    "¼ tsp salt",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice sweet potatoes; divide between two baking sheet pans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the baking sheets with the sweet potato."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve chili peppers lengthwise; seed and remove ribs with a spoon. Slice crosswise into thin half-moons and add to the baking sheets. (Be careful with chili peppers; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Add to the baking sheets with the other veggies, drizzle with oil, and season with spices; toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheets in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are golden and fork-tender, 18-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic. Place in a small bowl along with mayo, vinegar, soy sauce, and spices; stir to combine the aioli and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches if necessary, gently crack eggs into the skillet and cook until the tops of the whites are set but the yolks are still runny, about 4 minutes. Remove from heat and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the eggs are cooking, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven, sprinkle with half of the cilantro, and stir to combine. (Reserve remaining cilantro for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide veggies and eggs between plates or bowls; top with aioli, remaining cilantro, and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "For when you don't want to stress about the clean up, this sheet pan hash is a perfect pick",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.08 kcal",
+    "carbohydrateContent": "49.78 g",
+    "cholesterolContent": "361.64 mg",
+    "fatContent": "45.04 g",
+    "fiberContent": "9.58 g",
+    "proteinContent": "20.83 g",
+    "saturatedFatContent": "11.5 g",
+    "sodiumContent": "528.93 mg",
+    "sugarContent": "14.53 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "10.55 g"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Strawberry-Banana Vanilla Protein Shake",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/strawberry-banana-vanilla-protein-shake/30374",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3385/presentation_d1da5b6f-9766-4aed-a3e1-7f521fa8d3cc.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT7M",
+  "recipeIngredient": [
+    "1 (16 oz) pkg strawberries",
+    "2 bananas",
+    "16 fl oz (2 cups) whole milk",
+    "1 cup plain Greek yogurt",
+    "4 servings vanilla whey-based protein powder (containing 20 grams protein/serving)",
+    "4 tsp pure maple syrup",
+    "½ tsp vanilla extract"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Not all protein powders are created equal. If desired, adjust shake consistency by adding more or less liquid per package instructions. This recipe will make about 8 cups of shake. Work in batches to best fit your blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim strawberries. Place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel bananas, break into chunks, and add to the blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add milk, yogurt, protein powder, maple syrup, and vanilla to the blender. Blend on high speed for several minutes until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide shake between glasses, adding ice if desired. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "309.8 kcal",
+    "carbohydrateContent": "36.41 g",
+    "cholesterolContent": "19.42 mg",
+    "fatContent": "5.15 g",
+    "fiberContent": "4.61 g",
+    "proteinContent": "31.16 g",
+    "saturatedFatContent": "2.57 g",
+    "sodiumContent": "117.05 mg",
+    "sugarContent": "25.01 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "0.54 g"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Apple BBQ Chicken Skewers with Snap Pea, Lime & Radish Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-apple-bbq-chicken-skewers-snap-pea-lime-radish-salad/19554",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2243/presentation_bd917328-4e13-4777-adb2-3b74c2ff5880.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "2 limes",
+    "2 (8 oz) pkg sugar snap peas",
+    "2 bunches radish",
+    "1 small bunch cilantro",
+    "½ cup ketchup",
+    "¼ cup water",
+    "¼ cup soy sauce",
+    "2 tsp apple cider vinegar",
+    "2 tsp brown sugar",
+    "1 tsp Worcestershire sauce",
+    "1 tsp garlic powder",
+    "1 tsp chili powder",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "4 tsp mayonnaise",
+    "½ tsp salt",
+    "1 shallot"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, quarter, and core apples; roughly chop and place in a blender."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ketchup, water, soy sauce, vinegar, sugar, Worcestershire, and spices to the blender with the apple. Blend on high until BBQ sauce is smooth, adding water 1 tablespoon at a time, if needed, to reach a saucy consistency; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken dry with paper towels and slice lengthwise into 1-inch thick strips; thread onto skewers and transfer to a plate. (If you don't have skewers, you can cook the chicken directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan heats up, coat skewers with half of the sauce. (Reserve remaining sauce for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; working in batches if necessary, add the skewers and grill, turning occasionally, until the chicken is cooked through, 8-10 minutes. Remove to a clean plate and coat with remaining sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice limes into a medium bowl, then add oil, mayo, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, peel, halve, and slice shallot into thin half-moons; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve snap peas; trim and thinly slice radishes. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide BBQ chicken skewers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "The perfect excuse to fire up the grill",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "573.7 kcal",
+    "carbohydrateContent": "41.82 g",
+    "cholesterolContent": "216.23 mg",
+    "fatContent": "23.11 g",
+    "fiberContent": "8.45 g",
+    "proteinContent": "51.59 g",
+    "saturatedFatContent": "4.51 g",
+    "sodiumContent": "578.85 mg",
+    "sugarContent": "26.32 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "5.57 g"
+  }
+}

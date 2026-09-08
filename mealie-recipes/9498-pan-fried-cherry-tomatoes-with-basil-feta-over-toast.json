@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pan-Fried Cherry Tomatoes with Basil & Feta over Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pan-fried-cherry-tomatoes-basil-feta-over-toast/9498",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1088/presentation_e4c5b8bf-6cf1-410d-a280-a6529f4cd1a9.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 shallots",
+    "2 cloves garlic",
+    "¼ cup butter, unsalted",
+    "2 pints grape tomatoes",
+    "½ tsp oregano",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "4 slices whole grain bread",
+    "1 small pkg fresh basil",
+    "½ (4 oz) pkg crumbled feta cheese",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallots into rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large nonstick skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the shallots and cook, stirring often, until soft and caramelized, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the tomatoes; cut in half crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, garlic, and spices to the skillet. Cook, stirring often, until tomatoes begin to soften and juices have thickened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry basil. Pick leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add basil to the skillet and stir to combine; remove from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide toast between plates. Spoon warm tomato mixture over the toast and top with feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "261.22 kcal",
+    "carbohydrateContent": "22.97 g",
+    "cholesterolContent": "43.51 mg",
+    "fatContent": "16.16 g",
+    "fiberContent": "4.3 g",
+    "proteinContent": "8.05 g",
+    "saturatedFatContent": "9.79 g",
+    "sodiumContent": "286.21 mg",
+    "sugarContent": "6.84 g",
+    "transFatContent": "0.63 g",
+    "unsaturatedFatContent": "1.19 g"
+  }
+}

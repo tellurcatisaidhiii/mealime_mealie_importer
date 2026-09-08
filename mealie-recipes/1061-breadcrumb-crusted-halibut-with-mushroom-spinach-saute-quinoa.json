@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Breadcrumb-Crusted Halibut with Mushroom-Spinach Sauté & Quinoa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/breadcrumb-crusted-halibut-mushroom-spinach-saute-quinoa/1061",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/177/presentation_5d7d7564-9d98-4fc8-a77a-ec45aa7a1b80.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 lemon",
+    "6 tbsp panko bread crumbs",
+    "1 tsp dill",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 lb halibut fillet",
+    "about 2 tsp extra virgin olive oil",
+    "4 cloves garlic",
+    "1 lb white mushrooms",
+    "about 2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "1 (5 oz) pkg baby spinach",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, mix together lemon juice, bread crumbs, dill, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place halibut in a small baking dish. Drizzle with a little olive oil and top with bread crumb mixture, patting lightly to help it adhere."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place dish in the oven and bake until fish is white and flaky, 10-12 minutes. Change setting to broil and continue baking until bread crumb mixture turns golden brown, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash, dry, and thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and cook until fragrant, 15-30 seconds. Add mushrooms and season with salt and pepper. Stirring occasionally, cook until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach. Add to mushrooms and toss until just wilted, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover quinoa and fluff with a fork."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place quinoa on a plate, add spinach-mushroom sauté, and top with halibut fillet. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "464.41 kcal",
+    "carbohydrateContent": "39.95 g",
+    "cholesterolContent": "55.57 mg",
+    "fatContent": "19.42 g",
+    "fiberContent": "5.36 g",
+    "proteinContent": "35.12 g",
+    "saturatedFatContent": "2.9 g",
+    "sodiumContent": "193.42 mg",
+    "sugarContent": "5.93 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "3.7 g"
+  }
+}

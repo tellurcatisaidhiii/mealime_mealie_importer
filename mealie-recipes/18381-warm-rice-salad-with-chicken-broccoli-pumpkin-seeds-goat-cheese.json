@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Rice Salad with Chicken, Broccoli, Pumpkin Seeds & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-rice-salad-chicken-broccoli-pumpkin-seeds-goat-cheese/18381",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2129/presentation_b4ee1fcb-0311-4b2c-bb56-59863502ab17.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cup water",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 lemon",
+    "1 bunch radish",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 crowns broccoli",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp black pepper",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ cup pumpkin seeds",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water, chicken, salt, and pepper; bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, cover the saucepan and reduce heat to low. Cook until liquid is fully absorbed and chicken is cooked through, 15-18 minutes. Once done, remove from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a large bowl; add oil, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice radishes; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion; peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add onion and garlic. Cook, stirring occasionally, until the onion starts to soften, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop broccoli into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the onion is soft, add broccoli to the skillet and continue to cook, stirring occasionally, until the broccoli is tender, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cooked veggies and pumpkin seeds to the bowl with the dressing, radish, and parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using tongs, transfer the cooked chicken to a cutting board. Shred the chicken using two forks; use one fork to hold the chicken and the other fork to pull and shred the meat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded chicken and warm rice to the bowl with the dressing and veggies; stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and crumble goat cheese over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Finished with a bright, citrus dressing this warm rice salad is the perfect balance of cozy and filling while keeping you light on your feet",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.65 kcal",
+    "carbohydrateContent": "52.34 g",
+    "cholesterolContent": "137.17 mg",
+    "fatContent": "29.94 g",
+    "fiberContent": "5.85 g",
+    "proteinContent": "55.01 g",
+    "saturatedFatContent": "8.09 g",
+    "sodiumContent": "246.69 mg",
+    "sugarContent": "4.38 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "5.17 g"
+  }
+}

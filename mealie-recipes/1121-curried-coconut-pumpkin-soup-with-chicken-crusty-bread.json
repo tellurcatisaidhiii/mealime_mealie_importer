@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Coconut Pumpkin Soup with Chicken & Crusty Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-coconut-pumpkin-soup-chicken-crusty-bread/1121",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/131/presentation_89f79d31-0347-4675-800c-a52e8a8cd9cd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "2 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "1 (15 oz) can pure pumpkin purée",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 tsp curry powder",
+    "1 tsp turmeric",
+    "¼ tsp salt",
+    "1 (13.5 fl oz) can coconut milk",
+    "1 lb chicken breasts, boneless skinless",
+    "¼ tsp black pepper",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "4 slices whole grain bread",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince onion and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add onion and, stirring frequently, cook until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and cook until fragrant, 15-30 seconds. Add pumpkin, broth, curry powder, turmeric, and salt. Stir until well combined and cook for 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut milk and stir to combine. Simmer until rest of the meal is ready."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shred chicken with your hands or cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, pour soup in a bowl, garnish with chicken and parsley, and have crusty bread on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "607.01 kcal",
+    "carbohydrateContent": "34.01 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "38.97 g",
+    "fiberContent": "7.25 g",
+    "proteinContent": "35.69 g",
+    "saturatedFatContent": "30.79 g",
+    "sodiumContent": "261.26 mg",
+    "sugarContent": "10.63 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "1.68 g"
+  }
+}

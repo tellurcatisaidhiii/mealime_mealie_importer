@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Steak & Snap Pea Stir-Fry with Roasted Miso Cauliflower",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-steak-snap-pea-stir-fry-roasted-miso-cauliflower/21254",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2419/presentation_aad10d93-7bb1-4c7a-baba-1d6e479d4aae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tbsp miso paste, red",
+    "2 tbsp rice vinegar",
+    "2 tbsp toasted sesame oil",
+    "4 tsp sesame seeds",
+    "2 tsp soy sauce",
+    "2 (10 oz) bags cauliflower florets",
+    "4 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (8 oz) pkg sugar snap peas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a baking sheet pan with aluminum foil to make clean up easier (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place miso, vinegar, oil, sesame seeds, and soy sauce in a medium bowl; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower to the bowl with the sauce and stir to coat. Transfer to the baking sheet and spread out in an even layer. Drizzle with any remaining sauce in the bowl. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until fork-tender, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince garlic; place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels and slice crosswise into ¼-inch thick strips. Add to the bowl with the garlic, season with salt and pepper, then toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, wash and dry snap peas."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add garlic, steak, and snap peas to the skillet; stir-fry until snap peas are tender and steak is just cooked through, 4-5 minutes. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fry and roasted cauliflower between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "When life gets complicated, it's nice to keep things uncomplicated in the kitchen",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "597.11 kcal",
+    "carbohydrateContent": "19.23 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "39.61 g",
+    "fiberContent": "6.72 g",
+    "proteinContent": "43.92 g",
+    "saturatedFatContent": "12.23 g",
+    "sodiumContent": "407.18 mg",
+    "sugarContent": "7.77 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "8.09 g"
+  }
+}

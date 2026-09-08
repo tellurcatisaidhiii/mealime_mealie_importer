@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak, Asparagus & Bell Pepper Stir Fry",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-asparagus-bell-pepper-stir-fry/2587",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/295/presentation_b863c536-1631-47b1-8ae8-509e660d95c1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 tbsp cold water",
+    "2 tsp cornstarch",
+    "4 tbsp soy sauce",
+    "2 tsp toasted sesame oil",
+    "¼ tsp crushed red pepper",
+    "2 small bunches asparagus",
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "4 cloves garlic",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tbsp virgin coconut oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, make a slurry by whisking water with cornstarch until smooth. Add soy sauce, sesame oil, and red pepper; whisk together. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash the fresh produce. Snap (or cut) off woody ends from the asparagus, then cut on an angle into 2 inch pieces; transfer to a large bowl. Seed and cut the bell peppers into 2 inch strips; add to the bowl with asparagus. Trim green onion ends and chop on an angle; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger. Peel and mince the garlic. Transfer both to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the steak into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to the skillet and swirl to coat bottom. Add the steak strips and cook until browned, 1-2 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once steak has been transferred, add more oil to the skillet. Add the asparagus, bell pepper, ginger, and garlic. Cook, stirring frequently, until vegetables are crisp-tender and lightly browned, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return beef to the skillet and add green onions and sauce. Cook until sauce is slightly thickened, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place stir fry in a bowl and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.71 kcal",
+    "carbohydrateContent": "13.8 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "39.38 g",
+    "fiberContent": "4.73 g",
+    "proteinContent": "41.38 g",
+    "saturatedFatContent": "22.05 g",
+    "sodiumContent": "85.59 mg",
+    "sugarContent": "5.5 g",
+    "transFatContent": "1.35 g",
+    "unsaturatedFatContent": "2.54 g"
+  }
+}

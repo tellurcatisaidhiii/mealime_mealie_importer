@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"General Tso's\" Tempeh with Green Onion, Bok Choy, Sesame Seeds & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/general-tsos-tempeh-green-onion-bok-choy-sesame-seeds-rice/29378",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3309/presentation_c5f5633e-e2bb-4b4e-838c-33e5587e6a6a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "10 baby bok choy",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "2 tbsp cornstarch",
+    "2 tbsp soy sauce",
+    "2 tbsp pure maple syrup",
+    "2 tbsp rice vinegar",
+    "2 tbsp ketchup",
+    "2 (8 oz) packages tempeh",
+    "¼ tsp salt",
+    "2 tbsp toasted sesame oil",
+    "4 tsp toasted sesame oil",
+    "2 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add broth and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, trim and cut green onions crosswise into thin pieces. Place ⅔ in a small bowl. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger. Add to the bowl with the green onions along with broth, cornstarch, soy sauce, maple syrup, and ketchup. Stir to combine the stir-fry sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, slice tempeh crosswise into ½-inch thick strips. Season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tempeh in a single layer and cook, flipping once, until browned and warmed through, 4-5 minutes. Transfer to a plate. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim and cut bok choy crosswise into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium heat, add more oil, and swirl to coat the bottom. Add bok choy and salt, then stir-fry until softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add stir-fry sauce to the skillet. Bring to a boil and continue to cook, stirring occasionally, until sauce thickens, 2-3 minutes more. Remove from heat, add tempeh, and stir to combine; cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and stir-fry between plates or bowls. Top with reserved green onions and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.67 kcal",
+    "carbohydrateContent": "70.16 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.9 g",
+    "fiberContent": "4.53 g",
+    "proteinContent": "36.04 g",
+    "saturatedFatContent": "5.18 g",
+    "sodiumContent": "329.24 mg",
+    "sugarContent": "12.03 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "10.73 g"
+  }
+}

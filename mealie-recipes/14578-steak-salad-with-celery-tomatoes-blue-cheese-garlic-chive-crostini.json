@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak Salad with Celery, Tomatoes, Blue Cheese & Garlic-Chive Crostini",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-salad-celery-tomatoes-blue-cheese-garlic-chive-crostini/14578",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1705/presentation_0ef914ed-5735-4ad4-85e5-7f8c34dfe8be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 small pkg chives",
+    "1 lemon",
+    "1 pint grape tomatoes",
+    "4 sticks celery",
+    "2 (5 oz) pkgs spring mix (mixed greens)",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp crushed red pepper",
+    "2 tbsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 (4 oz) pkg crumbled blue cheese",
+    "2 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Trim and chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place half of the garlic and half of the chives in a small bowl (reserving the rest for the next step); add oil, salt, and crushed red pepper. Stir to combine the garlic-chive oil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl. Add remaining garlic and chives, oil, Dijon, honey, salt, and pepper to the bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate. Season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and let rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to broil on high; position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes. Trim and thinly slice celery crosswise; add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and blue cheese to the bowl and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice rolls in half and place on a baking sheet pan, cut-side up; drizzle with the garlic-chive oil. Place in the oven and toast until golden, 1-2 minutes. Remove from the oven and cut each round in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad, steak, and crostini between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Eating your salad is a lot easier when there is blue cheese and steak involved",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.35 kcal",
+    "carbohydrateContent": "19.84 g",
+    "cholesterolContent": "124.95 mg",
+    "fatContent": "45.91 g",
+    "fiberContent": "4.82 g",
+    "proteinContent": "47.38 g",
+    "saturatedFatContent": "17.1 g",
+    "sodiumContent": "235.02 mg",
+    "sugarContent": "7.33 g",
+    "transFatContent": "1.75 g",
+    "unsaturatedFatContent": "3.51 g"
+  }
+}

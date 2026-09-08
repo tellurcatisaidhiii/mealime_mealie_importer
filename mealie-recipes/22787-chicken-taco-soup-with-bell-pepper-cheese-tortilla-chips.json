@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Taco Soup with Bell Pepper, Cheese & Tortilla Chips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-taco-soup-bell-pepper-cheese-tortilla-chips/22787",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2572/presentation_85445134-ba75-4e1e-b734-518df41bbc14.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "2 red bell peppers",
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "1 (30 oz) whole chicken rotisserie chicken, white and dark meat",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "2 (14.5 oz) cans diced tomatoes",
+    "3 tbsp taco seasoning",
+    "1 tsp salt",
+    "½ tsp garlic powder",
+    "1 cup shredded cheese, Mexican blend",
+    "4 oz tortilla chips"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and small dice celery. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers; small dice. Add to the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add the veggies and cook, stirring occasionally, until starting to soften, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add chicken, broth, tomatoes, and spices to the pot; stir to combine. Bring to a boil over high heat, then reduce heat and simmer until flavors blend, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls. Top with cheese and chips. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Hard tacos, soft tacos, taco salad, taco soup... taco nights are simply the best nights",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "627.84 kcal",
+    "carbohydrateContent": "40.74 g",
+    "cholesterolContent": "175.46 mg",
+    "fatContent": "29.54 g",
+    "fiberContent": "8.22 g",
+    "proteinContent": "52.08 g",
+    "saturatedFatContent": "8.8 g",
+    "sodiumContent": "1325.71 mg",
+    "sugarContent": "10.94 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "5.15 g"
+  }
+}

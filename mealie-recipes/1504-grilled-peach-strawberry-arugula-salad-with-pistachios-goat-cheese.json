@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Peach, Strawberry & Arugula Salad with Pistachios & Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-peach-strawberry-arugula-salad-pistachios-goat-cheese/1504",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/36/presentation_34a7a7a6-07ea-4b1f-99e0-916f497dd3bb.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 peaches",
+    "1 tbsp virgin coconut oil",
+    "1 (5 oz) pkg baby arugula",
+    "1 English cucumber",
+    "1 (16 oz) pkg strawberries",
+    "2 cloves garlic",
+    "6 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "2 tsp honey",
+    "½ tsp Dijon mustard",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "½ cup pistachios, roasted unsalted",
+    "1 (4 oz) log goat cheese",
+    "½ cup pistachios, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, halve, and pit peaches."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Place peaches cut side down on grill/skillet and cook until lightly browned and tender, 2-3 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash cucumber and strawberries. Medium dice and add cucumber to bowl. Trim stem ends, slice, and add strawberries to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, oil, vinegar, Dijon, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice and add peaches to bowl. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shell pistachios. Crumble goat cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate, sprinkle goat cheese and pistachios over top, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "509.4 kcal",
+    "carbohydrateContent": "36.53 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "37.93 g",
+    "fiberContent": "7.56 g",
+    "proteinContent": "12.17 g",
+    "saturatedFatContent": "10.89 g",
+    "sodiumContent": "119.96 mg",
+    "sugarContent": "25.48 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "4.89 g"
+  }
+}

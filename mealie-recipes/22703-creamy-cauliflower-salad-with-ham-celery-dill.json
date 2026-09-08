@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Cauliflower Salad with Ham, Celery & Dill",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-cauliflower-salad-ham-celery-dill/22703",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2567/presentation_ae02b202-0267-480e-b283-f61ede33ce93.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 medium head cauliflower",
+    "2 sticks celery",
+    "½ small bunch fresh dill",
+    "½ tsp salt",
+    "⅓ cup mayonnaise",
+    "4 tsp Dijon mustard",
+    "4 tsp red wine vinegar",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "½ tsp curry powder",
+    "¼ tsp paprika",
+    "1 shallot",
+    "16 oz ham steak, boneless"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cauliflower into 1-inch florets and slice stems into smaller pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water comes to a boil, uncover, then add cauliflower and salt; stir for a few seconds. Cook until tender-crisp, about 3 minutes. Drain and set aside to cool slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, Dijon, vinegar, and spices in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice ham. Add to the bowl, along with the cauliflower, and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "If you're a fan of potato salad, you won't want to miss this deliciously creamy low carb cauliflower salad",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "347.63 kcal",
+    "carbohydrateContent": "10.92 g",
+    "cholesterolContent": "64.73 mg",
+    "fatContent": "22.67 g",
+    "fiberContent": "4 g",
+    "proteinContent": "26.07 g",
+    "saturatedFatContent": "4.59 g",
+    "sodiumContent": "1549.69 mg",
+    "sugarContent": "4.25 g",
+    "transFatContent": "0.09 g",
+    "unsaturatedFatContent": "10.33 g"
+  }
+}

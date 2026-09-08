@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sheet Pan Chicken with Maple-Thyme Squash & Brussels Sprouts",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sheet-pan-chicken-maple-thyme-squash-brussels-sprouts/13361",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1576/presentation_50887af8-d75d-4e39-b152-1f60ecff234b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 small butternut squash",
+    "1 ½ lb Brussels sprouts",
+    "1 small pkg fresh thyme",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "2 tbsp pure maple syrup",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel each squash. Halve lengthwise, scrape out seeds, and medium dice the flesh. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts; add to the baking sheet with the squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide thyme leaves off the stems; discard stems and sprinkle leaves over the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; sprinkle over the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and maple syrup; season with salt and pepper. Toss to combine and spread out in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season both sides of the chicken with salt and pepper; nestle chicken in the veggies on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven; bake until the chicken is cooked through and veggies are tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted veggies and chicken between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "For when you're short on time and don't want to deal with a sink full of dishes, this tasty sheet pan combo will have you covered",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "572.16 kcal",
+    "carbohydrateContent": "49.87 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "20.49 g",
+    "fiberContent": "15.23 g",
+    "proteinContent": "53.11 g",
+    "saturatedFatContent": "4.1 g",
+    "sodiumContent": "271.01 mg",
+    "sugarContent": "14.55 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "3.62 g"
+  }
+}

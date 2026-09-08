@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Ribeye with Roasted Peppers, Tomatoes, Pickled Onions & Basil",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-ribeye-roasted-peppers-tomatoes-pickled-onions-basil/26453",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2998/presentation_9c33aa8c-b015-495d-bad3-caa4f56c17b8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "⅓ cup rice vinegar",
+    "2 tsp honey",
+    "1 tsp salt",
+    "1 medium red onion",
+    "4 yellow bell peppers",
+    "2 pints grape tomatoes",
+    "1 small pkg fresh basil",
+    "12 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp crushed red pepper",
+    "1 ½ lb ribeye steak",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, honey, and salt in a small bowl; stir to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion crosswise into thin half-moons. Add to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers lengthwise into thin strips. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel garlic. Add to the baking sheet with the peppers along with the tomatoes. Drizzle veggies with oil, then season with salt and crushed red pepper; stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are browned and fork-tender, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "About 15 minutes before the veggies are done, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate, loosely cover with aluminum foil, and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pick basil leaves off the stems; discard stems and roughly chop the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from the oven. Add basil and pickled onion to the baking sheet, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.28 kcal",
+    "carbohydrateContent": "22.03 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "46.05 g",
+    "fiberContent": "3.68 g",
+    "proteinContent": "34.88 g",
+    "saturatedFatContent": "16.55 g",
+    "sodiumContent": "100.12 mg",
+    "sugarContent": "14.2 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "2.98 g"
+  }
+}

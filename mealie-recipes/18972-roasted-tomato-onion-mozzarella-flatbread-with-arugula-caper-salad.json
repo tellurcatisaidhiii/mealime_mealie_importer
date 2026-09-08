@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Tomato, Onion & Mozzarella Flatbread with Arugula-Caper Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-tomato-onion-mozzarella-flatbread-arugula-caper-salad/18972",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2200/presentation_e05d2589-f7d8-4014-8080-8324127bb3af.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "1 lemon",
+    "1 yellow bell pepper",
+    "1 small pkg fresh basil",
+    "1 (5 oz) pkg baby arugula",
+    "1 medium red onion",
+    "2 tsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "4 flatbreads or naan",
+    "2 cloves garlic",
+    "2 tbsp capers",
+    "4 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (8 oz) block mozzarella cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Place oven racks in the upper and middle positions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice onion lengthwise into ¼-inch thick pieces; halve tomatoes. Transfer both to a baking sheet pan, drizzle with oil, and season with spices. Toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet on the upper rack of the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until veggies soften, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, arrange flatbreads on a large baking sheet. Place on the lower rack and bake, flipping halfway through, until slightly crispy, about 8 minutes. Remove from oven and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the flatbreads are baking, juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; mince capers. Add both to the bowl with the lemon juice along with oil, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, sprinkle mozzarella over the flatbreads; top with the roasted veggies and half of the basil. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return flatbreads to the oven and bake until warmed through and cheese is melted, about 5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add arugula to the bowl with the dressing and bell pepper; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice flatbreads, divide between plates, and sprinkle with reserved basil. Serve with salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Our favorite meals use a few simple, fresh ingredients that come together to make something great",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "684.68 kcal",
+    "carbohydrateContent": "68.17 g",
+    "cholesterolContent": "82.06 mg",
+    "fatContent": "34.97 g",
+    "fiberContent": "5.62 g",
+    "proteinContent": "26.62 g",
+    "saturatedFatContent": "17.14 g",
+    "sodiumContent": "803.48 mg",
+    "sugarContent": "10.56 g",
+    "transFatContent": "0.83 g",
+    "unsaturatedFatContent": "2.47 g"
+  }
+}

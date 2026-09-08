@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato-Edamame Rice Bowl with Broccoli Slaw & Almond-Lime Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-edamame-rice-bowl-broccoli-slaw-almond-lime-sauce/16866",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1988/presentation_356a511d-131d-489a-b0fb-32573192961b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 ½ lb sweet potatoes",
+    "2 (1 inch) pieces ginger root",
+    "2 limes",
+    "1 red bell pepper",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp coriander, ground",
+    "¼ tsp cumin, ground",
+    "1 ½ cups edamame",
+    "2 cloves garlic",
+    "⅓ cup natural almond butter",
+    "¼ cup water",
+    "1 tbsp soy sauce",
+    "1 (12 oz) pkg broccoli slaw"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and medium dice sweet potatoes; transfer to a baking sheet pan, drizzle with oil, and season with spices. Toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing once, until sweet potatoes are fork-tender, about 20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the sweet potatoes are roasting, place edamame in a colander and rinse under hot water (from the tap) to thaw. Set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince ginger and garlic; place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl with the ginger and garlic; add almond butter, water, and soy sauce. Whisk to combine the sauce, adding additional water, a few teaspoons at a time, if necessary, to reach a drizzling consistency. Set sauce aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and cut bell pepper into thin strips; transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into ¼-inch pieces; add to the plate with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the rice is done, add cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, roasted sweet potatoes, broccoli slaw, edamame, bell pepper, and green onions between bowls. Drizzle with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "This bowl packs a serious plant powered punch that will leave you glowing! Oh and you need to try this sauce",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.88 kcal",
+    "carbohydrateContent": "93.61 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "21.86 g",
+    "fiberContent": "15.13 g",
+    "proteinContent": "22.31 g",
+    "saturatedFatContent": "2.18 g",
+    "sodiumContent": "140.79 mg",
+    "sugarContent": "13.16 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "5.3 g"
+  }
+}

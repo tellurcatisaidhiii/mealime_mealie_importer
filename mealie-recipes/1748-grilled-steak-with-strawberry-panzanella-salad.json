@@ -1,0 +1,133 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Steak with Strawberry Panzanella Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-steak-strawberry-panzanella-salad/1748",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/88/presentation_7b153178-0887-4042-b1ff-03e83dea957d.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 whole grain buns or rolls",
+    "1 ½ lb ribeye steak",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "1 tbsp extra virgin olive oil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "1 tsp honey",
+    "⅛ tsp black pepper",
+    "1 (16 oz) pkg strawberries",
+    "1 English cucumber",
+    "1 small pkg fresh basil",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat. Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube bread."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add to grill/skillet and cook until desired doneness, 2-5 minutes. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of sauté pan with oil. Add bread cubes and, stirring occasionally, toast until golden brown, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, olive oil, vinegar, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry strawberries, cucumber, and basil. Trim stem ends, quarter, and add strawberries to bowl with dressing. Medium dice and add cucumber to bowl. Pick basil leaves off the stems; roll them up crosswise, thinly slice into ribbons, and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread cubes to bowl and toss to mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and crumble with goat cheese over top. Serve with steak on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "766.97 kcal",
+    "carbohydrateContent": "23.29 g",
+    "cholesterolContent": "128.66 mg",
+    "fatContent": "58.03 g",
+    "fiberContent": "4.77 g",
+    "proteinContent": "40.91 g",
+    "saturatedFatContent": "26.49 g",
+    "sodiumContent": "295.2 mg",
+    "sugarContent": "11.07 g",
+    "transFatContent": "2.51 g",
+    "unsaturatedFatContent": "3.61 g"
+  }
+}

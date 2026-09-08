@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mashed Peas on Toast with Fried Egg & Bacon",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mashed-peas-on-toast-fried-egg-bacon/8297",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/909/presentation_6a026d5f-22db-4ff5-b472-471fcc7b0e37.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "2 shallots",
+    "2 cloves garlic",
+    "2 cups frozen peas",
+    "¼ cup water",
+    "½ (4 oz) log goat cheese",
+    "1 lemon",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 eggs",
+    "4 slices whole grain bread",
+    "⅛ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat; add bacon and cook until crisp, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince shallots and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, remove and set aside on a paper towel-lined plate. Transfer the bacon fat to a small bowl and set aside, leaving about 2 tbsp of fat in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet to medium-high heat; add shallots and garlic and cook, stirring occasionally, until softened, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peas, water, and goat cheese to the skillet with the shallots; cook, stirring occasionally, until almost no liquid remains, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the bacon and return to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and juice lemon into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pea mixture to the bowl with the lemon juice and season with salt and pepper; mash until almost smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe out skillet and put back on stove over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add 2 tbsp of reserved bacon fat to the skillet and swirl to coat the bottom; gently crack eggs into skillet and cook until whites are set but yolks are still runny, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast bread if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread mashed peas over toast, top with bacon, egg, salt, and pepper. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "481.28 kcal",
+    "carbohydrateContent": "27.6 g",
+    "cholesterolContent": "207.14 mg",
+    "fatContent": "30.83 g",
+    "fiberContent": "5.49 g",
+    "proteinContent": "23.19 g",
+    "saturatedFatContent": "11.17 g",
+    "sodiumContent": "705.44 mg",
+    "sugarContent": "7.04 g",
+    "transFatContent": "0.2 g",
+    "unsaturatedFatContent": "5.17 g"
+  }
+}

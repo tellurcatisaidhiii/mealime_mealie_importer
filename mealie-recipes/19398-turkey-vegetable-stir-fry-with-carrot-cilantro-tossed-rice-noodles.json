@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey Vegetable Stir-Fry with Carrot & Cilantro-Tossed Rice Noodles",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-vegetable-stir-fry-carrot-cilantro-tossed-rice-noodles/19398",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2232/presentation_931c9c84-e947-4571-a34e-da59cf11131c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "10 oz flat rice (pad thai) noodles",
+    "2 medium zucchini squash",
+    "2 red bell peppers",
+    "4 medium carrots",
+    "1 small bunch cilantro",
+    "1 lime",
+    "2 shallots",
+    "2 cloves garlic",
+    "4 tsp toasted sesame oil",
+    "1 ½ lb ground turkey",
+    "¼ tsp black pepper",
+    "¼ cup soy sauce",
+    "2 tbsp honey",
+    "2 tsp chili-garlic sauce",
+    "2 tsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap) and bring to a boil. Remove from heat and add rice noodles. Soak for 10 minutes or according to package directions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, and small dice zucchini; trim, seed, and small dice bell peppers. Place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and mince shallots and garlic. Add both to the bowl with the other veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add veggies, turkey, and pepper. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. (Reserve bowl for the next step.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, trim, and coarsely grate carrots; place in the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the carrot and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the turkey is done, add soy sauce, honey, and chili-garlic sauce to the skillet; stir to combine. Continue to cook until veggies are tender and sauce thickens, 3-4 minutes more; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the noodles are done, drain and rinse under cool water. Add to the bowl with the carrot and cilantro."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl, add oil, and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles and turkey vegetable stir-fry between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.79 kcal",
+    "carbohydrateContent": "84.13 g",
+    "cholesterolContent": "117.37 mg",
+    "fatContent": "21.22 g",
+    "fiberContent": "6.5 g",
+    "proteinContent": "42.51 g",
+    "saturatedFatContent": "4.68 g",
+    "sodiumContent": "292.71 mg",
+    "sugarContent": "18.55 g",
+    "transFatContent": "0.18 g",
+    "unsaturatedFatContent": "7.01 g"
+  }
+}

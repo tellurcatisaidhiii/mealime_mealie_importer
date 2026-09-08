@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thai Pineapple Fried Rice with Shrimp",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/thai-pineapple-fried-rice-shrimp/1960",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/138/presentation_863d1125-e7a6-4571-afe5-f012c5a7c295.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 cups water",
+    "1 cup basmati rice",
+    "½ tsp salt",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 red bell peppers",
+    "1 small bunch green onions (scallions)",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "1 small pineapple",
+    "2 tbsp virgin coconut oil",
+    "1 tbsp virgin coconut oil",
+    "¼ tsp crushed red pepper",
+    "2 tbsp fish sauce",
+    "½ cup cashews, roasted unsalted",
+    "4 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse rice in a stainer until water runs clear and transfer to a small saucepan. Add water and salt. Bring to a boil. Reduce heat to low, stir, and cover. Cook until liquid is absorbed, 15-18 minutes. Remove from heat and uncover to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place in a medium bowl, cover with cold water, and set aside to thaw. If using fresh shrimp, skip this step."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry bell peppers and green onions. Seed and small dice peppers. Trim and discard root ends and slice green onions diagonally into small pieces. Peel and thinly slice onion into half rings. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut skin off pineapple, core, and cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain shrimp and rinse under cold water until there are no more ice chunks. Place on paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add shrimp and cook until pink, 2-3 minutes. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to stove and add more oil. Add bell pepper and red onion and, stirring frequently, cook until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toss rice into a colander to drain off any excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic, ¾ of the green onions (save the rest for garnishing), and red pepper to skillet. Stir and cook until fragrant, 15-30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in rice and fish sauce. Cook until heated through and well combined, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in shrimp and any juices, pineapple, cashews, and soy sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place rice on a plate or in a bowl and garnish with remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "590.25 kcal",
+    "carbohydrateContent": "69.59 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "20.86 g",
+    "fiberContent": "5.34 g",
+    "proteinContent": "33.2 g",
+    "saturatedFatContent": "11.13 g",
+    "sodiumContent": "978.82 mg",
+    "sugarContent": "17.01 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.29 g"
+  }
+}

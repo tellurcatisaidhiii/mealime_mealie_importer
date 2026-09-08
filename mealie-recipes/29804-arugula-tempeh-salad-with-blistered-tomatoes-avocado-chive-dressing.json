@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Arugula-Tempeh Salad with Blistered Tomatoes, Avocado & Chive Dressing",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/arugula-tempeh-salad-blistered-tomatoes-avocado-chive-dressing/29804",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3344/presentation_a997ecb3-2c90-4d5a-9582-c0702e27e62f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (8 oz) packages tempeh",
+    "4 tsp soy sauce",
+    "4 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "1 pint grape tomatoes",
+    "1 lemon",
+    "1 small pkg chives",
+    "1 (5 oz) pkg baby arugula",
+    "2 avocados",
+    "½ tsp salt",
+    "⅓ cup mayonnaise",
+    "2 tsp extra virgin olive oil",
+    "2 tsp Dijon mustard",
+    "2 tsp pure maple syrup",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, medium dice tempeh. Place in a medium bowl, drizzle with soy sauce, and stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add tempeh and salt; cook, stirring occasionally, until golden, 5-7 minutes. Transfer tempeh to a plate and set aside. (Reserve skillet and bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the tempeh is cooking, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add tomatoes and salt; cook, stirring occasionally, until starting to brown and burst, 3-5 minutes. Remove from heat and set aside to cool, 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lemon into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces. Add half to the bowl with the lemon juice along with mayo, oil, Dijon, maple syrup, salt, and pepper; whisk to combine the dressing. (Reserve remaining chives for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula and cooled tomatoes to the bowl with the dressing. Gently toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and large dice. Season with salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls. Top with avocado, tempeh, and reserved chives. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.33 kcal",
+    "carbohydrateContent": "25.84 g",
+    "cholesterolContent": "13.7 mg",
+    "fatContent": "56.04 g",
+    "fiberContent": "8.59 g",
+    "proteinContent": "27.74 g",
+    "saturatedFatContent": "9.4 g",
+    "sodiumContent": "78.43 mg",
+    "sugarContent": "6.13 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "17.79 g"
+  }
+}

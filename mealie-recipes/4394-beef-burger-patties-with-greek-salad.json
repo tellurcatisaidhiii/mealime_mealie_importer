@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Burger Patties with Greek Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-burger-patties-greek-salad/4394",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/656/presentation_9fb15cff-b530-48de-9c33-1bde175d44c2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 pint grape tomatoes",
+    "1 English cucumber",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp red wine vinegar",
+    "½ tsp Dijon mustard",
+    "1 tsp oregano",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium red onion",
+    "1 tbsp extra virgin olive oil",
+    "1 ½ lb lean ground beef",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "2 tsp Dijon mustard",
+    "2 tsp oregano",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup Kalamata olives, pitted",
+    "oregano, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer ½ of the garlic to a medium bowl (that will hold the ground beef mixture) and transfer the other ½ to a salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the garlic in the salad bowl, add olive oil, red wine vinegar, Dijon, oregano, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice ½ of the onion and transfer to the medium bowl with the garlic, then thinly slice the other ½ crosswise and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to a nonstick skillet and preheat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the medium bowl, add the ground beef, ½ pkg of the feta (save the other ½ pkg for the salad), Dijon, oregano, salt, and pepper; mix until well combined. Form the mixture into 4 patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the patties in the skillet and cook until cooked through and golden brown, 4 to 6 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the cucumber; quarter the cucumber lengthwise, then slice crosswise into ¼-inch-thick pieces at an angle. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the grape tomatoes and add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the olives and remaining feta to the salad bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the burger patties and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Greek",
+  "keywords": [
+    "Fritters & Cakes",
+    "Pan-Fried",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "624.33 kcal",
+    "carbohydrateContent": "12.41 g",
+    "cholesterolContent": "140.81 mg",
+    "fatContent": "46.97 g",
+    "fiberContent": "2.77 g",
+    "proteinContent": "37.49 g",
+    "saturatedFatContent": "15.44 g",
+    "sodiumContent": "668.21 mg",
+    "sugarContent": "5.54 g",
+    "transFatContent": "1.78 g",
+    "unsaturatedFatContent": "2.12 g"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Cheddar Chicken Thighs with Mushrooms, Bell Peppers & Broccoli",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-cheddar-chicken-thighs-mushrooms-bell-peppers-broccoli/18504",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2167/presentation_3a791509-5127-45e1-8ae5-e0854c304974.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp onion powder",
+    "1 tsp garlic powder",
+    "1 tsp rosemary, dried",
+    "1 tsp thyme, dried",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp butter, unsalted",
+    "2 caps portobello mushrooms",
+    "2 red bell peppers",
+    "2 crowns broccoli",
+    "½ (8 oz) block cream cheese",
+    "½ (8 oz) block cheddar cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a medium bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat chicken dry with paper towels and place on a plate. Sprinkle half of the spices over both sides to coat. (Reserve remaining spice mix for the veggies.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the chicken and cook until golden brown and almost cooked through, 3-4 minutes per side. Remove to a clean plate and loosely cover with aluminum foil. (Reserve skillet with cooking juices for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove mushroom stems and carefully scrape out the gills. Medium dice and add to the bowl with the remaining spice mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat. Add more butter and swirl to coat the bottom; add veggies and remaining spice mix. Cook, stirring occasionally, until veggies soften, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut cream cheese into small pieces. Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add cream cheese to the skillet; cook, stirring frequently, until melted and combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Nestle chicken into the veggies and top with cheddar. Place skillet in the oven and bake until cheese is melted and chicken is cooked through, 7-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cheesy chicken and veggies between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This hearty meal is all the comfort you need on chilly fall day",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "655.7 kcal",
+    "carbohydrateContent": "14.38 g",
+    "cholesterolContent": "301.73 mg",
+    "fatContent": "41.11 g",
+    "fiberContent": "4.45 g",
+    "proteinContent": "57.41 g",
+    "saturatedFatContent": "21.22 g",
+    "sodiumContent": "524.91 mg",
+    "sugarContent": "6.21 g",
+    "transFatContent": "1.19 g",
+    "unsaturatedFatContent": "3.54 g"
+  }
+}

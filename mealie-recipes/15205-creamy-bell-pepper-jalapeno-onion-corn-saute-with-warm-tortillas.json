@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Bell Pepper, Jalapeño, Onion & Corn Sauté with Warm Tortillas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-bell-pepper-jalapeno-onion-corn-saute-warm-tortillas/15205",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1786/presentation_c0189ec6-5e1c-4205-8ecc-531365f60458.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 green bell peppers",
+    "2 jalapeño peppers",
+    "4 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 medium yellow onions",
+    "1 ½ cups frozen corn",
+    "½ (8 oz) block cream cheese",
+    "1 cup plain Greek yogurt",
+    "8 fl oz (1 cup) heavy whipping cream",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "8 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, trim, and seed bell peppers. Cut into ½-inch thick strips and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Slice into thin strips and add to the baking sheet with the bell pepper. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the mixed peppers with oil and season with spices; toss to coat, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, tossing halfway, until peppers are soft and begin to brown, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and thinly slice onions into half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until soft, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place corn in a colander and run under hot water (from the tap) to thaw; set aside to drain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut cream cheese into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cream cheese, yogurt, cream, and broth to the skillet with the onion; cook, stirring frequently, until the sauce is smooth, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the peppers are done, add them to the skillet along with the corn; continue to cook, stirring occasionally, until heated through, 3-4 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide creamy veggie sauté between bowls; serve with warm tortillas on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Warm, rich, and ultra creamy... we can't wait to cozy up to this meal all winter long",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.39 kcal",
+    "carbohydrateContent": "56.72 g",
+    "cholesterolContent": "113.24 mg",
+    "fatContent": "45.97 g",
+    "fiberContent": "5.59 g",
+    "proteinContent": "18.19 g",
+    "saturatedFatContent": "21.96 g",
+    "sodiumContent": "544.93 mg",
+    "sugarContent": "14 g",
+    "transFatContent": "1.83 g",
+    "unsaturatedFatContent": "3.37 g"
+  }
+}

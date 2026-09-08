@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Rotini Caesar Salad with Homemade Garlic Croutons",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/rotini-caesar-salad-homemade-garlic-croutons/10023",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1168/presentation_1c7ff49d-7dd9-4ec0-9b02-b09202f0273d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "8 oz rotini pasta",
+    "2 slices whole grain bread",
+    "4 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp Italian seasoning",
+    "¼ tsp garlic powder",
+    "1 lemon",
+    "2 heads romaine lettuce",
+    "1 pint grape tomatoes",
+    "2 oz Parmesan cheese",
+    "2 cloves garlic",
+    "4 anchovy fillets, packed in oil",
+    "½ cup mayonnaise",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Worcestershire sauce",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut bread into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bread cubes to the skillet and sprinkle with spices. Toast the bread, tossing occasionally, until croutons are golden brown, 5-6 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate Parmesan into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to bowl with the Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Mince anchovy fillets and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl and add mayonnaise, oil, Worcestershire, salt, and pepper. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear romaine leaves into bite-sized pieces and transfer to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes crosswise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pasta is done, drain and rinse under cool water. Add pasta and croutons to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.77 kcal",
+    "carbohydrateContent": "65.28 g",
+    "cholesterolContent": "31.31 mg",
+    "fatContent": "40.64 g",
+    "fiberContent": "10.37 g",
+    "proteinContent": "20.6 g",
+    "saturatedFatContent": "8.04 g",
+    "sodiumContent": "329.4 mg",
+    "sugarContent": "8.89 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "15.38 g"
+  }
+}

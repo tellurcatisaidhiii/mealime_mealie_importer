@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Tuna-Edamame \"Waldorf\" Salad with Apple, Grapes & Celery",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/tuna-edamame-waldorf-salad-apple-grapes-celery/30953",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3469/presentation_61f43455-4544-41ba-874b-e88f54ac9c52.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "1 lemon",
+    "2 sticks celery",
+    "⅔ lb red grapes",
+    "2 Granny Smith apples",
+    "½ cup plain Greek yogurt",
+    "1 tsp brown sugar",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (6 oz) cans chunk light tuna in water",
+    "2 cups edamame"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemon into a medium bowl, then add yogurt, sugar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grapes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter, core, and small dice apples. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna and flake with a fork. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in a colander and rinse under hot, running water (from the tap) to defrost. Add to the bowl and stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "recipeCuisine": "American",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "275.25 kcal",
+    "carbohydrateContent": "37.3 g",
+    "cholesterolContent": "23.13 mg",
+    "fatContent": "5.08 g",
+    "fiberContent": "7.36 g",
+    "proteinContent": "25.07 g",
+    "saturatedFatContent": "0.73 g",
+    "sodiumContent": "183.34 mg",
+    "sugarContent": "25.55 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "1.95 g"
+  }
+}

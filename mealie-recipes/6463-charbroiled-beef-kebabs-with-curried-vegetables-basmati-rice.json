@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Charbroiled Beef Kebabs with Curried Vegetables & Basmati Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/charbroiled-beef-kebabs-curried-vegetables-basmati-rice/6463",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/714/presentation_7324a099-f7bf-4b81-bb92-e54348f55cae.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ⅓ cups basmati rice",
+    "2 ⅔ cup water",
+    "½ tsp salt",
+    "2 medium zucchini squash",
+    "2 red bell peppers",
+    "2 yellow bell peppers",
+    "1 small bunch cilantro",
+    "1 ½ lb striploin (New York strip) steak",
+    "½ tsp black pepper",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil",
+    "4 tsp curry powder"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a small saucepan. Season the rice with salt, add water and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak with salt and pepper and cut into 1 inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid with the rice comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove the rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the onion, cut it into quarters and separate it into slices; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the ends of the zucchinis then cut in half lengthwise; Cut into 2 inch pieces and add to the bowl with the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut peppers into quarters, remove seeds and membranes; cut in half crosswise and add to bowl with zucchini and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, curry powder, pepper and salt to the bowl with the veggies, toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread beef, onion, squash and peppers onto skewers and place onto the broiler pan. If you don't have skewers, spread veggies and steak on the broiler pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Broil in preheated oven, turning every 3 minutes, until done, about 12 minutes. If you aren't using skewers simply toss the vegetables and beef every 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Uncover the rice and fluff with a fork; gently fold in minced cilantro, reserving 2 tbsp for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and skewers between plates and garnish with reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "689.29 kcal",
+    "carbohydrateContent": "64.61 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "28.76 g",
+    "fiberContent": "5.45 g",
+    "proteinContent": "43.77 g",
+    "saturatedFatContent": "10.6 g",
+    "sodiumContent": "101.83 mg",
+    "sugarContent": "9.54 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "1.93 g"
+  }
+}

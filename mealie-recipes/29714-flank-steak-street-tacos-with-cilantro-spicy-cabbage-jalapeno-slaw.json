@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Flank Steak Street Tacos with Cilantro & Spicy Cabbage-Jalapeño Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/flank-steak-street-tacos-cilantro-spicy-cabbage-jalapeno-slaw/29714",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3333/presentation_67f7ff52-9ab6-4637-9b9a-de0ef5502b0a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tsp soy sauce",
+    "2 tsp neutral vegetable oil",
+    "4 tsp chili powder",
+    "2 tsp cumin, ground",
+    "1 tsp salt",
+    "1 ½ lb flank steaks",
+    "1 small bunch cilantro",
+    "2 limes",
+    "2 jalapeño peppers",
+    "1 medium head napa cabbage",
+    "4 tsp neutral vegetable oil",
+    "½ tsp salt",
+    "1 medium red onion",
+    "12 small corn tortillas",
+    "4 tsp hot sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place soy sauce, oil, and spices in a medium bowl. Stir to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat steak dry with paper towels and place on a cutting board. Slice crosswise into thin strips, then cut each strip into bite-sized pieces. Add to the bowl with the marinade, stir to coat, and set aside for 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves. Place half in another medium bowl. (Reserve remaining cilantro for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice limes into the bowl with the cilantro. Add oil and salt, then whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon to reduce spice level. Slice crosswise into thin half-moons and add to the bowl with the dressing. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard root end of cabbage; halve lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl and toss to combine the slaw; set aside"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done marinating, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add steak and cook, undisturbed, until browned, 2-3 minutes. Turn and continue to cook until desired doneness, 1-2 minutes more. Transfer to a plate and set aside to rest, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and mince onion. Set aside for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas and slaw between plates. Top tortillas with steak, hot sauce, onion, and reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "704.37 kcal",
+    "carbohydrateContent": "46.72 g",
+    "cholesterolContent": "154.79 mg",
+    "fatContent": "34.2 g",
+    "fiberContent": "9.48 g",
+    "proteinContent": "58.07 g",
+    "saturatedFatContent": "10.01 g",
+    "sodiumContent": "828.01 mg",
+    "sugarContent": "5.9 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "5.29 g"
+  }
+}

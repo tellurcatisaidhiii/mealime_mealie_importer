@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Tacos with Pico de Gallo & Guacamole",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-tacos-pico-de-gallo-guacamole/2998",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/418/presentation_b2d161bd-c470-4638-b4d4-b15c5202eb45.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "4 pork chops, boneless",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "1 tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "16 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the tomatoes and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the seeds and white membranes. Finely dice the peppers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Add half of the cilantro to the bowl with the tomatoes and pepper and transfer the rest to a small bowl (for the guacamole)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; add to the medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add half to the medium bowl and the other half to the small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist to open, then remove the pit with a knife or spoon; scoop out and large dice the flesh. Add to the small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the limes and divide between the two bowls."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the pork chops crosswise into thin strips and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the pork with chili powder, salt, and pepper; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the pork strips in the skillet; cook until browned and cooked through, 2 to 3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and mix to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the guacamole with salt and pepper; mash with a fork until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in a damp towel and microwave until heated through, 30 to 60 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread the guacamole in the middle of the tortillas, add the pork strips, and top with the pico de gallo. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Mexican",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "749.89 kcal",
+    "carbohydrateContent": "64.75 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "40.36 g",
+    "fiberContent": "16.54 g",
+    "proteinContent": "40.72 g",
+    "saturatedFatContent": "12.03 g",
+    "sodiumContent": "189.01 mg",
+    "sugarContent": "7.36 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "6.49 g"
+  }
+}

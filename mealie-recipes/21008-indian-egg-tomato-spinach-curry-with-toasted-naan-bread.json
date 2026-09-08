@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Indian Egg, Tomato & Spinach Curry with Toasted Naan Bread",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/indian-egg-tomato-spinach-curry-toasted-naan-bread/21008",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2402/presentation_8a160cd1-aa98-422a-b6f3-12d16523ad22.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 tsp extra virgin olive oil",
+    "1 (24 oz) jar marinara sauce",
+    "1 cup water",
+    "4 tsp garam masala",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "1 tsp brown sugar",
+    "8 hard-cooked eggs, peeled",
+    "1 (5 oz) pkg baby spinach",
+    "1 small bunch cilantro",
+    "4 flatbreads or naan"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add onion and cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add marinara, water, spices, and sugar to the pot. Stir to combine the curry and bring to a simmer. Once simmering, reduce heat to low and cook, stirring occasionally, until slightly thickened, 6-8 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve eggs and place in a small bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry spinach (skip this step if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the curry has thickened, add spinach and cilantro to the pot in handfuls, waiting for the spinach to wilt slightly before adding the next handful."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add eggs to the curry, gently stir to combine, and continue to cook until warmed through, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast naan if desired, then cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide curry between bowls and serve with naan on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    }
+  ],
+  "description": "This comforting curry is quick and easy to make but stays true to those beloved rustic Indian flavors we know and love",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.62 kcal",
+    "carbohydrateContent": "75.36 g",
+    "cholesterolContent": "354.28 mg",
+    "fatContent": "31.39 g",
+    "fiberContent": "6.97 g",
+    "proteinContent": "26.1 g",
+    "saturatedFatContent": "12.34 g",
+    "sodiumContent": "1285.35 mg",
+    "sugarContent": "6 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "3.6 g"
+  }
+}

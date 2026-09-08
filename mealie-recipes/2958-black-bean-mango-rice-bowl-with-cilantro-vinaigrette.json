@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean & Mango Rice Bowl with Cilantro Vinaigrette",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-mango-rice-bowl-cilantro-vinaigrette/2958",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/395/presentation_a6416358-a5e6-4da8-99be-0e30232b08b6.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 cup basmati rice",
+    "2 cups water",
+    "½ tsp salt",
+    "2 red bell peppers",
+    "2 jalapeño peppers",
+    "2 mangoes",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 cloves garlic",
+    "2 (15 oz) cans black beans",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp cumin",
+    "¼ tsp black pepper",
+    "3 tbsp extra virgin olive oil",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low, stir, and cover. Cook until the liquid is absorbed, 15 to 18 minutes. Remove from the heat and let the rice stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Seed and small dice the bell peppers; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the jalapeños and remove the seeds; mince and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the black beans."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the peppers and garlic; cook until the bell pepper is softened, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the black beans and season with cumin, salt, and pepper. Cook, stirring occasionally, until warmed through, 2 to 3 minutes. Once done, turn off the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the mangoes and slice the flesh away from the pit, starting with the flat sides; medium dice the flesh and transfer to a bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves. Stir ½ of the cilantro into the beans (save the rest for the dressing)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining cilantro, olive oil, salt, and pepper to the lime juice; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the rice between bowls, then add the black bean and pepper mixture, mango, and drizzle with the cilantro-lime dressing. Mix together and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "634.81 kcal",
+    "carbohydrateContent": "103.28 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "19.07 g",
+    "fiberContent": "19.08 g",
+    "proteinContent": "16.68 g",
+    "saturatedFatContent": "2.74 g",
+    "sodiumContent": "515.24 mg",
+    "sugarContent": "26.84 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.69 g"
+  }
+}

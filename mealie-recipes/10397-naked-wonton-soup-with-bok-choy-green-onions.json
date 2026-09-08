@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Naked Wonton Soup with Bok Choy & Green Onions",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/naked-wonton-soup-bok-choy-green-onions/10397",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1200/presentation_ec6d060e-9a5a-4225-9746-5dc1c46b840b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 small bunch green onions (scallions)",
+    "8 baby bok choy",
+    "56 fl oz (7 cups) chicken or vegetable broth",
+    "4 tsp toasted sesame oil",
+    "2 tbsp soy sauce",
+    "2 tsp chili-garlic sauce",
+    "4 cloves garlic",
+    "1 ½ lb lean ground pork",
+    "2 eggs",
+    "2 tsp soy sauce",
+    "½ tsp Worcestershire sauce",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour broth, oil, and sauces into a large pot and heat over medium-high."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and mince or grate ginger. Add half of each to the pot and transfer the rest to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard the stems and mince the leaves. Transfer half to the medium bowl and set the other half aside in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and finely chop green onions. Add half to the medium bowl and half to the small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add pork, eggs, sauces, and pepper to the medium bowl and mix with your hands until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a tablespoon measure, form the pork mixture into rounded meatballs and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the broth begins to boil, turn down to a simmer. Carefully add the meatballs (a few at a time, to avoid splashing) to the pot. Simmer until pork is cooked through, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim bok choy and slice in half lengthwise. Add to the soup along with the remaining cilantro and green onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return soup to a simmer and cook until bok choy is tender, 4-5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Chinese",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.6 kcal",
+    "carbohydrateContent": "17.18 g",
+    "cholesterolContent": "197.51 mg",
+    "fatContent": "37.28 g",
+    "fiberContent": "3.97 g",
+    "proteinContent": "47.74 g",
+    "saturatedFatContent": "10.61 g",
+    "sodiumContent": "446.9 mg",
+    "sugarContent": "4.59 g",
+    "transFatContent": "0.31 g",
+    "unsaturatedFatContent": "6.68 g"
+  }
+}

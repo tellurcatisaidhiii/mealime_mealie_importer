@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Chicken Tortilla Burger with Special Sauce & Side Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-chicken-tortilla-burger-special-sauce-side-salad/29660",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3331/presentation_b9196b21-7ce9-4019-b244-c2ca6122e1c5.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 lb ground chicken",
+    "½ cup panko bread crumbs",
+    "2 tsp Worcestershire sauce",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "2 tsp extra virgin olive oil",
+    "4 tomatoes",
+    "2 heads butter (Boston) lettuce",
+    "1 English cucumber",
+    "4 tsp extra virgin olive oil",
+    "2 tsp apple cider vinegar",
+    "1 tsp Dijon mustard",
+    "1 tsp honey",
+    "½ tsp Italian seasoning",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp mayonnaise",
+    "4 tsp ketchup",
+    "2 tsp Dijon mustard",
+    "⅛ tsp cayenne pepper",
+    "8 small flour tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken, bread crumbs, Worcestershire, salt, and pepper in a medium bowl; mix with your hands until well combined. Divide the chicken mixture into 4 portions and form into ½-inch thick patties; place on a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats, up thinly slice cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, undisturbed, until golden underneath, 3-4 minutes; flip patties, top with cheese, and cook an additional 3-4 minutes, until cooked through. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place oil, vinegar, Dijon, honey, and spices in a clean medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice two tomatoes crosswise into thin rounds; medium dice remaining tomatoes. Place slices on another plate and add diced tomato to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate lettuce into leaves. Set aside a few leaves per burger and chop (or tear) remaining leaves into bite-sized pieces. Add whole leaves to the plate and chopped lettuce to the bowl. Set the plate aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl and toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo, ketchup, Dijon, and cayenne in a small bowl. Whisk to combine the special sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To assemble the burgers, place half of the tortillas on a flat surface, then top with cheesy burger patties, lettuce leaves, tomato slices, and special sauce. Close with the remaining tortillas and cut in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken burgers and salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.32 kcal",
+    "carbohydrateContent": "48.05 g",
+    "cholesterolContent": "154.85 mg",
+    "fatContent": "39.41 g",
+    "fiberContent": "5.18 g",
+    "proteinContent": "41.75 g",
+    "saturatedFatContent": "11.99 g",
+    "sodiumContent": "809.83 mg",
+    "sugarContent": "11.29 g",
+    "transFatContent": "1.16 g",
+    "unsaturatedFatContent": "7.94 g"
+  }
+}

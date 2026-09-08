@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Garlic Shrimp Skewers with \"Piña Colada\" Coleslaw & Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-garlic-shrimp-skewers-pina-colada-coleslaw-rice/19386",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2231/presentation_fffc26a4-8c20-4838-ac36-8c92b69ee918.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "¼ tsp salt",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 lemon",
+    "1 small pineapple",
+    "1 small head red cabbage",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "⅔ cup plain Greek yogurt",
+    "¼ cup shredded unsweetened coconut",
+    "¼ cup mayonnaise",
+    "2 tbsp apple cider vinegar",
+    "4 tsp Dijon mustard",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl with the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into the bowl, then add oil, salt, and pepper; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry. Add to the bowl with the marinade, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, coconut, mayo, vinegar, Dijon, and salt in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut off skin from pineapple; quarter, core, and small dice. Add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve cabbage lengthwise, cut out the core, and slice crosswise into thin (shred-like) strips. Add to the bowl, stir to combine the slaw, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, thread shrimp onto skewers. Alternatively, you can cook the shrimp directly on the pan without using skewers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, working in batches if necessary, add skewers; grill, turning occasionally, until shrimp are cooked through, about 5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice and slaw between plates; top with shrimp skewers and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "The tropical feels in this one are real! Coconut and pineapple give this coleslaw a bright and nutty twist we cannot get enough of",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "632.66 kcal",
+    "carbohydrateContent": "70.57 g",
+    "cholesterolContent": "225.5 mg",
+    "fatContent": "24.56 g",
+    "fiberContent": "6.9 g",
+    "proteinContent": "34.72 g",
+    "saturatedFatContent": "6.41 g",
+    "sodiumContent": "1062.49 mg",
+    "sugarContent": "19.39 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "8.03 g"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken & Sweet Potato Curry with Coconut Milk & Spinach",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-sweet-potato-curry-coconut-milk-spinach/3600",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/487/presentation_3298817f-ee2d-470f-a619-97739199920a.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch cilantro",
+    "1 (5 oz) pkg baby spinach",
+    "1 medium yellow onion",
+    "2 lb chicken thighs, boneless skinless",
+    "1 tbsp virgin coconut oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 cloves garlic",
+    "2 tbsp curry powder",
+    "2 tsp turmeric",
+    "1 (13.5 fl oz) can coconut milk",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and cut the sweet potatoes into ¾-inch cubes; transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces) and transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the sauté pan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pan heats up, pat the chicken thighs dry with paper towels and place on the cutting board. Cut the chicken into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pan is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and chicken to the pan and season with salt and pepper; cook, tossing occasionally, until the onion is softened and the chicken is browned, 5 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the cutting board and knife."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the bowl with the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ginger, garlic, curry powder, and turmeric to the pan; stir until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the sweet potatoes and coconut milk to the pan; season with salt and pepper. Bring the mixture to a boil, then reduce heat to a simmer, cover the pan, and cook until the sweet potatoes are tender, 12 to 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Stir about ¾ of the cilantro into the curry and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the sweet potatoes are tender, add the spinach to the curry and stir until wilted, then remove the curry from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spoon the curry into a bowl and sprinkle with the remaining cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Soups, Stews & Chilis",
+    "Curries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.61 kcal",
+    "carbohydrateContent": "49.42 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "33.43 g",
+    "fiberContent": "9.48 g",
+    "proteinContent": "51.44 g",
+    "saturatedFatContent": "23.15 g",
+    "sodiumContent": "363.12 mg",
+    "sugarContent": "13.11 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "2.62 g"
+  }
+}

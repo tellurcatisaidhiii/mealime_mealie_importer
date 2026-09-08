@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Tacos with Pico de Gallo & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-tacos-pico-de-gallo-feta/3771",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/511/presentation_e284ab82-bc7a-4a21-9b5a-130363e97cc2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 pints grape tomatoes",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 (15 oz) cans black beans",
+    "1 medium red onion",
+    "1 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "16 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the grape tomatoes and transfer to a medium bowl (that will hold the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, trim off and discard the ends of the onion and remove the outer layer; small dice the onion (cut into ¼-inch pieces). Add ½ of the onion to the salsa bowl and leave the rest on the cutting board."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the remaining onion to the skillet; cook, stirring frequently, until softened, 3 to 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the onion cooks, juice the limes and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the black beans to the skillet and season with chili powder, salt, and pepper; cook until the mixture is heated through, 3 to 4 minutes. Once done, remove the skillet from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the feta in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the black beans between the tortillas, then top with the salsa and feta. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "547.26 kcal",
+    "carbohydrateContent": "89.67 g",
+    "cholesterolContent": "25.14 mg",
+    "fatContent": "13.61 g",
+    "fiberContent": "23.18 g",
+    "proteinContent": "22.46 g",
+    "saturatedFatContent": "7.83 g",
+    "sodiumContent": "817.89 mg",
+    "sugarContent": "8.3 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "2.48 g"
+  }
+}

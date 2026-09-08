@@ -1,0 +1,178 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemon-Curry Lentil Salad with Crunchy Cauliflower, Cucumber & Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemon-curry-lentil-salad-crunchy-cauliflower-cucumber-arugula/12131",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1401/presentation_ad511038-a701-446d-be5f-ed36e4a6baed.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ⅓ cups brown lentils, dried",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 tsp cumin, ground",
+    "1 tsp salt",
+    "1 medium head cauliflower",
+    "2 lemons",
+    "1 small bunch green onions (scallions)",
+    "4 sticks celery",
+    "1 English cucumber",
+    "1 small bunch cilantro",
+    "2 (5 oz) pkgs baby arugula",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp turmeric, ground",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "¼ cup extra virgin olive oil",
+    "½ tsp curry powder",
+    "½ tsp black pepper",
+    "½ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer, rinse lentils under cold water; drain and transfer to a medium saucepan. Add broth, cumin, and salt, then bring to a boil over high heat. Reduce heat to a simmer, cover, and cook until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove leaves and thick stems from the cauliflower, then cut into bite-sized pieces. Transfer to a large baking sheet pan, drizzle with oil, and season with spices. Toss to combine, then spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cauliflower in the oven (it doesn't have to be fully heated) and roast, tossing halfway through, until fork-tender and golden, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the cauliflower is roasting, peel and mince garlic; place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest and juice lemons into the bowl with the garlic. Add oil and spices; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and celery; cut both crosswise into ¼-inch pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cauliflower is done, remove from the oven and set aside to cool, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lentils are done, drain in a colander, rinse with cold water, and add to the bowl with the dressing and veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add roasted cauliflower to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide arugula and lentil salad between plates. Top with pine nuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Step into fall with this hearty salad. Finished with a warmly spiced dressing for when its not so warm outside.",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "637.52 kcal",
+    "carbohydrateContent": "65.2 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "33.39 g",
+    "fiberContent": "14.7 g",
+    "proteinContent": "29.74 g",
+    "saturatedFatContent": "4.24 g",
+    "sodiumContent": "192.08 mg",
+    "sugarContent": "9.7 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "8.72 g"
+  }
+}

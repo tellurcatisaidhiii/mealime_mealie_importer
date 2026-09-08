@@ -1,0 +1,125 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy White Bean \"Alfredo\" Soup with Bacon, Mushrooms, Kale & Parsley",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-white-bean-alfredo-soup-bacon-mushrooms-kale-parsley/23069",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2589/presentation_efd3e68b-dc3c-46e4-893b-085c04e37612.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "2 (8 oz) pkg sliced white mushrooms",
+    "32 fl oz (4 cups) chicken or vegetable broth",
+    "1 (16 oz) jar Alfredo sauce",
+    "2 tsp Italian seasoning",
+    "1 tsp garlic powder",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "1 (10 oz) bag kale, cut and ready to use",
+    "1 small bunch Italian (flat-leaf) parsley"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, small dice bacon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until golden, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the bacon is done, add mushrooms to the pot. Cook, stirring occasionally, until softened, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add beans, broth, Alfredo sauce, and spices to the pot. Stir to combine the soup and bring to a boil over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, add kale to the pot in handfuls, waiting for the kale to wilt slightly before adding the next handful. Reduce heat to low and continue to cook until beans and kale are tender, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is done, remove from heat, add parsley, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Homemade comfort in a bowl",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "679.69 kcal",
+    "carbohydrateContent": "46.46 g",
+    "cholesterolContent": "89.17 mg",
+    "fatContent": "43.47 g",
+    "fiberContent": "10.52 g",
+    "proteinContent": "32.02 g",
+    "saturatedFatContent": "19.03 g",
+    "sodiumContent": "1401.66 mg",
+    "sugarContent": "9.51 g",
+    "transFatContent": "0.12 g",
+    "unsaturatedFatContent": "5.13 g"
+  }
+}

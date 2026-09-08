@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Seared Strip Steak with Cajun Corn, Tomato & Roasted Red Pepper Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/seared-strip-steak-cajun-corn-tomato-roasted-red-pepper-saute/26519",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3006/presentation_81d86186-6253-477d-a038-5995c855c9ce.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 pints grape tomatoes",
+    "1 (12 oz) jar roasted red bell peppers",
+    "4 tsp extra virgin olive oil",
+    "3 cups frozen corn",
+    "4 tsp Cajun seasoning",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "¼ cup French vinaigrette"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a clean plate and set aside to rest. (Reserve skillet for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and halve tomatoes lengthwise. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop roasted peppers. Add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wipe the skillet clean with paper towels and return to medium heat; add more oil and swirl to coat the bottom. Add tomatoes, peppers, corn, and spices; cook, stirring frequently, until veggies are tender and corn is warmed through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the corn sauté is done, remove skillet from heat, add vinaigrette, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and corn sauté between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Cajun",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "605.68 kcal",
+    "carbohydrateContent": "29.69 g",
+    "cholesterolContent": "103.76 mg",
+    "fatContent": "37.76 g",
+    "fiberContent": "3.93 g",
+    "proteinContent": "40.3 g",
+    "saturatedFatContent": "11.29 g",
+    "sodiumContent": "1321.54 mg",
+    "sugarContent": "9.1 g",
+    "transFatContent": "1.36 g",
+    "unsaturatedFatContent": "2.36 g"
+  }
+}

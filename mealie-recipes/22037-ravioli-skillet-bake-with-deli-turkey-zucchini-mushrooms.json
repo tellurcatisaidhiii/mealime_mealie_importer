@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ravioli Skillet Bake with Deli Turkey, Zucchini & Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ravioli-skillet-bake-deli-turkey-zucchini-mushrooms/22037",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2504/presentation_688b8af4-73a5-420a-a2a7-781d403031be.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "18 oz cheese ravioli, fresh or frozen",
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "2 (8 oz) pkgs sliced white mushrooms",
+    "1 tsp Italian seasoning",
+    "½ tsp salt",
+    "2 medium zucchini squash",
+    "16 oz oven roasted turkey breast, sliced",
+    "1 small pkg fresh basil",
+    "1 (24 oz) jar marinara sauce",
+    "1 cup shredded cheese, Italian blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and ravioli, and stir for a few seconds. Cook, stirring occasionally, until just tender, about 5 minutes (or cook according to package instructions). Drain and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel, halve, and small dice onion. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, mushrooms, Italian seasoning, and salt. Cook, stirring occasionally, until starting to soften, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and medium dice zucchini."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are soft, add zucchini to the skillet. Continue to cook, stirring occasionally, until veggies are tender, 2-3 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the zucchini is cooking, roughly chop turkey into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, add the turkey, half of the basil, and marinara sauce to the skillet. Stir to combine and continue to cook until warmed through, 1-2 minutes more. (Reserve remaining basil for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ravioli to the skillet, stir to combine, and sprinkle with cheese. Place in the oven and broil until cheese is melted and bubbly, 4-5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide ravioli bake between plates or bowls and sprinkle with reserved basil. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Get cozy with this cheesy baked pasta (we recommend making enough for seconds)",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "600.38 kcal",
+    "carbohydrateContent": "56.56 g",
+    "cholesterolContent": "188.45 mg",
+    "fatContent": "25.31 g",
+    "fiberContent": "6.81 g",
+    "proteinContent": "40.46 g",
+    "saturatedFatContent": "9.29 g",
+    "sodiumContent": "2763.37 mg",
+    "sugarContent": "7.88 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "3.79 g"
+  }
+}

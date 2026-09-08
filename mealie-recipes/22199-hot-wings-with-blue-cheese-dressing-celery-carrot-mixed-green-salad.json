@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hot Wings with Blue Cheese Dressing & Celery-Carrot Mixed Green Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/hot-wings-blue-cheese-dressing-celery-carrot-mixed-green-salad/22199",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2521/presentation_15694f41-44c5-4d55-9bb2-2b7fbb7de19d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 tsp extra virgin olive oil",
+    "2 lb chicken wings, split with tips removed",
+    "2 tbsp cornstarch",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 sticks celery",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "1 (10 oz) bag shredded carrots",
+    "¼ cup blue cheese dressing",
+    "⅓ cup hot sauce",
+    "½ cup blue cheese dressing"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 500°F. Coat a large baking sheet pan with a thin layer of oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat chicken wings dry with paper towels and place in a large bowl. Sprinkle with cornstarch, salt, and pepper, then toss to coat. Transfer to the baking sheet and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake, turning once, until wings are cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "About 5 minutes before the wings are done, wash, dry, trim, and thinly slice celery. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mixed greens (skip if they came pre-washed). Add to the bowl with the celery along with carrots and dressing. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place hot sauce and oil in a clean large bowl. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the wings are done, remove from the oven and add to the bowl with the sauce. Toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide hot wings and salad between plates. Serve with additional dressing on the side for dipping. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Classic hot wings with blue cheesed dressing from the comfort of your home! With a salad for good measure",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Wings & Tenders"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "628.14 kcal",
+    "carbohydrateContent": "15.47 g",
+    "cholesterolContent": "170.58 mg",
+    "fatContent": "51.28 g",
+    "fiberContent": "3.65 g",
+    "proteinContent": "26.87 g",
+    "saturatedFatContent": "10.8 g",
+    "sodiumContent": "1102.47 mg",
+    "sugarContent": "6.09 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "17.7 g"
+  }
+}

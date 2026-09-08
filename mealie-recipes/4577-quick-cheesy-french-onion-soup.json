@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Quick & Cheesy French Onion Soup",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/quick-cheesy-french-onion-soup/4577",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/675/presentation_346cb5cd-0002-4dee-8767-5aae674c7558.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "3 medium yellow onions",
+    "½ cup butter, unsalted",
+    "¼ tsp salt",
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 cup water",
+    "2 tbsp soy sauce",
+    "4 tsp Worcestershire sauce",
+    "½ tsp black pepper",
+    "¼ tsp thyme",
+    "8 slices whole grain bread",
+    "1 (8 oz) block mozzarella cheese",
+    "2 oz Parmesan cheese",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and very thinly slice onions, using a mandoline slicer if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pot is warm, melt butter until foamy. Add onions to the pot and season with salt to help them release their moisture. Cook until tender, stirring occasionally, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, water, soy sauce, Worcestershire, pepper, and thyme; bring to a boil. Reduce heat to low, cover and simmer, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While soup is simmering, slice bread (if required) and grate cheese; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide soup into oven-safe bowls or ramekins, place bowls on a baking sheet pan. Top with bread slices and cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place under broiler until cheese is golden brown, about 1 minute. Watch it carefully as it can burn easily."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the soup is brown and bubbly, carefully remove from oven using oven mitts and place bowls on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "696.5 kcal",
+    "carbohydrateContent": "43.04 g",
+    "cholesterolContent": "116.36 mg",
+    "fatContent": "44.32 g",
+    "fiberContent": "5.41 g",
+    "proteinContent": "35.02 g",
+    "saturatedFatContent": "25.75 g",
+    "sodiumContent": "823.33 mg",
+    "sugarContent": "8.1 g",
+    "transFatContent": "1.42 g",
+    "unsaturatedFatContent": "2.92 g"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chinese Chicken Salad with Napa Cabbage, Carrots & Tortilla Strips",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chinese-chicken-salad-napa-cabbage-carrots-tortilla-strips/1158",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/166/presentation_30d96f0f-4a2c-4c0a-850c-52f9e3448690.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "2 large flour tortillas",
+    "2 tsp extra virgin olive oil",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 lb chicken breasts, boneless skinless",
+    "about 2 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "2 (1 inch) pieces ginger",
+    "4 tbsp extra virgin olive oil",
+    "4 tbsp rice vinegar",
+    "2 tbsp soy sauce",
+    "1 tbsp toasted sesame oil",
+    "1 tbsp honey",
+    "¼ tsp crushed red pepper",
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "1 small bunch cilantro",
+    "2 (1 inch) pieces ginger root"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 350°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tortillas into thin strips and transfer to a sheet pan. Drizzle with oil, season with salt and pepper, and toss to coat. Arrange in a single layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place in the oven and bake until golden and crispy, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until golden brown and cooked through, 2-3 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and ginger. In a large bowl, prepare dressing by whisking together garlic, ginger, oil, vinegar, soy sauce, sesame oil, honey, and crushed red pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cabbage, carrots, and cilantro. Thinly slice cabbage into shreds. Trim ends, peel, and coarsely grate carrots. Shave cilantro leaves off the stems; discard the stems and mince the leaves. Add everything to bowl with dressing and toss."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice chicken into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place salad on a plate and top with tortilla chips and chicken. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "540.7 kcal",
+    "carbohydrateContent": "32.38 g",
+    "cholesterolContent": "82.78 mg",
+    "fatContent": "32.09 g",
+    "fiberContent": "4.89 g",
+    "proteinContent": "32.16 g",
+    "saturatedFatContent": "9.94 g",
+    "sodiumContent": "314.98 mg",
+    "sugarContent": "10.48 g",
+    "transFatContent": "0.41 g",
+    "unsaturatedFatContent": "4.41 g"
+  }
+}

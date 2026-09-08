@@ -1,0 +1,126 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Pork Tacos with Kiwi, Cucumber & Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-pork-tacos-kiwi-cucumber-avocado-salsa/15735",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1865/presentation_4ba587bb-f850-4712-bba9-d492cfaf7dbd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 kiwifruit",
+    "1 avocado",
+    "1 English cucumber",
+    "1 lime",
+    "1 jalapeño pepper",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper",
+    "2 tsp extra virgin olive oil",
+    "1 ½ lb lean ground pork",
+    "4 tsp chili powder",
+    "¼ tsp black pepper",
+    "12 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, peel, and small dice kiwis; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve, pit, and scoop out the avocado flesh with a spoon; small dice and add to the bowl with the kiwi."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumber; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the bowl, then season with salt and crushed red pepper. Stir to combine the salsa and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, quarter jalapeño pepper lengthwise; seed and remove ribs with a spoon. Finely dice. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add jalapeño, pork, and spices; cook, breaking apart with a spoon, until browned and crumbly, 4-5 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, warm tortillas in another skillet, oven, or microwave (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide tortillas between plates and fill with spicy pork. Top with salsa and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "description": "Do we even need to taco-bout it?",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "693.84 kcal",
+    "carbohydrateContent": "52.68 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "39.79 g",
+    "fiberContent": "11.98 g",
+    "proteinContent": "37.46 g",
+    "saturatedFatContent": "10.22 g",
+    "sodiumContent": "156.21 mg",
+    "sugarContent": "8.96 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "6.12 g"
+  }
+}

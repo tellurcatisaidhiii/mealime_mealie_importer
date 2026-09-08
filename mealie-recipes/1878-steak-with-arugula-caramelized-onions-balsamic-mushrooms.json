@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak with Arugula, Caramelized Onions & Balsamic Mushrooms",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-arugula-caramelized-onions-balsamic-mushrooms/1878",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/91/presentation_3c184f5d-48b4-4199-af66-35e9885b3257.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "1 lb cremini mushrooms",
+    "1 ½ lb ribeye steak",
+    "about ¼ tsp salt",
+    "about ¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 (5 oz) pkg baby arugula",
+    "4 tbsp balsamic vinegar"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice onion into half rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add onions and, stirring frequently, cook until softened and starting to brown, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season steak generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Place steak in the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mushrooms to pan with onion. Season with salt and pepper. Stirring occasionally, cook until tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vinegar to onion and mushrooms. Scrape up browned bits from the bottom of the pan and stir until liquid thickens, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of arugula on a plate, add onion and mushrooms, and top with steak slices. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads",
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "610.23 kcal",
+    "carbohydrateContent": "11.68 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "48.08 g",
+    "fiberContent": "1.79 g",
+    "proteinContent": "35.44 g",
+    "saturatedFatContent": "21.85 g",
+    "sodiumContent": "106.89 mg",
+    "sugarContent": "6.26 g",
+    "transFatContent": "2.13 g",
+    "unsaturatedFatContent": "2.6 g"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Soba Noodle Bowl with Rainbow Veggies",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-soba-noodle-bowl-rainbow-veggies/6584",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/720/presentation_c2001d1a-e3e7-490c-8c51-52b5a8c2d64e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 English cucumber",
+    "2 medium carrots",
+    "½ small head red cabbage",
+    "1 small bunch green onions (scallions)",
+    "2 (1 inch) pieces ginger root",
+    "1 red bell pepper",
+    "¼ cup natural peanut butter",
+    "2 tbsp honey",
+    "2 tbsp water",
+    "4 tsp tamari soy sauce",
+    "4 tsp rice vinegar",
+    "1 tsp chili-garlic sauce",
+    "1 tsp toasted sesame oil",
+    "10 oz soba (buckwheat) noodles",
+    "1 tsp salt",
+    "1 cup cashews, roasted unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and grate or mince the ginger; transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add peanut butter, honey, water, tamari, vinegar, chili-garlic sauce, and sesame oil to the bowl with the ginger. Whisk until smooth, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once water is boiling, add salt and noodles and stir for a few seconds. Cook according to package directions, 3 to 4 minutes. When cooked, drain and rinse well under cold water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ⅛-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell pepper lengthwise into quarters; remove and discard the seeds and white membrane. Julienne the pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and discard the ends of the cucumber; halve the cucumber lengthwise and then slice into ⅛-inch thick planks. Then, cut the planks ¼-inch wide julienne sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim the stem ends of the carrots and peel; julienne or coarsely grate the carrots."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop the cashews."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add noodles, cashews, and veggies to the bowl with the dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide noodles between plates, serve cold. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls",
+    "Main-Course Salads",
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.03 kcal",
+    "carbohydrateContent": "92.2 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "26.09 g",
+    "fiberContent": "7.01 g",
+    "proteinContent": "22.35 g",
+    "saturatedFatContent": "4.6 g",
+    "sodiumContent": "616.48 mg",
+    "sugarContent": "18.82 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "6.05 g"
+  }
+}

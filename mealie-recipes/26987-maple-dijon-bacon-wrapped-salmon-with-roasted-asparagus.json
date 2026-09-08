@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple Dijon Bacon-Wrapped Salmon with Roasted Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-dijon-bacon-wrapped-salmon-roasted-asparagus/26987",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3043/presentation_d1cddf4e-65ad-40d9-8296-c48f261139cb.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp pure maple syrup",
+    "2 tbsp Dijon mustard",
+    "1 ½ lb salmon fillet",
+    "8 slices bacon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F. Line a large baking sheet pan with aluminum foil (for easier cleanup)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry asparagus. Snap (or cut) off woody ends and arrange on one half of the prepared baking sheet. Drizzle with oil, then season with salt and pepper; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place maple syrup and Dijon in a small bowl; whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using salmon with skin, place the fillet, skin-side down, on the cutting board. Holding the tail end firmly, use a knife to cut between the flesh and skin; continue to cut through the length of the fillet (take care not to cut through the skin). Discard the skin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut salmon into portions. Spread half of the sauce over the salmon, then wrap with bacon. Spread remaining sauce over the bacon, then arrange, seam-side down, on the other side of the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until salmon is cooked through and asparagus is tender, 10-12 minutes. Remove from oven and transfer asparagus to a plate; cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Change the oven to broil on high and position rack in the upper third of the oven. Return salmon to the oven and broil until bacon is crispy, 2-3 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salmon and asparagus between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "560.48 kcal",
+    "carbohydrateContent": "12.66 g",
+    "cholesterolContent": "113.5 mg",
+    "fatContent": "35.22 g",
+    "fiberContent": "2.81 g",
+    "proteinContent": "46.84 g",
+    "saturatedFatContent": "9.99 g",
+    "sodiumContent": "453.09 mg",
+    "sugarContent": "9.09 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "7.41 g"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Creamy Corn Pasta Salad with Cucumber, Basil, Chives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/creamy-corn-pasta-salad-cucumber-basil-chives-feta/11168",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1296/presentation_28046f58-6c87-41bd-bb5e-50a708765c92.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz rotini pasta",
+    "1 lemon",
+    "2 English cucumbers",
+    "2 small pkgs fresh basil",
+    "2 small pkgs chives",
+    "⅓ cup mayonnaise",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "4 cups frozen corn"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayo, feta, salt, and pepper to the bowl; stir to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice cucumbers; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add corn to the pot with the pasta during the last 3 minutes of cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta and corn are done, drain and rinse under cold water; add to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between bowls and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "643.26 kcal",
+    "carbohydrateContent": "90.14 g",
+    "cholesterolContent": "38.85 mg",
+    "fatContent": "25.51 g",
+    "fiberContent": "7.51 g",
+    "proteinContent": "19.54 g",
+    "saturatedFatContent": "7.39 g",
+    "sodiumContent": "319.24 mg",
+    "sugarContent": "9.95 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "10.85 g"
+  }
+}

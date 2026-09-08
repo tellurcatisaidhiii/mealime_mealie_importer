@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Beef & Hash Brown Patties with Ranch Mixed Green Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-beef-hash-brown-patties-ranch-mixed-green-salad/29258",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3298/presentation_0301aab9-cf6f-4a9d-803a-aa5f9c40e58f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 cups frozen shredded hash brown potatoes",
+    "1 ½ lb lean ground beef",
+    "1 cup shredded cheese, Mexican blend",
+    "2 eggs",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "¼ cup ranch dressing",
+    "¼ cup ketchup"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place hash browns in a colander; rinse under hot water (from the tap) to thaw. Using your hands, squeeze as much water from the hash browns as you can."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place hash browns in a medium bowl along with beef, cheese, eggs, salt, and pepper. Mix with your hands to combine, then form into 12 equal-sized patties and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, add patties and cook, undisturbed, until golden underneath, about 5 minutes; flip patties and cook an additional 5-6 minutes, until cooked through. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and halve grape tomatoes. Place in a clean medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the mixed greens (skip this step if they came pre-washed). Add to the bowl with the tomatoes, along with dressing, and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and patties between plates. Drizzle patties with ketchup and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "702.92 kcal",
+    "carbohydrateContent": "28.35 g",
+    "cholesterolContent": "227.85 mg",
+    "fatContent": "45.46 g",
+    "fiberContent": "3.11 g",
+    "proteinContent": "44.63 g",
+    "saturatedFatContent": "16.72 g",
+    "sodiumContent": "624.56 mg",
+    "sugarContent": "6.56 g",
+    "transFatContent": "1.5 g",
+    "unsaturatedFatContent": "5.93 g"
+  }
+}

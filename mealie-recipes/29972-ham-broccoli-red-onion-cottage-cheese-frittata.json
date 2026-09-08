@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ham, Broccoli, Red Onion & Cottage Cheese Frittata",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/ham-broccoli-red-onion-cottage-cheese-frittata/29972",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3354/presentation_90571eda-4877-4a52-8695-a0b215569379.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "16 oz ham steak, boneless",
+    "1 medium red onion",
+    "3 tbsp extra virgin olive oil",
+    "1 (18 oz) bag broccoli florets",
+    "1 cup cottage cheese",
+    "12 eggs",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ⅓ cups shredded cheese, Italian blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Small dice ham, place in a medium bowl, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion and broccoli; cook, stirring occasionally, until softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place cottage cheese in a strainer to remove excess liquid. Transfer to another medium bowl, along with eggs and spices, then whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the broccoli is tender, reduce heat to medium-low; pour the egg mixture into the skillet. As eggs set around the edge of the skillet gently lift cooked portions with a spatula to allow uncooked egg to flow underneath. Cook until bottom and sides are firm but top is still runny 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position the rack in the upper third of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle diced ham and shredded cheese over the frittata. Place skillet in the oven and broil until top is set and cheese is melted, 3-4 minutes. Remove from oven and let set, about 5 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, cut frittata into wedges and divide between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "strainer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Frittatas"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.02 kcal",
+    "carbohydrateContent": "17.67 g",
+    "cholesterolContent": "575.81 mg",
+    "fatContent": "37.91 g",
+    "fiberContent": "3.93 g",
+    "proteinContent": "57.9 g",
+    "saturatedFatContent": "12.57 g",
+    "sodiumContent": "2102.63 mg",
+    "sugarContent": "6.19 g",
+    "transFatContent": "0.33 g",
+    "unsaturatedFatContent": "4.68 g"
+  }
+}

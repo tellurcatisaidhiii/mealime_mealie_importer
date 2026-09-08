@@ -1,0 +1,143 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey & Vegetable Chili with Avocado, Cheddar & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-vegetable-chili-avocado-cheddar-cilantro/2420",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/271/presentation_d74ed5fa-d03e-4547-aaef-8a07ce583edd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "6 cloves garlic",
+    "2 red bell peppers",
+    "2 sticks celery",
+    "2 jalapeño peppers",
+    "2 tbsp virgin coconut oil",
+    "1 ½ lb ground turkey",
+    "2 tbsp chili powder",
+    "1 tbsp cumin",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 (14.5 oz) cans diced tomatoes",
+    "1 small bunch cilantro",
+    "2 avocados",
+    "½ (8 oz) block cheddar cheese",
+    "1 lime",
+    "cumin, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion; transfer to a medium bowl. Peel and mince garlic; add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash bell peppers, celery, and jalapeños. Seed and small dice bell peppers. Trim ends and small dice celery. Seed and mince jalapeños."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a medium saucepan over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil to saucepan and swirl to coat bottom. Add onion, garlic, bell pepper, celery, and jalapeño. Cook, stirring frequently, until vegetables have softened, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ground turkey to the vegetables and cook, breaking apart with a spoon, until browned and crumbly, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chili powder, cumin, salt, and pepper; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes and stir to combine. Cook, stirring occasionally, until chili is slightly reduced in volume, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and chop the leaves. Stir about ½ into the chili and save the rest for garnishing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados. Scoop out the flesh and medium dice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 1 cup of cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve chili in a bowl and garnish with avocado, cheddar, cilantro, and lime. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.64 kcal",
+    "carbohydrateContent": "29.22 g",
+    "cholesterolContent": "146.31 mg",
+    "fatContent": "46.01 g",
+    "fiberContent": "15.18 g",
+    "proteinContent": "46.58 g",
+    "saturatedFatContent": "17.21 g",
+    "sodiumContent": "341.79 mg",
+    "sugarContent": "10.94 g",
+    "transFatContent": "0.51 g",
+    "unsaturatedFatContent": "6.78 g"
+  }
+}

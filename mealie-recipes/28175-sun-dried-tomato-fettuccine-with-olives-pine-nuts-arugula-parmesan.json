@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sun-Dried Tomato Fettuccine with Olives, Pine Nuts, Arugula & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sun-dried-tomato-fettuccine-olives-pine-nuts-arugula-parmesan/28175",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3191/presentation_ad929ca6-69ba-4cd5-95f8-4d9316c66a6a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz fettuccine pasta",
+    "1 (5 oz) pkg baby arugula",
+    "1 lemon",
+    "2 cloves garlic",
+    "1 cup Kalamata olives, pitted",
+    "12 sun-dried tomatoes, oil-packed",
+    "3 oz Parmesan cheese",
+    "½ cup pine nuts",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp crushed red pepper",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. (Reserve a ½-cup of cooking water before draining.) Return pasta and reserved cooking water to the pot."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry arugula (skip this step if it came pre-washed). Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and juice lemon into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Add to the bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives and sun-dried tomatoes. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan. Add to the bowl along with pine nuts, oil, and spices; stir to combine the pasta seasoning."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, add pasta seasoning to the pot. Set over medium heat and cook, stirring often, until warmed through and sauce coats pasta, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the pot in handfuls, waiting for it to wilt slightly before adding the next handful. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "650.72 kcal",
+    "carbohydrateContent": "63.16 g",
+    "cholesterolContent": "14.46 mg",
+    "fatContent": "36.15 g",
+    "fiberContent": "4.15 g",
+    "proteinContent": "20.7 g",
+    "saturatedFatContent": "5.67 g",
+    "sodiumContent": "617.09 mg",
+    "sugarContent": "4.99 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "7.32 g"
+  }
+}

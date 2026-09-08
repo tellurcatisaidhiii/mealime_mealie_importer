@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Bombay Chicken Skillet with Potato, Tomato, Zucchini & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-bombay-chicken-skillet-potato-tomato-zucchini-cilantro/19344",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2228/presentation_ac827dde-bb38-4152-bcf4-e4501648ba66.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb new potatoes",
+    "2 (1 inch) pieces ginger root",
+    "2 orange bell peppers",
+    "2 medium zucchini squash",
+    "2 jalapeño peppers",
+    "1 small bunch cilantro",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "2 lb chicken thighs, boneless skinless",
+    "2 tbsp extra virgin olive oil",
+    "2 (14.5 oz) cans diced tomatoes",
+    "¼ cup pine nuts",
+    "1 tsp coriander, ground",
+    "1 tsp turmeric, ground",
+    "½ tsp cumin, ground",
+    "½ tsp salt",
+    "¼ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve potatoes, place in a large pot, and cover with hot water (from the tap). Bring to a boil, reduce heat to low, and simmer until potatoes are fork-tender, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic; place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and medium dice onion; add to the bowl with the ginger and garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell peppers; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then cut crosswise into ¼-inch thick half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño peppers lengthwise; seed and remove ribs with a spoon. Small dice and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken thighs dry with paper towels. Cut into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and chicken; cook, stirring occasionally, until chicken is golden brown and almost cooked through, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, using a clean cutting board, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, add half of the cilantro (reserving the rest for garnish), tomatoes, pine nuts, and spices to the skillet; stir to combine. Continue to cook, stirring occasionally, until sauce thickens, 3-4 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the potatoes are done, drain and add to the skillet; stir to combine and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken skillet between plates or bowls and top with reserved cilantro. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "Close your eyes and let this vibrant skillet transport you to the bustling streets of Mumbai",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Indian",
+  "keywords": [
+    "Skillets & Sautés"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "607.06 kcal",
+    "carbohydrateContent": "48.61 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "23.48 g",
+    "fiberContent": "11.65 g",
+    "proteinContent": "53.29 g",
+    "saturatedFatContent": "4.12 g",
+    "sodiumContent": "285.54 mg",
+    "sugarContent": "14.92 g",
+    "transFatContent": "0.06 g",
+    "unsaturatedFatContent": "6.17 g"
+  }
+}

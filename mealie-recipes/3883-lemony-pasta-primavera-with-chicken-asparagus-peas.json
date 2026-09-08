@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lemony Pasta Primavera with Chicken, Asparagus & Peas",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/lemony-pasta-primavera-chicken-asparagus-peas/3883",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/552/presentation_7662aa71-de2f-4fad-8e1b-99b64f12eedd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "1 lemon",
+    "4 cloves garlic",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp salt",
+    "10 oz (about 1 ⅜-inch diameter bunch) fettuccine pasta",
+    "1 tbsp butter, unsalted",
+    "1 cup frozen peas",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 oz Parmesan cheese",
+    "½ cup plain Greek yogurt",
+    "2 tbsp butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 2-inch pieces at an angle and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the asparagus."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the pot comes to a boil, uncover the pot and season the water with salt, then add the pasta and stir for a few seconds. Cook the pasta, uncovered, for 11 to 12 minutes (or according to package directions). Drain the pasta in a colander, reserving 1 cup of the cooking water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the chicken cutlets in the skillet; cook until the chicken is golden brown and cooked through, 4-6 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the chicken has been transferred, add more butter to the skillet followed by the asparagus, garlic, and peas; season with salt and pepper. Cook, tossing frequently, until the asparagus is bright green and just tender, 4 to 6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate 1 cup of Parmesan and transfer to a small bowl. Add the yogurt and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate the zest from the lemon and transfer to the bowl with the Parmesan, then juice the lemon into the same bowl; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the asparagus and peas, add the cooked pasta, butter, Parmesan mixture, and half of the reserved pasta water. Cook, tossing constantly, until the mixture is well combined, 2 to 3 minutes. (If the sauce is dry, gradually add the remaining pasta cooking water to achieve your desired consistency.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta between plates and top with the chicken slices. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.62 kcal",
+    "carbohydrateContent": "65.57 g",
+    "cholesterolContent": "161.02 mg",
+    "fatContent": "19.32 g",
+    "fiberContent": "6.5 g",
+    "proteinContent": "57.96 g",
+    "saturatedFatContent": "9.72 g",
+    "sodiumContent": "133.62 mg",
+    "sugarContent": "7.22 g",
+    "transFatContent": "0.52 g",
+    "unsaturatedFatContent": "1.73 g"
+  }
+}

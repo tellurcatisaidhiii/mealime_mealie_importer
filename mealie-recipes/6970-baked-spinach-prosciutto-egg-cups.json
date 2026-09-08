@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Baked Spinach & Prosciutto Egg Cups",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/baked-spinach-prosciutto-egg-cups/6970",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/792/presentation_f0e07f9f-0af4-4a5f-aae5-a54d2701413e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 tsp butter, unsalted",
+    "8 slices prosciutto",
+    "¼ (5 oz) pkg baby spinach",
+    "8 eggs",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F and position a rack near the bottom of the oven. Grease 8 muffin cups with butter."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Line each muffin cup with a slice of prosciutto, doing your best to cover the sides and bottom surface of the tin."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach (unless it came pre-washed). Lay the spinach leaves over the prosciutto."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crack an egg into each muffin cup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Bake until the whites of the eggs are set but the yolk is still runny (or until desired doneness), about 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove from the oven and let cool for 1 minute so the eggs set. Use a spatula to wedge each egg out of its cup."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season with pepper and serve immediately; enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "muffin pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "205.18 kcal",
+    "carbohydrateContent": "2 g",
+    "cholesterolContent": "352.4 mg",
+    "fatContent": "13.85 g",
+    "fiberContent": "0.21 g",
+    "proteinContent": "18.33 g",
+    "saturatedFatContent": "5.49 g",
+    "sodiumContent": "652.21 mg",
+    "sugarContent": "1.36 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "1.77 g"
+  }
+}

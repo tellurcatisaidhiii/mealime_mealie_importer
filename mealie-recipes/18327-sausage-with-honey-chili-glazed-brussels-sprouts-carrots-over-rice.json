@@ -1,0 +1,154 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sausage with Honey-Chili Glazed Brussels Sprouts & Carrots over Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sausage-honey-chili-glazed-brussels-sprouts-carrots-over-rice/18327",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2124/presentation_177a7e01-4ee8-44dd-8b70-26ea6e4c975a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "½ tsp salt",
+    "4 medium carrots",
+    "1 ½ lb Brussels sprouts",
+    "1 lime",
+    "4 tsp toasted sesame oil",
+    "1 tsp garlic powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 pork sausages",
+    "2 tbsp honey",
+    "4 tsp chili-garlic sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and salt, then bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce the heat to low. Cook the rice until the liquid is fully absorbed, 15-18 minutes. Once done, remove from the heat and let stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and cut carrots lengthwise into quarters, then crosswise into 2-inch long pieces; transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve Brussels sprouts; add to the baking sheet with the carrots. Drizzle with oil, season with spices, and toss to combine; spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sausages to the baking sheet, nestling them into the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and roast, tossing once, until veggies are fork-tender and sausages are cooked through, about 15 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice lime into a small bowl; add honey and chili-garlic sauce. Whisk to combine the honey-chili glaze."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the sausages and veggies are done, transfer sausages to a cutting board; drizzle veggies with the glaze and toss to combine. Return to the oven and continue to roast until caramelized, 4-5 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut sausages in half lengthwise, then slice crosswise into ½-inch thick half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice, veggies, and sausage between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "660.01 kcal",
+    "carbohydrateContent": "69.55 g",
+    "cholesterolContent": "76.44 mg",
+    "fatContent": "31.41 g",
+    "fiberContent": "9.27 g",
+    "proteinContent": "27.66 g",
+    "saturatedFatContent": "9.2 g",
+    "sodiumContent": "770.64 mg",
+    "sugarContent": "16.22 g",
+    "transFatContent": "0.1 g",
+    "unsaturatedFatContent": "5.74 g"
+  }
+}

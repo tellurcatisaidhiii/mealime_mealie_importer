@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm Squash, Leek, Orange, Lentil & Spinach Salad with Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-squash-leek-orange-lentil-spinach-salad-goat-cheese/23003",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2584/presentation_f001bbd8-17fc-4178-a03d-806db503205f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 leeks",
+    "2 oranges",
+    "2 (5 oz) pkgs baby spinach",
+    "4 cup frozen butternut squash, pieces",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans lentils",
+    "¼ cup pumpkin seeds",
+    "½ cup Italian salad dressing",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off the root ends and the dark green tops of the leeks, leaving only the white and pale green parts. Cut leeks in half lengthwise and rinse under running water, separating the layers to remove any dirt and grit. Slice crosswise into ¼-inch thick pieces and transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butternut squash to the baking sheet with the leek. Drizzle veggies with oil and vinegar, then season with salt and pepper. Toss to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are fork-tender, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse lentils. Set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel oranges, separate into segments, and roughly chop the flesh. Place in a large bowl along with spinach and pumpkin seeds. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, remove from oven and let cool slightly, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add warm veggies, lentils, and dressing to the bowl with the orange and spinach. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls and crumble goat cheese over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "This winter salad is chock full of ingredients that will give you a summer glow",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "569.06 kcal",
+    "carbohydrateContent": "70.46 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "24.18 g",
+    "fiberContent": "16.57 g",
+    "proteinContent": "25.47 g",
+    "saturatedFatContent": "6.87 g",
+    "sodiumContent": "781.9 mg",
+    "sugarContent": "23.43 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "6.1 g"
+  }
+}

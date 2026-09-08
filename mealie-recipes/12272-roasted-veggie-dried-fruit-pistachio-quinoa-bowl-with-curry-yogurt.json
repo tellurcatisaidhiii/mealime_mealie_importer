@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Veggie, Dried Fruit & Pistachio Quinoa Bowl with Curry Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-veggie-dried-fruit-pistachio-quinoa-bowl-curry-yogurt/12272",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1442/presentation_ae89b228-b110-4eb5-b7f0-919155f487c2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup quinoa",
+    "16 fl oz (2 cups) chicken or vegetable broth",
+    "2 small bunches asparagus",
+    "2 medium zucchini squash",
+    "1 lime",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp cumin",
+    "½ tsp turmeric",
+    "½ tsp cinnamon",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 cup plain Greek yogurt",
+    "2 tsp curry powder",
+    "⅛ tsp black pepper",
+    "1 cup pistachios, unsalted",
+    "½ cup raisins",
+    "12 dried apricots",
+    "cinnamon, ground",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus and cut into 2-inch pieces. Place on a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut the zucchini crosswise into thin rounds; add to the baking sheet. Drizzle veggies with oil, season with spices, and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until veggies are fork-tender, 15-18 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lime into a small bowl. Add yogurt and spices; whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely chop pistachios and place in another small bowl along with the raisins."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Medium dice apricots and add to the bowl with the pistachios; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide quinoa between bowls and top with roasted veggies; sprinkle with fruit and nut mix. Drizzle with sauce and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "581.25 kcal",
+    "carbohydrateContent": "72 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "25.04 g",
+    "fiberContent": "11.85 g",
+    "proteinContent": "26.28 g",
+    "saturatedFatContent": "3.4 g",
+    "sodiumContent": "78.94 mg",
+    "sugarContent": "29.22 g",
+    "transFatContent": "0.04 g",
+    "unsaturatedFatContent": "6.63 g"
+  }
+}

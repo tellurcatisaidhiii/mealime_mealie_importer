@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Grilled Ribeye Steak with Mushrooms & Dijon-Roasted Napa Cabbage",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/grilled-ribeye-steak-mushrooms-dijon-roasted-napa-cabbage/17160",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2014/presentation_421f5952-0d92-456d-8b28-7929f3c694e0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp apple cider vinegar",
+    "1 tbsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 medium head napa cabbage",
+    "1 ½ lb ribeye steak",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 lb white mushrooms",
+    "¼ tsp salt",
+    "⅛ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 475°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a small bowl along with oil, vinegar, Dijon, salt, and pepper. Whisk to combine the Dijon sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry cabbage, then trim off and discard the root end. Quarter cabbage lengthwise; transfer to a baking sheet pan, cut-side down."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, turning each cabbage wedge onto the other cut-side halfway through, until starting to soften, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the steak into portions, pat dry with paper towels, and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Remove to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and, using a clean cutting board, thinly slice mushrooms."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the cabbage is soft, remove baking sheet from the oven and turn wedges once more, so the cut-sides face up; drizzle with Dijon sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Set oven to broil on high and return baking sheet to the oven. Broil until cabbage is golden brown and lightly charred around the edges, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the steak is done, return skillet to medium-high heat, add more oil, and swirl to coat the bottom. Add mushrooms, salt, and pepper; cook, stirring often, until soft and golden, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak and roasted cabbage between plates. Top steak with mushrooms and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Paired with a bold glass of red wine, who says you need to leave the house for date night?",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Steaks"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "670.36 kcal",
+    "carbohydrateContent": "11.66 g",
+    "cholesterolContent": "115.67 mg",
+    "fatContent": "54.4 g",
+    "fiberContent": "3.94 g",
+    "proteinContent": "37.62 g",
+    "saturatedFatContent": "17.72 g",
+    "sodiumContent": "112.04 mg",
+    "sugarContent": "5.31 g",
+    "transFatContent": "2.15 g",
+    "unsaturatedFatContent": "4.02 g"
+  }
+}

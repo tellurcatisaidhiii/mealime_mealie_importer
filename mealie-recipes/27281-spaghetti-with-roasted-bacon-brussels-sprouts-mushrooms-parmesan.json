@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spaghetti with Roasted Bacon, Brussels Sprouts, Mushrooms & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spaghetti-roasted-bacon-brussels-sprouts-mushrooms-parmesan/27281",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3063/presentation_20110ee4-4a78-4564-a860-a7171cfc61b3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 tsp salt",
+    "10 oz spaghetti pasta",
+    "1 lb Brussels sprouts",
+    "1 lb cremini mushrooms",
+    "8 slices bacon",
+    "4 tsp extra virgin olive oil",
+    "4 tsp pure maple syrup",
+    "1 tbsp Italian seasoning",
+    "1 tsp garlic powder",
+    "1 tsp black pepper",
+    "2 oz Parmesan cheese",
+    "2 tbsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, trim, and halve Brussels sprouts lengthwise. Transfer to a large baking sheet pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and quarter mushrooms. Add to the baking sheet with the Brussels sprouts."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice bacon and add to the baking sheet. Drizzle with oil and maple syrup, then season with spices. Stir to combine and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are tender and bacon is cooked through, 15-20 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the pasta is done, reserve ⅔-cup of cooking water, then drain. Return pasta and reserved cooking water to the pot; set aside until the veggies are done."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add roasted veggies, bacon, Parmesan, and Dijon to the pot, then set over medium-high heat. Cook, stirring often, until the liquid has evaporated and Parmesan has melted, about 2 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "697.73 kcal",
+    "carbohydrateContent": "75.5 g",
+    "cholesterolContent": "46.6 mg",
+    "fatContent": "32.53 g",
+    "fiberContent": "8.03 g",
+    "proteinContent": "28.68 g",
+    "saturatedFatContent": "10.75 g",
+    "sodiumContent": "413.46 mg",
+    "sugarContent": "11.32 g",
+    "transFatContent": "0.17 g",
+    "unsaturatedFatContent": "4.92 g"
+  }
+}

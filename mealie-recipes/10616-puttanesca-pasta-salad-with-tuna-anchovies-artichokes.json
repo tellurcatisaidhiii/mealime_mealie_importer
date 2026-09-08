@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Puttanesca Pasta Salad with Tuna, Anchovies & Artichokes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/puttanesca-pasta-salad-tuna-anchovies-artichokes/10616",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1249/presentation_13e7d14b-5e3c-4a3a-bd6d-6ea38ba6c5d8.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 tsp salt",
+    "10 oz spaghetti pasta",
+    "2 cloves garlic",
+    "2 shallots",
+    "4 anchovy fillets, packed in oil",
+    "¼ cup extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp crushed red pepper",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "⅔ cup Kalamata olives, pitted",
+    "3 tbsp capers",
+    "2 pints grape tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (6 oz) cans chunk light tuna in water",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic and shallots; place both in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely mince anchovy fillets; add to the bowl along with oil, vinegar, and spices. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and thinly slice artichokes; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives lengthwise and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop capers and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and halve tomatoes; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Add to the bowl and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta in a colander and rinse under cold water; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, flake with a fork, and add to the bowl. Gently toss the salad to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta salad between bowls or plates. Garnish with pine nuts and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads",
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.54 kcal",
+    "carbohydrateContent": "72.82 g",
+    "cholesterolContent": "25 mg",
+    "fatContent": "28.6 g",
+    "fiberContent": "8.55 g",
+    "proteinContent": "27.1 g",
+    "saturatedFatContent": "2.84 g",
+    "sodiumContent": "862.27 mg",
+    "sugarContent": "8.93 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "5.24 g"
+  }
+}

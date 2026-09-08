@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Classic Steak & Egg Breakfast with Avocado, Tomato and Toast",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/classic-steak-egg-breakfast-avocado-tomato-toast/9861",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1155/presentation_06276b9e-57ab-4bbc-84a6-25dfb3eb0675.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "1 avocado",
+    "1 tomato",
+    "1 lb striploin (New York strip) steak",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 tsp extra virgin olive oil",
+    "4 eggs",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "4 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomato and thinly slice into half rounds; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado; slice crosswise while still in the skin and scoop out with a spoon. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium-high, add more oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Gently crack eggs into the skillet and season with salt and pepper. Cook until the tops of the whites are set but the yolks are still runny, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, toast bread and slice in half on the diagonal."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide steak, eggs, and toast between plates. Garnish with tomato and avocado. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "483.05 kcal",
+    "carbohydrateContent": "19.7 g",
+    "cholesterolContent": "232.85 mg",
+    "fatContent": "30.18 g",
+    "fiberContent": "5.75 g",
+    "proteinContent": "34.78 g",
+    "saturatedFatContent": "9.45 g",
+    "sodiumContent": "263.52 mg",
+    "sugarContent": "2.69 g",
+    "transFatContent": "0.93 g",
+    "unsaturatedFatContent": "3.29 g"
+  }
+}

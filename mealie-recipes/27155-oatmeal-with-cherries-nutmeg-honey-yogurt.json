@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Oatmeal with Cherries, Nutmeg & Honey Yogurt",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/oatmeal-cherries-nutmeg-honey-yogurt/27155",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3053/presentation_171451bb-9f20-43a4-8e54-13fdb30ec879.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "28 fl oz (3 ½ cups) water",
+    "⅛ tsp salt",
+    "2 cup oats, quick cooking",
+    "2 tsp honey",
+    "½ tsp nutmeg, ground",
+    "1 ⅓ cups plain Greek yogurt",
+    "2 tbsp honey",
+    "2 cup frozen cherries"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place water and salt in a medium saucepan, cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, stir in oats, honey, and nutmeg. Cover and let simmer on low until oats reach desired consistency, 3-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place yogurt and additional honey in a small bowl. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place cherries in a colander and rinse under hot water (from the tap) to thaw. Roughly chop."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the oatmeal is done, add cherries to the pan and stir to combine. Continue to cook until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide oatmeal between bowls and top with honey yogurt. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "284.68 kcal",
+    "carbohydrateContent": "51.27 g",
+    "cholesterolContent": "4.08 mg",
+    "fatContent": "3.46 g",
+    "fiberContent": "5.49 g",
+    "proteinContent": "14.48 g",
+    "saturatedFatContent": "0.72 g",
+    "sodiumContent": "41.62 mg",
+    "sugarContent": "21.97 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "1.05 g"
+  }
+}

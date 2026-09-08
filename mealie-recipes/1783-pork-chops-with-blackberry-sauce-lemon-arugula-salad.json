@@ -1,0 +1,130 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops with Blackberry Sauce & Lemon Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-blackberry-sauce-lemon-arugula-salad/1783",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/92/presentation_4f181288-6a87-47ea-b18e-1bf7f86822a9.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (6 oz) pkg blackberries",
+    "4 pork chops, bone-in",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp virgin coconut oil",
+    "½ tbsp extra virgin olive oil",
+    "4 tbsp balsamic vinegar",
+    "1 tbsp honey",
+    "zest and juice of 1 lemon",
+    "3 tbsp extra virgin olive oil",
+    "¼ tsp honey",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (5 oz) pkg baby arugula",
+    "1 oz Parmesan cheese",
+    "¼ cup pine nuts"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash blackberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season pork generously with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat grill or bottom of skillet with oil. Place pork on grill/skillet and cook until cooked through, 4-6 minutes per side. Transfer to a plate and loosely cover with foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a small saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of saucepan with oil. Add blackberries, vinegar, honey, and salt. Reduce heat to medium-low and, stirring occasionally, cook until sauce thickens and some of the berries collapse, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate 2 tsp of lemon zest. In a medium bowl, prepare dressing by whisking together lemon zest and juice, olive oil, honey, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry arugula. Add to bowl with dressing and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave or grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pork chops on a plate and spoon blackberry sauce over top. Add salad on the side and garnish with Parmesan and pine nuts. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "BBQ & Grilling",
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "719.6 kcal",
+    "carbohydrateContent": "19.31 g",
+    "cholesterolContent": "121.4 mg",
+    "fatContent": "51.08 g",
+    "fiberContent": "5.49 g",
+    "proteinContent": "46.71 g",
+    "saturatedFatContent": "14.25 g",
+    "sodiumContent": "127.99 mg",
+    "sugarContent": "12.74 g",
+    "transFatContent": "0.21 g",
+    "unsaturatedFatContent": "6.77 g"
+  }
+}

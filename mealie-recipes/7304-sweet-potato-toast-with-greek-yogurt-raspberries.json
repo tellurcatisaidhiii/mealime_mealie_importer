@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato \"Toast\" with Greek Yogurt & Raspberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-toast-greek-yogurt-raspberries/7304",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/840/presentation_cbad1ef6-ea03-49ef-8d3f-33f95077041e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 lb sweet potatoes",
+    "1 (6 oz) pkg raspberries",
+    "2 tsp virgin coconut oil",
+    "¼ tsp salt",
+    "¼ cup almonds, sliced",
+    "1 cup plain Greek yogurt",
+    "⅛ tsp cinnamon",
+    "cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position the rack in the middle of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard ends of sweet potatoes; slice lengthwise into ½-inch thick pieces. Discard any small, outer slices, then place remaining slices on a baking sheet lined with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Rub the coconut oil over both sides of the sweet potato slices, then season with salt. (If the oil is solid, warm it slightly with your fingers or in the microwave.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place sweet potatoes in the oven and broil, flipping halfway through, 8-10 minutes, or until tender. (Keep a close watch on the sweet potatoes to avoid burning.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the skillet is hot, add the slivered almonds to the pan; cook, stirring constantly until they are golden brown, 3-5 minutes. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, spread a spoonful of yogurt over each slice of sweet potato; top with raspberries, toasted almonds, and a sprinkle of cinnamon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "306.64 kcal",
+    "carbohydrateContent": "54.22 g",
+    "cholesterolContent": "3.06 mg",
+    "fatContent": "5.8 g",
+    "fiberContent": "10.33 g",
+    "proteinContent": "11.53 g",
+    "saturatedFatContent": "2.33 g",
+    "sodiumContent": "147.43 mg",
+    "sugarContent": "13.59 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "0.95 g"
+  }
+}

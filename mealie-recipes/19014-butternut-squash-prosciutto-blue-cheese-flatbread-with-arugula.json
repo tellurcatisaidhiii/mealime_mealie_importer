@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Butternut Squash, Prosciutto & Blue Cheese Flatbread with Arugula",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/butternut-squash-prosciutto-blue-cheese-flatbread-arugula/19014",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2204/presentation_5007e380-10e9-4141-92a8-c245986e9f1d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "½ small pkg fresh sage",
+    "1 small butternut squash",
+    "1 (5 oz) pkg baby arugula",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "1 medium yellow onion",
+    "4 slices prosciutto",
+    "2 tsp extra virgin olive oil",
+    "2 tbsp water",
+    "¼ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "1 tsp honey",
+    "¼ tsp black pepper",
+    "4 flatbreads or naan",
+    "1 (4 oz) pkg crumbled blue cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick sage leaves off the stems; discard stems and finely chop the leaves. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel squash; halve lengthwise, scrape out the seeds, and small dice. Add to the bowl with the sage along with oil, salt, and pepper; stir to coat. Transfer squash to the baking sheet and spread out in a single layer. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until squash is golden and fork-tender, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel, halve, and thinly slice onion into half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add prosciutto slices and cook until crispy, about 1 minute per side. Remove to a paper towel-lined plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet to medium heat, add oil, and swirl to coat the bottom; add onion, water, and salt. Cook, stirring frequently, until onions are soft and golden brown, about 8 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, honey, salt, and pepper in the reserved bowl; whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble or chop the crispy prosciutto into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully remove cooked squash from the baking sheet by lifting the corners of the foil and transferring the whole sheet to a flat surface."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange flatbreads on the baking sheet; layer with onion, squash, prosciutto, and blue cheese. Place in the oven and bake until flatbreads are golden and cheese is melted, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, add arugula to the bowl with the dressing and toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the flatbreads are done, remove from oven, and top each with a small handful of arugula. (Reserve remaining arugula for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide flatbreads between plates; serve with remaining arugula on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Prosciutto + blue cheese + arugula + squash is a tried-and-tested winner. That's why we piled it high on a toasted flatbread",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "692.34 kcal",
+    "carbohydrateContent": "74.3 g",
+    "cholesterolContent": "68.35 mg",
+    "fatContent": "35.39 g",
+    "fiberContent": "8.05 g",
+    "proteinContent": "22.81 g",
+    "saturatedFatContent": "16.3 g",
+    "sodiumContent": "705.07 mg",
+    "sugarContent": "8.81 g",
+    "transFatContent": "0.72 g",
+    "unsaturatedFatContent": "2.51 g"
+  }
+}

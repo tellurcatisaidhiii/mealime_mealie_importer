@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkish Steak Wrap with Arugula, Tomato, Cucumber & Olive Salad ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkish-steak-wrap-arugula-tomato-cucumber-olive-salad/13100",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1520/presentation_9bb8b17f-724b-4b15-b860-399ad2495b3a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb striploin (New York strip) steak",
+    "1 tsp cumin",
+    "½ tsp coriander",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 tsp extra virgin olive oil",
+    "2 tomatoes",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby arugula",
+    "2 shallots",
+    "2 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "4 tsp red wine vinegar",
+    "½ tsp dill",
+    "⅛ tsp salt",
+    "¼ cup Kalamata olives, pitted",
+    "4 large flour tortillas",
+    "¼ cup plain Greek yogurt",
+    "coriander, ground",
+    "cumin, ground",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan, outdoor grill, or skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the steak dry with paper towels and place on a plate; season with spices on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil. Add steak and cook, flipping once, until desired doneness, 4-5 minutes for medium-rare. Transfer to a clean plate and cover loosely with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and slice shallots into thin rings. Peel and mince garlic. Place both in a large bowl along with oil, vinegar, dill, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice tomatoes and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim cucumber, quarter lengthwise, then slice crosswise into ¼-inch thick pieces; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add arugula to the bowl and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the grill pan to medium-high heat. Working in batches, place tortillas in the pan and warm, flipping occasionally, until lightly charred, about 1 minute. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice steak against the grain."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface and spread evenly with yogurt. Divide steak and ⅓ of the salad between them; roll tightly to close and cut in half."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide wraps between plates; serve with remaining salad on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Fresh and flavorful with the perfect crunch, this wrap will keep you full without slowing you down",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "676.72 kcal",
+    "carbohydrateContent": "42.69 g",
+    "cholesterolContent": "104.52 mg",
+    "fatContent": "36.82 g",
+    "fiberContent": "4.27 g",
+    "proteinContent": "45.01 g",
+    "saturatedFatContent": "11.74 g",
+    "sodiumContent": "668.24 mg",
+    "sugarContent": "8.02 g",
+    "transFatContent": "2.12 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp & Spinach Linguine with Roasted Red Pepper Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-spinach-linguine-roasted-red-pepper-sauce/4743",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/709/presentation_065da88e-be0d-42fe-8ae7-225817de961c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 red bell peppers",
+    "4 tomatoes",
+    "1 (5 oz) pkg baby spinach",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "10 oz linguine pasta",
+    "2 tsp salt",
+    "1 medium red onion",
+    "4 cloves garlic",
+    "2 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tsp butter, unsalted",
+    "2 tsp black pepper",
+    "4 oz Parmesan cheese",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot about halfway with hot water (from the tap); cover with a lid and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "If using frozen shrimp, place them in a colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the water in the pot comes to a boil, uncover the pot and season the water with salt, then add the pasta and stir for a few seconds. Cook the pasta, uncovered, for 11-12 minutes (or according to package directions). Once done, drain the pasta in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and chop onion into 2-inch pieces; peel garlic. Spread out on a baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the bell peppers lengthwise; remove and discard the seeds and white membrane and chop into 2-inch pieces. Chop tomatoes into quarters and place on the baking sheet along with the peppers."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle veggies with oil and season with salt and pepper; place in the oven and roast for 13-14 minutes. During that last 3-4 minutes of cooking, change the setting to broil and cook until they begin to char slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, heat a skillet over medium-high heat. Once the skillet is hot, add butter and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shrimp to the pan, season with salt and pepper. Cook until golden brown and pink all the way through, about 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When vegetables are done cooking let cool for 3-4 minutes. Once cooled, peel the skin off the peppers and tomatoes and discard them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vegetables to the blender and blend until mostly smooth. Add half the Parmesan and season with salt and crushed red pepper. Pulse to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pasta to the pot, add shrimp, sauce and spinach and stir to until spinach is wilted slightly."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pasta between plates, top with remaining Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "hand or regular blender"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "600.81 kcal",
+    "carbohydrateContent": "69.66 g",
+    "cholesterolContent": "238.76 mg",
+    "fatContent": "15.03 g",
+    "fiberContent": "6.73 g",
+    "proteinContent": "45.91 g",
+    "saturatedFatContent": "6.95 g",
+    "sodiumContent": "1009.07 mg",
+    "sugarContent": "9.23 g",
+    "transFatContent": "0.29 g",
+    "unsaturatedFatContent": "1.62 g"
+  }
+}

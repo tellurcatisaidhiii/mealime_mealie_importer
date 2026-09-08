@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chops with Brussels Sprouts, Apple & Almond Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chops-brussels-sprouts-apple-almond-salad/2263",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/115/presentation_fe0157c9-865f-4647-8904-f3f367d24a46.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "4 pork chops, boneless",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tbsp pure maple syrup",
+    "1 tbsp Dijon mustard",
+    "2 tsp balsamic vinegar",
+    "2 cloves garlic",
+    "1 lb brussels sprouts",
+    "2 tbsp extra virgin olive oil",
+    "1 lemon",
+    "4 tbsp extra virgin olive oil",
+    "2 Granny Smith apples",
+    "¼ cup almonds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops in a baking dish. Season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, whisk together maple syrup, Dijon, and vinegar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spoon about ½ of the sauce over the pork chops. Place in the oven and bake for 10 minutes. Then flip pork, spoon remaining sauce over top, and continue to bake until pork is cooked through, another 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Wash brussels sprouts, trim root ends, and chop into shred-like pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add garlic and cook until fragrant, 15-30 seconds. Add brussels sprouts and, stirring occasionally, cook until softened, 2-3 minutes. Remove from heat and set aside to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together lemon juice, olive oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and cut apple into thin medium pieces. Add to bowl with dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop almonds and add to bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add brussels sprouts to bowl and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pork chops and salad on a plate. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "658.5 kcal",
+    "carbohydrateContent": "33.46 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "44.57 g",
+    "fiberContent": "7.84 g",
+    "proteinContent": "36.95 g",
+    "saturatedFatContent": "9.7 g",
+    "sodiumContent": "151.11 mg",
+    "sugarContent": "19.14 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "6.52 g"
+  }
+}

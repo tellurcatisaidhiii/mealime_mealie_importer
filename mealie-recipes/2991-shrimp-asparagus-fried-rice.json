@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Shrimp & Asparagus Fried Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/shrimp-asparagus-fried-rice/2991",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/385/presentation_a09ae574-4db2-4e17-8f6f-476f02e13ba8.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ cups jasmine rice",
+    "3 cups water",
+    "½ tsp salt",
+    "1 ½ lb raw peeled shrimp, fresh or frozen",
+    "2 small bunches asparagus",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 lime",
+    "4 cloves garlic",
+    "2 tbsp virgin coconut oil",
+    "4 tbsp soy sauce",
+    "2 tbsp toasted sesame oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse the rice in a colander and transfer to a small saucepan. Add water and salt; bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the shrimp in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water is boiling, reduce the heat to low, stir, and cover. Cook until the liquid is absorbed, 12 to 15 minutes. Remove from the heat and let the rice stand, covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off and discard the woody ends of the asparagus; cut the spears into 1-inch pieces. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; add to the ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; chop the onions into ¼-inch pieces. Transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add coconut oil to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the shrimp to the skillet; cook until opaque, 1 to 2 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add more coconut oil to the skillet, followed by the garlic, ginger, and white parts of the green onions. Cook until fragrant, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the asparagus and cook, stirring frequently, until bright green and just tender, 2 to 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the shrimp to the skillet and add most of the remaining green onions (save some for garnishing); stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the cooked rice to the skillet; cook, stirring constantly, until any leftover moisture evaporates, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add soy sauce, sesame oil, and squeeze the lime over top; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide the stir fry between plates or bowls and sprinkle with the remaining green onions. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "601.62 kcal",
+    "carbohydrateContent": "66.58 g",
+    "cholesterolContent": "214.32 mg",
+    "fatContent": "22.94 g",
+    "fiberContent": "4.35 g",
+    "proteinContent": "32.92 g",
+    "saturatedFatContent": "13.4 g",
+    "sodiumContent": "974.73 mg",
+    "sugarContent": "3.24 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "3.85 g"
+  }
+}

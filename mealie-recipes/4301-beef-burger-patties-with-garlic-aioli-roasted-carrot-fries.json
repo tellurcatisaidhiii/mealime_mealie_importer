@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Burger Patties with Garlic Aioli & Roasted Carrot Fries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/beef-burger-patties-garlic-aioli-roasted-carrot-fries/4301",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/634/presentation_2a3343e6-a9c5-407b-9896-b474c2331486.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (5 oz) pkg baby arugula",
+    "8 medium carrots",
+    "1 lemon",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 shallots",
+    "1 ½ lb lean ground beef",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp virgin coconut oil",
+    "2 cloves garlic",
+    "4 tbsp mayonnaise",
+    "½ tsp Dijon mustard"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat the oven to 475°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots, then trim off the ends; discard the peels and trimmings. Halve the carrots crosswise, then cut into ¼-inch-thick sticks."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the carrots on a sheet pan. Drizzle with olive oil and season with salt and pepper; toss to thoroughly coat, then arrange in a single, even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the carrots in the oven and roast, stirring halfway through, until browned and tender when pierced with a fork, 15 to 20 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and mince the shallots. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the bowl with the shallot, add ground beef, salt, and pepper. Using your hands, mix well, then form into 4 equal patties."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add coconut oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place the burger patties in the skillet and cook until browned and cooked to your desired degree of doneness, 3 to 5 minutes per side. Transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice the lemon and divide the juice between a small bowl and a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Add to the small bowl with the lemon juice."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mayonnaise to the lemon juice and garlic; mix together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil, Dijon, salt, and pepper to the salad bowl with the lemon juice; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the arugula to the salad bowl and toss to coat in the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the arugula salad, burger patties, carrot fries, and aioli between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Fritters & Cakes",
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "631.29 kcal",
+    "carbohydrateContent": "17.42 g",
+    "cholesterolContent": "124.67 mg",
+    "fatContent": "47.46 g",
+    "fiberContent": "4.68 g",
+    "proteinContent": "34.41 g",
+    "saturatedFatContent": "15.48 g",
+    "sodiumContent": "239.7 mg",
+    "sugarContent": "8.19 g",
+    "transFatContent": "1.53 g",
+    "unsaturatedFatContent": "8.13 g"
+  }
+}

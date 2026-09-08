@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Bibimbap Style Cauliflower Stir-Fry with Beef, Veggies & Eggs",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-bibimbap-style-cauliflower-stir-fry-beef-veggies-eggs/11513",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1350/presentation_9fb94e89-db17-4ec7-bccf-33e0b9aefe24.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 eggs",
+    "1 medium head cauliflower",
+    "½ lb cremini mushrooms",
+    "2 medium carrots",
+    "1 (5 oz) pkg baby spinach",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "1 ½ lb lean ground beef",
+    "2 tsp toasted sesame oil",
+    "4 cloves garlic",
+    "4 tbsp tomato paste",
+    "2 tbsp rice vinegar",
+    "2 tbsp toasted sesame oil",
+    "2 tbsp pure maple syrup",
+    "2 tbsp soy sauce",
+    "1 tsp sesame seeds",
+    "½ tsp crushed red pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 4 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add ground beef and cook, breaking apart with a spoon, until browned and cooked through, 3-4 minutes. Remove skillet from the heat and, using a slotted spoon, transfer beef to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, cut the cauliflower head into quarters, then trim off and discard the leaves and thick stem. Using a box grater or food processor, coarsely grate the cauliflower and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms and add to the bowl with the cauliflower."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the skillet (with leftover cooking juices) to medium-high heat, add oil, and swirl to coat the bottom. Add veggies and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful. Once all the spinach has wilted, flatten the veggie mixture in an even layer and cook, without stirring, until a brown crust forms on the bottom, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince the garlic and ginger."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place garlic, ginger, onions, tomato paste, vinegar, oil, maple syrup, soy sauce, sesame seeds, and crushed red pepper in the bowl used for the veggies. Whisk to combine the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle sauce over the veggies, stir to combine, cover, and cook until the veggies are tender, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return beef to the skillet, stir to combine and continue to cook, until heated through, 1-2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and halve the eggs."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide stir-fry between bowls or plates and top with eggs. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater or food processor"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "slotted spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Korean",
+  "keywords": [
+    "Stir-Fries"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "649.06 kcal",
+    "carbohydrateContent": "28.74 g",
+    "cholesterolContent": "279.35 mg",
+    "fatContent": "40.36 g",
+    "fiberContent": "6.66 g",
+    "proteinContent": "45.1 g",
+    "saturatedFatContent": "12.76 g",
+    "sodiumContent": "288.67 mg",
+    "sugarContent": "14.38 g",
+    "transFatContent": "1.48 g",
+    "unsaturatedFatContent": "5.89 g"
+  }
+}

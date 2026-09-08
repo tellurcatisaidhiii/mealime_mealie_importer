@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Two Cheese Spinach & Chicken Bake with Roasted Zucchini",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/two-cheese-spinach-chicken-bake-roasted-zucchini/8636",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/974/presentation_82cd0a15-7152-4245-b706-0dfba3b1af59.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp crushed red pepper",
+    "¼ tsp salt",
+    "2 (5 oz) pkgs baby spinach",
+    "6 cloves garlic",
+    "½ (8 oz) block mozzarella cheese",
+    "2 tsp extra virgin olive oil",
+    "1 (15 oz) pkg ricotta cheese",
+    "4 medium zucchini squash",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Add to a medium bowl along with the oil and spices. Stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the spinach (skip if it came pre-washed)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and spinach to the skillet in handfuls, waiting for the spinach to wilt slightly before adding the next handful; cook until the spinach is fully wilted, 2-3 minutes. Remove from heat and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the mozzarella."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat the bottom of a baking dish with oil. Place chicken fillets in the dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread ricotta over the top of each chicken fillet. Top each with spinach and mozzarella. Place the baking dish in the oven and cook until the cheese is melted and the chicken is cooked through, 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and medium dice the zucchini; place in a medium bowl. Add the oil, Italian seasoning, and salt; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the zucchini in a single layer on a baking sheet and place in the oven. Cook until zucchini is fork-tender, 12-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the chicken and zucchini between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "633.43 kcal",
+    "carbohydrateContent": "14.44 g",
+    "cholesterolContent": "200.77 mg",
+    "fatContent": "37 g",
+    "fiberContent": "3.88 g",
+    "proteinContent": "61.31 g",
+    "saturatedFatContent": "15.31 g",
+    "sodiumContent": "417.22 mg",
+    "sugarContent": "7.78 g",
+    "transFatContent": "0.6 g",
+    "unsaturatedFatContent": "2.88 g"
+  }
+}

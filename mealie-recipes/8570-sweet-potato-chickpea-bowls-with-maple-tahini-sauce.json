@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato Chickpea Bowls with Maple-Tahini Sauce",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-chickpea-bowls-maple-tahini-sauce/8570",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/965/presentation_7b4babed-6b76-425a-8dfb-0f6b52b3c48c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 crowns broccoli",
+    "1 bunch kale",
+    "1 lemon",
+    "1 medium red onion",
+    "2 tsp extra virgin olive oil",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "2 tsp cumin",
+    "2 tsp chili powder",
+    "1 tsp garlic powder",
+    "1 tsp oregano",
+    "1 tsp turmeric",
+    "4 tsp extra virgin olive oil",
+    "½ cup tahini",
+    "4 tsp pure maple syrup",
+    "¼ cup water",
+    "cumin, ground",
+    "oregano, dried",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the sweet potatoes and onions; cut both into 1-inch pieces. Transfer to a large bowl; add oil, salt, and pepper, and toss to coat. Divide veggies between two baking sheets and bake, until softened, about 10 minutes. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse the chickpeas; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces. Place broccoli in the large bowl, add oil, salt, and pepper, and toss to coat. Add to baking sheets with the sweet potatoes, tossing to combine; bake until cooked through, about 10 more minutes. Reserve bowl for later use."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Combine spices in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chickpeas and spices to the skillet and toss to coat. Cook, stirring occasionally, until chickpeas are golden and fragrant, about 12 minutes. When done, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to the large bowl; add oil, salt, and pepper and toss to combine. Add to the baking sheets and cook until wilted, about 5 more minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lemon into a small bowl; add tahini, maple syrup, and water, whisking to combine the dressing. Add additional water as needed to reach a drizzling consistency."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roasted vegetables and chickpeas between bowls. Drizzle with tahini-maple dressing and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "699.17 kcal",
+    "carbohydrateContent": "89.66 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "32.45 g",
+    "fiberContent": "20.42 g",
+    "proteinContent": "21.51 g",
+    "saturatedFatContent": "4.32 g",
+    "sodiumContent": "449.25 mg",
+    "sugarContent": "15.36 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "9.93 g"
+  }
+}

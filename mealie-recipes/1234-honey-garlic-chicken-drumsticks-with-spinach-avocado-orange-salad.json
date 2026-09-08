@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Honey Garlic Chicken Drumsticks with Spinach, Avocado & Orange Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/honey-garlic-chicken-drumsticks-spinach-avocado-orange-salad/1234",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/51/presentation_218a3cd1-536b-4c4c-b9ac-64724038004c.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 1 tsp extra virgin olive oil",
+    "2 ½ lb chicken drumsticks",
+    "6 cloves garlic",
+    "2 tbsp soy sauce",
+    "4 tbsp honey",
+    "1 tsp parsley flakes",
+    "1 (5 oz) pkg baby spinach",
+    "2 avocados",
+    "2 oranges",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Using a paper towel, lightly coat a large baking dish with oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add chicken to the dish, place in the oven, and bake for 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a small bowl, prepare sauce by mixing together ⅔ of the garlic (save the rest for dressing), soy sauce, honey, and parsley flakes. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry and transfer spinach to a large bowl. Halve and pit avocados; scoop out, medium dice, and add to bowl. Wash, peel, and quarter oranges. Slice 6 of the quarters (save 2 for the dressing) into wedges and add to bowl. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove dish from oven, pour honey garlic sauce over the drumsticks and turn to coat. Place back in the oven and bake until cooked through, another 20-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl, prepare dressing by whisking together juice of remaining orange, remaining garlic, oil, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place drumsticks on a plate, add salad on the side, and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "794.35 kcal",
+    "carbohydrateContent": "37.68 g",
+    "cholesterolContent": "260.82 mg",
+    "fatContent": "47.97 g",
+    "fiberContent": "9.37 g",
+    "proteinContent": "56.04 g",
+    "saturatedFatContent": "10.1 g",
+    "sodiumContent": "338.59 mg",
+    "sugarContent": "24.68 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "8.23 g"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spicy Pork Pad Thai with Sugar Peas, Lime & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spicy-pork-pad-thai-sugar-peas-lime-cilantro/10826",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1267/presentation_b9ad4a81-c73d-40cc-8322-ec0ab2dc5105.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 limes",
+    "1 (8 oz) pkg sugar snap peas",
+    "1 small bunch green onions (scallions)",
+    "1 small bunch cilantro",
+    "8 oz flat rice (pad thai) noodles",
+    "1 ½ lb lean ground pork",
+    "¼ cup soy sauce",
+    "4 tsp fish sauce",
+    "4 tsp chili-garlic sauce",
+    "1 tsp brown sugar",
+    "2 cloves garlic",
+    "2 eggs"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water and bring to a boil. Remove from heat and add rice noodles. Soak for 10 minutes or according to package directions. Then using a strainer or colander, rinse the rice noodles under cold, running water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the skillet is hot, add pork and, breaking apart with a spoon, cook until browned and crumbly, 5-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice half the limes into a small bowl. Add sauces and sugar; whisk to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice peas and green onions crosswise into ¼-inch pieces at an angle."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic and vegetables to the skillet and cook, stirring frequently, until they begin to soften, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Push pork and veggies to the edge of the skillet and crack eggs in the center. Scramble until eggs are lightly set, then mix in with the pork and veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard the stems and mince the leaves. Add cilantro to the skillet, reserving some for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add noodles and sauce to the skillet. Stir until coated and warmed through, 2-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut remaining lime into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide Pad Thai between bowls and garnish with remaining cilantro and lime wedges."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Thai",
+  "keywords": [
+    "Pan-Fried",
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "674.01 kcal",
+    "carbohydrateContent": "58.78 g",
+    "cholesterolContent": "197.51 mg",
+    "fatContent": "30.03 g",
+    "fiberContent": "4.14 g",
+    "proteinContent": "41.31 g",
+    "saturatedFatContent": "9.21 g",
+    "sodiumContent": "267.98 mg",
+    "sugarContent": "5.49 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "4.13 g"
+  }
+}

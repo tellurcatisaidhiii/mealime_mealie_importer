@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Waldorf Chicken Salad Pitas with Mixed Greens & Red Grape Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/waldorf-chicken-salad-pitas-mixed-greens-red-grape-salad/20295",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2321/presentation_a5898d22-03b0-427b-90da-263480b0da70.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "2 lemons",
+    "2 Granny Smith apples",
+    "4 sticks celery",
+    "1 lb red grapes",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "½ cup plain Greek yogurt",
+    "2 tbsp mayonnaise",
+    "2 tsp Dijon mustard",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "¼ cup walnuts",
+    "4 tsp extra virgin olive oil",
+    "2 tsp honey",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "4 whole grain pitas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Season both sides with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in a medium saucepan. Cover with 1-inch of water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pan is boiling, reduce heat to medium and simmer until chicken is cooked through, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chicken is cooking, juice one lemon into a large bowl (reserve remaining lemon for the mixed green salad). Add yogurt, mayo, Dijon, salt, and pepper; whisk to combine the creamy dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a clean cutting board, quarter, core, and small dice apples; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and small dice celery; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve grapes and add half to the bowl. (Reserve remaining grapes for the mixed green salad.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop walnuts and add to the bowl; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is done, drain and transfer to a plate; set aside to cool, 5 min."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the remaining lemon into a medium bowl; add oil, additional Dijon, honey, salt, and pepper. Whisk to combine the vinaigrette."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add mixed greens and reserved grapes to the bowl with the vinaigrette; toss to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shred the chicken using two forks; use one fork to hold the chicken and the other fork to pull and shred the meat. Add to the bowl with the creamy dressing and stir to combine the chicken salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut pitas in half and carefully open the pockets; stuff each pocket with the chicken salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pitas and mixed green salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Enjoy the classic and beloved Waldorf salad on the go in a pita!",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.6 kcal",
+    "carbohydrateContent": "78.02 g",
+    "cholesterolContent": "130.27 mg",
+    "fatContent": "21.41 g",
+    "fiberContent": "10.09 g",
+    "proteinContent": "50.94 g",
+    "saturatedFatContent": "3.33 g",
+    "sodiumContent": "434.49 mg",
+    "sugarContent": "33.28 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "8.29 g"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zucchini & Potato Fritters with Lentil, Bell Pepper & Goat Cheese Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/zucchini-potato-fritters-lentil-bell-pepper-goat-cheese-salad/1100",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/95/presentation_87011843-033f-4bb3-a607-64ac610e2761.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "1 ½ cups brown lentils",
+    "¼ tsp salt",
+    "3 cups water",
+    "2 zucchini",
+    "2 medium yellow potatoes",
+    "2 red bell peppers",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 tbsp extra virgin olive oil",
+    "6 tbsp all-purpose flour",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 tbsp extra virgin olive oil",
+    "½ cup plain Greek yogurt",
+    "⅛ tsp salt",
+    "⅛ tsp black pepper",
+    "1 clove garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp balsamic vinegar",
+    "¼ tsp Dijon mustard",
+    "1 (4 oz) log goat cheese",
+    "1 ½ cups brown lentils, dried",
+    "2 medium zucchini squash"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Add water and salt; bring to a boil. Reduce heat to a simmer and cook until tender, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry zucchini, potatoes, bell peppers, and parsley."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate the zucchini. Peel and coarsely grate the potatoes. Place both in the middle of a clean tea towel, bring the corners together, and squeeze out excess moisture. Transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add oil, flour, salt, and pepper to bowl and mix."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil to coat the bottom. Using a ¼ cup measure, form the zucchini mixture into patties. Working in batches if necessary, add patties to the skillet and flatten into ½-thick circles using the back of a spatula. Cook, flipping once, until golden and cooked through, 6-8 minutes. Remove to a paper towel-lined plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. In a small bowl, prepare sauce by mixing together ½ of the minced parsley (save the rest for the salad), yogurt, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a medium bowl, prepare dressing by whisking together garlic, oil, vinegar, Dijon, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add remaining parsley to bowl with dressing. Seed bell peppers, cut into small strips, and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain lentils, add to bowl, and toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide lentil salad and fritters between plates. Crumble goat cheese over the salad and top fritters with yogurt sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "East European",
+  "keywords": [
+    "Fritters & Cakes"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "691.05 kcal",
+    "carbohydrateContent": "81.34 g",
+    "cholesterolContent": "14.53 mg",
+    "fatContent": "28.25 g",
+    "fiberContent": "13.48 g",
+    "proteinContent": "31.45 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "157.42 mg",
+    "sugarContent": "9.41 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "2.94 g"
+  }
+}

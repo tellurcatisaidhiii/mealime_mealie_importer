@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Winter Panzanella Salad with Butternut Squash & Apples",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/winter-panzanella-salad-butternut-squash-apples/2402",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/270/presentation_61f3a90d-27e7-4047-95f8-40eb8298abe2.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "2 small butternut squash",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "¼ tsp cumin",
+    "2 whole grain buns or rolls",
+    "4 cloves garlic",
+    "1 oz Parmesan cheese",
+    "2 tbsp butter, unsalted",
+    "¼ tsp sage",
+    "8 tbsp extra virgin olive oil",
+    "3 tbsp balsamic vinegar",
+    "1 tsp pure maple syrup",
+    "½ tsp salt",
+    "½ cup pumpkin seeds",
+    "2 bunches kale",
+    "2 Gala apple",
+    "2 shallots",
+    "2 Gala apples",
+    "cumin, ground",
+    "sage, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F and position rack in the centre."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash squash, trim ends, and peel. Halve lengthwise, scape out seeds, and medium dice the flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place squash on a baking sheet, drizzle with olive oil, and season with salt, pepper, and cumin; toss to coat. Place in the oven and roast until tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cube bread into 1 inch pieces. Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ¼ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Melt butter in skillet. Add garlic and sage; stir until fragrant. Add bread cubes and toast, tossing often, until they begin to brown, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a medium bowl, prepare dressing by whisking together olive oil, vinegar, maple syrup, salt, and pepper. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add Parmesan, pumpkin seeds, salt, and pepper to croutons; continue to toss until bread is golden brown and crispy, 2-3 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry kale. Fold leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces and transfer to a salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and thinly slice apples; add to salad bowl. Peel and thinly slice shallots; add to salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add squash, croutons, and pumpkin seeds to salad bowl; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange salad on a plate and drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "733.36 kcal",
+    "carbohydrateContent": "63.71 g",
+    "cholesterolContent": "20.29 mg",
+    "fatContent": "50.87 g",
+    "fiberContent": "14.45 g",
+    "proteinContent": "15.47 g",
+    "saturatedFatContent": "11.17 g",
+    "sodiumContent": "156.58 mg",
+    "sugarContent": "21.38 g",
+    "transFatContent": "0.52 g",
+    "unsaturatedFatContent": "7.69 g"
+  }
+}

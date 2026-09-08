@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fish Tacos with Strawberry-Avocado Salsa",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fish-tacos-strawberry-avocado-salsa/3938",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/567/presentation_b41ac6cf-8dbb-4948-9371-a697010a4987.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 (15 oz) pkg strawberries",
+    "2 avocados",
+    "2 jalapeño peppers",
+    "2 limes",
+    "1 small bunch cilantro",
+    "2 shallots",
+    "1 ½ lb cod fillet",
+    "1 tbsp extra virgin olive oil",
+    "2 tsp chili powder",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "16 small corn tortillas"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the stem ends of the strawberries; small dice the strawberries. Transfer to a large bowl (that will hold the salsa)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the avocados lengthwise and twist the halves to separate, then remove the pit with a knife or spoon; scoop out and small dice the flesh. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the jalapeño peppers lengthwise; remove and discard the stem, seeds, and membranes. Finely dice the peppers and add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a knife, shave the cilantro leaves off the stems at a downward angle, working away from your body; discard the stems and finely chop the leaves. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and finely dice the shallots. Add to the salsa bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the grill pan / skillet heats up, pat the fish dry with paper towels and place on a plate. Rub with olive oil and season with chili powder, salt, and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan / skillet is hot, add the fish; cook until it is cooked through and flakes easily, 2 to 4 minutes per side. Once done, transfer to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice one lime and add to the salsa bowl; cut the remaining lime into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the salsa with salt and pepper; toss to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wrap the tortillas in damp paper towels and microwave until heated through, 15 to 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a fork or your hands, flake the fish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the fish between the tortillas and top with the strawberry-avocado salsa; serve with lime wedges on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Tacos & Quesadillas",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580.65 kcal",
+    "carbohydrateContent": "66.48 g",
+    "cholesterolContent": "79.95 mg",
+    "fatContent": "22.25 g",
+    "fiberContent": "16.92 g",
+    "proteinContent": "35.37 g",
+    "saturatedFatContent": "3.25 g",
+    "sodiumContent": "579.33 mg",
+    "sugarContent": "9.09 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "4.13 g"
+  }
+}

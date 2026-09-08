@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chickpea & Kale Caesar Salad with Pumpkin Seeds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chickpea-kale-caesar-salad-pumpkin-seeds/3109",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/438/presentation_9b4722fe-1df5-4a3c-ad08-0fb52e0dc521.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 bunches kale",
+    "1 lemon",
+    "1 oz Parmesan cheese",
+    "2 cloves garlic",
+    "½ cup plain Greek yogurt",
+    "1 tsp Dijon mustard",
+    "2 tsp soy sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 whole grain buns or rolls",
+    "2 tbsp virgin coconut oil",
+    "1 tsp salt",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "1 tsp black pepper",
+    "½ cup pumpkin seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the kale leaves and lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "One kale leaf at a time, cut along the sides of the tough center ribs, then pull out and discard the ribs. When all the leaves are trimmed, chop them crosswise into 1-inch pieces and transfer to a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Finely grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut the lemon in half; juice one half into a small bowl (that is big enough for making the dressing) and cut the other half into wedges for serving."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the grated Parmesan (save the rest for garnishing), minced garlic, yogurt, Dijon, soy sauce, salt, and pepper to the bowl with the lemon juice; whisk together until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pour the dressing over the kale and toss to combine. If the kale is tough, massage it with your hands to soften it."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, cut the buns or rolls into ¾-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the bread cubes to the skillet; sprinkle with salt and toss to coat in the oil, then arrange in a single layer. Toast the bread, tossing occasionally, until the bread cubes are golden brown, 4 to 5 minutes. Once done, transfer the croutons to a bowl and return the skillet to the stove."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the bread cubes cook, drain and rinse the chickpeas, then transfer them to a clean towel (or paper towels) and pat dry."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the croutons have been transferred, wipe out the skillet with a paper towel and heat over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas to the skillet; season with salt and pepper and toss to coat in the oil. Cook, stirring occasionally, until the chickpeas are golden brown and crispy, 5 to 7 minutes. Once done, remove the skillet from the heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Measure out the pumpkin seeds and place in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange a bed of the kale on a plate and top with the croutons, chickpeas, pumpkin seeds, and remaining Parmesan. Garnish with lemon wedges for squeezing over the top."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "525.18 kcal",
+    "carbohydrateContent": "50.55 g",
+    "cholesterolContent": "6.35 mg",
+    "fatContent": "27.74 g",
+    "fiberContent": "12 g",
+    "proteinContent": "24.87 g",
+    "saturatedFatContent": "14.76 g",
+    "sodiumContent": "419.42 mg",
+    "sugarContent": "5.16 g",
+    "transFatContent": "0.23 g",
+    "unsaturatedFatContent": "5.22 g"
+  }
+}

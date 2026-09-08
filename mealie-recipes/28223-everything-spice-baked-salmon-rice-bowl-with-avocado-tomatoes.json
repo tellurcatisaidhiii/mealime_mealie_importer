@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "\"Everything Spice\" Baked Salmon Rice Bowl with Avocado & Tomatoes",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/everything-spice-baked-salmon-rice-bowl-avocado-tomatoes/28223",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3194/presentation_2bf57f2d-600d-4442-a674-762ed1a5512d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "2 pints grape tomatoes",
+    "2 lemons",
+    "1 small bunch fresh dill",
+    "1 avocado",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "4 tsp sesame seeds",
+    "2 tsp poppy seeds",
+    "½ tsp garlic powder",
+    "½ tsp onion powder",
+    "½ tsp black pepper",
+    "1 ½ lb salmon fillet",
+    "2 tbsp Dijon mustard",
+    "2 tbsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "2 tbsp capers"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, transfer tomatoes to a large baking sheet pan. Drizzle with oil and season with salt. Stir to coat and spread out in an even layer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until tomatoes are just beginning to burst, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place seeds and spices in a small bowl; stir to combine the \"everything spice\" mixture."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat the salmon dry with paper towels, season with salt, and place, skin-side down, on a plate. Spread the top-side with Dijon, then sprinkle evenly with the spice mixture, pressing gently to adhere. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the tomatoes are starting to burst, remove from the oven. Add salmon to the baking sheet, nestling the fillets into the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to the oven and continue to roast until the tomatoes are browned and salmon is cooked through, 7-8 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, zest and juice lemons into the reserved bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave dill leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl with the lemon along with oil, salt, and pepper. Stir to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado. Halve lengthwise and slice thinly while still in the skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide rice between bowls. Top with salmon, roasted tomatoes, avocado, and capers, then drizzle with dressing. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "672.56 kcal",
+    "carbohydrateContent": "51.22 g",
+    "cholesterolContent": "76.54 mg",
+    "fatContent": "32.67 g",
+    "fiberContent": "7.12 g",
+    "proteinContent": "44.15 g",
+    "saturatedFatContent": "5.33 g",
+    "sodiumContent": "99.29 mg",
+    "sugarContent": "5.2 g",
+    "transFatContent": "0.02 g",
+    "unsaturatedFatContent": "7.07 g"
+  }
+}

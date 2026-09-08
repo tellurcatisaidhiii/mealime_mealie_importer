@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Poached Tofu with Scallion-Ginger Sauce, Noodles, Carrots & Bok Choy",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/poached-tofu-scallion-ginger-sauce-noodles-carrots-bok-choy/30611",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3435/presentation_60dbb26e-9f75-4285-b0bd-4f85c8950f40.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (12 oz) pkgs extra firm tofu",
+    "2 (1 inch) pieces ginger root",
+    "1 small bunch green onions (scallions)",
+    "8 baby bok choy",
+    "4 medium carrots",
+    "10 oz flat rice (pad thai) noodles",
+    "2 cloves garlic",
+    "¼ cup soy sauce",
+    "2 tbsp toasted sesame oil",
+    "2 tsp brown sugar",
+    "1 tsp crushed red pepper",
+    "2 tbsp soy sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu in half along the short side to make 4 smaller \"blocks.\" Place in a large pot and cover with hot water (from the tap). Bring to a boil over high heat. Once boiling, reduce to a simmer and cook until tofu is warmed through, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, fill another large pot about halfway with hot water (from the tap), cover, and bring to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the water comes to a boil, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the water in the pot is boiling, remove from heat. Carefully pour water into a large, heat-proof bowl, and add rice noodles. Soak for 10 minutes (or prepare according to package instructions). Drain in a colander and set aside. (Reserve pot for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and mince ginger and garlic. Place both in a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the ginger and garlic along with soy sauce, oil, sugar, and crushed red pepper. Stir to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and separate bok choy into leaves. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and trim carrots; run the peeler along each carrot to make long, noodle-like strips. Add to the bowl with the bok choy."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return pot to medium-high heat. Once hot, add oil and swirl to coat the bottom; add bok choy, carrot, and soy sauce. Stir-fry until veggies are fork-tender, about 4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add drained noodles to the pot and stir to combine. Continue to cook, stirring occasionally, until warmed through, 1-2 minutes more. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide noodles and veggies between bowls. Top with poached tofu and drizzle with sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Fried Rice & Noodles"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "629.46 kcal",
+    "carbohydrateContent": "78.37 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "25.07 g",
+    "fiberContent": "6.93 g",
+    "proteinContent": "27.94 g",
+    "saturatedFatContent": "3.13 g",
+    "sodiumContent": "338.84 mg",
+    "sugarContent": "9.61 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.22 g"
+  }
+}

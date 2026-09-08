@@ -1,0 +1,170 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy \"Baked Beans on Toast\" with Mixed Greens & Celery Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-baked-beans-on-toast-mixed-greens-celery-salad/18726",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2183/presentation_8f3bfc51-0d19-4f43-9ce9-bf4992176369.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "1 shallot",
+    "2 (8 oz) cans tomato sauce",
+    "4 tsp pure maple syrup",
+    "4 tsp Dijon mustard",
+    "2 tsp Worcestershire sauce",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp paprika",
+    "⅛ tsp cumin, ground",
+    "4 sticks celery",
+    "1 English cucumber",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "¼ cup plain Greek yogurt",
+    "2 tbsp mayonnaise",
+    "4 tsp water",
+    "4 tsp apple cider vinegar",
+    "¼ tsp black pepper",
+    "½ (8 oz) block cheddar cheese",
+    "8 slices whole grain bread"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Position racks in the upper and lower thirds of the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse beans in a colander, then transfer to a baking dish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and mince shallot; add to the baking dish along with tomato sauce, maple syrup, Dijon, Worcestershire, and spices. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking dish on lower rack of the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until beans are soft and sauce has thickened, about 15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, mayo, water, vinegar, salt, and pepper in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice celery crosswise into thin pieces; trim and medium dice cucumber. Add both to the bowl with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coarsely grate cheddar."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Arrange bread slices on a large baking sheet pan; place on upper rack of the oven and toast, flipping once, until golden, 4-5 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the baked beans are done, remove from oven and stir well. Divide beans between toast slices and top each with an even layer of cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking sheet to upper rack of the oven and bake until cheese is melted, 3-4 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Just before serving, add mixed greens to the bowl with the dressing and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide \"baked beans on toast\" between plates and serve with salad on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "British",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "584.95 kcal",
+    "carbohydrateContent": "74.99 g",
+    "cholesterolContent": "34.28 mg",
+    "fatContent": "19.91 g",
+    "fiberContent": "15.63 g",
+    "proteinContent": "30.18 g",
+    "saturatedFatContent": "7.27 g",
+    "sodiumContent": "858.93 mg",
+    "sugarContent": "19.56 g",
+    "transFatContent": "0.38 g",
+    "unsaturatedFatContent": "5.22 g"
+  }
+}

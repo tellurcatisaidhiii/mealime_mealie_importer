@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "BBQ Black Bean Sandwich with Creamy Vegan Slaw",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/bbq-black-bean-sandwich-creamy-vegan-slaw/8808",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1017/presentation_a9c3178d-08ab-40d7-a987-90ccf3c04393.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 medium yellow onion",
+    "4 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 (15 oz) can black beans",
+    "½ cup ketchup",
+    "3 tbsp apple cider vinegar",
+    "1 tbsp soy sauce",
+    "1 tsp Dijon mustard",
+    "2 tbsp brown sugar",
+    "½ tsp paprika",
+    "½ tsp garlic powder",
+    "¼ tsp salt",
+    "½ cup vegan mayonnaise",
+    "2 tbsp apple cider vinegar",
+    "1 tbsp Dijon mustard",
+    "1 tbsp pure maple syrup",
+    "1 tsp onion powder",
+    "1 medium head napa cabbage",
+    "2 medium carrots",
+    "1 small bunch green onions (scallions)",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a medium saucepan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the saucepan is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the onion and garlic to the saucepan; cook, stirring frequently, until slightly softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; add to the saucepan with the onion. Stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ketchup, vinegar, soy sauce, Dijon, brown sugar, and spices to the saucepan. Reduce heat to low and simmer, stirring occasionally, while you make the slaw."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a large bowl, whisk together the mayonnaise, vinegar, Dijon, maple syrup, and onion powder. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and peel the carrots, then julienne or coarsely grate them. Add to the bowl with the cabbage."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the green onions; cut the onions into ¼-inch pieces and add to the bowl with the cabbage. Stir to combine the veggies with the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast the buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place the bottom half of a bun on each plate. Top with bean mixture and some of the slaw; close with top half of the bun. Serve with remaining slaw on the side. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "American",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "613.12 kcal",
+    "carbohydrateContent": "70.59 g",
+    "cholesterolContent": "16.52 mg",
+    "fatContent": "31.92 g",
+    "fiberContent": "14.73 g",
+    "proteinContent": "16.04 g",
+    "saturatedFatContent": "3.91 g",
+    "sodiumContent": "936.88 mg",
+    "sugarContent": "27.38 g",
+    "transFatContent": "0.37 g",
+    "unsaturatedFatContent": "17.7 g"
+  }
+}

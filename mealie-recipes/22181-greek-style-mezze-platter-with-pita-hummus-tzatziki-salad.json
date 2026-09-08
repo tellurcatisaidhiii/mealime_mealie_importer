@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Greek-Style Mezze Platter with Pita, Hummus, Tzatziki & Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/greek-style-mezze-platter-pita-hummus-tzatziki-salad/22181",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2518/presentation_8f9fdf51-f812-42a3-9d71-a20972985c84.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 orange bell peppers",
+    "1 English cucumber",
+    "4 hearts romaine hearts",
+    "2 shallots",
+    "2 (6 oz) jars artichoke hearts, marinated",
+    "⅔ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese",
+    "½ cup balsamic vinaigrette",
+    "1 tsp oregano, dried",
+    "4 whole grain pitas",
+    "1 cup hummus",
+    "1 cup tzatziki sauce"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and halve bell peppers crosswise, then slice into thin strips. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve cucumber lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop or tear lettuce into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and slice shallots crosswise into thin half-moons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and roughly chop artichokes. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Roughly chop olives. Add to the bowl, along with the feta, vinaigrette, and oregano. Toss to combine the salad and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast pita if desired, then cut into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide salad and pita between plates; serve with hummus and tzatziki. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Perfectly light, delightfully flavorful, and seriously easy",
+  "recipeCategory": "Simple",
+  "recipeCuisine": "Middle Eastern",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "686.79 kcal",
+    "carbohydrateContent": "72.34 g",
+    "cholesterolContent": "29.43 mg",
+    "fatContent": "37.79 g",
+    "fiberContent": "15.52 g",
+    "proteinContent": "22.54 g",
+    "saturatedFatContent": "8.12 g",
+    "sodiumContent": "1849.76 mg",
+    "sugarContent": "14.48 g",
+    "transFatContent": "0.3 g",
+    "unsaturatedFatContent": "4.81 g"
+  }
+}

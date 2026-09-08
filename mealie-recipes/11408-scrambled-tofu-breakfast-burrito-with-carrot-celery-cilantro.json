@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Scrambled Tofu Breakfast Burrito with Carrot, Celery & Cilantro",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/scrambled-tofu-breakfast-burrito-carrot-celery-cilantro/11408",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1314/presentation_302d91dc-00e5-44e8-90d7-31a3c690c10d.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "2 medium carrots",
+    "2 sticks celery",
+    "1 small bunch cilantro",
+    "1 lime",
+    "1 medium red onion",
+    "2 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "¼ cup soy sauce",
+    "1 ½ tsp turmeric",
+    "1 ½ tsp curry powder",
+    "1 ½ tsp cumin",
+    "1 ½ tsp paprika",
+    "4 large flour tortillas",
+    "4 tsp mayonnaise",
+    "cumin, ground",
+    "turmeric, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Cut the tofu in half along the long side. Sandwich between clean towels or paper towels and place on a baking sheet. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, peel and small dice onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the onion and cook, stirring often, until slightly softened, about 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, peel and coarsely grate carrots. Trim and mince celery. Add both to the skillet and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble the tofu with your fingers into the skillet. Add soy sauce and spices; increase heat to medium-high and continue to cook, stirring often, until veggies are soft and tofu begins to brown, about 6 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into the skillet; add cilantro and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tortillas on a flat surface, spread with mayo and top with tofu scramble. Tightly roll to close and cut in half. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Breakfast",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "495.69 kcal",
+    "carbohydrateContent": "46.97 g",
+    "cholesterolContent": "3.05 mg",
+    "fatContent": "25.48 g",
+    "fiberContent": "5.48 g",
+    "proteinContent": "25.18 g",
+    "saturatedFatContent": "3.6 g",
+    "sodiumContent": "500.87 mg",
+    "sugarContent": "7.17 g",
+    "transFatContent": "0.79 g",
+    "unsaturatedFatContent": "4.91 g"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spice-Rubbed Pork Chop with Garlicky Bacon, Kale & Mushroom Sauté",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/spice-rubbed-pork-chop-garlicky-bacon-kale-mushroom-saute/15127",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1777/presentation_b1e119de-3735-4250-8a2b-dbbdeac41526.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "8 slices bacon",
+    "1 tsp cumin, ground",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ tsp turmeric, ground",
+    "4 pork chops, bone-in",
+    "1 lb white mushrooms",
+    "4 cloves garlic",
+    "2 bunches kale",
+    "¼ cup water",
+    "½ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add bacon and cook until crispy, 3-5 minutes per side. Remove to a paper towel-lined plate, leaving the drippings in the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat the broiler to high and position rack about 6 inches from the top."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place spices in a medium bowl and stir to combine the spice rub."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat pork chops dry with paper towels and place on a broiler pan; season with spice rub on both sides. (Reserve bowl for later use.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pork chops in the oven and broil, flipping halfway through, until chops are no longer pink in the center and are browned at the edges, 12-14 minutes, or until they reach an internal temperature of 145°F. Remove from the oven and let rest for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash, dry, and thinly slice mushrooms; place in the reserved bowl and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return skillet (with bacon drippings) to medium heat. Once the skillet is hot, add mushrooms and garlic; cook, stirring occasionally, until mushrooms are soft and golden, 6-7 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the mushrooms are cooking, wash and dry kale. Fold leaves in half lengthwise and slice off the stems; chop or tear leaves into bite-sized pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the mushrooms are done, add kale to the skillet in handfuls, waiting for it to wilt slightly before adding the next handful. Add water, salt, and pepper; stir to combine and cover. Cook until the kale is wilted and tender, 1-2 minutes; remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, chop or crumble bacon into pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add bacon to the skillet with the veggies and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops and veggie sauté between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "broiler pan or baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Do yourself a favor and add these rich and juicy pork chops to your menu, they're super simple and full of flavor",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.42 kcal",
+    "carbohydrateContent": "14.28 g",
+    "cholesterolContent": "153.54 mg",
+    "fatContent": "45.52 g",
+    "fiberContent": "3.09 g",
+    "proteinContent": "54.35 g",
+    "saturatedFatContent": "12.35 g",
+    "sodiumContent": "525.82 mg",
+    "sugarContent": "3.88 g",
+    "transFatContent": "0.22 g",
+    "unsaturatedFatContent": "6.04 g"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Garlic & Lemon Seared Steak Bites with Zucchini Noodles ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/garlic-lemon-seared-steak-bites-zucchini-noodles/10544",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1241/presentation_acc2b320-ad43-4e6e-a529-75aed84bbf3b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lemon",
+    "6 cloves garlic",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "⅓ cup tamari soy sauce",
+    "2 tsp parsley flakes",
+    "½ tsp black pepper",
+    "⅛ tsp crushed red pepper",
+    "4 medium zucchini squash",
+    "1 ½ lb striploin (New York strip) steak",
+    "2 tbsp extra virgin olive oil",
+    "¼ cup butter, unsalted"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry lemon; zest and juice into a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl with the lemon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, soy sauce, and spices to the bowl; whisk to combine the sauce and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash zucchini, trim ends, and use a julienne (or regular) peeler to make noodles. Use a paper towel or a clean cloth to squeeze excess moisture out of the zucchini noodles."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the steak dry with paper towels, then cut into 1-inch cubes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add steak and cook, stirring occasionally, until desired doneness, 4-5 minutes for medium. Transfer to a plate and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add sauce to the skillet and whisk. Cook, stirring frequently, until the mixture is reduced by about half, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Stir in butter and, once melted, add zucchini noodles. Cook, stirring constantly, until just tender, 3-4 minutes. Use tongs to remove from skillet and portion onto plates, leaving the excess sauce in the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return steak to the skillet and toss to coat in the sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, transfer steak to plates with the noodles and top with any remaining sauce. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Low-Carb \"Pastas\""
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "581.26 kcal",
+    "carbohydrateContent": "11.61 g",
+    "cholesterolContent": "134.7 mg",
+    "fatContent": "42.34 g",
+    "fiberContent": "2.47 g",
+    "proteinContent": "41.84 g",
+    "saturatedFatContent": "18.3 g",
+    "sodiumContent": "114.47 mg",
+    "sugarContent": "6.14 g",
+    "transFatContent": "1.85 g",
+    "unsaturatedFatContent": "2.59 g"
+  }
+}

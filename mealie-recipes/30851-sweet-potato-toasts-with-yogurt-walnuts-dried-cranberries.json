@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sweet Potato \"Toasts\" with Yogurt, Walnuts & Dried Cranberries",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sweet-potato-toasts-yogurt-walnuts-dried-cranberries/30851",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3455/presentation_b650c13a-1cc7-4544-8cee-5ebe7115f3da.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT22M",
+  "recipeIngredient": [
+    "1 ½ lb sweet potatoes",
+    "2 tsp virgin coconut oil",
+    "¼ tsp salt",
+    "⅔ cup walnuts",
+    "¼ cup dried cranberries",
+    "1 ⅓ cups plain Greek yogurt",
+    "⅛ tsp cinnamon, ground"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil on high and position rack in the middle of the oven. Line a large baking sheet pan with aluminum foil (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and peel sweet potatoes. Trim off and discard ends, then cut lengthwise into ½-inch thick slices. Discard the two small, outer pieces of each potato, then arrange remaining slices on the baking sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Using your hands, rub oil over both sides of the sweet potato slices, then season with salt. (If the oil is solid, warm it slightly with your fingers or in the microwave.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the oven and broil, flipping halfway through, until sweet potato is tender, 8-10 minutes. (Keep a close watch on the sweet potatoes to avoid burning.) Remove from oven and let cool slightly, 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, roughly chop walnuts and cranberries."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide cooled sweet potato slices between plates; top with yogurt, walnuts, cranberries, and a sprinkle of cinnamon. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "spatula"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "346.86 kcal",
+    "carbohydrateContent": "45.75 g",
+    "cholesterolContent": "4.08 mg",
+    "fatContent": "13.68 g",
+    "fiberContent": "6.7 g",
+    "proteinContent": "13.54 g",
+    "saturatedFatContent": "3.15 g",
+    "sodiumContent": "123.67 mg",
+    "sugarContent": "15.12 g",
+    "transFatContent": "0 g",
+    "unsaturatedFatContent": "7.99 g"
+  }
+}

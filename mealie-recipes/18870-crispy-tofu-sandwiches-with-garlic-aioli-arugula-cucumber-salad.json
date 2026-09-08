@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Tofu Sandwiches with Garlic Aioli & Arugula-Cucumber Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-tofu-sandwiches-garlic-aioli-arugula-cucumber-salad/18870",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2194/presentation_52e0019c-4ba2-4aca-8314-7b69d086a9f3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 lemon",
+    "1 English cucumber",
+    "1 (5 oz) pkg baby arugula",
+    "½ cup mayonnaise",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "½ tsp garlic powder",
+    "1 cup panko bread crumbs",
+    "4 tsp extra virgin olive oil",
+    "2 tsp pure maple syrup",
+    "2 tsp Dijon mustard",
+    "¼ tsp salt",
+    "⅛ tsp black pepper",
+    "1 (12 oz) pkg broccoli slaw",
+    "4 whole grain buns or rolls"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu into ½-inch thick planks along the short side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Zest lemon into a small bowl (reserve lemon for the dressing). Add mayo and spices, then stir to combine the aioli."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tofu on the baking sheet. Spread 1 tablespoon aioli over top side of the tofu, sprinkle with half of the bread crumbs, and drizzle with half of the oil. Carefully flip tofu and repeat with 1 tablespoon aioli, remaining bread crumbs, and remaining oil. (Reserve remaining aioli for sandwiches.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tofu in the oven and bake, turning once, until the breading is crispy and golden brown, 15-18 minutes. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, juice the lemon into a large bowl. Add oil, maple syrup, Dijon, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice cucumber crosswise into rounds; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broccoli slaw and arugula to the bowl; toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread the remaining aioli over both halves of each bun. Layer each with a small portion of salad (reserving the rest for serving) and crispy tofu."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and reserved salad between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "These open faced sandwiches are loaded with all things good and full of flavor and crunch",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "664.75 kcal",
+    "carbohydrateContent": "44.9 g",
+    "cholesterolContent": "18.27 mg",
+    "fatContent": "44.73 g",
+    "fiberContent": "7.69 g",
+    "proteinContent": "28.91 g",
+    "saturatedFatContent": "6.44 g",
+    "sodiumContent": "423.19 mg",
+    "sugarContent": "12.11 g",
+    "transFatContent": "0.5 g",
+    "unsaturatedFatContent": "16.3 g"
+  }
+}

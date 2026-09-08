@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Turkey \"Egg Roll in a Bowl\" with Spicy Mayo",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/turkey-egg-roll-in-bowl-spicy-mayo/8273",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/907/presentation_3843d27f-dcd3-47da-b884-91afcd98b2bd.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 (1 inch) pieces ginger root",
+    "2 medium carrots",
+    "1 medium head napa cabbage",
+    "1 small bunch green onions (scallions)",
+    "2 tsp toasted sesame oil",
+    "1 ½ lb ground turkey",
+    "4 cloves garlic",
+    "1 medium yellow onion",
+    "¼ cup tamari soy sauce",
+    "⅛ tsp crushed red pepper",
+    "2 eggs",
+    "2 tsp chili-garlic sauce",
+    "⅛ tsp salt",
+    "¼ cup mayonnaise",
+    "2 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the ground turkey to the skillet; cook, breaking apart with a spoon until nearly cooked through, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and small dice onion. Add both to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince or grate the ginger. Add to the skillet with the turkey and sauté for 30 seconds."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots and trim off the ends, then julienne or coarsely grate. Add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise into shreds and add to the skillet."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season veggies and turkey with soy sauce and crushed red pepper; stir to combine. Cook, stirring occasionally, until cabbage and carrots have softened, 4-5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle, set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When cabbage is cooked, drain off excess liquid, and turn the heat down to low. Make a well in the center of the skillet and crack the eggs into it. Scramble until no longer runny, 1-2 minutes, then stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a small bowl mix together chili-garlic sauce, salt, and mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve divide egg roll mixture between bowls, top with green onions, sesame seeds, and spicy mayo. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "julienne peeler (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "522.72 kcal",
+    "carbohydrateContent": "19.22 g",
+    "cholesterolContent": "208.34 mg",
+    "fatContent": "32.31 g",
+    "fiberContent": "5.55 g",
+    "proteinContent": "42.43 g",
+    "saturatedFatContent": "6.84 g",
+    "sodiumContent": "210.19 mg",
+    "sugarContent": "7.43 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "13.01 g"
+  }
+}

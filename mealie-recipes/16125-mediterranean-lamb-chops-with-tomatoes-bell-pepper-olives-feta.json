@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mediterranean Lamb Chops with Tomatoes, Bell Pepper, Olives & Feta",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/mediterranean-lamb-chops-tomatoes-bell-pepper-olives-feta/16125",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1899/presentation_a6567b06-560e-4d8b-94f4-be43d0c78796.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 green bell peppers",
+    "4 tomatoes",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "8 lamb loin chops",
+    "1 tsp paprika",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "4 tsp extra virgin olive oil",
+    "1 medium red onion",
+    "⅔ cup Kalamata olives, pitted",
+    "1 (4 oz) pkg crumbled feta cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the lamb chops dry with paper towels and place on a plate; season both sides with spices."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add lamb chops and pan-fry until browned, flipping once, 4-6 minutes (the chops will not be cooked all the way through)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the lamb is cooking, peel, halve, and slice onion lengthwise into thin wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and slice bell peppers into thin strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the lamb is browned, remove skillet from heat and add the onion and bell pepper, nestling them around the chops."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place skillet in the oven and roast until the veggies are fork-tender and chops are cooked through, 6-8 minutes more. Remove skillet from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, halve and slice tomatoes into 1-inch thick wedges; place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve olives and add to the bowl with the tomatoes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chops are done, transfer to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add tomatoes, olives, and parsley to the skillet and toss to combine. Return skillet to the oven and roast until tomatoes are warmed through, about 4 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the veggies and lamb chops between plates. Top veggies with feta and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "So simply, yet so satisfying",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Middle Eastern",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "623.5 kcal",
+    "carbohydrateContent": "14.23 g",
+    "cholesterolContent": "155.78 mg",
+    "fatContent": "45.92 g",
+    "fiberContent": "3.69 g",
+    "proteinContent": "38.42 g",
+    "saturatedFatContent": "16.95 g",
+    "sodiumContent": "755.86 mg",
+    "sugarContent": "7.17 g",
+    "transFatContent": "1.44 g",
+    "unsaturatedFatContent": "3.16 g"
+  }
+}

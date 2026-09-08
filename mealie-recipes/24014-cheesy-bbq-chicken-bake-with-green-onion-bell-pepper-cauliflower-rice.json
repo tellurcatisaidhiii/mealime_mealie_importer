@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy BBQ Chicken Bake with Green Onion-Bell Pepper Cauliflower Rice",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-bbq-chicken-bake-green-onion-bell-pepper-cauliflower-rice/24014",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2691/presentation_77136d1f-1a9e-4f4a-ae1b-168c1625375a.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "1 ½ lb chicken breasts, boneless skinless",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 green bell peppers",
+    "1 small bunch green onions (scallions)",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp garlic powder",
+    "¼ tsp crushed red pepper",
+    "2 (12 oz) bags frozen, riced cauliflower",
+    "½ cup water",
+    "⅔ cup barbecue sauce",
+    "1 cup shredded cheese, Mexican blend"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Place in a large baking dish, drizzle with oil, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in the oven (it doesn't have to be fully heated) and bake until almost cooked through, about 10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry bell peppers; using a clean cutting board, trim, seed, and small dice. Place in a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the pot heats up, wash, dry, trim, and cut green onions crosswise into thin pieces. Set aside a small handful for serving and add remaining green onions to the bowl with the bell pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add bell pepper, green onion, and spices; cook, stirring occasionally, until starting to soften, about 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cauliflower and water to the pot; stir combine and bring to a simmer. Once simmering, reduce heat to low and continue to cook, stirring occasionally, until liquid has evaporated and cauliflower is tender, 5-7 minutes more. Remove from heat and cover to keep warm."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chicken is almost cooked through, remove from oven. Drizzle barbecue sauce over each fillet, then top with cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return baking dish to the oven and continue to bake until cheese is melted and chicken is cooked through, 8-10 minutes more. Remove from oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken and cauliflower rice between plates. Top with reserved green onions and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "description": "This tangy BBQ chicken is a cheesy delight the whole family will love",
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "548.12 kcal",
+    "carbohydrateContent": "32.74 g",
+    "cholesterolContent": "150.58 mg",
+    "fatContent": "24.74 g",
+    "fiberContent": "5.58 g",
+    "proteinContent": "49.52 g",
+    "saturatedFatContent": "7.56 g",
+    "sodiumContent": "775.61 mg",
+    "sugarContent": "20.91 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.33 g"
+  }
+}

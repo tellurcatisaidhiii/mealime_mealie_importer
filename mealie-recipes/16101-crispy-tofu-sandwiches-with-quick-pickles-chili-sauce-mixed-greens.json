@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Crispy Tofu Sandwiches with Quick Pickles, Chili Sauce & Mixed Greens",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/crispy-tofu-sandwiches-quick-pickles-chili-sauce-mixed-greens/16101",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1897/presentation_98f54db2-e682-4404-8ac0-8e6813f8eed2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 (12 oz) pkg extra firm tofu",
+    "1 English cucumber",
+    "1 bunch radish",
+    "1 (5 oz) pkg spring mix (mixed greens)",
+    "⅓ cup white wine vinegar",
+    "4 tsp brown sugar",
+    "1 tsp salt",
+    "¼ cup vegan mayonnaise",
+    "1 tsp paprika",
+    "1 tsp garlic powder",
+    "1 cup panko bread crumbs",
+    "4 tsp extra virgin olive oil",
+    "3 tbsp extra virgin olive oil",
+    "3 tbsp chili-garlic sauce",
+    "4 tsp white wine vinegar",
+    "2 tsp brown sugar",
+    "4 whole grain buns or rolls",
+    "2 tbsp vegan mayonnaise",
+    "2 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut tofu into ½-inch thick planks along the short side. Sandwich tofu between clean towels or paper towels and place on a baking sheet pan. Place a cutting board with something heavy on top and set aside to press out excess water."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place vinegar, sugar, and salt in a medium bowl; whisk to combine the pickling liquid."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and thinly slice cucumber and radishes; add both to the bowl with the pickling liquid, stir to combine, and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place mayo and spices in a small bowl; whisk to combine the spiced mayo."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tofu planks on the baking sheet. Spread half the spiced mayo over the top side of the tofu, sprinkle with half the bread crumbs (pressing them gently into the surface to adhere), and drizzle with half the oil. Carefully flip tofu and repeat with remaining spiced mayo, bread crumbs, and oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place tofu in the oven and bake, turning once, until the breading is crispy and golden brown, 15-18 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, chili-garlic sauce, vinegar, and sugar in a small saucepan; whisk to combine the sauce and bring to a simmer over medium heat. Once simmering, remove from heat and cover with a lid to keep warm. (If the sauce separates, whisk together once more, right before serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Toast buns if desired."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Spread mayo on both halves of each bun. Layer each with a small portion of pickled vegetables (reserving the rest for the salad), top with tofu, and drizzle with sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide sandwiches and mixed greens between plates. Drizzle greens with oil, then top with reserved pickled vegetables and a small portion of pickling liquid. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "small saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Coated in panko bread crumbs and baked until perfect crispy perfection, these tofu sandwiches will win you over in a heartbeat",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Burgers & Sandwiches"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "695.37 kcal",
+    "carbohydrateContent": "48.27 g",
+    "cholesterolContent": "12.39 mg",
+    "fatContent": "46.28 g",
+    "fiberContent": "7.62 g",
+    "proteinContent": "26.53 g",
+    "saturatedFatContent": "5.67 g",
+    "sodiumContent": "486.39 mg",
+    "sugarContent": "16.83 g",
+    "transFatContent": "0.39 g",
+    "unsaturatedFatContent": "15.66 g"
+  }
+}

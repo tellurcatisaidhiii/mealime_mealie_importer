@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cheesy Polenta Bowl with Pinto Beans, Pico de Gallo Salad & Avocado",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/cheesy-polenta-bowl-pinto-beans-pico-de-gallo-salad-avocado/14332",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1680/presentation_4da58209-b205-4b46-859b-034ef60796f4.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "48 fl oz (6 cups) chicken or vegetable broth",
+    "1 ½ cups polenta (cornmeal)",
+    "1 lime",
+    "1 jalapeño pepper",
+    "1 orange bell pepper",
+    "1 pint grape tomatoes",
+    "1 bunch radish",
+    "1 small bunch cilantro",
+    "1 avocado",
+    "4 tsp extra virgin olive oil",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 cloves garlic",
+    "2 shallots",
+    "2 (15 oz) cans pinto beans",
+    "2 tsp extra virgin olive oil",
+    "½ tsp cumin, ground",
+    "½ tsp paprika",
+    "¼ tsp salt",
+    "½ (8 oz) block cheddar cheese",
+    "½ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "In a medium saucepan, bring broth to a boil. Reduce heat to low and gradually add polenta in a thin steady stream, while whisking, until the polenta is incorporated into the broth. Cover and cook, stirring occasionally, until polenta is soft and the texture is creamy, 15-25 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a medium bowl. Add oil, salt, and pepper; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel, halve, and thinly slice shallots into half-moons; add both to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve jalapeño pepper lengthwise; seed and remove ribs with a spoon. Slice crosswise into thin half-moons; add to the bowl. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, seed, and medium dice bell pepper; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes and add to the bowl. Trim, halve, and slice radishes into thin half-moons. Add both to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl and stir to combine the salad; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add beans and spices to the skillet; cook, stirring occasionally, until beans are warmed through, 2-3 minutes. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the beans are cooking, coarsely grate the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add cheese, salt, and pepper to the polenta and stir to combine; if the polenta is too firm, add hot water, 1 tablespoon at a time, until you reach a desired consistency. Cover and remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit the avocado. Slice thinly while still in skin, then scoop out with a spoon."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide polenta, beans, and salad between bowls. Top with avocado and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "A meal that's both comforting and fresh is always a good idea in our books",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Tex-Mex",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "685.99 kcal",
+    "carbohydrateContent": "83.52 g",
+    "cholesterolContent": "28.94 mg",
+    "fatContent": "28.53 g",
+    "fiberContent": "15.73 g",
+    "proteinContent": "29.97 g",
+    "saturatedFatContent": "8.56 g",
+    "sodiumContent": "614.32 mg",
+    "sugarContent": "8.46 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "3.38 g"
+  }
+}

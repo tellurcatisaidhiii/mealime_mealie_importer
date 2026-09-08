@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fennel-White Bean Soup with Mixed Vegetables, Basil Pesto & Parmesan",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fennel-white-bean-soup-mixed-vegetables-basil-pesto-parmesan/28763",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3232/presentation_ab093fd6-57d0-45ec-a217-bf70eed6a98e.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT25M",
+  "recipeIngredient": [
+    "2 fennel bulbs",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp Italian seasoning",
+    "½ tsp garlic powder",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 (15 oz) cans cannellini (white kidney) beans",
+    "64 fl oz (8 cups) chicken or vegetable broth",
+    "2 cups frozen mixed vegetables (carrots, corn, green beans, peas)",
+    "¼ cup basil pesto",
+    "½ cup Parmesan cheese, shredded"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry fennel; trim off root end and dark green stalks, leaving only the white bulbs. Halve fennel bulbs lengthwise, then slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large pot over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add fennel and spices; cook, stirring occasionally, until softened, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, drain and rinse beans in a colander."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the fennel has softened, add beans, broth, frozen veggies, and pesto to the pot. Stir to combine the soup and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once boiling, reduce heat to medium-low, cover, and cook until veggies are tender, 8-10 minutes. Remove from heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide soup between bowls, top with cheese, and drizzle with additional pesto. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "ladle"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Soups, Stews & Chilis"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "587.09 kcal",
+    "carbohydrateContent": "57.46 g",
+    "cholesterolContent": "10.01 mg",
+    "fatContent": "27.51 g",
+    "fiberContent": "14.71 g",
+    "proteinContent": "33 g",
+    "saturatedFatContent": "6.9 g",
+    "sodiumContent": "948.34 mg",
+    "sugarContent": "12.45 g",
+    "transFatContent": "0.24 g",
+    "unsaturatedFatContent": "4.13 g"
+  }
+}

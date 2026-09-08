@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame-Ginger Tossed Salad with Edamame, Mango, Cabbage & Almonds",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-ginger-tossed-salad-edamame-mango-cabbage-almonds/27758",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3127/presentation_b8edd612-36b5-431f-8b9a-71da4a7cdd4f.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT20M",
+  "recipeIngredient": [
+    "2 hearts romaine hearts",
+    "1 English cucumber",
+    "1 mango",
+    "2 avocados",
+    "3 cups edamame",
+    "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+    "⅔ cup almonds, sliced",
+    "⅔ cup sesame ginger dressing",
+    "4 tsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop (or tear) lettuce into bite-sized pieces. Place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl with the lettuce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel mango and slice flesh away from the pit, starting with the flat sides; cut into bite-sized pieces. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add shredded cabbage, almonds, and dressing to the bowl. Toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin half-moons."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad between plates or bowls; top with avocado and sesame seeds. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Simple",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "681.77 kcal",
+    "carbohydrateContent": "48.95 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "48.94 g",
+    "fiberContent": "21.33 g",
+    "proteinContent": "24.12 g",
+    "saturatedFatContent": "6.34 g",
+    "sodiumContent": "436.39 mg",
+    "sugarContent": "23.76 g",
+    "transFatContent": "0.01 g",
+    "unsaturatedFatContent": "17.16 g"
+  }
+}

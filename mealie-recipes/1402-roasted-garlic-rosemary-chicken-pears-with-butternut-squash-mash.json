@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Roasted Garlic Rosemary Chicken & Pears with Butternut Squash Mash",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/roasted-garlic-rosemary-chicken-pears-butternut-squash-mash/1402",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/183/presentation_015997c3-9d49-4eff-a246-b1e66ac9968b.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT45M",
+  "recipeIngredient": [
+    "8 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "1 tsp rosemary",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 lb chicken thighs, boneless skinless",
+    "4 pears",
+    "about 7 cups water",
+    "2 small butternut squash",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "rosemary, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, mix together ½ of the garlic (save the rest for the mash), oil, rosemary, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place chicken in bowl and toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, core, and slice pears into wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Fill a medium saucepan halfway with water and bring to a boil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer chicken and pears to a baking dish. Place in the oven and roast for 15 minutes. Then broil until lightly browned, an additional 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and peel squash. Halve, scrape out and discard the seeds, and medium dice the flesh."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add squash to saucepan once water is boiling. Cook until very tender, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and return back to saucepan. Add broth, oil, salt, pepper, and remaining garlic. Mash until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, arrange squash mash on a plate and place chicken thighs and pears on top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking dish"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "612.7 kcal",
+    "carbohydrateContent": "55.17 g",
+    "cholesterolContent": "213.19 mg",
+    "fatContent": "23.96 g",
+    "fiberContent": "13.45 g",
+    "proteinContent": "49.04 g",
+    "saturatedFatContent": "4.61 g",
+    "sodiumContent": "247.51 mg",
+    "sugarContent": "22.19 g",
+    "transFatContent": "0.08 g",
+    "unsaturatedFatContent": "3.94 g"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fresh Corn, Peach, Avocado & Goat Cheese Salad with Garlic Breadsticks",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/fresh-corn-peach-avocado-goat-cheese-salad-garlic-breadsticks/15777",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1868/presentation_c2e0ac5f-8a93-4c33-82c7-e52a7cd8ccfa.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "4 cloves garlic",
+    "4 tsp extra virgin olive oil",
+    "½ tsp rosemary, dried",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 flatbreads or naan",
+    "2 tbsp extra virgin olive oil",
+    "4 tsp apple cider vinegar",
+    "2 tsp honey",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "6 ears corn",
+    "2 peaches",
+    "1 avocado",
+    "1 small pkg fresh basil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "1 medium red onion",
+    "1 (4 oz) log goat cheese"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; place in a small bowl along with oil and spices. Stir to combine the garlic oil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle garlic oil over the flatbreads, cut into 1½-inch wide strips, and transfer to a baking sheet pan. Place in the oven (it doesn't have to be fully heated) and bake until crispy, 8-10 minutes. Remove from the oven."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, honey, salt, and pepper in a large bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Remove husks and silks from the corn. Using a knife, carefully slice corn kernels off the cobs; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter peaches lengthwise (around the pit); twist to separate and remove pit. Medium dice and add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; scoop out with a spoon and medium dice the flesh. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice onion. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, roll up crosswise, and thinly slice into ribbons. Add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Crumble goat cheese into the bowl and gently stir to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide salad and breadsticks between plates or bowls. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "Perfect for a backyard potluck or when you're simply in the mood for something light and fresh",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "647.06 kcal",
+    "carbohydrateContent": "74.82 g",
+    "cholesterolContent": "31.61 mg",
+    "fatContent": "34.49 g",
+    "fiberContent": "9.88 g",
+    "proteinContent": "18.46 g",
+    "saturatedFatContent": "11.63 g",
+    "sodiumContent": "356.28 mg",
+    "sugarContent": "21.72 g",
+    "transFatContent": "0.49 g",
+    "unsaturatedFatContent": "3.62 g"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Black Bean Penne Pasta with Mixed Vegetables",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/black-bean-penne-pasta-mixed-vegetables/6910",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/783/presentation_1a596291-5f67-487b-b910-ccec3dc26d3b.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "10 oz penne pasta",
+    "2 medium carrots",
+    "2 tomatoes",
+    "2 medium zucchini squash",
+    "½ lb cremini mushrooms",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "2 (15 oz) cans black beans",
+    "2 medium yellow onions",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp basil",
+    "½ tsp oregano",
+    "½ tsp thyme",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "2 oz Parmesan cheese",
+    "2 tbsp capers",
+    "4 tsp red wine vinegar",
+    "basil, dried",
+    "oregano, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes. Drain pasta and return to pot; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain and rinse the beans in a colander; set aside to drain further."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel the carrots and onions. Slice carrots into ¼-inch rounds; slice onions in half and then into thin half moons. Transfer both to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice mushrooms; add to the bowl with the carrot and onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and halve zucchini lengthwise, then slice crosswise into half rounds; add to the bowl with the veggies."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add veggies to the skillet along with the garlic and spices; cook, stirring occasionally, until vegetables are crisp tender, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, small dice the tomatoes and grate the Parmesean."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Shave leaves off the stems of the parsley; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the veggies are done, stir in the beans, diced tomatoes, half the parsley, oil, capers, and red wine vinegar; cook an additional 2 minutes. Reserve remaining parsley for garnish."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer vegetable mixture to the pot with the pasta and toss gently to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the pasta mixture between plates; top with Parmesan and remaining parsley. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.68 kcal",
+    "carbohydrateContent": "104.88 g",
+    "cholesterolContent": "9.64 mg",
+    "fatContent": "20.03 g",
+    "fiberContent": "20.49 g",
+    "proteinContent": "29.66 g",
+    "saturatedFatContent": "4.72 g",
+    "sodiumContent": "548.51 mg",
+    "sugarContent": "11.47 g",
+    "transFatContent": "0.11 g",
+    "unsaturatedFatContent": "2.8 g"
+  }
+}

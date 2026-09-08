@@ -1,0 +1,151 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pumpkin & Ricotta Pasta Bake with Kale, Parmesan & Chives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pumpkin-ricotta-pasta-bake-kale-parmesan-chives/1787",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/100/presentation_486e9906-dbaf-4aff-a31e-1e2dffca92cd.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "about 14 cups water",
+    "2 tbsp salt",
+    "12 oz (4 ½ cups) rotini pasta",
+    "4 cloves garlic",
+    "1 yellow onion",
+    "1 tbsp extra virgin olive oil",
+    "½ tsp sage",
+    "1 tsp thyme",
+    "1 bunch kale",
+    "12 fl oz (1 ½ cups) chicken or vegetable broth",
+    "1 (15 oz) can pure pumpkin purée",
+    "1 (15 oz) pkg ricotta cheese",
+    "½ tsp salt",
+    "¼ tsp black pepper",
+    "1 small pkg chives",
+    "2 oz Parmesan cheese",
+    "sage, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Fill a large pot halfway with water, cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. Peel and small dice the onion."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a sauté pan over medium-low heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of pan with oil. Add garlic, onion, sage, and thyme. Cook until soft, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash kale leaves, then fold in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces. Add to the pan with the onions; cook, stirring often, until kale begins to wilt, 5-6 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add broth, pumpkin, ricotta, salt, and pepper. Stir to combine. Simmer, stirring occasionally, while pasta is cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to broil and position rack 4 inches under the broiler."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Grate ½ cup of Parmesan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add ½ of the chives and Parmesan (save the rest for garnishing) to pan and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain pasta, add to pan with sauce, and stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place pan in the oven and broil until slightly browned, 3-4 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, place pasta on a plate and garnish with remaining chives and Parmesan. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "large pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "706.4 kcal",
+    "carbohydrateContent": "85.07 g",
+    "cholesterolContent": "63.83 mg",
+    "fatContent": "26.85 g",
+    "fiberContent": "7.46 g",
+    "proteinContent": "33.24 g",
+    "saturatedFatContent": "12.72 g",
+    "sodiumContent": "147.73 mg",
+    "sugarContent": "9.98 g",
+    "transFatContent": "0.53 g",
+    "unsaturatedFatContent": "2 g"
+  }
+}

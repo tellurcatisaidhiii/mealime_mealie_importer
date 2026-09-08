@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Steak, Bell Pepper & Apricot Skewers with Creamy Cucumber-Mint Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/steak-bell-pepper-apricot-skewers-creamy-cucumber-mint-salad/16035",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1892/presentation_68ea16e0-ea56-4970-ac7a-319fb0fcf3f0.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "½ cup plain Greek yogurt",
+    "2 tsp extra virgin olive oil",
+    "2 tsp cumin, ground",
+    "2 tsp paprika",
+    "1 tsp salt",
+    "1 ½ lb striploin (New York strip) steak",
+    "24 dried apricots",
+    "1 small pkg fresh mint",
+    "1 English cucumber",
+    "2 red bell peppers",
+    "½ tsp salt",
+    "1 medium red onion",
+    "4 tsp extra virgin olive oil"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "If using wooden skewers, place 8-12 skewers in a shallow dish of water to soak until you are ready to use them."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place yogurt, oil, and spices in a large bowl; whisk to combine the marinade."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut steak into 1-inch cubes, add to the bowl with the marinade along with the apricots and stir to coat; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick mint leaves off the stems; discard stems and, using a clean cutting board, mince the leaves. Place half in a medium bowl (reserving the rest for garnish)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add yogurt, oil, and salt to the bowl with the mint and whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim, halve, and slice cucumber crosswise into thin half-moons; add to the bowl with the dressing and stir to combine the salad. Set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and cut onion into 1½-inch wide pieces. Trim, seed, and cut bell peppers into 1½-inch pieces. Add both to the bowl with the steak and apricots; stir to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thread steak, apricots, onion, and bell pepper onto skewers, alternating ingredients; place on a plate. (If you don't have skewers, you can cook the steak, apricots, and veggies directly on the grill pan.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the grill pan is hot, coat with oil; working in batches if necessary, add the skewers and cook, turning occasionally, until the steak is cooked through and veggies are fork-tender, 8-10 minutes. Remove to a clean plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide skewers and salad between plates; sprinkle with reserved mint and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "metal or wooden skewers (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "There's just something about mediterranean flavors on a warm summer evening",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Moroccan",
+  "keywords": [
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "574.27 kcal",
+    "carbohydrateContent": "27.79 g",
+    "cholesterolContent": "106.82 mg",
+    "fatContent": "32.93 g",
+    "fiberContent": "5.31 g",
+    "proteinContent": "44.95 g",
+    "saturatedFatContent": "11.12 g",
+    "sodiumContent": "109.94 mg",
+    "sugarContent": "19.99 g",
+    "transFatContent": "1.37 g",
+    "unsaturatedFatContent": "2.35 g"
+  }
+}

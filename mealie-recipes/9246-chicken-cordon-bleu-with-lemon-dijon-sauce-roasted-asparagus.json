@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Chicken Cordon Bleu with Lemon-Dijon Sauce & Roasted Asparagus",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/chicken-cordon-bleu-lemon-dijon-sauce-roasted-asparagus/9246",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1064/presentation_0350e478-def8-45b5-b962-1fc7298986d3.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 small bunches asparagus",
+    "2 tbsp extra virgin olive oil",
+    "½ tsp salt",
+    "⅛ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "½ cup all-purpose flour",
+    "1 lemon",
+    "8 fl oz (1 cup) chicken or vegetable broth",
+    "4 tsp Dijon mustard",
+    "2 tsp all-purpose flour",
+    "2 cloves garlic",
+    "2 tbsp butter, unsalted",
+    "½ (8 oz) block mozzarella cheese",
+    "16 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 425°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and snap or cut off the woody ends of the asparagus. Place on a large baking sheet pan, drizzle with oil, and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place baking sheet in the bottom half of the oven and bake until tender-crisp, 10-15 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Season the cutlets with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat broiler on high, leaving the asparagus in the bottom of the oven until it is finished cooking."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place flour in a shallow dish; lightly dredge the chicken in the flour, shake off excess, and place on a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and juice the lemon into a small bowl. Add broth, Dijon, and flour; whisk until smooth."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large ovenproof skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add butter to the skillet and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cooking in batches if necessary, add breaded cutlets to the skillet and cook until lightly golden, about 2 minutes per side. Remove to a plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, slice the cheese."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add garlic to the skillet and cook until fragrant, about 30 seconds. Add broth mixture and whisk, scraping up the browned bits, until mixture thickens slightly, about 1 minute."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Return the cutlets to the skillet. Place two slices of prosciutto on each cutlet and top with cheese. Place skillet in the oven and broil until cheese is melted and golden and chicken is cooked through, about 3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide chicken cutlets, sauce, and asparagus between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel or cast iron skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Pan-Fried",
+    "Baked"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "628.87 kcal",
+    "carbohydrateContent": "23.02 g",
+    "cholesterolContent": "201.82 mg",
+    "fatContent": "31.53 g",
+    "fiberContent": "3.37 g",
+    "proteinContent": "64.69 g",
+    "saturatedFatContent": "12.56 g",
+    "sodiumContent": "1318.15 mg",
+    "sugarContent": "5.05 g",
+    "transFatContent": "0.42 g",
+    "unsaturatedFatContent": "2.17 g"
+  }
+}

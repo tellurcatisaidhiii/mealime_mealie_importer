@@ -1,0 +1,146 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta e Ceci (Pasta with Chickpeas)",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pasta-e-ceci-pasta-chickpeas/2975",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/406/presentation_02c85a73-bed8-4a2b-a6bf-70ca07217325.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "2 sticks celery",
+    "1 small pkg fresh rosemary",
+    "1 medium yellow onion",
+    "2 tbsp extra virgin olive oil",
+    "4 cloves garlic",
+    "¼ tsp crushed red pepper",
+    "2 (15 oz) cans garbanzo beans (chickpeas)",
+    "2 (14.5 oz) cans diced tomatoes",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "1 ½ tsp salt",
+    "1 ½ tsp black pepper",
+    "12 oz (4 ½ cups) penne pasta"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice the celery and transfer to a medium bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a sauté pan over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and small dice the onion; add to the bowl with the celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add olive oil to the pan and swirl to coat the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the celery and onion to the pan; cook, stirring frequently, until the vegetables have softened, 4 to 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince the garlic; transfer to a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slide the rosemary leaves off the sprigs; discard the sprigs and mince the leaves. Add to the garlic."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the garlic, rosemary, and crushed red pepper to the pan; stir and cook until fragrant, 1 to 2 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chickpeas and their liquid to the pan, followed by the tomatoes and broth; stir to combine."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Season the sauce with salt and pepper, then break apart some of the tomatoes and chickpeas with a potato masher or fork. Bring the sauce to a simmer."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the pasta directly to the sauté pan and mix with the sauce. Cook the pasta in the sauce according to package directions, about 8 to 12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, scoop the pasta into a bowl. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "potato masher"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel sauté pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Italian",
+  "keywords": [
+    "Pasta & Pizza"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "644.85 kcal",
+    "carbohydrateContent": "107.71 g",
+    "cholesterolContent": "0 mg",
+    "fatContent": "13.72 g",
+    "fiberContent": "16.57 g",
+    "proteinContent": "26.37 g",
+    "saturatedFatContent": "2.08 g",
+    "sodiumContent": "371.56 mg",
+    "sugarContent": "9.79 g",
+    "transFatContent": "0.05 g",
+    "unsaturatedFatContent": "2.97 g"
+  }
+}

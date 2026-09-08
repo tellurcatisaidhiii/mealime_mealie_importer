@@ -1,0 +1,141 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Sesame Tuna Rice Bowl with Lettuce, Cucumber, Radish & Avocado ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/sesame-tuna-rice-bowl-lettuce-cucumber-radish-avocado/27269",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/3062/presentation_cccf4c8f-1400-4f3e-9a8d-1e6dcfb27eb2.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 cup jasmine rice",
+    "2 cup water",
+    "1 small bunch green onions (scallions)",
+    "1 English cucumber",
+    "1 bunch radish",
+    "1 avocado",
+    "1 head butter (Boston) lettuce",
+    "4 (6 oz) cans chunk light tuna in water",
+    "½ cup mayonnaise",
+    "4 tsp toasted sesame oil",
+    "2 tsp rice vinegar",
+    "2 tsp soy sauce",
+    "1 tsp chili-garlic sauce",
+    "4 tsp mayonnaise",
+    "4 tsp rice vinegar",
+    "4 tsp soy sauce",
+    "2 tsp brown sugar",
+    "1 tsp garlic powder",
+    "1 tbsp sesame seeds"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the rice is cooking, trim and cut green onions crosswise into thin pieces. Place half in a medium bowl. (Reserve remaining green onions for serving.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain tuna, add to the bowl with the green onion, and flake with a fork. Add mayo, oil, vinegar, soy sauce, and chili-garlic sauce; stir to combine and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place additional mayo, vinegar, soy sauce, sugar, and garlic powder in a small bowl. Whisk to combine the dressing and set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Place on a large plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and slice radishes crosswise into thin rounds. Add to the plate with the cucumber."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and medium dice. Add to the plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Divide rice, tuna, and veggies between bowls; top with reserved green onions and sesame seeds. Serve with dressing on the side and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "can opener"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "Asian",
+  "keywords": [
+    "Bowls"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "698.89 kcal",
+    "carbohydrateContent": "53.34 g",
+    "cholesterolContent": "64.52 mg",
+    "fatContent": "41.63 g",
+    "fiberContent": "7.36 g",
+    "proteinContent": "31.29 g",
+    "saturatedFatContent": "6.58 g",
+    "sodiumContent": "406.27 mg",
+    "sugarContent": "6.72 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "19 g"
+  }
+}

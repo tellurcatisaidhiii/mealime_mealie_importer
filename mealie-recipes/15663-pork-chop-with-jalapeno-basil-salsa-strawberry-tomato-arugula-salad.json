@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pork Chop with Jalapeño Basil Salsa & Strawberry-Tomato Arugula Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/pork-chop-jalapeno-basil-salsa-strawberry-tomato-arugula-salad/15663",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1827/presentation_205a4c94-05f0-44c3-93e5-92a232ac5e2c.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "1 lime",
+    "2 jalapeño peppers",
+    "1 small pkg fresh basil",
+    "1 (16 oz) pkg strawberries",
+    "1 pint grape tomatoes",
+    "1 (5 oz) pkg baby arugula",
+    "2 cloves garlic",
+    "2 shallots",
+    "3 tbsp extra virgin olive oil",
+    "2 tsp honey",
+    "½ tsp salt",
+    "4 pork chops, boneless",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 tbsp extra virgin olive oil",
+    "4 tsp extra virgin olive oil",
+    "4 tsp balsamic vinegar",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce. (Skip the arugula if it came pre-washed.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Juice lime into a small bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic and shallots; add to the bowl with the lime juice along with oil, honey, and salt."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter jalapeño peppers lengthwise; seed and remove ribs with a spoon. Mince and add to the bowl. (Be careful with jalapeños; do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing.)"
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick basil leaves off the stems, discard stems, and mince the leaves. Add to the bowl and stir to combine the salsa; set aside."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side. Transfer chops to a clean plate and loosely cover with aluminum foil."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place oil, vinegar, honey, salt, and pepper in a medium bowl. Whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim and quarter strawberries lengthwise; add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve tomatoes; add to the bowl along with the arugula and toss to combine the salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops and salad between plates; spoon salsa over the chops and enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "citrus juicer (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "description": "No marinating needed, this recipe is an incredibly quick and delicious way to serve boneless pork chops",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "557.12 kcal",
+    "carbohydrateContent": "24.28 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "37.88 g",
+    "fiberContent": "4.64 g",
+    "proteinContent": "33.82 g",
+    "saturatedFatContent": "9.01 g",
+    "sodiumContent": "138.95 mg",
+    "sugarContent": "16.44 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "5.29 g"
+  }
+}

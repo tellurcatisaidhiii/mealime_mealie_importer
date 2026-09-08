@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Curried Egg Salad Naan Wrap with Roasted Asparagus & Chives",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/curried-egg-salad-naan-wrap-roasted-asparagus-chives/11030",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1283/presentation_2ef0c5da-cd8a-43b8-9a42-5b701d096b69.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT30M",
+  "recipeIngredient": [
+    "8 eggs",
+    "1 small bunch asparagus",
+    "2 sticks celery",
+    "½ small pkg chives",
+    "1 tsp extra virgin olive oil",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "⅓ cup mayonnaise",
+    "2 tsp white wine vinegar",
+    "2 tsp Dijon mustard",
+    "1 tsp dill",
+    "½ tsp curry powder",
+    "½ tsp salt",
+    "¼ tsp paprika",
+    "¼ tsp garlic powder",
+    "1 shallot",
+    "4 flatbreads or naan",
+    "dill, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Place eggs in a medium saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat oven to 400°F."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Snap or cut off the woody ends of the asparagus and transfer to a baking sheet pan. Drizzle with oil and season with salt and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place asparagus in the oven (it doesn't have to be fully heated) and bake until fork-tender, 10-12 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, place mayo, vinegar, Dijon, and spices in a medium bowl; whisk to combine the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Small dice celery and add to the bowl with the dressing."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince shallot; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and roughly chop the eggs. Add to the bowl and stir to combine the egg salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Warm naan in a skillet, oven, or toaster (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Chop chives into small pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Layer each naan with asparagus, egg salad, and chives; roll to close."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To make wraps easier to eat, place each naan on a square of parchment paper. Use the paper to tightly roll and secure each wrap. Otherwise eat as is and get a little messy! Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "parchment paper"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "toaster (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Wraps"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "705.56 kcal",
+    "carbohydrateContent": "59.72 g",
+    "cholesterolContent": "378.29 mg",
+    "fatContent": "41.38 g",
+    "fiberContent": "4.29 g",
+    "proteinContent": "23.97 g",
+    "saturatedFatContent": "14.29 g",
+    "sodiumContent": "618.55 mg",
+    "sugarContent": "5.28 g",
+    "transFatContent": "0.64 g",
+    "unsaturatedFatContent": "12.55 g"
+  }
+}

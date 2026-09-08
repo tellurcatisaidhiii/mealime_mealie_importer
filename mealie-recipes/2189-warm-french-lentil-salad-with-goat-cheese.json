@@ -1,0 +1,153 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Warm French Lentil Salad with Goat Cheese",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/warm-french-lentil-salad-goat-cheese/2189",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/250/presentation_af879a9d-8d85-4f53-adc2-ad95aa9fc043.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT40M",
+  "recipeIngredient": [
+    "1 ½ cups green lentils",
+    "24 fl oz (3 cups) chicken or vegetable broth",
+    "4 medium carrots",
+    "4 sticks celery",
+    "2 shallots",
+    "1 tbsp extra virgin olive oil",
+    "1 small bunch Italian (flat-leaf) parsley",
+    "½ tsp salt",
+    "½ tsp black pepper",
+    "2 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tbsp red wine vinegar",
+    "¼ tsp Dijon mustard",
+    "¼ tsp thyme",
+    "¼ tsp salt",
+    "¼ tsp black pepper",
+    "1 (4 oz) log goat cheese",
+    "1 ½ cups green lentils, dried",
+    "thyme, dried"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Rinse lentils under cold water and transfer to a medium saucepan. Cover with broth and bring to a boil. Reduce heat to a simmer and, stirring occasionally, cook until just tender, 15-20 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash carrots and celery. Peel and small dice carrots. Small dice celery."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Heat a skillet over medium heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and thinly slice shallots crosswise; separate into rings."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Coat bottom of skillet with oil. Add shallots and, stirring occasionally, cook until it begins to soften, 2-3 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add carrots and celery to skillet and season with salt and pepper. Continue to cook, stirring occasionally, until vegetables are tender, about 5 minutes more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic. In a large bowl, prepare salad dressing by whisking together garlic, olive oil, vinegar, Dijon, thyme, salt, and pepper."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add vegetables and parsley to bowl with vinaigrette."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain lentils and add to bowl. Toss salad."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Serve on a plate and crumble goat cheese over top. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring cups"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "medium saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "salad spinner (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stainless steel skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "vegetable peeler"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": [
+    "Main-Course Salads"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "530.4 kcal",
+    "carbohydrateContent": "59.03 g",
+    "cholesterolContent": "13 mg",
+    "fatContent": "21.93 g",
+    "fiberContent": "11.17 g",
+    "proteinContent": "28.5 g",
+    "saturatedFatContent": "6.53 g",
+    "sodiumContent": "249.87 mg",
+    "sugarContent": "6.38 g",
+    "transFatContent": "0.26 g",
+    "unsaturatedFatContent": "2.34 g"
+  }
+}

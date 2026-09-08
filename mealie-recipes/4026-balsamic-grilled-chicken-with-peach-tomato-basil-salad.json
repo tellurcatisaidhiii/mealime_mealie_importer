@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Balsamic Grilled Chicken with Peach, Tomato & Basil Salad",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/balsamic-grilled-chicken-peach-tomato-basil-salad/4026",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/589/presentation_a40eeb2e-556a-4ee5-a47b-06bcfb49f8a1.jpg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "4 peaches",
+    "4 tomatoes",
+    "1 small pkg fresh basil",
+    "2 cloves garlic",
+    "2 tbsp extra virgin olive oil",
+    "2 tbsp balsamic vinegar",
+    "1 tsp salt",
+    "½ tsp black pepper",
+    "1 ½ lb chicken breasts, boneless skinless",
+    "2 shallots",
+    "2 tsp balsamic vinegar",
+    "½ tsp salt",
+    "¼ tsp black pepper"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry the fresh produce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Halve the tomatoes lengthwise and cut out and discard the stem ends; cut the halves into thin wedges. Transfer to a large salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Quarter the peaches lengthwise (around the pit) and twist the quarters to separate, then remove and discard the pits; cut each quarter lengthwise into thin wedges. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Preheat a grill pan or regular skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the root ends of the garlic; peel and mince or press the garlic. Transfer to a medium bowl (that will be used to marinade the chicken)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To the garlic, add olive oil, balsamic vinegar, salt, and pepper; whisk together."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pat dry the chicken breasts with paper towels and place in the bowl with the marinade; turn to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Carefully place the chicken breasts in the grill pan / skillet; cook until the chicken is golden brown and cooked through (check doneness with a thermometer or cut into the chicken with a knife), 6 to 8 minutes per side. Once done, transfer the chicken to plate."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Trim off and discard the ends of the shallots; peel and halve the shallots lengthwise, then thinly slice crosswise. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pick the basil leaves off the stems; discard the stems and slice the leaves into a chiffonade by stacking them and rolling tightly into a cigar, then slicing crosswise into thin ribbons. Add to the salad bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle the salad with olive oil and balsamic vinegar, then season with salt and pepper; gently toss until well combined."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Slice the chicken crosswise into strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide the salad and chicken slices between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "grill pan, outdoor grill, or skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "whisk or fork"
+    }
+  ],
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Pan-Fried",
+    "BBQ & Grilling"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "428.45 kcal",
+    "carbohydrateContent": "24.21 g",
+    "cholesterolContent": "124.17 mg",
+    "fatContent": "18.66 g",
+    "fiberContent": "4.43 g",
+    "proteinContent": "41.48 g",
+    "saturatedFatContent": "2.9 g",
+    "sodiumContent": "88.58 mg",
+    "sugarContent": "18.55 g",
+    "transFatContent": "0.03 g",
+    "unsaturatedFatContent": "2.41 g"
+  }
+}

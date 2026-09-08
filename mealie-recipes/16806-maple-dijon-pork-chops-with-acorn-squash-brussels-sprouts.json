@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Maple-Dijon Pork Chops with Acorn Squash & Brussels Sprouts ",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/maple-dijon-pork-chops-acorn-squash-brussels-sprouts/16806",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/1984/presentation_4dbb2211-c310-4dc0-9e08-8183d1ece064.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT35M",
+  "recipeIngredient": [
+    "2 acorn squash",
+    "1 lb Brussels sprouts",
+    "2 medium yellow onions",
+    "4 cloves garlic",
+    "3 tbsp extra virgin olive oil",
+    "1 tsp rosemary, dried",
+    "1 tsp salt",
+    "¼ tsp black pepper",
+    "4 pork chops, boneless",
+    "½ tsp salt",
+    "4 tsp extra virgin olive oil",
+    "3 tbsp pure maple syrup",
+    "2 tbsp Dijon mustard",
+    "¼ tsp salt"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil for easier cleanup (optional)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash and dry acorn squash; halve each squash lengthwise, trim off the ends, then scoop out seeds. Cut crosswise into ¼-inch thick slices and place in a large bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, and trim Brussels sprouts; halve lengthwise and add to the bowl with the squash."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel, halve, and thinly slice onions into half-moons; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Peel and mince garlic; add to the bowl."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drizzle oil over veggies and season with spices; toss to coat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Transfer veggies to the baking sheet and spread out in an even layer. Place in the oven and bake, tossing halfway through, until veggies are fork-tender, 15-18 minutes."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Meanwhile, preheat a large skillet over medium-high heat."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the skillet heats up, pat the pork chops dry with paper towels and place on a plate; season with salt and pepper on both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chops and pan-fry until golden brown and cooked through, 3-4 minutes per side."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "While the chops are cooking, place maple syrup, Dijon, and salt in a small bowl; whisk to combine the maple-Dijon sauce."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "When the chops are done, remove to a clean plate, pour maple-Dijon sauce over top, and turn to coat both sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide pork chops, sauce, and veggies between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "aluminum foil"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "baking sheet pan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "garlic press (optional)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "measuring spoons"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "mixing bowls"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "nonstick skillet"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "oven mitts"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "stirring spoon"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "tongs"
+    }
+  ],
+  "description": "Tangy, sweet, with a hint of spice!",
+  "recipeCategory": "Dinner",
+  "keywords": [
+    "Chops"
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "667.22 kcal",
+    "carbohydrateContent": "58.6 g",
+    "cholesterolContent": "85.55 mg",
+    "fatContent": "34.87 g",
+    "fiberContent": "15.23 g",
+    "proteinContent": "38.09 g",
+    "saturatedFatContent": "8.67 g",
+    "sodiumContent": "162.06 mg",
+    "sugarContent": "16.76 g",
+    "transFatContent": "0.14 g",
+    "unsaturatedFatContent": "4.97 g"
+  }
+}

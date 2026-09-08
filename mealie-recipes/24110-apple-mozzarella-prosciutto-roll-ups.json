@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Apple, Mozzarella & Prosciutto Roll-Ups",
+  "author": {
+    "@type": "Organization",
+    "name": "Mealime"
+  },
+  "url": "https://www.mealime.com/recipes/apple-mozzarella-prosciutto-roll-ups/24110",
+  "image": "https://cdn-uploads.mealime.com/uploads/recipe/thumbnail/2698/presentation_d11564e3-ccf7-4492-9450-4589b32c9994.jpeg",
+  "recipeYield": "4 servings",
+  "totalTime": "PT15M",
+  "recipeIngredient": [
+    "2 Gala apples",
+    "½ (8 oz) block mozzarella cheese",
+    "8 slices prosciutto"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Wash, dry, quarter, and core apples. Slice each apple into 8 wedges."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Thinly slice cheese into 16 pieces."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Cut or tear prosciutto pieces in half lengthwise into 16 strips."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Place one apple wedge and one slice of cheese at the end of each strip of prosciutto, then roll up."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "To serve, divide roll-ups between plates. Enjoy!"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "chef's knife"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "colander"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "cutting board"
+    }
+  ],
+  "description": "Perfect for when you're racing against the clock and need a quick snack on the go!",
+  "recipeCategory": "Snack",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "192.37 kcal",
+    "carbohydrateContent": "14.19 g",
+    "cholesterolContent": "42.3 mg",
+    "fatContent": "10 g",
+    "fiberContent": "2.18 g",
+    "proteinContent": "13.53 g",
+    "saturatedFatContent": "5.26 g",
+    "sodiumContent": "698.78 mg",
+    "sugarContent": "10.75 g",
+    "transFatContent": "0.15 g",
+    "unsaturatedFatContent": "0.26 g"
+  }
+}
