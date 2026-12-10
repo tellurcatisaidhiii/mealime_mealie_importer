@@ -47,6 +47,43 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel bananas, break into chunks, and add to blender.",
+      "ingredients": [
+        "6 bananas"
+      ]
+    },
+    {
+      "text": "Wash, halve, and pit avocado; add to blender.",
+      "ingredients": [
+        "1 avocado"
+      ]
+    },
+    {
+      "text": "Add almond butter, cocoa powder, almond milk, maple syrup, cinnamon, salt, and 8 ice cubes to the blender.",
+      "ingredients": [
+        "½ cup natural almond butter",
+        "¼ cup cocoa powder",
+        "24 fl oz (3 cups) almond milk, unsweetened",
+        "2 tsp pure maple syrup",
+        "½ tsp cinnamon",
+        "⅛ tsp salt"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

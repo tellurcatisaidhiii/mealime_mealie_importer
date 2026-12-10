@@ -33,6 +33,30 @@
       "text": "To serve, divide cottage cheese, tomato, and cucumber between bowls. Drizzle with oil, then sprinkle with sesame seeds, salt, and pepper. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, and halve tomatoes lengthwise. Place in a medium bowl.",
+      "ingredients": [
+        "1 pint grape tomatoes"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and medium dice cucumber. Add to the bowl with the tomatoes and stir to combine.",
+      "ingredients": [
+        "1 English cucumber"
+      ]
+    },
+    {
+      "text": "To serve, divide cottage cheese, tomato, and cucumber between bowls. Drizzle with oil, then sprinkle with sesame seeds, salt, and pepper. Enjoy!",
+      "ingredients": [
+        "3 cups cottage cheese",
+        "4 tsp extra virgin olive oil",
+        "2 tsp sesame seeds",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

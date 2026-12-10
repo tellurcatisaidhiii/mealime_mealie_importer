@@ -32,7 +32,7 @@ shell environment and is not written to disk by the importer.
 
 ```bash
 python3 import_to_mealie.py \
-  --mealie-url https://mealie.example.com \
+  --mealie-url https://recipes.grfm.name/ \
   --recipes mealie-recipes \
   --limit 1
 ```

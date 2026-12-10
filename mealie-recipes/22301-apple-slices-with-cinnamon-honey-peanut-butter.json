@@ -30,6 +30,26 @@
       "text": "Divide apples between plates. Serve with cinnamon-honey peanut butter for dipping. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place peanut butter, honey, and cinnamon in a small bowl. Mash and combine with the back of a spoon until smooth. Set aside.",
+      "ingredients": [
+        "½ cup natural peanut butter",
+        "4 tsp honey",
+        "½ tsp cinnamon, ground"
+      ]
+    },
+    {
+      "text": "Wash, dry, quarter, and core apples; slice into wedges.",
+      "ingredients": [
+        "4 Gala apples"
+      ]
+    },
+    {
+      "text": "Divide apples between plates. Serve with cinnamon-honey peanut butter for dipping. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

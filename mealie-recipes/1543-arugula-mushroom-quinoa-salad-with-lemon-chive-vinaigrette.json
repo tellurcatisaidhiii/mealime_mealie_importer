@@ -67,6 +67,71 @@
       "text": "To serve, place salad on a plate and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a small saucepan, combine quinoa and broth; bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes.",
+      "ingredients": [
+        "1 cup quinoa",
+        "16 fl oz (2 cups) chicken or vegetable broth"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. Wash and mince chives.",
+      "ingredients": [
+        "2 cloves garlic",
+        "1 small pkg chives"
+      ]
+    },
+    {
+      "text": "In a medium bowl, prepare dressing by whisking together the garlic, ½ of the chives, lemon juice, olive oil, Dijon, salt, and pepper.",
+      "ingredients": [
+        "juice of 1 lemon",
+        "6 tbsp extra virgin olive oil",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula. Transfer to a large bowl. Add the remaining minced chives.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and slice mushrooms.",
+      "ingredients": [
+        "2 lb cremini mushrooms"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add pine nuts and, stirring constantly, cook until golden brown, 1-2 minutes. Transfer to a small bowl and set aside to cool.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil",
+        "½ cup pine nuts"
+      ]
+    },
+    {
+      "text": "Return skillet to stove and add more oil. Add mushrooms and season with salt and pepper. Stirring occasionally, cook until just tender, 2-3 minutes. Remove from heat.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Uncover quinoa and fluff with a fork. Add quinoa, mushrooms, and pine nuts to bowl with arugula. Toss to combine.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, place salad on a plate and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

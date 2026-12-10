@@ -53,6 +53,52 @@
       "text": "Arrange a bed of spinach on a plate, top with the strawberries, bacon, feta, and almonds, and drizzle with the dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Add the bacon in batches to the skillet and cook until crispy, 3-5 minutes per side.",
+      "ingredients": [
+        "12 slices bacon"
+      ]
+    },
+    {
+      "text": "Wash and dry the spinach. Wash the strawberries, trim the tops, and thinly slice.",
+      "ingredients": [
+        "2 (5 oz) pkg baby spinach",
+        "1 (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare the dressing by whisking together mayo, vinegar, honey, poppy seeds, salt, and pepper.",
+      "ingredients": [
+        "½ cup mayonnaise",
+        "2 tbsp apple cider vinegar",
+        "2 tsp honey",
+        "1 tsp poppy seeds",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Measure out the almonds.",
+      "ingredients": [
+        "¼ cup almonds, sliced"
+      ]
+    },
+    {
+      "text": "Once the bacon is cooked, crumble or chop into small pieces.",
+      "ingredients": []
+    },
+    {
+      "text": "Arrange a bed of spinach on a plate, top with the strawberries, bacon, feta, and almonds, and drizzle with the dressing. Enjoy!",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

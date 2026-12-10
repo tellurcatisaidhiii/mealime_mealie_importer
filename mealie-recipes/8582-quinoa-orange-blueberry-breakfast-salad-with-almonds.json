@@ -46,6 +46,44 @@
       "text": "To serve, divide the quinoa and spinach between plates or bowls; top with orange wedges, blueberries, and sliced almonds. Drizzle with dressing and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a medium saucepan, combine quinoa and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes.",
+      "ingredients": [
+        "1 cup quinoa",
+        "2 cup water"
+      ]
+    },
+    {
+      "text": "Meanwhile, in a small bowl, combine oil, vinegar, maple syrup, Dijon, salt, and pepper; whisk to combine the dressing.",
+      "ingredients": [
+        "¼ cup extra virgin olive oil",
+        "2 tbsp balsamic vinegar",
+        "2 tsp pure maple syrup",
+        "1 tsp Dijon mustard",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)",
+      "ingredients": [
+        "2 oranges",
+        "1 (6 oz) pkg blueberries",
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "Quarter oranges; peel and slice the quarters into wedges.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide the quinoa and spinach between plates or bowls; top with orange wedges, blueberries, and sliced almonds. Drizzle with dressing and enjoy!",
+      "ingredients": [
+        "½ cup almonds, sliced"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

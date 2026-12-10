@@ -55,6 +55,56 @@
       "text": "To serve, divide caprese burgers and arugula between plates. Drizzle dressing over the arugula, sprinkle with pine nuts, and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, flipping once, until golden brown and cooked through, 8-10 minutes (or cook patties according to package instructions). Remove to a plate.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "4 veggie burger patties, plant-based"
+      ]
+    },
+    {
+      "text": "While the patties are cooking, slice mozzarella into rounds.",
+      "ingredients": [
+        "1 (8 oz) pkg fresh mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Wash, dry, and slice tomatoes into rounds.",
+      "ingredients": [
+        "2 tomatoes"
+      ]
+    },
+    {
+      "text": "Wash and dry the arugula. (Skip this step if it came pre-washed.)",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Toast buns if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Place the bottom half of each bun on a flat surface, then top with burger patties, mozzarella, tomato, and pesto. Close with the top half of each bun.",
+      "ingredients": [
+        "3 tbsp basil pesto"
+      ]
+    },
+    {
+      "text": "To serve, divide caprese burgers and arugula between plates. Drizzle dressing over the arugula, sprinkle with pine nuts, and enjoy!",
+      "ingredients": [
+        "3 tbsp italian salad dressing",
+        "¼ cup pine nuts"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

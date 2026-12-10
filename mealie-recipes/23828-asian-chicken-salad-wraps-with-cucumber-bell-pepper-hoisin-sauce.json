@@ -61,6 +61,60 @@
       "text": "Divide tortillas between plates, fill with chicken salad, and sprinkle with sesame seeds. Serve with lime wedges for squeezing and additional hoisin sauce for dipping. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 limes",
+        "1 small bunch green onions (scallions)",
+        "1 English cucumber",
+        "1 orange bell pepper",
+        "2 hearts romaine hearts"
+      ]
+    },
+    {
+      "text": "Juice one lime into a large bowl. Cut remaining lime into wedges and set aside for serving.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and cut green onions crosswise into thin pieces. Add to the bowl with the lime juice along with hoisin sauce and black pepper. Stir to combine the dressing.",
+      "ingredients": [
+        "½ cup hoisin sauce",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, seed, and halve bell pepper crosswise, then slice into thin strips. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, add to the bowl, and toss to combine the salad.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Warm tortillas in a skillet, oven, or microwave (optional).",
+      "ingredients": [
+        "12 small flour tortillas"
+      ]
+    },
+    {
+      "text": "Divide tortillas between plates, fill with chicken salad, and sprinkle with sesame seeds. Serve with lime wedges for squeezing and additional hoisin sauce for dipping. Enjoy!",
+      "ingredients": [
+        "2 tsp sesame seeds",
+        "¼ cup hoisin sauce"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

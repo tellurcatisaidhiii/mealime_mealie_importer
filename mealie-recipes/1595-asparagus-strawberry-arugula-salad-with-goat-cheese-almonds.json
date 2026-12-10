@@ -55,6 +55,54 @@
       "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash asparagus, snap off woody ends, and cut diagonally into 5 cm pieces.",
+      "ingredients": [
+        "2 small bunches asparagus"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, vinegar, honey, salt, and pepper. Set aside.",
+      "ingredients": [
+        "2 cloves garlic",
+        "juice of 1 lemon",
+        "6 tbsp extra virgin olive oil",
+        "1 tbsp balsamic vinegar",
+        "4 tsp honey",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add asparagus and, stirring occasionally, cook until tender and bright green, 5-6 minutes. Remove from heat.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula. Wash, trim stem ends, and thinly slice strawberries.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula",
+        "1 (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "In a large bowl, combine and toss arugula, strawberries, and asparagus.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!",
+      "ingredients": [
+        "1 (4 oz) log goat cheese",
+        "½ cup almonds"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

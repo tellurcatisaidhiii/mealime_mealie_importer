@@ -60,6 +60,60 @@
       "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a small saucepan, combine quinoa and broth. Bring to a boil. Reduce heat to low, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes.",
+      "ingredients": [
+        "1 cup quinoa",
+        "16 fl oz (2 cups) chicken or vegetable broth"
+      ]
+    },
+    {
+      "text": "Wash and dry spinach and basil. Thinly slice the leaves into ribbons and transfer to a large bowl.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach",
+        "1 small pkg fresh basil"
+      ]
+    },
+    {
+      "text": "Wash, trim and discard stem ends, and slice strawberries. Add to bowl with spinach and basil.",
+      "ingredients": [
+        "1 (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare dressing by whisking together oil, vinegar, Dijon, honey, salt, and pepper.",
+      "ingredients": [
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp balsamic vinegar",
+        "½ tsp Dijon mustard",
+        "½ tsp honey",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add almonds and, stirring constantly, cook until golden brown, 1-2 minutes.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil",
+        "½ cup almonds, sliced"
+      ]
+    },
+    {
+      "text": "Uncover quinoa and fluff with a fork. Drain any excess liquid and add to bowl with other ingredients. Toss salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, arrange salad on a plate, crumble goat cheese over top, sprinkle with almonds, and drizzle with dressing. Enjoy!",
+      "ingredients": [
+        "1 (4 oz) log goat cheese"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

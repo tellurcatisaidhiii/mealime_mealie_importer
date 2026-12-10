@@ -30,6 +30,26 @@
       "text": "To serve, divide roll-ups between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place tortillas on a cutting board. Spread peanut butter evenly over each tortilla, then drizzle with honey.",
+      "ingredients": [
+        "2 large flour tortillas",
+        "⅓ cup natural peanut butter",
+        "2 tsp honey"
+      ]
+    },
+    {
+      "text": "Peel bananas and place at one end of each tortilla. Roll each tortilla up around the banana, then slice crosswise into 1-inch rounds.",
+      "ingredients": [
+        "2 bananas"
+      ]
+    },
+    {
+      "text": "To serve, divide roll-ups between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

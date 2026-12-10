@@ -90,6 +90,95 @@
       "text": "Assemble pizza burgers and divide between plates. Serve with salad on the side and enjoy."
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "½ lb cremini mushrooms",
+        "2 tomatoes",
+        "1 head romaine lettuce"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic; transfer to a medium bowl.",
+      "ingredients": [
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Juice lemon into the bowl with the garlic. Add oil, Dijon, salt, and pepper; whisk to combine the dressing.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil",
+        "2 tsp Dijon mustard",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Drain and thinly slice artichoke hearts. Add to the bowl with the dressing, toss to coat, and set aside.",
+      "ingredients": [
+        "1 (6 oz) jar artichoke hearts, marinated"
+      ]
+    },
+    {
+      "text": "Mince olives and mushrooms; place both in another medium bowl.",
+      "ingredients": [
+        "¼ cup Kalamata olives, pitted"
+      ]
+    },
+    {
+      "text": "Add beef and spices to the bowl with the olives; mix with your hands until well to combined. Form into four, 1-inch thick patties, and place on a plate. Set aside.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "1 tsp Italian seasoning",
+        "1 tsp salt",
+        "½ tsp black pepper",
+        "⅛ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, cut tomatoes into thick slices and season both sides with salt and basil.",
+      "ingredients": [
+        "¼ tsp salt",
+        "¼ tsp basil, dried"
+      ]
+    },
+    {
+      "text": "Once the grill pan is hot, coat with oil. Add tomatoes and grill until lightly charred, about 1 minute per side. Transfer to a plate.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, slice cheese.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Place burger patties on the pan and grill, undisturbed, for 5 minutes. Flip patties and top with cheese and grilled tomatoes; continue to grill until cooked through, 5 minutes more. Transfer to the plate used for the tomatoes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, chop or tear romaine leaves into bite-sized pieces; add to the bowl with the artichokes and toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "If desired, place buns, cut-side down, on the grill pan to toast, 1-2 minutes.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Assemble pizza burgers and divide between plates. Serve with salad on the side and enjoy.",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

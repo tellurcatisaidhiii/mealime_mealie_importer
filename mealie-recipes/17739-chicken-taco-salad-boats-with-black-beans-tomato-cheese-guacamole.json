@@ -65,6 +65,64 @@
       "text": "Divide taco filling between the romaine leaves; top with tomatoes, green onions, and shredded cheese. Serve with guacamole and lime wedges on the side. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 pint grape tomatoes",
+        "1 small bunch green onions (scallions)",
+        "1 lime",
+        "2 hearts romaine hearts"
+      ]
+    },
+    {
+      "text": "Halve tomatoes and place on a plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim green onions; cut crosswise into ¼-inch pieces and add to the plate with the tomatoes, keeping them separate.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the skillet heats up, cut lime into wedges and add to the plate; set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add chicken and cook, breaking the meat apart with a spoon, until almost cooked through, about 3 minutes.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "1 lb ground chicken"
+      ]
+    },
+    {
+      "text": "While the chicken is cooking, drain and rinse beans in a colander.",
+      "ingredients": [
+        "2 (15 oz) cans black beans"
+      ]
+    },
+    {
+      "text": "Add beans, water, and taco seasoning to the skillet with the chicken; continue to cook, stirring occasionally, until sauce has thickened and the meat is no longer pink, 2-3 minutes more. Remove taco filling from the heat.",
+      "ingredients": [
+        "⅔ cup water",
+        "3 tbsp taco seasoning"
+      ]
+    },
+    {
+      "text": "Meanwhile, trim off and discard the root end of each romaine heart; separate the leaves to use as taco shells and divide between plates.",
+      "ingredients": []
+    },
+    {
+      "text": "Divide taco filling between the romaine leaves; top with tomatoes, green onions, and shredded cheese. Serve with guacamole and lime wedges on the side. Enjoy!",
+      "ingredients": [
+        "1 cup shredded cheese, Mexican blend",
+        "1 cup guacamole"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

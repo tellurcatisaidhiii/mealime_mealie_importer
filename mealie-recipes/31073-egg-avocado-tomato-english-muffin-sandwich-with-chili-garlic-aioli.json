@@ -52,6 +52,51 @@
       "text": "To serve, divide sandwiches between plates and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place yogurt, mayo, chili-garlic sauce, and salt in a small bowl. Stir to combine the aioli and set aside.",
+      "ingredients": [
+        "¼ cup plain Greek yogurt",
+        "4 tsp mayonnaise",
+        "2 tsp chili-garlic sauce",
+        "⅛ tsp salt"
+      ]
+    },
+    {
+      "text": "Wash, dry, and slice tomatoes crosswise into thin rounds. Place on a plate.",
+      "ingredients": [
+        "2 tomatoes"
+      ]
+    },
+    {
+      "text": "Wash, dry, halve, and pit avocado; using a spoon, scoop out the flesh and slice crosswise into thin half-moons. Add to the plate with the tomato.",
+      "ingredients": [
+        "1 avocado"
+      ]
+    },
+    {
+      "text": "Slice eggs crosswise and add to the plate. Season tomato, avocado, and eggs with salt and pepper.",
+      "ingredients": [
+        "4 hard-cooked eggs, peeled",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Split and toast muffins (if desired).",
+      "ingredients": [
+        "4 English muffins"
+      ]
+    },
+    {
+      "text": "To assemble the sandwiches, spread muffin halves with aioli. Layer the bottom halves with avocado, tomato, and egg, then close with the top halves.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide sandwiches between plates and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

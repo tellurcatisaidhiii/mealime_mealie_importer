@@ -61,6 +61,61 @@
       "text": "To serve, place salad in a bowl. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Cut bread into cubes.",
+      "ingredients": [
+        "2 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add bread cubes, season with salt and pepper, and toss to coat. Stirring occasionally, cook until golden brown, 4-5 minutes.",
+      "ingredients": [
+        "about 4 tbsp extra virgin olive oil",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, oil, vinegar, Dijon, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp red wine vinegar",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Drain and rinse chickpeas; place on paper towels and pat dry. Add to bowl with dressing and toss to coat.",
+      "ingredients": [
+        "2 (15 oz) cans garbanzo beans (chickpeas)"
+      ]
+    },
+    {
+      "text": "Wash and dry cucumber, tomatoes, bell peppers, and basil. Medium dice the cucumber and tomatoes. Seed and medium dice the peppers. Pick the basil leaves off the stems and thinly slice into ribbons. Peel and medium dice onion. Add to bowl.",
+      "ingredients": [
+        "1 English cucumber",
+        "4 tomatoes",
+        "2 yellow bell peppers",
+        "1 small pkg fresh basil",
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "Add bread and toss salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, place salad in a bowl. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

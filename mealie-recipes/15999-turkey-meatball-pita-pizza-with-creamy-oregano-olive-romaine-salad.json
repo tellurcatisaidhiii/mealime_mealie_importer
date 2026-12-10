@@ -94,6 +94,97 @@
       "text": "To serve, divide pizzas and salad between plates. Sprinkle pizzas with reserved parsley and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 red bell pepper",
+        "1 English cucumber",
+        "1 head romaine lettuce",
+        "1 small bunch Italian (flat-leaf) parsley"
+      ]
+    },
+    {
+      "text": "Place mayo, vinegar, and spices in a large bowl; whisk to combine the dressing.",
+      "ingredients": [
+        "2 tbsp mayonnaise",
+        "2 tbsp red wine vinegar",
+        "1 tsp oregano, dried",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim, seed, and small dice bell pepper; add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, halve lengthwise, and cut cucumber crosswise into thin half-moons; add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve olives lengthwise and add to the bowl; set aside.",
+      "ingredients": [
+        "¼ cup Kalamata olives, pitted"
+      ]
+    },
+    {
+      "text": "Peel and mince onion and garlic.",
+      "ingredients": [
+        "½ medium red onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add onion, garlic, turkey, and spices; cook, breaking apart with a spoon, until browned and crumbly, 4-5 minutes.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "1 ½ lb ground turkey",
+        "1 tsp Italian seasoning",
+        "½ tsp crushed red pepper",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Meanwhile, coarsely grate mozzarella and set aside.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Add tomato sauce to the skillet with the turkey and stir to combine. Remove from heat.",
+      "ingredients": [
+        "2 (8 oz) cans tomato sauce"
+      ]
+    },
+    {
+      "text": "Arrange pitas on a large baking sheet pan. Divide turkey mixture between the pitas and top with cheese. Place in the oven and bake until the cheese is melted, 4-5 minutes. Remove from oven and cut into wedges.",
+      "ingredients": [
+        "4 whole grain pitas"
+      ]
+    },
+    {
+      "text": "Meanwhile, chop or tear lettuce into bite-sized pieces and add to the bowl with the veggies.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave parsley leaves off the stems; discard the stems and mince the leaves. Add half to the bowl (reserving the rest for the pizzas) and toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide pizzas and salad between plates. Sprinkle pizzas with reserved parsley and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

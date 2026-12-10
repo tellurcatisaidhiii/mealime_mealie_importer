@@ -51,6 +51,51 @@
       "text": "To serve, divide veggies and chicken between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Place bread crumbs and spices in a medium bowl. Stir to combine.",
+      "ingredients": [
+        "1 ½ cup panko bread crumbs",
+        "1 tsp thyme, dried",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Pat the chicken dry with paper towels and spread out on a large baking sheet pan. Spread ranch dressing over the chicken thighs, coating both sides. Working in batches, dredge chicken in the bread crumb mixture, pressing gently to adhere; return to the baking sheet.",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless",
+        "⅔ cup ranch dressing"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and halve Brussels sprouts. Transfer to another large baking sheet along with the cauliflower.",
+      "ingredients": [
+        "1 lb Brussels sprouts",
+        "2 (10 oz) bags cauliflower florets"
+      ]
+    },
+    {
+      "text": "Drizzle veggies with oil, then season with salt and pepper. Toss to coat and spread out in an even layer.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place both baking sheets in the oven (it doesn't have to be fully heated) and bake, stirring veggies and flipping chicken halfway through, until veggies are fork-tender and chicken is golden and cooked through, 18-20 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide veggies and chicken between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -64,6 +64,64 @@
       "text": "To serve, arrange lettuce, potato, tomatoes, eggs, tuna, and olives in long sections on a plate and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and large dice potatoes. Place potatoes and eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook until potatoes can be easily pierced with a fork, 10-12 minutes. Drain and set aside to cool.",
+      "ingredients": [
+        "2 medium red potatoes",
+        "4 eggs"
+      ]
+    },
+    {
+      "text": "Fill a medium saucepan halfway with water, cover, and bring to a boil.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash green beans and trim ends. Once water is boiling, uncover saucepan and add beans. Cook until bright green, 2-3 minutes. Drain and rinse under cold water. Set aside.",
+      "ingredients": [
+        "½ lb green beans"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare dressing by whisking together lemon juice, olive oil, Dijon, parsley flakes, salt, and pepper. Stir in capers and set aside.",
+      "ingredients": [
+        "juice of 1 lemon",
+        "6 tbsp extra virgin olive oil",
+        "1 tbsp Dijon mustard",
+        "½ tsp parsley flakes",
+        "¼ tsp salt",
+        "¼ tsp black pepper",
+        "2 tbsp capers"
+      ]
+    },
+    {
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips. Wash and halve tomatoes.",
+      "ingredients": [
+        "1 head romaine lettuce",
+        "1 pint grape tomatoes"
+      ]
+    },
+    {
+      "text": "Measure out olives.",
+      "ingredients": [
+        "1 cup Kalamata olives, pitted"
+      ]
+    },
+    {
+      "text": "Drain and flake tuna.",
+      "ingredients": [
+        "2 (6 oz) cans chunk light tuna in water"
+      ]
+    },
+    {
+      "text": "Peel and quarter eggs.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, arrange lettuce, potato, tomatoes, eggs, tuna, and olives in long sections on a plate and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

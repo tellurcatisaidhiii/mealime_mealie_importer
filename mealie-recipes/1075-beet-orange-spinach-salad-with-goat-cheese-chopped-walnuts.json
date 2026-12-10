@@ -53,6 +53,53 @@
       "text": "To serve, arrange a bed of spinach on a plate and top with beet and orange slices. Sprinkle with goat cheese, walnuts, and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 500°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, trim root ends, peel, and thinly slice beets into half rounds. Transfer to a sheet pan, drizzle with oil, and season with salt and pepper.",
+      "ingredients": [
+        "4 beets",
+        "2 tsp extra virgin olive oil",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and roast until beets are tender, 20 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry spinach and oranges. Peel and thinly slice oranges into half rounds.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach",
+        "4 oranges"
+      ]
+    },
+    {
+      "text": "In a medium bowl, prepare dressing by whisking together oil, vinegar, Dijon, salt, and pepper.",
+      "ingredients": [
+        "6 tbsp extra virgin olive oil",
+        "2 tsp balsamic vinegar",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Crumble goat cheese into a medium bowl. Roughly chop walnuts.",
+      "ingredients": [
+        "1 (5 oz) pkg goat cheese",
+        "½ cup walnuts"
+      ]
+    },
+    {
+      "text": "To serve, arrange a bed of spinach on a plate and top with beet and orange slices. Sprinkle with goat cheese, walnuts, and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

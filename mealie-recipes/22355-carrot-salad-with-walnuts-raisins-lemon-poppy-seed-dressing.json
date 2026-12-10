@@ -39,6 +39,36 @@
       "text": "To serve, divide salad between bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, and juice lemon into a medium bowl.",
+      "ingredients": [
+        "1 lemon"
+      ]
+    },
+    {
+      "text": "Add oil, maple syrup, poppy seeds, salt, and pepper to the bowl with the lemon juice. Whisk to combine the dressing.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "1 tbsp pure maple syrup",
+        "1 tsp poppy seeds",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Roughly chop walnuts. Add to the bowl with the dressing along with the raisins and carrots; stir to combine the salad.",
+      "ingredients": [
+        "1 cup walnuts",
+        "½ cup raisins",
+        "1 (10 oz) bag shredded carrots"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

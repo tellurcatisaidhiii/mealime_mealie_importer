@@ -199,6 +199,17 @@ def build_ingredients(recipe: dict[str, Any]) -> list[str]:
     return from_steps + _unique_nonempty(missing)
 
 
+def build_steps(recipe: dict[str, Any]) -> list[dict[str, Any]]:
+    """Per-step text plus the ingredient lines Mealime attaches to that step."""
+    steps = []
+    for step in recipe.get("instructions") or []:
+        if not step.get("primary_message"):
+            continue
+        lines = _unique_nonempty(str(step.get("secondary_message") or "").splitlines())
+        steps.append({"text": str(step["primary_message"]).strip(), "ingredients": lines})
+    return steps
+
+
 def _amount(value: Any, unit: str) -> str | None:
     if value is None:
         return None
@@ -255,6 +266,8 @@ def to_schema_recipe(page_data: dict[str, Any], source_url: str) -> dict[str, An
             for step in recipe.get("instructions") or []
             if step.get("primary_message")
         ],
+        # Non-standard: used by import_to_mealie.py to link ingredients to steps.
+        "x-mealime-steps": build_steps(recipe),
         "tool": [
             {"@type": "HowToTool", "name": tool["name"]}
             for tool in recipe.get("cookwares") or []

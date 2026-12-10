@@ -51,6 +51,49 @@
       "text": "To serve, divide chicken, mushrooms, and slaw between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place oil, miso paste, soy sauce, and pepper in a large bowl. Stir to combine the sauce.",
+      "ingredients": [
+        "¼ cup toasted sesame oil",
+        "¼ cup miso paste, white",
+        "2 tbsp soy sauce",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Pat chicken dry with paper towels and add to the bowl with the sauce.",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless"
+      ]
+    },
+    {
+      "text": "Wash and dry mushrooms. Add to the bowl, then stir to coat the chicken and mushrooms.",
+      "ingredients": [
+        "1 lb cremini mushrooms"
+      ]
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the pan is hot, working in batches if necessary, add chicken and mushrooms. Grill, turning occasionally, until the chicken is cooked through and mushrooms are tender, 6-8 minutes. Remove to a plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, wash, dry, trim, and cut green onions crosswise into thin pieces. Place in a medium bowl along with broccoli slaw and peanut sauce. Stir to combine.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)",
+        "1 (12 oz) pkg broccoli slaw",
+        "⅓ cup peanut sauce"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken, mushrooms, and slaw between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

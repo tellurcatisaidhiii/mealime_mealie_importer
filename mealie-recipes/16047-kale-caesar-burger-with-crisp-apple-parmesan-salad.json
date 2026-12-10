@@ -74,6 +74,75 @@
       "text": "To serve, divide burgers and remaining salad between plates. Top salad with remaining Parmesan and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "2 Gala apples",
+        "2 bunches kale"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic; mince anchovy fillets. Divide both evenly between two large bowls; set one bowl aside.",
+      "ingredients": [
+        "4 cloves garlic",
+        "4 anchovy fillets, packed in oil"
+      ]
+    },
+    {
+      "text": "Add beef, salt, and pepper to the first bowl with garlic and anchovy. Use your hands to thoroughly combine. Form into 4 equal-sized patties, place on a plate, and set aside.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Zest and juice lemon into the second bowl with garlic and anchovy. Add mayo and whisk to combine the dressing.",
+      "ingredients": [
+        "3 tbsp mayonnaise"
+      ]
+    },
+    {
+      "text": "Quarter and core apples, then thinly slice each quarter; add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Fold kale leaves in half lengthwise and slice off the stems. Chop or tear leaves into bite-sized pieces, add to the bowl with the dressing, and toss to combine the salad. Set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the grill pan is hot, coat with oil. Place burger patties on the grill and cook, undisturbed, for 5 minutes; flip patties, and grill an additional 3-4 minutes, until cooked through. Once done, transfer to a clean plate.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, finely grate Parmesan.",
+      "ingredients": [
+        "1 oz Parmesan cheese"
+      ]
+    },
+    {
+      "text": "Toast buns on the grill pan (if desired).",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Place a burger on the bottom half of each bun; top with half the Parmesan and a small portion of salad. Close with the top half of each bun.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide burgers and remaining salad between plates. Top salad with remaining Parmesan and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

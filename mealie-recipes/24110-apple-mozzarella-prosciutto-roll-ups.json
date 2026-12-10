@@ -37,6 +37,34 @@
       "text": "To serve, divide roll-ups between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, quarter, and core apples. Slice each apple into 8 wedges.",
+      "ingredients": [
+        "2 Gala apples"
+      ]
+    },
+    {
+      "text": "Thinly slice cheese into 16 pieces.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Cut or tear prosciutto pieces in half lengthwise into 16 strips.",
+      "ingredients": [
+        "8 slices prosciutto"
+      ]
+    },
+    {
+      "text": "Place one apple wedge and one slice of cheese at the end of each strip of prosciutto, then roll up.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide roll-ups between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

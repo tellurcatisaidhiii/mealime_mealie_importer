@@ -55,6 +55,55 @@
       "text": "To serve, divide toasts between dishes. Top with a layer of mashed avocado and a pile of warm roasted chickpeas. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry, then transfer to a medium bowl. Add oil and spices to the bowl with the chickpeas and stir to combine.",
+      "ingredients": [
+        "1 (15 oz) can garbanzo beans (chickpeas)",
+        "1 tbsp extra virgin olive oil",
+        "½ tsp paprika",
+        "¼ tsp salt",
+        "⅛ tsp cayenne pepper"
+      ]
+    },
+    {
+      "text": "Transfer chickpeas to a baking sheet and spread out in an even layer. Place in the oven (it doesn't have to be fully heated) and bake, stirring halfway through, until slightly crispy, 15-20 minutes. Reserve bowl for next step.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, wash and juice lemon into the medium bowl.",
+      "ingredients": [
+        "1 lemon"
+      ]
+    },
+    {
+      "text": "Wash, halve, and pit the avocados; slice crosswise while still in the skin and scoop out with a spoon.",
+      "ingredients": [
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Add avocado, salt, and garlic powder to the bowl with the lemon juice and mash with a potato masher or fork.",
+      "ingredients": [
+        "¼ tsp salt",
+        "¼ tsp garlic powder"
+      ]
+    },
+    {
+      "text": "Toast bread if desired.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "To serve, divide toasts between dishes. Top with a layer of mashed avocado and a pile of warm roasted chickpeas. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

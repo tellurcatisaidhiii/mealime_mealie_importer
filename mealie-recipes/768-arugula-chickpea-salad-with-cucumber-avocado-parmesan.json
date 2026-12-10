@@ -66,6 +66,66 @@
       "text": "To serve, arrange a bed of arugula on a plate and top with chickpeas, cucumber, and avocado. Drizzle with dressing and sprinkle with Parmesan. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 500°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry. Transfer to a sheet pan.",
+      "ingredients": [
+        "2 (15 oz) cans garbanzo beans (chickpeas)"
+      ]
+    },
+    {
+      "text": "Drizzle chickpeas with oil and season with cumin, salt, and pepper. Toss to coat.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "1 tsp cumin",
+        "1 tsp salt",
+        "¼ tsp black pepper",
+        "⅛ tsp cayenne pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and roast until crispy, 15-20 minutes. Stir halfway through cooking time.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic. In a medium bowl, prepare dressing by whisking together garlic, lemon juice, oil, Dijon, salt, and pepper. Set aside.",
+      "ingredients": [
+        "2 cloves garlic",
+        "1 lemon",
+        "6 tbsp extra virgin olive oil",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Wash and medium dice cucumber. Halve and pit avocados; scoop out and medium dice the flesh.",
+      "ingredients": [
+        "1 English cucumber",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Shred ¼ cup of Parmesan.",
+      "ingredients": [
+        "1 oz Parmesan cheese"
+      ]
+    },
+    {
+      "text": "To serve, arrange a bed of arugula on a plate and top with chickpeas, cucumber, and avocado. Drizzle with dressing and sprinkle with Parmesan. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

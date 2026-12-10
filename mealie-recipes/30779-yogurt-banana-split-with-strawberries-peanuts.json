@@ -38,6 +38,36 @@
       "text": "To serve, sprinkle \"banana splits\" with peanuts and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Roughly chop peanuts. Place on a plate.",
+      "ingredients": [
+        "½ cup peanuts, roasted unsalted"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and thinly slice strawberries. Add to the plate with the peanuts, keeping them separate.",
+      "ingredients": [
+        "1 (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "Peel bananas and halve lengthwise. Divide between plates or bowls.",
+      "ingredients": [
+        "4 bananas"
+      ]
+    },
+    {
+      "text": "Use an ice cream scoop or measuring cup to portion yogurt over the bananas, then top with sliced strawberries.",
+      "ingredients": [
+        "2 cups plain Greek yogurt"
+      ]
+    },
+    {
+      "text": "To serve, sprinkle \"banana splits\" with peanuts and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

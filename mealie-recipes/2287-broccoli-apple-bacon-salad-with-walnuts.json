@@ -58,6 +58,56 @@
       "text": "Serve in a bowl and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash broccoli, carrots, and apples; set aside.",
+      "ingredients": [
+        "4 crowns broccoli",
+        "2 medium carrots",
+        "2 Gala apples"
+      ]
+    },
+    {
+      "text": "Place bacon in skillet and cook until crispy and golden, 2-3 minutes per side. Transfer to a plate.",
+      "ingredients": [
+        "8 strips bacon"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a large bowl, prepare salad dressing by whisking together garlic, lemon juice, mayo, honey, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "juice of 1 lemon",
+        "½ cup mayonnaise",
+        "1 tsp honey",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Separate broccoli into bite-sized florets and cut stems into smaller pieces; add to bowl with dressing. Trim, peel, and coarsely grate carrots; add to bowl. Core and medium dice apples; add to bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Add cranberries to bowl. Roughly chop walnuts and add to bowl.",
+      "ingredients": [
+        "¼ cup dried cranberries",
+        "1 cup walnuts"
+      ]
+    },
+    {
+      "text": "Chop bacon into small pieces and add to salad. Toss salad until well coated with dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Serve in a bowl and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

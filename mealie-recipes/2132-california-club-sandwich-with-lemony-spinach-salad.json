@@ -69,6 +69,68 @@
       "text": "Place sandwich on a plate and serve with remaining spinach on the side. Drizzle with dressing and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper.",
+      "ingredients": [
+        "1 lb chicken breasts, boneless skinless",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add chicken and bacon. Cook chicken until it is golden brown and cooked through and bacon until it is crispy, 3-4 minutes per side. Transfer to a plate lined with paper towels and pat dry the bacon.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Toast buns or rolls.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Wash and dry spinach. Wash and slice tomatoes into rounds. Halve and pit avocados; cut into slices while still in skin and scoop out.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach",
+        "2 tomatoes",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, mix together mayo with ½ of the garlic (save the rest for the salad dressing).",
+      "ingredients": [
+        "4 cloves garlic",
+        "4 tbsp mayonnaise"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare salad dressing by whisking together remaining garlic, lemon juice, olive oil, salt, and pepper.",
+      "ingredients": [
+        "juice of 1 lemon",
+        "3 tbsp extra virgin olive oil",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Thinly slice chicken into strips.",
+      "ingredients": []
+    },
+    {
+      "text": "Spread garlic mayo over the bottom halves of bread in each pair. Layer with spinach leaves, chicken, avocado, tomato, and bacon. Top with remaining slices of bread.",
+      "ingredients": []
+    },
+    {
+      "text": "Place sandwich on a plate and serve with remaining spinach on the side. Drizzle with dressing and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

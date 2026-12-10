@@ -82,6 +82,84 @@
       "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 small bunch Italian (flat-leaf) parsley",
+        "1 English cucumber",
+        "1 pint grape tomatoes",
+        "1 yellow bell pepper"
+      ]
+    },
+    {
+      "text": "Shave leaves off the stems of the parsley; discard the stems and mince the leaves. Place in a medium bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Finely chop the olives and sun-dried tomatoes; add to the bowl with the parsley.",
+      "ingredients": [
+        "½ cup Kalamata olives, pitted",
+        "12 sun-dried tomatoes, oil-packed"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic; add to the bowl with the olives along with oil and spices. Stir to combine the tapenade.",
+      "ingredients": [
+        "2 cloves garlic",
+        "2 tsp extra virgin olive oil",
+        "1 tsp Italian seasoning",
+        "⅛ tsp black pepper",
+        "⅛ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Add vinegar, oil, maple syrup, salt, and pepper to a medium bowl; whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp red wine vinegar",
+        "2 tsp extra virgin olive oil",
+        "1 tsp pure maple syrup",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim off the ends of the cucumber; slice crosswise into thin rounds. Add to the salad bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve the tomatoes and add to the salad bowl; stir to combine.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and thinly slice the bell pepper into rounds.",
+      "ingredients": []
+    },
+    {
+      "text": "Thinly slice cheese.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "In a small bowl combine mayonnaise and vinegar; stir to combine.",
+      "ingredients": [
+        "¼ cup mayonnaise",
+        "2 tsp red wine vinegar"
+      ]
+    },
+    {
+      "text": "Spread mayo over the bread and layer with cheese, prosciutto, bell pepper, and tapenade.",
+      "ingredients": [
+        "8 slices whole grain bread",
+        "16 slices prosciutto"
+      ]
+    },
+    {
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

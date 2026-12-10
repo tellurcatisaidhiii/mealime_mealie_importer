@@ -78,6 +78,78 @@
       "text": "To serve, place risotto on a plate and top with chicken. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "In a small saucepan, combine quinoa, broth, and water; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes.",
+      "ingredients": [
+        "1 cup quinoa",
+        "12 fl oz (1 ½ cups) chicken or vegetable broth",
+        "½ cup water"
+      ]
+    },
+    {
+      "text": "Place chicken thighs in a baking dish.",
+      "ingredients": [
+        "2 lbs chicken thighs, boneless skinless"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a medium bowl, mix together ½ of the garlic (save the rest for the mushrooms), maple syrup, Dijon, vinegar, rosemary, salt, and pepper. Pour over top chicken and turn to coat.",
+      "ingredients": [
+        "6 cloves garlic",
+        "4 tbsp pure maple syrup",
+        "4 tbsp Dijon mustard",
+        "1 tbsp rice vinegar",
+        "1 tsp rosemary",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and roast until chicken is cooked through, 15-20 minutes. Scoop sauce over chicken halfway though.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, dry, and thinly slice mushrooms.",
+      "ingredients": [
+        "1 lb white mushrooms"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add garlic and cook until fragrant, 15-30 seconds. Add mushrooms and season with rosemary, salt, and pepper. Stirring occasionally, cook until tender, 3-5 minutes.",
+      "ingredients": [
+        "about 2 tbsp extra virgin olive oil",
+        "½ tsp rosemary",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Grate ¼ cup of Parmesan.",
+      "ingredients": [
+        "1 oz Parmesan cheese"
+      ]
+    },
+    {
+      "text": "Add broth to mushrooms and cook until liquid thickens, 2-3 minutes. Add spinach and stir until wilted. Then stir in quinoa and Parmesan.",
+      "ingredients": [
+        "4 fl oz (½ cup) chicken or vegetable broth",
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "To serve, place risotto on a plate and top with chicken. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

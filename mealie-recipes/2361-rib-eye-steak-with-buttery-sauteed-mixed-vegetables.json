@@ -60,6 +60,60 @@
       "text": "Serve steak with sautéed vegetables on the side. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash green beans, carrots, and bell peppers.",
+      "ingredients": [
+        "1 lb green beans",
+        "2 medium carrots",
+        "2 red bell peppers"
+      ]
+    },
+    {
+      "text": "Trim green bean ends and transfer to a large bowl. Seed and slice peppers into strips lengthwise; add to bowl. Trim ends, peel, and thinly slice carrots on the diagonal; add to bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Season steak with salt and pepper on both sides.",
+      "ingredients": [
+        "1 ½ lb ribeye steak",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat grill or skillet with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Heat a separate skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic.",
+      "ingredients": [
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Melt butter in skillet and add garlic; cook until fragrant, 15-30 seconds. Add vegetables and cook, stirring often, until tender-crisp, 5-6 minutes. Season with salt and pepper; toss to coat.",
+      "ingredients": [
+        "4 tbsp butter, unsalted",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Serve steak with sautéed vegetables on the side. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

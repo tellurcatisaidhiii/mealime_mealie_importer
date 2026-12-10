@@ -64,6 +64,65 @@
       "text": "Serve chili in a bowl and garnish with dollops of yogurt and remaining cilantro. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a large pot over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and small dice onion. Wash and medium dice sweet potatoes (without peeling).",
+      "ingredients": [
+        "1 medium yellow onion",
+        "1 ½ lb sweet potatoes"
+      ]
+    },
+    {
+      "text": "Coat bottom of saucepan with oil. Add onion and potatoes. Stirring frequently, cook until onion is softened, 3-4 minutes.",
+      "ingredients": [
+        "2 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic.",
+      "ingredients": [
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Once onion is softened, add garlic, chili powder, cumin, salt, and pepper to saucepan. Stir and cook until fragrant, 15-30 seconds.",
+      "ingredients": [
+        "1 tbsp chili powder",
+        "2 tsp cumin",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Add broth and tomatoes; bring to a boil. Reduce heat to a simmer, cover, and cook chili until potatoes are tender, about 15 minutes.",
+      "ingredients": [
+        "8 fl oz (1 cup) chicken or vegetable broth",
+        "2 (14.5 oz) cans diced tomatoes"
+      ]
+    },
+    {
+      "text": "Drain and rinse beans; add to saucepan while the chili is simmering.",
+      "ingredients": [
+        "2 (15 oz) cans black beans"
+      ]
+    },
+    {
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add ¾ of the cilantro (save the rest for garnishing) to saucepan; stir to combine. Continue cooking until potatoes are tender.",
+      "ingredients": [
+        "1 small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Serve chili in a bowl and garnish with dollops of yogurt and remaining cilantro. Enjoy!",
+      "ingredients": [
+        "½ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

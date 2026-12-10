@@ -46,6 +46,44 @@
       "text": "To serve, divide oatmeal between bowls and top with honey yogurt. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place water and salt in a medium saucepan, cover, and bring to a boil over high heat.",
+      "ingredients": [
+        "28 fl oz (3 ½ cups) water",
+        "⅛ tsp salt"
+      ]
+    },
+    {
+      "text": "Once boiling, stir in oats, honey, and nutmeg. Cover and let simmer on low until oats reach desired consistency, 3-5 minutes.",
+      "ingredients": [
+        "2 cup oats, quick cooking",
+        "2 tsp honey",
+        "½ tsp nutmeg, ground"
+      ]
+    },
+    {
+      "text": "Meanwhile, place yogurt and additional honey in a small bowl. Stir to combine and set aside.",
+      "ingredients": [
+        "1 ⅓ cups plain Greek yogurt",
+        "2 tbsp honey"
+      ]
+    },
+    {
+      "text": "Place cherries in a colander and rinse under hot water (from the tap) to thaw. Roughly chop.",
+      "ingredients": [
+        "2 cup frozen cherries"
+      ]
+    },
+    {
+      "text": "When the oatmeal is done, add cherries to the pan and stir to combine. Continue to cook until warmed through, 1-2 minutes more. Remove from heat.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide oatmeal between bowls and top with honey yogurt. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

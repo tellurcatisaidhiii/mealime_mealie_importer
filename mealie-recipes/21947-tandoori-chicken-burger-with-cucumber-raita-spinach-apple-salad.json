@@ -83,6 +83,86 @@
       "text": "Divide burgers and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)",
+      "ingredients": [
+        "2 (1 inch) pieces ginger root",
+        "1 small bunch cilantro",
+        "1 English cucumber",
+        "1 lime",
+        "2 Granny Smith apples",
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "Peel and mince ginger and garlic. Place both in a medium bowl.",
+      "ingredients": [
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl with the ginger and garlic.",
+      "ingredients": []
+    },
+    {
+      "text": "Add chicken, bread crumbs, and spices to the bowl; mix with your hands until well combined. Form the chicken mixture into 4 equal-sized patties, place on a plate, and set aside.",
+      "ingredients": [
+        "1 lb ground chicken",
+        "½ cup panko bread crumbs",
+        "4 tsp curry powder",
+        "1 tsp paprika",
+        "1 tsp salt"
+      ]
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the grill pan is hot, coat with oil. Add burger patties and cook, undisturbed, for 5 minutes; flip patties and cook an additional 5-7 minutes, until cooked through. Once done, transfer to a clean plate.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, trim and coarsely grate cucumber. Use paper towels or a clean cloth to squeeze excess moisture out of the grated cucumber.",
+      "ingredients": []
+    },
+    {
+      "text": "Place cucumber in a small bowl, then add yogurt and salt. Whisk to combine the raita and set aside.",
+      "ingredients": [
+        "1 cup plain Greek yogurt",
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Juice lime into in a clean medium bowl. Add oil, honey, and salt; whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "1 tsp honey",
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Quarter, core, and thinly slice apples. Add to the bowl with the dressing, along with the spinach, and toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Toast buns if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "To assemble the burgers, spread the bottom half of each bun with half of the raita. Layer with burger patties and remaining raita, then close with the top half of the buns.",
+      "ingredients": []
+    },
+    {
+      "text": "Divide burgers and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

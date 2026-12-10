@@ -30,6 +30,27 @@
       "text": "To serve, divide cottage cheese, peaches, and blueberries between bowls. Drizzle with maple syrup and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, and quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Medium dice the flesh.",
+      "ingredients": [
+        "2 peaches"
+      ]
+    },
+    {
+      "text": "Wash and dry blueberries.",
+      "ingredients": [
+        "1 (6 oz) pkg blueberries"
+      ]
+    },
+    {
+      "text": "To serve, divide cottage cheese, peaches, and blueberries between bowls. Drizzle with maple syrup and enjoy!",
+      "ingredients": [
+        "3 cups cottage cheese",
+        "4 tsp pure maple syrup"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

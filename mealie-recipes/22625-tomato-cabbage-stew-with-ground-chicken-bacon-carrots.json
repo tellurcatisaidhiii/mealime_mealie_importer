@@ -57,6 +57,55 @@
       "text": "To serve, divide stew between bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a large pot over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the pot heats up, small dice bacon.",
+      "ingredients": [
+        "8 slices bacon"
+      ]
+    },
+    {
+      "text": "Once the pot is hot, add bacon and cook, stirring occasionally, until bacon has released its fat and is starting to brown, about 3 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, using a clean cutting board, peel, halve, and small dice onion. Peel and mince garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Add onion, garlic, chicken, and spices to the pot with the bacon. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes.",
+      "ingredients": [
+        "1 lb ground chicken",
+        "1 tsp Italian seasoning",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Add broth, marinara sauce, cabbage, and carrots to the pot. Stir to combine the stew and bring to a simmer over medium-high heat.",
+      "ingredients": [
+        "48 fl oz (6 cups) chicken or vegetable broth",
+        "1 (24 oz) jar marinara sauce",
+        "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+        "1 (10 oz) bag shredded carrots"
+      ]
+    },
+    {
+      "text": "Once the stew is simmering, reduce heat to medium and cook until veggies are tender, 6-8 minutes. Remove from heat.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide stew between bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

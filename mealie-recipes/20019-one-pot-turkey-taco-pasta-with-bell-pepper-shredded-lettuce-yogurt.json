@@ -67,6 +67,66 @@
       "text": "To serve, divide taco pasta between plates or bowls; top with shredded lettuce and yogurt. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 green bell peppers",
+        "2 hearts romaine hearts",
+        "1 small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Trim, seed, and small dice bell peppers; place in a medium bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large pot over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the pot heats up, peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the bell pepper.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom; add veggies, turkey, taco seasoning, and salt. Cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes. (Reserve bowl for the next step.)",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "1 ½ lb ground turkey",
+        "⅓ cup taco seasoning",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Meanwhile, cut lettuce crosswise into thin (shred-like) strips. Place in the reserved bowl and set aside for serving.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "When the turkey is done, add water, salsa, and pasta to the pot; stir to combine, cover, and bring to a boil. Once boiling, reduce heat to medium-low and simmer, stirring occasionally, until pasta is tender and the liquid is mostly absorbed, 8-10 minutes.",
+      "ingredients": [
+        "2 cup water",
+        "2 cup salsa",
+        "10 oz macaroni (elbow) pasta"
+      ]
+    },
+    {
+      "text": "When the pasta is done, add cilantro, stir to combine, and remove from heat.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide taco pasta between plates or bowls; top with shredded lettuce and yogurt. Enjoy!",
+      "ingredients": [
+        "½ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

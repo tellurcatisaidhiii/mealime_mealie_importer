@@ -90,6 +90,92 @@
       "text": "To serve, divide pizzas and salad between plates. Sprinkle pizzas with reserved parsley and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 small bunch Italian (flat-leaf) parsley",
+        "2 red bell peppers",
+        "1 English cucumber",
+        "1 lemon",
+        "1 head romaine lettuce"
+      ]
+    },
+    {
+      "text": "If using frozen shrimp, place them in the colander and run under cold water to thaw them slightly and remove any ice crystals. (If using fresh shrimp, skip this step.) Place the shrimp on a clean towel or paper towels and pat dry.",
+      "ingredients": [
+        "1 ½ lb raw peeled shrimp, fresh or frozen"
+      ]
+    },
+    {
+      "text": "Shave parsley leaves off stems; discard the stems and mince the leaves. Place half in a large bowl. (Set remaining parsley aside for the pizzas.)",
+      "ingredients": []
+    },
+    {
+      "text": "Add mayo, vinegar, oregano, and salt to the bowl with the parsley. Stir to combine the dressing.",
+      "ingredients": [
+        "2 tbsp mayonnaise",
+        "2 tbsp white wine vinegar",
+        "½ tsp oregano, dried",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl and set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the skillet heats up, peel and mince shallots and garlic.",
+      "ingredients": [
+        "2 shallots",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add shrimp, shallot, garlic, salt, and pepper. Cook, stirring occasionally, until shrimp are opaque, 2-3 minutes.",
+      "ingredients": [
+        "¼ cup butter, unsalted",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "When the shrimp are done, zest and juice lemon into the skillet. Stir to combine and remove from heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Coarsely grate cheese.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Arrange pitas on a large baking sheet pan. Top with shrimp and sauce from the skillet, then sprinkle with cheese. Place in the oven and bake until the cheese is melted, 4-5 minutes. Remove from oven and cut into wedges.",
+      "ingredients": [
+        "4 whole grain pitas"
+      ]
+    },
+    {
+      "text": "Meanwhile, chop or tear lettuce into bite-sized pieces. Add to the bowl with the dressing and veggies; toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide pizzas and salad between plates. Sprinkle pizzas with reserved parsley and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

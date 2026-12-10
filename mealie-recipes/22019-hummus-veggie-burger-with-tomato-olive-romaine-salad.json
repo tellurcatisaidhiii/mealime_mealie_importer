@@ -64,6 +64,64 @@
       "text": "To serve, divide burgers and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the skillet heats up, wash and dry the fresh produce.",
+      "ingredients": [
+        "4 tomatoes",
+        "2 red bell peppers",
+        "2 hearts romaine hearts"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add burger patties and cook, flipping once, until golden brown and cooked through, 8-10 minutes (or cook patties according to package instructions). Remove from heat.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "4 veggie burger patties, plant-based"
+      ]
+    },
+    {
+      "text": "Meanwhile, thinly slice half of the tomatoes and place on a plate; season with salt. Medium dice remaining tomatoes and place in a medium bowl.",
+      "ingredients": [
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Trim, seed, and medium dice bell peppers. Add to the bowl with the tomato.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate lettuce into leaves. Set aside one leaf per burger, adding them to the plate with the sliced tomato. Chop (or tear) remaining leaves into bite-sized pieces and add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Roughly chop olives. Add to the bowl, along with the vinaigrette, and toss to combine the salad. Set aside.",
+      "ingredients": [
+        "½ cup Kalamata olives, pitted",
+        "¼ cup balsamic vinaigrette"
+      ]
+    },
+    {
+      "text": "Toast buns if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Spread top and bottom halves of each bun with hummus. Layer the bottom halves with lettuce, tomato, and burger patties, then close with the top half of each bun.",
+      "ingredients": [
+        "1 cup hummus"
+      ]
+    },
+    {
+      "text": "To serve, divide burgers and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

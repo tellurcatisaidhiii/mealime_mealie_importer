@@ -69,6 +69,68 @@
       "text": "To serve, divide chicken and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 (1 inch) pieces ginger root",
+        "2 small bunches asparagus",
+        "4 medium carrots",
+        "1 avocado"
+      ]
+    },
+    {
+      "text": "Peel and mince ginger and garlic. Place both in a medium bowl along with soy sauce, oil, chili-garlic sauce, and maple syrup. Whisk to combine the sauce.",
+      "ingredients": [
+        "4 cloves garlic",
+        "¼ cup soy sauce",
+        "4 tsp toasted sesame oil",
+        "4 tsp chili-garlic sauce",
+        "2 tsp pure maple syrup"
+      ]
+    },
+    {
+      "text": "Add chicken to the bowl with the sauce and turn to coat. Transfer to a large baking dish and arrange in an even layer.",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless"
+      ]
+    },
+    {
+      "text": "Place baking dish in the oven (it doesn't have to be fully heated) and roast, flipping halfway though, until chicken is cooked through, 18-20 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, place mayo, vinegar, sesame seeds, oil, soy sauce, and chili-garlic sauce in a clean medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "¼ cup mayonnaise",
+        "2 tbsp rice vinegar",
+        "2 tbsp sesame seeds",
+        "4 tsp toasted sesame oil",
+        "4 tsp soy sauce",
+        "1 tbsp chili-garlic sauce"
+      ]
+    },
+    {
+      "text": "Snap (or cut) off woody ends of the asparagus; cut spears crosswise into thin coins. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel, trim, and slice carrots crosswise into thin rounds. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and medium dice. Add to the bowl and gently stir to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide chicken and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

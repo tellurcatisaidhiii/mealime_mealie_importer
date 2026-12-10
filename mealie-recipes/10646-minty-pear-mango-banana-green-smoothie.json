@@ -60,6 +60,57 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed).",
+      "ingredients": [
+        "1 English cucumber",
+        "2 pears",
+        "1 lime",
+        "1 small pkg fresh mint",
+        "2 bananas",
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "Roughly chop cucumber; transfer to a blender along with cold water and maple syrup. Blend until smooth.",
+      "ingredients": [
+        "1 cup water",
+        "2 tbsp pure maple syrup"
+      ]
+    },
+    {
+      "text": "Core and roughly chop pears; add to the blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Juice lime into the blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Pick mint leaves off the stems; discard stems and add leaves to the blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel the bananas, break into chunks and add to the blender along with the spinach.",
+      "ingredients": []
+    },
+    {
+      "text": "Add 8 ice cubes, edamame, and mango to the blender. Blend on high speed for several minutes until smooth.",
+      "ingredients": [
+        "1 ½ cups edamame",
+        "1 cup frozen mangoes"
+      ]
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

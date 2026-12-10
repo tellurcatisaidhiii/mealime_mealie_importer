@@ -43,6 +43,40 @@
       "text": "To serve, divide pizza wedges between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat the oven to 400°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Place pitas on a baking sheet pan and spread with pesto.",
+      "ingredients": [
+        "2 whole grain pitas",
+        "¼ cup basil pesto"
+      ]
+    },
+    {
+      "text": "Coarsely grate cheese. Sprinkle over the pesto.",
+      "ingredients": [
+        "¼ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Thinly slice sun-dried tomatoes. Arrange tomatoes over the cheese, then sprinkle with Italian seasoning.",
+      "ingredients": [
+        "4 sun-dried tomatoes, oil-packed",
+        "⅛ tsp Italian seasoning"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until pita bread is lightly crisp and cheese is melted, 5-7 minutes. Remove from oven and let cool slightly before cutting into wedges.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide pizza wedges between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

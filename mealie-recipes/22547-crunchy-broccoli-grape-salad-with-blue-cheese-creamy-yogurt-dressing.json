@@ -45,6 +45,43 @@
       "text": "To serve, divide salad between plates or bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place yogurt, mayo, vinegar, sugar, and spices in a medium bowl; whisk to combine the dressing.",
+      "ingredients": [
+        "½ cup plain Greek yogurt",
+        "2 tbsp mayonnaise",
+        "1 tbsp apple cider vinegar",
+        "1 tbsp brown sugar",
+        "½ tsp salt",
+        "¼ tsp garlic powder",
+        "¼ tsp onion powder",
+        "¼ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Wash, dry, and separate broccoli into bite-sized florets; cut stems into smaller pieces. Add to the bowl with the dressing.",
+      "ingredients": [
+        "2 crowns broccoli"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve grapes. Add to the bowl.",
+      "ingredients": [
+        "1 lb red grapes"
+      ]
+    },
+    {
+      "text": "Add blue cheese to the bowl and stir to combine the salad.",
+      "ingredients": [
+        "½ (4 oz) pkg crumbled blue cheese"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

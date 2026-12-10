@@ -39,6 +39,36 @@
       "text": "To serve, divide yogurt, grapes, and almonds between jars or bowls, alternating ingredients to create layers. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Add almonds to the skillet; cook, stirring occasionally, until lightly toasted, 2-3 minutes. Set aside to cool.",
+      "ingredients": [
+        "⅔ cup almonds, sliced"
+      ]
+    },
+    {
+      "text": "Combine yogurt, honey, and almond butter in a medium bowl and whisk until smooth.",
+      "ingredients": [
+        "3 cups plain Greek yogurt",
+        "2 tbsp honey",
+        "½ cup natural almond butter"
+      ]
+    },
+    {
+      "text": "Wash, dry, and cut grapes into halves.",
+      "ingredients": [
+        "½ lb red grapes"
+      ]
+    },
+    {
+      "text": "To serve, divide yogurt, grapes, and almonds between jars or bowls, alternating ingredients to create layers. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

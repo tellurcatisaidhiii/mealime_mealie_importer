@@ -55,6 +55,54 @@
       "text": "To serve, divide chicken and cabbage salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Mince anchovy fillets. Place in a medium bowl along with tomato paste, oil, and spices. Stir to combine the marinade.",
+      "ingredients": [
+        "4 anchovy fillets, packed in oil",
+        "4 tbsp tomato paste",
+        "3 tbsp extra virgin olive oil",
+        "2 tsp garlic powder",
+        "1 tsp salt",
+        "½ tsp black pepper",
+        "½ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Pat chicken dry with paper towels and add to the bowl with the marinade. Using your hands, massage the marinade into the chicken.",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless"
+      ]
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the grill pan is hot, coat with oil. Add the chicken and grill until cooked through, 3-4 minutes per side. Remove to a plate.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash and dry bell peppers. Using a clean cutting board, trim, seed, and medium dice the peppers. Place in a clean medium bowl.",
+      "ingredients": [
+        "2 red bell peppers"
+      ]
+    },
+    {
+      "text": "Add shredded cabbage, pumpkin seeds, and dressing to the bowl with the bell pepper. Stir to combine the salad.",
+      "ingredients": [
+        "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+        "¼ cup pumpkin seeds",
+        "¼ cup Italian salad dressing"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken and cabbage salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

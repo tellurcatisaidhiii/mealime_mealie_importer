@@ -81,6 +81,79 @@
       "text": "To serve, divide the nachos between plates. Garnish with cilantro, tomatoes, and lime wedges. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "4 yellow bell peppers",
+        "2 jalapeño peppers",
+        "1 small bunch cilantro",
+        "1 tomato",
+        "1 lime"
+      ]
+    },
+    {
+      "text": "Preheat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic.",
+      "ingredients": [
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add ground beef and spices. Cook, breaking the meat apart with a spoon, until the beef is browned and no longer pink, 4-5 minutes. Stir in the garlic, then remove skillet from the heat.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "4 tsp cumin, ground",
+        "4 tsp chili powder",
+        "1 tsp salt"
+      ]
+    },
+    {
+      "text": "Cut the bell peppers lengthwise into quarters; remove and discard the seeds and white membrane. Slice each quarter crosswise into 3 or 4 pieces to make the \"chips.\"",
+      "ingredients": []
+    },
+    {
+      "text": "Line a large baking sheet with aluminum foil. Place bell pepper pieces, skin-side down, in a single layer on the baking sheet.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat oven to broil on high; position rack under the broiler.",
+      "ingredients": []
+    },
+    {
+      "text": "Grate the cheese.",
+      "ingredients": [
+        "1 (8 oz) block cheddar cheese"
+      ]
+    },
+    {
+      "text": "Thinly slice jalapeños into rounds. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing).",
+      "ingredients": []
+    },
+    {
+      "text": "Top the bell pepper with an even layer of ground beef, cheese, and jalapeños.",
+      "ingredients": []
+    },
+    {
+      "text": "Place the baking sheet in the oven; cook until cheese is melted and bubbly, 3-5 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, shave the cilantro leaves off the stems; discard the stems and mince the leaves.",
+      "ingredients": []
+    },
+    {
+      "text": "Small dice the tomato. Cut the lime into wedges.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide the nachos between plates. Garnish with cilantro, tomatoes, and lime wedges. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

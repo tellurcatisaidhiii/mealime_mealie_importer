@@ -49,6 +49,48 @@
       "text": "To serve, divide hummus and snap peas between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry snap peas. Set aside.",
+      "ingredients": [
+        "2 (8 oz) pkg sugar snap peas"
+      ]
+    },
+    {
+      "text": "Wash, dry, and juice lemon into a blender. (Alternatively, the hummus can be prepared in a food processor.)",
+      "ingredients": [
+        "1 lemon"
+      ]
+    },
+    {
+      "text": "Drain and rinse chickpeas. Add to the blender.",
+      "ingredients": [
+        "2 (15 oz) cans garbanzo beans (chickpeas)"
+      ]
+    },
+    {
+      "text": "Peel and roughly chop garlic. Add to the blender.",
+      "ingredients": [
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Roughly chop sun-dried tomatoes. Add to the blender along with water, tahini, oil, and spices. Blend on high for several minutes until smooth. Add more water to the hummus, one tablespoon at a time, if needed, to reach desired consistency.",
+      "ingredients": [
+        "12 sun-dried tomatoes, oil-packed",
+        "½ cup water",
+        "2 tbsp tahini",
+        "4 tsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp cumin, ground",
+        "¼ tsp paprika"
+      ]
+    },
+    {
+      "text": "To serve, divide hummus and snap peas between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

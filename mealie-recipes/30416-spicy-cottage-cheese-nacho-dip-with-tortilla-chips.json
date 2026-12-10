@@ -37,6 +37,35 @@
       "text": "Divide dip between bowls and serve with tortilla chips on the side. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Peel garlic and place in a blender.",
+      "ingredients": [
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Wash, dry, and juice lime into the blender.",
+      "ingredients": [
+        "1 lime"
+      ]
+    },
+    {
+      "text": "Add cottage cheese, shredded cheese, salsa, and chili powder to the blender. Blend on high for several minutes until smooth, scraping down the sides of the blender as needed. Add water, 1 tablespoon at a time, if needed, to reach desired consistency.",
+      "ingredients": [
+        "1 ½ cups cottage cheese",
+        "⅔ cup shredded cheese, Mexican blend",
+        "1 cup salsa",
+        "1 ½ tsp chili powder"
+      ]
+    },
+    {
+      "text": "Divide dip between bowls and serve with tortilla chips on the side. Enjoy!",
+      "ingredients": [
+        "4 oz tortilla chips"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

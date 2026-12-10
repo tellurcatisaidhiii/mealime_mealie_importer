@@ -64,6 +64,65 @@
       "text": "To serve, arrange salad on a plate and top with steak slices. Drizzle with dressing and sprinkle with sesame seeds. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, dry, peel, and mince ginger.",
+      "ingredients": [
+        "2 (1 inch) pieces ginger root"
+      ]
+    },
+    {
+      "text": "Season steak generously with salt and pepper on both sides.",
+      "ingredients": [
+        "1 ½ lb ribeye steak",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil.",
+      "ingredients": [
+        "3 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Wash, dry, and juice lime into a small bowl. Add ginger, oil, honey, and soy sauce. Whisk to combine the dressing and set aside.",
+      "ingredients": [
+        "1 lime",
+        "2 tbsp extra virgin olive oil",
+        "2 tsp honey",
+        "2 tsp soy sauce"
+      ]
+    },
+    {
+      "text": "Wash and dry lettuce. Halve lengthwise, then chop crosswise into 1 inch strips. Transfer to a large bowl.",
+      "ingredients": [
+        "1 head romaine lettuce"
+      ]
+    },
+    {
+      "text": "Wash and dry mangoes, bell peppers, and green onions. Peel, cut flesh away from the pit, julienne (cut into thin strips), and add mangoes to bowl with lettuce. Seed, julienne, and add peppers to bowl. Trim and discard root ends, chop green onions, and add to bowl.",
+      "ingredients": [
+        "2 mangoes",
+        "2 red bell peppers",
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Thinly slice steak against the grain.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, arrange salad on a plate and top with steak slices. Drizzle with dressing and sprinkle with sesame seeds. Enjoy!",
+      "ingredients": [
+        "1 tbsp sesame seeds"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

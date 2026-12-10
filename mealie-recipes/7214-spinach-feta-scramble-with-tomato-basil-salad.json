@@ -55,6 +55,55 @@
       "text": "To serve, divide eggs and tomato salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry tomatoes; slice into wedges and place in a medium bowl with oil, salt, and pepper.",
+      "ingredients": [
+        "4 tomatoes",
+        "2 tsp extra virgin olive oil",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry the basil; pick the leaves off the stems and slice into ribbons. Add to the bowl with the tomatoes and toss gently to combine the salad; set aside.",
+      "ingredients": [
+        "1 small pkg fresh basil"
+      ]
+    },
+    {
+      "text": "Crack the eggs into a medium bowl and season with pepper; whisk together.",
+      "ingredients": [
+        "8 eggs",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a large nonstick skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Add spinach and feta to eggs and stir gently to combine.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach",
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "Add oil to the skillet and swirl to coat the bottom.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Pour the egg mixture into the skillet. Scramble the eggs using a combination of stirring and flipping, making sure to bring in all the mixture from the edges of the pan. Cook until the eggs are no longer runny.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide eggs and tomato salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

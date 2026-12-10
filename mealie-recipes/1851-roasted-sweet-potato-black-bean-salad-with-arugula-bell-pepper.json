@@ -61,6 +61,61 @@
       "text": "To serve, arrange a bed of arugula on a plate, top with potatoes, beans, and bell pepper. Drizzle with dressing and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, peel, and medium dice potatoes. Transfer to a baking sheet pan. Drizzle with olive oil and season with salt and pepper; toss to coat.",
+      "ingredients": [
+        "1 lb sweet potatoes",
+        "2 tsp extra virgin olive oil",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and roast until tender, 15-20 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain and rinse beans. Place on paper towels and pat dry.",
+      "ingredients": [
+        "2 (15 oz) cans black beans"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lime juice, olive oil, vinegar, Dijon, honey, cumin, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "juice of 1 lime",
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp red wine vinegar",
+        "1 tsp Dijon mustard",
+        "1 tsp honey",
+        "½ tsp cumin",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Wash, seed, and medium dice bell peppers.",
+      "ingredients": [
+        "2 red bell peppers"
+      ]
+    },
+    {
+      "text": "To serve, arrange a bed of arugula on a plate, top with potatoes, beans, and bell pepper. Drizzle with dressing and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

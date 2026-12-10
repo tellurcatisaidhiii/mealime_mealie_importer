@@ -45,6 +45,44 @@
       "text": "Divide tuna salad between plates and serve with chips. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Drain and mince capers. Place in a medium bowl along with yogurt, mayo, and spices. Stir to combine the dressing.",
+      "ingredients": [
+        "1 tbsp capers",
+        "¼ cup plain Greek yogurt",
+        "3 tbsp mayonnaise",
+        "½ tsp dill, dried",
+        "¼ tsp garlic powder",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel and mince shallot. Add to the bowl with the dressing.",
+      "ingredients": [
+        "½ shallot"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and small dice celery. Add to the bowl.",
+      "ingredients": [
+        "1 stick celery"
+      ]
+    },
+    {
+      "text": "Drain tuna, add to the bowl, and flake with a fork. Stir to combine the tuna salad.",
+      "ingredients": [
+        "2 (6 oz) cans chunk light tuna in water"
+      ]
+    },
+    {
+      "text": "Divide tuna salad between plates and serve with chips. Enjoy!",
+      "ingredients": [
+        "4 oz tortilla chips"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

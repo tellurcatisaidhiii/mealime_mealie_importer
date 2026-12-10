@@ -44,6 +44,40 @@
       "text": "Divide the smoothie between bowls and top with additional raspberries, blueberries, and almonds."
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel the bananas. Break into chunks and add to blender.",
+      "ingredients": [
+        "2 bananas"
+      ]
+    },
+    {
+      "text": "Add almond milk, raspberries, blueberries, almond butter, and cinnamon to the blender.",
+      "ingredients": [
+        "16 fl oz (2 cups) almond milk, unsweetened",
+        "2 cup frozen raspberries",
+        "2 cup frozen blueberries",
+        "¼ cup natural almond butter",
+        "1 tsp cinnamon"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Divide the smoothie between bowls and top with additional raspberries, blueberries, and almonds.",
+      "ingredients": [
+        "½ cup frozen raspberries",
+        "½ cup frozen blueberries",
+        "½ cup almonds, sliced"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

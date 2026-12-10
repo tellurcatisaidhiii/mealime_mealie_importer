@@ -56,6 +56,58 @@
       "text": "To serve, divide sandwiches and salad between plates. Drizzle salad with vinaigrette and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry lettuce, then separate the leaves; set aside one leaf per sandwich and chop or tear remaining leaves into bite-sized pieces. Place in a large bowl.",
+      "ingredients": [
+        "2 heads butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "Add broccoli slaw to the bowl with the lettuce, toss to combine the salad, and set aside.",
+      "ingredients": [
+        "1 (12 oz) pkg broccoli slaw"
+      ]
+    },
+    {
+      "text": "Drain tuna, place in a medium bowl, and flake with a fork.",
+      "ingredients": [
+        "2 (6 oz) cans chunk light tuna in water"
+      ]
+    },
+    {
+      "text": "Roughly chop eggs and add to the bowl with the tuna.",
+      "ingredients": [
+        "4 hard-cooked eggs, peeled"
+      ]
+    },
+    {
+      "text": "Mince olives and capers; add to the bowl.",
+      "ingredients": [
+        "⅔ cup Kalamata olives, pitted",
+        "2 tbsp capers"
+      ]
+    },
+    {
+      "text": "Add pesto and mayo to the bowl, then stir to combine the sandwich filling.",
+      "ingredients": [
+        "⅔ cup sun-dried tomato pesto",
+        "2 tbsp mayonnaise"
+      ]
+    },
+    {
+      "text": "To assemble sandwiches, layer reserved lettuce leaves and filling on the bottom half of each roll; close with the top half.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "To serve, divide sandwiches and salad between plates. Drizzle salad with vinaigrette and enjoy!",
+      "ingredients": [
+        "¼ cup French vinaigrette"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -43,6 +43,41 @@
       "text": "To serve, divide tomato and avocado slices between plates, then spoon tapenade over top. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place oil, vinegar, salt, and pepper in a small bowl. Stir to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "1 tbsp red wine vinegar",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Mince walnuts, olives, and sun-dried tomatoes. Add all three to the bowl with the dressing and stir to combine the tapenade. Set aside.",
+      "ingredients": [
+        "½ cup walnuts",
+        "¼ cup Kalamata olives, pitted",
+        "8 sun-dried tomatoes, oil-packed"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve tomatoes lengthwise, then slice crosswise into thin half-moons.",
+      "ingredients": [
+        "4 tomatoes"
+      ]
+    },
+    {
+      "text": "Wash, dry, halve, and pit avocados; using a spoon, scoop out the flesh and slice lengthwise into thin pieces.",
+      "ingredients": [
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "To serve, divide tomato and avocado slices between plates, then spoon tapenade over top. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

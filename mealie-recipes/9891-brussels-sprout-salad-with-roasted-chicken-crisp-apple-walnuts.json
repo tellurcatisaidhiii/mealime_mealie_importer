@@ -75,6 +75,73 @@
       "text": "To serve, divide salad between plates and top with apples, walnuts, and chicken. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Combine oils, vinegar, honey, salt, and pepper in a large bowl; whisk to combine the dressing.",
+      "ingredients": [
+        "¼ cup extra virgin olive oil",
+        "2 tbsp toasted sesame oil",
+        "¼ cup rice vinegar",
+        "2 tbsp honey",
+        "2 tsp salt",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "text": "Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin fillets. Place in a baking dish, pour half of the dressing over the chicken and turn to coat.",
+      "ingredients": [
+        "1 ½ lb chicken breasts, boneless skinless"
+      ]
+    },
+    {
+      "text": "Place chicken in the oven and bake, flipping once, until golden brown and cooked through, 15-20 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, wash and dry the fresh produce.",
+      "ingredients": [
+        "1 medium head napa cabbage",
+        "½ lb brussels sprouts",
+        "2 Gala apples",
+        "4 sticks celery",
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Halve the cabbage lengthwise, then cut out and discard the core; thinly slice crosswise and add to the large bowl with the remaining dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim ends and thinly slice Brussels sprouts. Medium dice celery. Add both to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim green onions and cut crosswise into ¼-inch pieces at an angle; add to the bowl. Toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Core and thinly slice apples.",
+      "ingredients": []
+    },
+    {
+      "text": "Roughly chop walnuts.",
+      "ingredients": [
+        "⅔ cup walnuts"
+      ]
+    },
+    {
+      "text": "Thinly slice chicken into strips.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide salad between plates and top with apples, walnuts, and chicken. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

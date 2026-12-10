@@ -71,6 +71,71 @@
       "text": "To serve, divide soup between bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 medium carrots",
+        "2 sticks celery",
+        "1 lb green beans"
+      ]
+    },
+    {
+      "text": "Peel, trim, and small dice carrots; trim and small dice celery. Place both in a small bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel, halve, and small dice onion; peel and mince garlic. Add both to the bowl with the carrot and celery.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Preheat a large pot over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the pot is hot, add oil and swirl to coat the bottom. Add veggies and spices; cook, stirring occasionally, until softened, 4-5 minutes.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "2 tsp Italian seasoning",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Meanwhile, drain and rinse kidney beans; set aside to drain further.",
+      "ingredients": [
+        "2 (15 oz) cans kidney beans"
+      ]
+    },
+    {
+      "text": "When the veggies are soft, add broth and tomatoes; stir to combine the soup and bring to a boil.",
+      "ingredients": [
+        "64 fl oz (8 cups) chicken or vegetable broth",
+        "2 (14.5 oz) cans diced tomatoes"
+      ]
+    },
+    {
+      "text": "Once the soup is boiling, add the kidney beans and pasta; stir to combine. Reduce heat to medium, cover, and cook, stirring occasionally until the pasta is partially cooked, about 5 minutes.",
+      "ingredients": [
+        "6 oz macaroni (elbow) pasta"
+      ]
+    },
+    {
+      "text": "Meanwhile, trim and cut green beans into 1-inch pieces.",
+      "ingredients": []
+    },
+    {
+      "text": "Add green beans to the soup and continue to cook, stirring occasionally, until pasta and veggies are tender, 3-5 minutes more.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide soup between bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

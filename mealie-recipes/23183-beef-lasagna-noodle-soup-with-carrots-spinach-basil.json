@@ -52,6 +52,51 @@
       "text": "To serve, divide soup between bowls and top with reserved basil. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a large pot over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the pot is hot, add beef, carrots, and spices. Cook, breaking the meat apart with a spoon, until almost cooked through, 4-5 minutes.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "1 (10 oz) bag shredded carrots",
+        "2 tsp onion powder",
+        "2 tsp Italian seasoning",
+        "1 tsp salt"
+      ]
+    },
+    {
+      "text": "Meanwhile, break lasagna noodles into bite-sized pieces.",
+      "ingredients": [
+        "8 no-boil lasagna noodles"
+      ]
+    },
+    {
+      "text": "When the beef is done, add noodles, broth, and tomato sauce to the pot; stir to combine the soup and bring to a boil. Once boiling, reduce heat to low and simmer until noodles start to soften, 7-8 minutes.",
+      "ingredients": [
+        "40 fl oz (5 cups) chicken or vegetable broth",
+        "2 (8 oz) cans tomato sauce"
+      ]
+    },
+    {
+      "text": "While the soup is cooking, wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons.",
+      "ingredients": [
+        "1 small pkg fresh basil"
+      ]
+    },
+    {
+      "text": "Add spinach and half of the basil to the pot (reserve remaining basil for serving). Return soup to a simmer and continue to cook, stirring occasionally, until spinach is warmed through and noodles are tender, 3-4 minutes more.",
+      "ingredients": [
+        "1 (16oz) bag frozen chopped spinach"
+      ]
+    },
+    {
+      "text": "To serve, divide soup between bowls and top with reserved basil. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

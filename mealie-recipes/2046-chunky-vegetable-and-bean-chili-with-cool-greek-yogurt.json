@@ -66,6 +66,67 @@
       "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a medium saucepan over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and small dice onion. Peel and mince garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Coat bottom of saucepan with oil. Add onion and garlic.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Wash celery and bell peppers. Medium dice and add celery to a saucepan. Seed, medium dice, and add peppers to saucepan. Stirring frequently, cook until vegetables have softened, 4-5 minutes.",
+      "ingredients": [
+        "4 sticks celery",
+        "2 red bell peppers"
+      ]
+    },
+    {
+      "text": "Drain and rinse beans.",
+      "ingredients": [
+        "4 (15 oz) cans kidney beans"
+      ]
+    },
+    {
+      "text": "In a small bowl, mix together chili powder, cumin, salt, black pepper, and cayenne pepper.",
+      "ingredients": [
+        "2 tbsp chili powder",
+        "2 tsp cumin",
+        "1 tsp salt",
+        "¼ tsp black pepper",
+        "¼ tsp cayenne pepper (optional)"
+      ]
+    },
+    {
+      "text": "Add spice mixture, beans, tomatoes, and broth to saucepan. Stir to combine and bring to a boil. Then reduce heat to medium, cover, and simmer until vegetables are tender and chili has thickened, about 10 minutes.",
+      "ingredients": [
+        "2 (14.5 oz) cans diced tomatoes",
+        "8 fl oz (1 cup) chicken or vegetable broth"
+      ]
+    },
+    {
+      "text": "Wash green onions, trim and discard root ends, and chop. Stir ½ into the chili and save the rest for garnishing.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!",
+      "ingredients": [
+        "½ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

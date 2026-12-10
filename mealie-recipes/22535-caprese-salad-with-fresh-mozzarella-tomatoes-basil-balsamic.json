@@ -41,6 +41,39 @@
       "text": "To serve, divide salad between plates or bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place oil, vinegar, salt, and pepper in a medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "2 tsp balsamic vinegar",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Medium dice cheese. Add to the bowl with the dressing.",
+      "ingredients": [
+        "1 (8 oz) pkg fresh mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve tomatoes. Add to the bowl.",
+      "ingredients": [
+        "2 pints grape tomatoes"
+      ]
+    },
+    {
+      "text": "Wash, dry, and pick basil leaves off the stems; roll up crosswise and thinly slice into ribbons. Add to the bowl, then stir to combine the salad.",
+      "ingredients": [
+        "½ small pkg fresh basil"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

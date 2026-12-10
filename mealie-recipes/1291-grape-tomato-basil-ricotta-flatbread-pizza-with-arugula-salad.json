@@ -67,6 +67,68 @@
       "text": "To serve, place pizza on a plate and have salad on the side. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 400°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, mix together garlic, oil, salt, and pepper.",
+      "ingredients": [
+        "6 cloves garlic",
+        "2 tbsp extra virgin olive oil",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve tomatoes.",
+      "ingredients": [
+        "1 pint grape tomatoes"
+      ]
+    },
+    {
+      "text": "Measure out 2 cups of ricotta.",
+      "ingredients": [
+        "1 (15 oz) pkg ricotta cheese"
+      ]
+    },
+    {
+      "text": "Place flatbreads on a flat surface. Spoon oil and garlic mixture over top, add tomatoes, and finish off with spoonfuls of ricotta.",
+      "ingredients": [
+        "4 flatbreads or naan"
+      ]
+    },
+    {
+      "text": "Place in the oven, directly on the rack, and bake until cheese melts, 8-10 minutes. Then broil for 1-2 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry arugula and basil. Pick basil leaves off the stems; discard the stems and thinly slice the leaves into ribbons.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula",
+        "1 small pkg fresh basil"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare salad dressing by whisking together oil, vinegar, Dijon, salt, and pepper.",
+      "ingredients": [
+        "3 tbsp extra virgin olive oil",
+        "1 tbsp balsamic vinegar",
+        "¼ tsp Dijon mustard",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Remove pizzas from oven and garnish with basil; slice into wedges.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, place pizza on a plate and have salad on the side. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -56,6 +56,53 @@
       "text": "To serve, divide salad between plates or bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "4 hearts romaine hearts",
+        "1 English cucumber",
+        "2 peaches",
+        "1 small pkg fresh mint"
+      ]
+    },
+    {
+      "text": "Chop or tear lettuce into bite-sized pieces. Place in a large bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl with the lettuce.",
+      "ingredients": []
+    },
+    {
+      "text": "Quarter peaches lengthwise (around the pit); twist quarters to separate, then remove and discard pits. Slice each quarter into thin wedges. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and add to the bowl.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Crumble goat cheese into the bowl. Add almonds, vinaigrette, salt, and pepper, then toss to combine the salad.",
+      "ingredients": [
+        "1 (4 oz) log goat cheese",
+        "⅔ cup almonds, sliced",
+        "⅔ cup French vinaigrette",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

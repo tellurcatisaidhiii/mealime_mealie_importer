@@ -38,6 +38,35 @@
       "text": "To serve, divide porridge between bowls, drizzle with more milk, and top with blueberry compote. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place quinoa, almond milk, maple syrup, salt, and cinnamon in a medium saucepan. Bring to a boil over medium-high heat.",
+      "ingredients": [
+        "1 cup quinoa",
+        "24 fl oz (3 cups) almond milk, unsweetened",
+        "2 tbsp pure maple syrup",
+        "¼ tsp salt",
+        "2 tsp cinnamon"
+      ]
+    },
+    {
+      "text": "Once the quinoa mixture comes to a boil, reduce heat to low, allow to cool slightly, and cover with a lid. Cook until most of the liquid is absorbed, about 20 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Add the blueberries and maple syrup to a small saucepan. Heat on medium-high, 3-4 minutes.",
+      "ingredients": [
+        "2 cup frozen blueberries",
+        "2 tbsp pure maple syrup"
+      ]
+    },
+    {
+      "text": "To serve, divide porridge between bowls, drizzle with more milk, and top with blueberry compote. Enjoy!",
+      "ingredients": [
+        "4 fl oz (½ cup) almond milk, unsweetened"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -65,6 +65,64 @@
       "text": "To serve, arrange salad on a plate, sprinkle goat cheese and pistachios over top, and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a grill pan or skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, halve, and pit peaches.",
+      "ingredients": [
+        "4 peaches"
+      ]
+    },
+    {
+      "text": "Coat grill or bottom of skillet with oil. Place peaches cut side down on grill/skillet and cook until lightly browned and tender, 2-3 minutes per side. Transfer to a plate.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula. Transfer to a large bowl.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Wash cucumber and strawberries. Medium dice and add cucumber to bowl. Trim stem ends, slice, and add strawberries to bowl.",
+      "ingredients": [
+        "1 English cucumber",
+        "1 (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, oil, vinegar, Dijon, salt, and pepper. Set aside.",
+      "ingredients": [
+        "2 cloves garlic",
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp balsamic vinegar",
+        "2 tsp honey",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Slice and add peaches to bowl. Toss salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Shell pistachios. Crumble goat cheese.",
+      "ingredients": [
+        "½ cup pistachios, roasted unsalted",
+        "1 (4 oz) log goat cheese"
+      ]
+    },
+    {
+      "text": "To serve, arrange salad on a plate, sprinkle goat cheese and pistachios over top, and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

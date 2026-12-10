@@ -56,6 +56,54 @@
       "text": "To serve, divide toast, eggs, and breakfast sausage patties between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place turkey, maple syrup, and spices in a medium bowl and mix with your hands until well combined.",
+      "ingredients": [
+        "1 lb ground turkey",
+        "4 tsp pure maple syrup",
+        "1 tsp sage, dried",
+        "½ tsp thyme, dried",
+        "½ tsp paprika",
+        "½ tsp salt",
+        "½ tsp black pepper",
+        "¼ tsp garlic powder"
+      ]
+    },
+    {
+      "text": "Using a ¼ cup measure, portion and form the meat mixture into thin patties.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large skillet over medium heat. Once the skillet is hot add oil and swirl to coat.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Working in batches if necessary, place patties in the skillet and cook until nicely browned and cooked through, 3-4 minutes per side. Once done, transfer to a plate and loosely cover with aluminum foil.",
+      "ingredients": []
+    },
+    {
+      "text": "Return skillet to medium heat and add more oil. Working in batches if necessary, gently crack eggs into the skillet and cook until whites are set but yolks are still runny, about 3 minutes. Season with salt and pepper.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "8 eggs",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Meanwhile, toast bread if desired.",
+      "ingredients": [
+        "4 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "To serve, divide toast, eggs, and breakfast sausage patties between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

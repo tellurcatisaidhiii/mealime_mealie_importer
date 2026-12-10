@@ -48,6 +48,46 @@
       "text": "To serve, arrange a bed of arugula on a plate and top with onion, avocado, and mango. Drizzle with dressing and sprinkle with pine nuts. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a small bowl, prepare dressing by whisking together lime juice, olive oil, honey, cumin, salt, and pepper.",
+      "ingredients": [
+        "juice of 2 limes",
+        "6 tbsp extra virgin olive oil",
+        "1 tsp honey",
+        "½ tsp cumin",
+        "¼ tsp salt",
+        "¼ tsp black pepper",
+        "⅛ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry cilantro. Shave leaves off the stems; discard the stems and mince the leaves. Add to dressing and mix. Set aside.",
+      "ingredients": [
+        "1 small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Halve and pit avocados; scoop out and medium dice the flesh. Wash and peel mangoes; slice flesh away from pit and medium dice. Peel and thinly slice onion into half rings.",
+      "ingredients": [
+        "2 avocados",
+        "2 mangoes",
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "To serve, arrange a bed of arugula on a plate and top with onion, avocado, and mango. Drizzle with dressing and sprinkle with pine nuts. Enjoy!",
+      "ingredients": [
+        "½ cup pine nuts"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

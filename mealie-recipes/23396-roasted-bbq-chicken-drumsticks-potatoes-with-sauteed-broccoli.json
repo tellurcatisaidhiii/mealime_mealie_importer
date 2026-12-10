@@ -50,6 +50,49 @@
       "text": "To serve, divide chicken, potatoes, and broccoli between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F. Line a large baking sheet pan with aluminum foil to make clean-up easier (optional).",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, dry, and halve potatoes; transfer to the baking sheet. Drizzle with oil, then season with salt and pepper. Toss to coat and spread out on one half of the baking sheet.",
+      "ingredients": [
+        "1 lb new potatoes",
+        "1 tbsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat the other half of the baking sheet with a thin layer of oil. Arrange chicken on the oiled half of the baking sheet and drizzle with barbecue sauce.",
+      "ingredients": [
+        "1 tsp extra virgin olive oil",
+        "2 ½ lb chicken drumsticks",
+        "½ cup barbecue sauce"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, tossing potatoes and flipping chicken halfway through, until potatoes are fork-tender and chicken is cooked through, 20-25 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "When the chicken is almost done, preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add additional oil and swirl to coat the bottom. Add broccoli and salt to the skillet; cook, stirring occasionally, until tender-crisp, 4-5 minutes. Remove from heat.",
+      "ingredients": [
+        "1 tbsp extra virgin olive oil",
+        "1 (18 oz) bag broccoli florets",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken, potatoes, and broccoli between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

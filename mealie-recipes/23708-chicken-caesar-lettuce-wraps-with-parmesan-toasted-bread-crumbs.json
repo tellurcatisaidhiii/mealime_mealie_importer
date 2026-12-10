@@ -62,6 +62,64 @@
       "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad, then top with bread crumbs and additional Parmesan. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place mayo, dressing, and spices in a medium bowl. Stir to combine.",
+      "ingredients": [
+        "½ cup mayonnaise",
+        "¼ cup Caesar dressing",
+        "½ tsp garlic powder",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 sticks celery",
+        "2 green bell peppers",
+        "2 heads butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Place chicken on the cutting board and, using your hands, remove meat from the skin and bones. Chop chicken into small pieces and add to the bowl.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Add Parmesan to the bowl and stir to combine the chicken salad; set aside.",
+      "ingredients": [
+        "¼ cup Parmesan cheese, shredded"
+      ]
+    },
+    {
+      "text": "Preheat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add bread crumbs and toast, stirring frequently, until golden brown, 3-4 minutes. Transfer toasted bread crumbs to a small bowl, then add additional garlic powder and salt; stir to combine.",
+      "ingredients": [
+        "½ cup panko bread crumbs",
+        "½ tsp garlic powder",
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad, then top with bread crumbs and additional Parmesan. Enjoy!",
+      "ingredients": [
+        "¼ cup Parmesan cheese, shredded"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -56,6 +56,55 @@
       "text": "To serve, place salad in a bowl or on a plate. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, oregano, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "juice of 1 lemon",
+        "6 tbsp extra virgin olive oil",
+        "½ tsp oregano",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry. Add to bowl with dressing and toss to coat.",
+      "ingredients": [
+        "2 (15 oz) cans garbanzo beans (chickpeas)"
+      ]
+    },
+    {
+      "text": "Peel, medium dice, and add onion to bowl.",
+      "ingredients": [
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "Wash and dry tomatoes, cucumber, and bell peppers. Medium dice tomatoes and cucumber and add to bowl with chickpeas. Seed, medium dice, and add peppers to bowl.",
+      "ingredients": [
+        "4 tomatoes",
+        "1 English cucumber",
+        "2 yellow bell peppers"
+      ]
+    },
+    {
+      "text": "Wash and dry parsley. Shave leaves off the stems; discard the stems and mince the leaves. Add to bowl.",
+      "ingredients": [
+        "1 small bunch Italian (flat-leaf) parsley"
+      ]
+    },
+    {
+      "text": "Add feta to bowl and toss salad.",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, place salad in a bowl or on a plate. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

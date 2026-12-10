@@ -53,6 +53,51 @@
       "text": "To serve, divide chicken and veggies between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large ovenproof skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the skillet heats up, pat chicken dry with paper towels and place on a plate. Season with salt and pepper.",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom. Add the chicken and cook until golden brown and almost cooked through, 3-4 minutes per side. Remove to a clean plate. (Reserve skillet with cooking juices for the next step.)",
+      "ingredients": [
+        "2 tbsp butter, unsalted"
+      ]
+    },
+    {
+      "text": "Return skillet to medium heat. Add more butter and swirl to coat the bottom. Add cauliflower, snap peas, and spices; cook, stirring occasionally, until veggies begin to soften, 4-5 minutes.",
+      "ingredients": [
+        "4 tsp butter, unsalted",
+        "2 (10 oz) bags cauliflower florets",
+        "2 (8 oz) pkg sugar snap peas",
+        "½ tsp paprika",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Nestle chicken into the veggies, then drizzle dressing over the chicken. Place skillet in the oven and bake until chicken is cooked through, 7-8 minutes. Remove from oven.",
+      "ingredients": [
+        "½ cup honey mustard dressing"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken and veggies between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",
