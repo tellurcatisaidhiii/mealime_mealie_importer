@@ -68,6 +68,73 @@
       "text": "To serve, fill buns or rolls with sloppy joe mixture and enjoy with broccoli slaw on the side!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Peel and small dice onion. Wash, seed, and small dice bell peppers. Peel and mince garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 red bell peppers",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Add onion and peppers. Stirring frequently, cook until softened, 3-4 minutes.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Add beef and garlic. Breaking apart with a spoon, cook until meat is browned and crumbly, 2-3 minutes.",
+      "ingredients": [
+        "1 ½ lb lean ground beef"
+      ]
+    },
+    {
+      "text": "Add tomato sauce, vinegar, honey, Worcestershire, Dijon, chili powder, salt, and pepper. Stirring occasionally, reduce heat to low and simmer until sauce thickens, 10-15 minutes.",
+      "ingredients": [
+        "2 (8 oz) cans tomato sauce",
+        "1 tbsp red wine vinegar",
+        "1 tbsp honey",
+        "1 tbsp Worcestershire sauce",
+        "1 tsp Dijon mustard",
+        "1 tsp chili powder",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a medium bowl, prepare dressing by whisking together garlic, olive oil, vinegar, Dijon, honey, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "3 tbsp extra virgin olive oil",
+        "1 tbsp red wine vinegar",
+        "2 tsp Dijon mustard",
+        "2 tsp honey",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Add broccoli slaw to bowl with dressing and toss to coat.",
+      "ingredients": [
+        "1 (12 oz) pkg broccoli slaw"
+      ]
+    },
+    {
+      "text": "Toast buns or rolls if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "To serve, fill buns or rolls with sloppy joe mixture and enjoy with broccoli slaw on the side!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

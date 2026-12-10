@@ -55,6 +55,55 @@
       "text": "To serve, divide spinach and tuna salad between plates or bowls. Crumble goat cheese over top and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)",
+      "ingredients": [
+        "1 small bunch fresh dill",
+        "2 avocados",
+        "2 (5 oz) pkgs baby spinach"
+      ]
+    },
+    {
+      "text": "Drain tuna, place in a medium bowl, and flake with a fork.",
+      "ingredients": [
+        "4 (6 oz) cans chunk light tuna in water"
+      ]
+    },
+    {
+      "text": "Drain and thinly slice artichokes. Add to the bowl with the tuna.",
+      "ingredients": [
+        "2 (6 oz) jars artichoke hearts, marinated"
+      ]
+    },
+    {
+      "text": "Drain and small dice peppers. Add to the bowl.",
+      "ingredients": [
+        "1 (12 oz) jar roasted red bell peppers"
+      ]
+    },
+    {
+      "text": "Using a knife, shave dill leaves off the stems; discard stems and mince the leaves. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocados; scoop out with a spoon and small dice the flesh. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Add almonds and dressing to the bowl. Stir to combine the tuna salad.",
+      "ingredients": [
+        "⅔ cup almonds, sliced",
+        "⅓ cup Italian salad dressing"
+      ]
+    },
+    {
+      "text": "To serve, divide spinach and tuna salad between plates or bowls. Crumble goat cheese over top and enjoy!",
+      "ingredients": [
+        "1 (4 oz) log goat cheese"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

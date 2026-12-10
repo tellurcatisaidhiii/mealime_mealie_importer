@@ -68,6 +68,67 @@
       "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill each wrap with beef, veggies, and avocado. Serve with lime wedges and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 yellow bell peppers",
+        "2 green bell peppers",
+        "1 lime",
+        "2 avocados",
+        "1 head butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "Peel, halve, and small dice onion. Place in a medium bowl.",
+      "ingredients": [
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl with the onion.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add the beef and cook, breaking it apart with a spoon, until browned and crumbly, 5-6 minutes.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "1 ½ lb lean ground beef"
+      ]
+    },
+    {
+      "text": "When the beef is done, add onion, bell pepper, and spices to the skillet. Continue to cook, stirring occasionally, until veggies start to soften, 3-4 minutes more.",
+      "ingredients": [
+        "2 tbsp chili powder",
+        "2 tsp oregano, dried",
+        "1 tsp salt",
+        "½ tsp garlic powder",
+        "¼ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "While the veggies are cooking, cut lime into wedges and set aside for serving.",
+      "ingredients": []
+    },
+    {
+      "text": "When the veggies are soft, add water to the skillet. Cook, stirring occasionally, until sauce is thickened, 1-2 minutes. Remove from heat.",
+      "ingredients": [
+        "½ cup water"
+      ]
+    },
+    {
+      "text": "Meanwhile, halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin half-moons.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates. Fill each wrap with beef, veggies, and avocado. Serve with lime wedges and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

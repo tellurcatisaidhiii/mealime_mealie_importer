@@ -48,6 +48,45 @@
       "text": "To serve, divide chips between plates, arranging them in a single layer. Top with cottage cheese crema, avocado, and cilantro. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 limes",
+        "1 avocado",
+        "½ small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Juice limes into a blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel garlic. Add to the blender along with cottage cheese, salsa, and spices. Blend the mixture on high for several minutes until smooth, scraping down the sides of the blender as needed. Add water, 1 tablespoon at a time, if needed, to reach a saucy consistency. Set aside.",
+      "ingredients": [
+        "2 cloves garlic",
+        "1 ½ cups cottage cheese",
+        "½ cup salsa",
+        "1 tsp chili powder",
+        "½ tsp onion powder",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and small dice.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and roughly chop the leaves.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide chips between plates, arranging them in a single layer. Top with cottage cheese crema, avocado, and cilantro. Enjoy!",
+      "ingredients": [
+        "4 oz tortilla chips"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

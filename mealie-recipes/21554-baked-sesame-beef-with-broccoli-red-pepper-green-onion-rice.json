@@ -61,6 +61,61 @@
       "text": "To serve, divide rice, steak, veggies, and sauce between plates. Sprinkle with reserved green onions and sesame seeds. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Using a strainer or colander, rinse the rice under cold, running water, then drain and transfer to a medium saucepan. Add water and bring the mixture to a boil over high heat.",
+      "ingredients": [
+        "1 cup jasmine rice",
+        "2 cup water"
+      ]
+    },
+    {
+      "text": "Once the liquid comes to a boil, stir the mixture, cover the saucepan, and reduce heat to low. Cook rice until liquid is fully absorbed, 15-18 minutes. Once done, remove rice from the heat and let it stand, still covered, for 5 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, wash, dry, trim, and cut green onions in half crosswise. Chop the white and pale green parts into 1-inch pieces and transfer to a large baking sheet pan. Thinly slice the dark green parts and set aside for serving.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and seed bell peppers; halve crosswise, then slice into thin strips. Add bell pepper and broccoli to the baking sheet with the green onion.",
+      "ingredients": [
+        "2 red bell peppers",
+        "1 (18 oz) bag broccoli florets"
+      ]
+    },
+    {
+      "text": "Pat steak dry with paper towels and cut into 1-inch pieces. Add to the baking sheet.",
+      "ingredients": [
+        "1 ½ lb striploin (New York strip) steak"
+      ]
+    },
+    {
+      "text": "Drizzle veggies and steak with stir-fry sauce and oil, then season with salt and pepper. Stir to coat and spread out in an even layer.",
+      "ingredients": [
+        "½ cup stir-fry sauce",
+        "4 tsp toasted sesame oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast, stirring halfway through, until veggies are tender and steak is cooked through, about 15 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide rice, steak, veggies, and sauce between plates. Sprinkle with reserved green onions and sesame seeds. Enjoy!",
+      "ingredients": [
+        "1 tbsp sesame seeds"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

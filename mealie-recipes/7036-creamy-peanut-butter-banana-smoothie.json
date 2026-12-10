@@ -40,6 +40,35 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel the bananas and add to the blender.",
+      "ingredients": [
+        "4 bananas"
+      ]
+    },
+    {
+      "text": "Add yogurt, almond milk, peanut butter, cinnamon, and 8 ice cubes to the blender.",
+      "ingredients": [
+        "1 cup plain Greek yogurt",
+        "24 fl oz (3 cups) almond milk, unsweetened",
+        "¼ cup natural peanut butter",
+        "1 tsp cinnamon"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

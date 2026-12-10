@@ -98,6 +98,101 @@
       "text": "To serve, divide burgers and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 lemons",
+        "2 (6 oz) pkgs blueberries",
+        "4 caps portobello mushrooms",
+        "1 pint grape tomatoes",
+        "1 avocado",
+        "1 (5 oz) pkg spring mix (mixed greens)"
+      ]
+    },
+    {
+      "text": "Juice one lemon into a blender. (Reserve remaining lemon for the dressing.)",
+      "ingredients": []
+    },
+    {
+      "text": "Peel garlic; add to the blender along with blueberries, ketchup, sugar, soy sauce, and spices. Blend on high until very smooth, about 1 minute. Set BBQ sauce aside.",
+      "ingredients": [
+        "2 cloves garlic",
+        "¼ cup ketchup",
+        "2 tsp brown sugar",
+        "1 tsp soy sauce",
+        "½ tsp cumin, ground",
+        "¼ tsp chili powder",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Remove stems from the mushrooms and carefully scrape out the gills; place on a plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the grill pan heats up, peel and slice onion crosswise into ¼-inch thick rings; add to the plate with the mushrooms. Drizzle veggies with oil and season with salt and pepper on both sides.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 tbsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Once the grill pan is hot, working in batches if necessary, add the veggies and grill, undisturbed, until tender and lightly charred on one side, 3-4 minutes. (Reserve plate for later use.)",
+      "ingredients": []
+    },
+    {
+      "text": "While the veggies are grilling, thinly slice cheese.",
+      "ingredients": [
+        "½ (8 oz) block cheddar cheese"
+      ]
+    },
+    {
+      "text": "When the veggies are charred on one side, flip, then top each mushroom with cheese; continue to grill until veggies are tender and cheese is melted, 3-4 minutes more. Return to the plate and loosely cover with aluminum foil.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, juice the remaining lemon into a medium bowl; add oil, Dijon, and spices. Whisk to combine the dressing and set aside.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "2 tsp Dijon mustard",
+        "½ tsp parsley flakes",
+        "½ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Halve tomatoes and add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl along with mixed greens and almonds; toss to combine the salad. Set aside.",
+      "ingredients": [
+        "½ cup almonds, sliced"
+      ]
+    },
+    {
+      "text": "Toast buns if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Spread half of the BBQ sauce over the bottom half of each bun; layer with mushrooms, onions, and remaining sauce. Close with the top half of each bun.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide burgers and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

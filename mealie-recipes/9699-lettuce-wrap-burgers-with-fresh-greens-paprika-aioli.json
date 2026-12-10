@@ -75,6 +75,77 @@
       "text": "Pile leaves, in stacks of two per wrap, onto plates. Top with a burger patty and a spoonful of aioli. Serve with salad on the side and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "2 green bell peppers",
+        "1 pint grape tomatoes",
+        "2 heads butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "Zest lemon into a small bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Juice half of the lemon into the bowl with the zest. Add mayo and spices; whisk to combine the aioli and set aside.",
+      "ingredients": [
+        "¼ cup mayonnaise",
+        "1 tsp garlic powder",
+        "1 tsp paprika",
+        "½ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Juice remaining lemon into a large salad bowl. Add oil, salt, and pepper; whisk to combine the dressing and set aside.",
+      "ingredients": [
+        "¼ cup extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Form the ground beef into 4 equal-sized patties, place on a plate, and season with salt and pepper.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "½ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a large grill pan or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the grill pan or skillet is hot, coat with oil.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Place the burger patties in the grill pan and cook, undisturbed, 3-4 minutes; flip patties and cook an additional 2-3 minutes, until cooked through. Once done, transfer to a clean plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, seed and slice the bell peppers into thin strips; add to the salad bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve the tomatoes and add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate the lettuce leaves. Set aside two large leaves per burger; chop or tear remaining leaves into bite-sized pieces and add to the bowl with the dressing. Toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Pile leaves, in stacks of two per wrap, onto plates. Top with a burger patty and a spoonful of aioli. Serve with salad on the side and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

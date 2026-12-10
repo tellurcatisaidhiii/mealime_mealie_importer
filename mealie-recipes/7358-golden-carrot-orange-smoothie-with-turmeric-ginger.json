@@ -50,6 +50,45 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "4 oranges",
+        "4 medium carrots",
+        "2 (1 inch) pieces ginger root"
+      ]
+    },
+    {
+      "text": "Peel the oranges; remove the white pith, and cut into chunks. Add to blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel the carrots and ginger, and cut into chunks. Add to blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Add mango, almond milk, cashews, turmeric, and 4 ice cubes.",
+      "ingredients": [
+        "2 cup frozen mangoes",
+        "24 fl oz (3 cups) almond milk, unsweetened",
+        "1 cup cashews, roasted unsalted",
+        "2 tsp turmeric"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

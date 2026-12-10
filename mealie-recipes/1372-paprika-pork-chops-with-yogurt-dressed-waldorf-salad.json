@@ -59,6 +59,59 @@
       "text": "To serve, place pork chops and salad on a plate and garnish with lemon wedges. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 350°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Place pork chops in a small baking dish. Rub both sides with paprika, salt, and pepper.",
+      "ingredients": [
+        "4 pork chops, boneless",
+        "1 tsp paprika",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and bake until cooked through, 15-20 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "In a medium bowl, prepare dressing by whisking together lemon juice, yogurt, honey, salt, and pepper.",
+      "ingredients": [
+        "½ lemon",
+        "½ cup plain Greek yogurt",
+        "2 tsp honey",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry apples and celery. Core and medium dice apples. Medium dice celery. Add to bowl with dressing.",
+      "ingredients": [
+        "4 Gala apples",
+        "4 sticks celery"
+      ]
+    },
+    {
+      "text": "Add raisins to bowl. Roughly chop walnuts and add to bowl. Toss salad.",
+      "ingredients": [
+        "½ cup raisins",
+        "½ cup walnuts"
+      ]
+    },
+    {
+      "text": "Cut remaining piece of lemon into wedges for serving.",
+      "ingredients": [
+        "½ lemon"
+      ]
+    },
+    {
+      "text": "To serve, place pork chops and salad on a plate and garnish with lemon wedges. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

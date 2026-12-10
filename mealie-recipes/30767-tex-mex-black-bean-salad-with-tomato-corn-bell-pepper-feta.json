@@ -52,6 +52,50 @@
       "text": "To serve, divide salad between plates or bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lime",
+        "1 pint grape tomatoes",
+        "½ small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Juice lime into a medium bowl. Add oil and spices, then whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "1 ½ tsp chili powder",
+        "½ tsp cumin, ground",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Halve grape tomatoes. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Rinse corn under hot water (from the tap) to thaw. Add to the bowl.",
+      "ingredients": [
+        "1 cup frozen corn"
+      ]
+    },
+    {
+      "text": "Drain and rinse beans. Add to the bowl, along with feta, and stir to combine the salad.",
+      "ingredients": [
+        "2 (15 oz) cans black beans",
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

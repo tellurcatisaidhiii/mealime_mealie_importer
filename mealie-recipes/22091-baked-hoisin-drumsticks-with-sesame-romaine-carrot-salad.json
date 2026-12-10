@@ -52,6 +52,50 @@
       "text": "To serve, divide chicken and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Place hoisin sauce, water, soy sauce, and oil in a large baking dish; stir to combine the sauce.",
+      "ingredients": [
+        "½ cup hoisin sauce",
+        "2 tbsp water",
+        "4 tsp soy sauce",
+        "4 tsp toasted sesame oil"
+      ]
+    },
+    {
+      "text": "Pat chicken dry with paper towels, add to the dish with the sauce, and turn to coat.",
+      "ingredients": [
+        "2 ½ lb chicken drumsticks"
+      ]
+    },
+    {
+      "text": "Place dish in the oven (it doesn't have to be fully heated) and bake, turning halfway through, until chicken is cooked through, 25-30 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "When the chicken is almost done, place dressing, additional oil, and sesame seeds in a large bowl. Stir to combine the dressing.",
+      "ingredients": [
+        "⅓ cup Italian salad dressing",
+        "2 tsp toasted sesame oil",
+        "2 tsp sesame seeds"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Add to the bowl with the dressing, along with carrots, and toss to combine the salad.",
+      "ingredients": [
+        "2 hearts romaine hearts",
+        "1 (10 oz) bag shredded carrots"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

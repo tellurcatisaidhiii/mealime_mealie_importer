@@ -60,6 +60,60 @@
       "text": "To serve, fill tortillas with shredded lettuce, ground beef, and salsa. Sprinkle cheddar over top. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry lettuce, tomatoes, jalapeños, and green onions.",
+      "ingredients": [
+        "1 head romaine lettuce",
+        "4 tomatoes",
+        "2 jalapeño peppers",
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Add beef to the skillet and, breaking apart with a spoon, cook until beef is browned and crumbly, 3-4 minutes.",
+      "ingredients": [
+        "1 ½ lb lean ground beef"
+      ]
+    },
+    {
+      "text": "Add chili powder, cumin, salt, and pepper to skillet and stir to combine with the beef. Remove skillet from heat.",
+      "ingredients": [
+        "1 tbsp chili powder",
+        "2 tsp cumin",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Halve the lettuce lengthwise, then slice crosswise into thin (shred-like) strips. Small dice the tomatoes. Seed and mince the jalapeños. Trim and discard root ends and chop green onions.",
+      "ingredients": []
+    },
+    {
+      "text": "In a small bowl, prepare the salsa by mixing together tomatoes, jalapeño, onions, lime juice, salt, and pepper.",
+      "ingredients": [
+        "juice of 1 lime",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Grate 1 cup of cheddar.",
+      "ingredients": [
+        "½ (8 oz) block cheddar cheese"
+      ]
+    },
+    {
+      "text": "To serve, fill tortillas with shredded lettuce, ground beef, and salsa. Sprinkle cheddar over top. Enjoy!",
+      "ingredients": [
+        "16 small corn tortillas"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

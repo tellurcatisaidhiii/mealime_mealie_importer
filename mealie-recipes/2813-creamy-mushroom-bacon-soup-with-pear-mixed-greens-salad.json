@@ -74,6 +74,75 @@
       "text": "Arrange a bed of greens on a plate, top with pear slices, and drizzle with olive oil. Pour soup into a bowl and sprinkle with bacon. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and slice the mushrooms.",
+      "ingredients": [
+        "1 lb white mushrooms"
+      ]
+    },
+    {
+      "text": "Peel and small dice the onion. Peel and mince the garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Melt butter in a medium saucepan over medium heat. Add the mushrooms, onion, and garlic. Season with thyme, salt, and pepper. Cook, stirring occasionally, until tender, 5-6 minutes.",
+      "ingredients": [
+        "2 tbsp butter, unsalted",
+        "½ tsp thyme",
+        "1 tsp salt",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "text": "Heat a skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Chop the bacon into smaller pieces. Add to the skillet and cook until crispy, 3-4 minutes.",
+      "ingredients": [
+        "8 slices bacon"
+      ]
+    },
+    {
+      "text": "Sprinkle cornstarch over the mushrooms and stir to coat.",
+      "ingredients": [
+        "2 tbsp cornstarch"
+      ]
+    },
+    {
+      "text": "Pour in the broth and cream. Stir well and bring the soup to a simmer. Cook until thickened, 1-2 minutes.",
+      "ingredients": [
+        "24 fl oz (3 cups) chicken or vegetable broth",
+        "4 fl oz (½ cup) heavy cream"
+      ]
+    },
+    {
+      "text": "Wash and dry the greens.",
+      "ingredients": [
+        "1 (5 oz) pkg spring mix (mixed greens)"
+      ]
+    },
+    {
+      "text": "Wash, core, and thinly slice the pears.",
+      "ingredients": [
+        "2 pears"
+      ]
+    },
+    {
+      "text": "Purée the soup with an immersion (hand) blender or regular blender if desired. Otherwise, leave as is.",
+      "ingredients": []
+    },
+    {
+      "text": "Arrange a bed of greens on a plate, top with pear slices, and drizzle with olive oil. Pour soup into a bowl and sprinkle with bacon. Enjoy!",
+      "ingredients": [
+        "4 tbsp extra virgin olive oil"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

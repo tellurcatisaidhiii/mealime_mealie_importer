@@ -68,6 +68,69 @@
       "text": "To serve, divide steak, eggs, and toast between plates. Garnish with tomato and avocado. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 avocado",
+        "1 tomato"
+      ]
+    },
+    {
+      "text": "Halve the tomato and thinly slice into half rounds; set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit the avocado; slice crosswise while still in the skin and scoop out with a spoon. Set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Pat the steak dry with paper towels and place on a plate; season with salt and pepper on both sides.",
+      "ingredients": [
+        "1 lb striploin (New York strip) steak",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add steak and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil.",
+      "ingredients": [
+        "1 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Return skillet to medium-high, add more oil and swirl to coat the bottom.",
+      "ingredients": [
+        "1 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Gently crack eggs into the skillet and season with salt and pepper. Cook until the tops of the whites are set but the yolks are still runny, 3-4 minutes.",
+      "ingredients": [
+        "4 eggs",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Meanwhile, toast bread and slice in half on the diagonal.",
+      "ingredients": [
+        "4 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Thinly slice steak against the grain.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide steak, eggs, and toast between plates. Garnish with tomato and avocado. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

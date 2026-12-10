@@ -46,6 +46,42 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 oranges",
+        "1 small pineapple"
+      ]
+    },
+    {
+      "text": "Peel the oranges and cut into quarters; place in blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Cut skin off pineapple, core, and cut into large pieces; place in blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Add the mango, coconut milk, and 4 ice cubes to the blender.",
+      "ingredients": [
+        "2 cup frozen mangoes",
+        "1 (13.5 fl oz) can coconut milk"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

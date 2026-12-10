@@ -67,6 +67,65 @@
       "text": "To serve, place salad on a plate, drizzle with dressing, and have with garlic bread on the side. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 350°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Rinse lentils under cold water and transfer to a small saucepan. Add water and salt; bring to a boil. Reduce heat to a simmer and cook until tender 15-20 minutes.",
+      "ingredients": [
+        "1 cup brown lentils",
+        "2 cups water",
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, mix together ¾ of the garlic (save the rest for the salad), oil, and Italian seasoning.",
+      "ingredients": [
+        "8 cloves garlic",
+        "4 tbsp extra virgin olive oil",
+        "2 tsp Italian seasoning"
+      ]
+    },
+    {
+      "text": "Place buns or rolls cut side up in a small baking dish. Spoon olive oil and garlic mixture on the bread.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Place in the oven and bake until bread is crusty, 10-12 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "In a small bowl, prepare dressing by whisking together remaining garlic, oil, vinegar, Dijon, salt, and pepper.",
+      "ingredients": [
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp balsamic vinegar",
+        "½ tsp Dijon mustard",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry greens. Wash, dry, and cut tomatoes into wedges. Halve and pit avocados; scoop out and medium dice. Wash, trim root ends, and chop green onions. Transfer everything to a large bowl.",
+      "ingredients": [
+        "1 (5 oz) pkg spring mix (mixed greens)",
+        "2 tomatoes",
+        "2 avocados",
+        "1 small bunch green onions"
+      ]
+    },
+    {
+      "text": "Drain lentils and add to bowl. Toss salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, place salad on a plate, drizzle with dressing, and have with garlic bread on the side. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

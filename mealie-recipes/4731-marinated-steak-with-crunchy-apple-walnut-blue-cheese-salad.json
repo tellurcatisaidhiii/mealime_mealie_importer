@@ -80,6 +80,82 @@
       "text": "To serve, divide salad and steak between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 lemons",
+        "1 head romaine lettuce",
+        "2 Granny Smith apples"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic; transfer to a medium bowl.",
+      "ingredients": [
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Juice lemons into the bowl with the garlic; add soy sauce, vinegar, Worcestershire, Dijon, and pepper. Whisk to combine the marinade.",
+      "ingredients": [
+        "2 tbsp soy sauce",
+        "2 tbsp white wine vinegar",
+        "2 tsp Worcestershire sauce",
+        "1 tsp Dijon mustard",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place the steak in the marinade, turn to coat, and set aside.",
+      "ingredients": [
+        "1 ½ lb striploin (New York strip) steak"
+      ]
+    },
+    {
+      "text": "Peel and mince additional garlic; transfer to another medium bowl along with yogurt, blue cheese, water, vinegar, salt, and pepper. Whisk to combine the dressing.",
+      "ingredients": [
+        "2 cloves garlic",
+        "¼ cup plain Greek yogurt",
+        "1 (4 oz) pkg crumbled blue cheese",
+        "4 tsp water",
+        "2 tsp white wine vinegar",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Chop or tear romaine into bite-sized pieces and add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Roughly chop walnuts and add to the bowl.",
+      "ingredients": [
+        "½ cup walnuts"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom; add steak to the skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and let rest for 5 minutes.",
+      "ingredients": [
+        "4 tsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, quarter, core, and cut apples into matchsticks, add to the bowl with the romaine, and toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Thinly slice steak against the grain.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide salad and steak between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

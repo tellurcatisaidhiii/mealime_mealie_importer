@@ -65,6 +65,65 @@
       "text": "To serve, divide chicken and slaw between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Place oil, maple syrup, Dijon, salt, and pepper in a large baking dish; whisk to combine the marinade.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "2 tbsp pure maple syrup",
+        "4 tsp Dijon mustard",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Pat chicken dry with paper towels, add to the baking dish with the marinade, and turn to coat.",
+      "ingredients": [
+        "2 ½ lb chicken drumsticks"
+      ]
+    },
+    {
+      "text": "Place chicken in the oven (it doesn't have to be fully heated) and bake, turning halfway through, until chicken is cooked through, 25-30 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, wash and dry the fresh produce.",
+      "ingredients": [
+        "2 lemons",
+        "1 bunch kale",
+        "1 medium head napa cabbage",
+        "1 small bunch fresh dill"
+      ]
+    },
+    {
+      "text": "Zest and juice lemons into a large bowl. Add oil, salt, and pepper, then whisk to combine the dressing.",
+      "ingredients": [
+        "3 tbsp extra virgin olive oil",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash, dry, and fold kale leaves in half lengthwise and slice off the stems; cut leaves crosswise into thin (shred-like) pieces. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim off and discard the root end of the cabbage; halve the cabbage lengthwise, then thinly slice crosswise. Add to the bowl. Using your hands, massage the greens with the dressing until wilted, about 2 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave the dill leaves off the stems; discard the stems and roughly chop the leaves. Add to the bowl and toss to combine the slaw.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide chicken and slaw between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

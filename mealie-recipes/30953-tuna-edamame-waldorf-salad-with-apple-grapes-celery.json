@@ -57,6 +57,55 @@
       "text": "To serve, divide salad between plates or bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "2 sticks celery",
+        "⅔ lb red grapes",
+        "2 Granny Smith apples"
+      ]
+    },
+    {
+      "text": "Zest and juice lemon into a medium bowl, then add yogurt, sugar, and spices. Whisk to combine the dressing.",
+      "ingredients": [
+        "½ cup plain Greek yogurt",
+        "1 tsp brown sugar",
+        "½ tsp garlic powder",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve grapes. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Quarter, core, and small dice apples. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain tuna and flake with a fork. Add to the bowl.",
+      "ingredients": [
+        "2 (6 oz) cans chunk light tuna in water"
+      ]
+    },
+    {
+      "text": "Place edamame in a colander and rinse under hot, running water (from the tap) to defrost. Add to the bowl and stir to combine the salad.",
+      "ingredients": [
+        "2 cups edamame"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

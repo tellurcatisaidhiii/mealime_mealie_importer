@@ -34,6 +34,31 @@
       "text": "Divide rolls and strawberries onto plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Lay tortillas on a flat surface. Using a spatula, spread peanut butter evenly over one side of each tortilla.",
+      "ingredients": [
+        "½ cup natural peanut butter",
+        "4 large flour tortillas"
+      ]
+    },
+    {
+      "text": "Peel bananas and place one on the side of each tortilla. Roll the tortilla up around the banana and slice into pieces.",
+      "ingredients": [
+        "4 bananas"
+      ]
+    },
+    {
+      "text": "Wash, dry, and halve strawberries.",
+      "ingredients": [
+        "½ (16 oz) pkg strawberries"
+      ]
+    },
+    {
+      "text": "Divide rolls and strawberries onto plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

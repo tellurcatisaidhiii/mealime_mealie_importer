@@ -73,6 +73,73 @@
       "text": "To assemble, slice the pita bread into halves and open the pocket. Stuff with roasted eggplant, sliced tomato, onion, parsley, and cucumber sauce. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 eggplants",
+        "2 English cucumbers",
+        "4 tomatoes",
+        "1 small bunch Italian (flat-leaf) parsley",
+        "1 lemon"
+      ]
+    },
+    {
+      "text": "Large dice the eggplant. Transfer to a parchment lined sheet pan. Drizzle with oil and season with salt, pepper, and oregano; toss to coat. Bake for 20 minutes.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper",
+        "1 tsp oregano"
+      ]
+    },
+    {
+      "text": "Use a grater to coarsely grate the cucumber. Transfer to a medium bowl. Add the salt, stir, and let sit for 5 minutes.",
+      "ingredients": [
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic.",
+      "ingredients": [
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Peel and thinly slice onion into half rings. Add to a small bowl along with the vinegar and salt. Toss to combine and set aside.",
+      "ingredients": [
+        "1 medium red onion",
+        "2 tbsp red wine vinegar",
+        "¼ tsp salt"
+      ]
+    },
+    {
+      "text": "Halve and thinly slice the tomato.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave leaves off the parsley stems; discard the stems and mince the leaves.",
+      "ingredients": []
+    },
+    {
+      "text": "Gather the grated cucumber in the middle of a clean dish towel and gently squeeze out the water. Add the cucumber back to the medium bowl. Stir in the minced garlic, yogurt, salt, and dill. Juice the lemon and add to the mixture. Set aside.",
+      "ingredients": [
+        "1 cup plain Greek yogurt",
+        "1 tsp salt",
+        "¼ tsp dill"
+      ]
+    },
+    {
+      "text": "To assemble, slice the pita bread into halves and open the pocket. Stuff with roasted eggplant, sliced tomato, onion, parsley, and cucumber sauce. Enjoy!",
+      "ingredients": [
+        "8 whole grain pitas"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

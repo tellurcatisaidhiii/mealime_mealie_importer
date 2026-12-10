@@ -52,6 +52,49 @@
       "text": "Divide the pancakes, strawberries, kiwis, and blueberries between plates. Top with maple syrup and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 (16 oz) pkg strawberries",
+        "2 kiwifruit",
+        "½ (6 oz) pkg blueberries"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Add the bananas, oats, milk, and cinnamon to the blender. Purée for 30 seconds, until smooth.",
+      "ingredients": [
+        "4 bananas",
+        "2 ⅔ cup oats, quick cooking",
+        "8 fl oz (1 cup) whole milk",
+        "½ tsp cinnamon"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add butter and swirl to coat the bottom.",
+      "ingredients": [
+        "1 tbsp butter, unsalted"
+      ]
+    },
+    {
+      "text": "Using a ¼-cup measure, pour the batter into the skillet. Cook for 1-2 minutes on each side, until browned. Work in batches if necessary.",
+      "ingredients": []
+    },
+    {
+      "text": "Slice the strawberries in half. Peel and slice the kiwis.",
+      "ingredients": []
+    },
+    {
+      "text": "Divide the pancakes, strawberries, kiwis, and blueberries between plates. Top with maple syrup and enjoy!",
+      "ingredients": [
+        "¼ cup pure maple syrup"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

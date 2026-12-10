@@ -29,6 +29,25 @@
       "text": "To serve, divide fruit salad between bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, and cut off skin from pineapple; quarter, core, and medium dice the flesh. Place in a medium bowl.",
+      "ingredients": [
+        "1 small pineapple"
+      ]
+    },
+    {
+      "text": "Add cashews and coconut to the bowl. Stir to combine the fruit salad.",
+      "ingredients": [
+        "1 cup cashews, roasted unsalted",
+        "½ cup shredded unsweetened coconut"
+      ]
+    },
+    {
+      "text": "To serve, divide fruit salad between bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

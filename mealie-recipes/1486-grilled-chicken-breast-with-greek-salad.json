@@ -59,6 +59,57 @@
       "text": "To serve, place chicken and greek salad on a plate. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a grill pan, outdoor grill, or skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with Italian seasoning, salt and pepper.",
+      "ingredients": [
+        "1 ½ lb chicken breasts, boneless skinless",
+        "1 tsp Italian seasoning",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Coat grill or bottom of skillet with oil. Add chicken and cook until cooked through, 2-3 minutes per side.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a large bowl, prepare dressing by whisking together garlic, oil, vinegar, oregano, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "3 tbsp extra virgin olive oil",
+        "1 tbsp red wine vinegar",
+        "1 tsp oregano",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry cucumber, bell peppers, and tomatoes. Medium dice cucumber. Seed and medium dice peppers. Halve tomatoes. Peel and medium dice onion. Add everything to bowl with dressing.",
+      "ingredients": [
+        "1 English cucumber",
+        "2 red bell peppers",
+        "1 pint grape tomatoes",
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "Add olives to bowl and toss salad.",
+      "ingredients": [
+        "½ cup Kalamata olives, pitted"
+      ]
+    },
+    {
+      "text": "To serve, place chicken and greek salad on a plate. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

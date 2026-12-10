@@ -93,6 +93,95 @@
       "text": "To serve, divide burgers and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lime",
+        "1 pint grape tomatoes",
+        "2 orange bell peppers",
+        "1 English cucumber",
+        "1 small pkg fresh mint"
+      ]
+    },
+    {
+      "text": "Juice lime into a small bowl; add peanut butter, soy sauce, honey, water, and spices. Whisk to combine the peanut sauce and set aside.",
+      "ingredients": [
+        "¼ cup natural peanut butter",
+        "4 tsp soy sauce",
+        "1 tbsp honey",
+        "2 tsp water",
+        "¼ tsp turmeric, ground",
+        "⅛ tsp curry powder",
+        "⅛ tsp coriander, ground"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic; place in a medium bowl along with soy sauce, oil, and crushed red pepper. Whisk to combine the marinade.",
+      "ingredients": [
+        "2 cloves garlic",
+        "4 tsp soy sauce",
+        "1 tbsp extra virgin olive oil",
+        "¼ tsp crushed red pepper"
+      ]
+    },
+    {
+      "text": "Pat the chicken dry with paper towels and place on a cutting board. Holding a knife parallel to the cutting board, cut the chicken in half horizontally to form thin cutlets. Add to the bowl with the marinade, turn to coat, and set aside.",
+      "ingredients": [
+        "1 ½ lb chicken breasts, boneless skinless"
+      ]
+    },
+    {
+      "text": "Place oil, mayo, vinegar, salt, and pepper in another medium bowl; whisk to combine the dressing and set aside.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "4 tsp mayonnaise",
+        "2 tsp rice vinegar",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a grill pan, outdoor grill, or regular skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the grill pan is hot, add chicken and cook until charred and cooked through, 3-4 minutes per side. Remove to a plate and loosely cover with aluminum foil.",
+      "ingredients": []
+    },
+    {
+      "text": "While the chicken is cooking, using a clean cutting board, peel, halve, and thinly slice shallots into half-moons; add to the bowl with the dressing and toss to coat.",
+      "ingredients": [
+        "2 shallots"
+      ]
+    },
+    {
+      "text": "Quarter tomatoes. Trim, seed, and small dice bell peppers; add both to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into ¼-inch-thick pieces; add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl, toss to combine the salad, and set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Toast buns if desired.",
+      "ingredients": [
+        "4 whole grain buns or rolls"
+      ]
+    },
+    {
+      "text": "Spread half of the peanut sauce over the bottom half of each bun; top with chicken and remaining sauce. Close with the top half of each bun.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide burgers and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

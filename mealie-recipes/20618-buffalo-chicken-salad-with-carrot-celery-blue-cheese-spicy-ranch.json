@@ -57,6 +57,56 @@
       "text": "To serve, divide salad between plates or bowls and sprinkle with blue cheese. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)",
+      "ingredients": [
+        "1 small bunch Italian (flat-leaf) parsley",
+        "2 sticks celery",
+        "1 avocado",
+        "2 (5 oz) pkgs spring mix (mixed greens)"
+      ]
+    },
+    {
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Place in a large bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Add dressing, hot sauce, salt, and pepper to the bowl with the parsley; stir to combine.",
+      "ingredients": [
+        "⅔ cup ranch dressing",
+        "2 tbsp hot sauce",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim and thinly slice celery crosswise; add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocado; scoop out with a spoon and small dice the flesh. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and add to the bowl.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Add mixed greens and shredded carrots to the bowl; toss to combine the salad.",
+      "ingredients": [
+        "1 (10 oz) bag shredded carrots"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls and sprinkle with blue cheese. Enjoy!",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled blue cheese"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

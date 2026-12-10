@@ -63,6 +63,62 @@
       "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 red bell pepper",
+        "1 English cucumber",
+        "2 heads butter (Boston) lettuce",
+        "2 tomatoes"
+      ]
+    },
+    {
+      "text": "Trim, seed, and roughly chop bell pepper; place in a medium bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into thin pieces. Add to the bowl with the bell pepper.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate lettuce leaves; set aside two leaves per sandwich and chop or tear remaining leaves into bite-sized pieces. Add chopped lettuce to the bowl and set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Thinly slice tomatoes.",
+      "ingredients": []
+    },
+    {
+      "text": "Toast bread if desired.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Place pesto and mayo in a small bowl; stir to combine the aioli.",
+      "ingredients": [
+        "½ cup sun-dried tomato pesto",
+        "¼ cup mayonnaise"
+      ]
+    },
+    {
+      "text": "Spread aioli over each bread slice; layer half of the slices with lettuce, tomato, and turkey. Close sandwiches with remaining bread slices, then slice in half.",
+      "ingredients": [
+        "16 oz oven roasted turkey breast, sliced"
+      ]
+    },
+    {
+      "text": "Add vinaigrette to the bowl with the veggies and toss to combine the salad.",
+      "ingredients": [
+        "½ cup balsamic vinaigrette"
+      ]
+    },
+    {
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

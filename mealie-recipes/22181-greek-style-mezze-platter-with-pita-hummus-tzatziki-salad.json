@@ -62,6 +62,62 @@
       "text": "Divide salad and pita between plates; serve with hummus and tzatziki. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 orange bell peppers",
+        "1 English cucumber",
+        "4 hearts romaine hearts"
+      ]
+    },
+    {
+      "text": "Trim, seed, and halve bell peppers crosswise, then slice into thin strips. Place in a large bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and halve cucumber lengthwise, then slice crosswise into thin half-moons. Add to the bowl with the bell pepper.",
+      "ingredients": []
+    },
+    {
+      "text": "Chop or tear lettuce into bite-sized pieces. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel, halve, and slice shallots crosswise into thin half-moons. Add to the bowl.",
+      "ingredients": [
+        "2 shallots"
+      ]
+    },
+    {
+      "text": "Drain and roughly chop artichokes. Add to the bowl.",
+      "ingredients": [
+        "2 (6 oz) jars artichoke hearts, marinated"
+      ]
+    },
+    {
+      "text": "Roughly chop olives. Add to the bowl, along with the feta, vinaigrette, and oregano. Toss to combine the salad and set aside.",
+      "ingredients": [
+        "⅔ cup Kalamata olives, pitted",
+        "1 (4 oz) pkg crumbled feta cheese",
+        "½ cup balsamic vinaigrette",
+        "1 tsp oregano, dried"
+      ]
+    },
+    {
+      "text": "Toast pita if desired, then cut into wedges.",
+      "ingredients": [
+        "4 whole grain pitas"
+      ]
+    },
+    {
+      "text": "Divide salad and pita between plates; serve with hummus and tzatziki. Enjoy!",
+      "ingredients": [
+        "1 cup hummus",
+        "1 cup tzatziki sauce"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

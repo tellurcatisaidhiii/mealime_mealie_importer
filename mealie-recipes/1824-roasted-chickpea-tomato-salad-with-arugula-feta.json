@@ -65,6 +65,65 @@
       "text": "To serve, arrange salad on a plate and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain and rinse chickpeas. Place on paper towels and pat dry.",
+      "ingredients": [
+        "2 (15 oz) cans garbanzo beans (chickpeas)"
+      ]
+    },
+    {
+      "text": "Peel and thinly slice onion into half rings. Wash and halve tomatoes.",
+      "ingredients": [
+        "1 medium red onion",
+        "1 pint grape tomatoes"
+      ]
+    },
+    {
+      "text": "Place chickpeas, onion, and tomatoes on a baking sheet pan. Drizzle with olive oil and season with salt and pepper. Toss to coat.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Place in the oven and roast until chickpeas are golden and tomatoes begin to collapse, 10-15 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic. In a small bowl, prepare dressing by whisking together garlic, lemon juice, olive oil, Dijon, oregano, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "juice of 1 lemon",
+        "4 tbsp extra virgin olive oil",
+        "1 tsp Dijon mustard",
+        "1 tsp oregano",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry arugula. Transfer to a large bowl.",
+      "ingredients": [
+        "1 (5 oz) pkg baby arugula"
+      ]
+    },
+    {
+      "text": "Add chickpeas, onion, tomatoes, and feta to bowl with arugula and toss.",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, arrange salad on a plate and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

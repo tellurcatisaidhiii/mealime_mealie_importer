@@ -57,6 +57,55 @@
       "text": "Spoon yogurt into bowls and top with granola and bananas. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 400°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Add oats to a large mixing bowl.",
+      "ingredients": [
+        "1 cup oats, quick cooking"
+      ]
+    },
+    {
+      "text": "Roughly chop nuts and add to the bowl.",
+      "ingredients": [
+        "½ cup almonds",
+        "½ cup walnuts"
+      ]
+    },
+    {
+      "text": "Melt coconut oil in a medium saucepan. Add maple syrup, salt, cocoa powder, and cinnamon; whisk to combine.",
+      "ingredients": [
+        "¼ cup virgin coconut oil",
+        "4 tsp pure maple syrup",
+        "½ tsp salt",
+        "4 tsp cocoa powder",
+        "2 tsp cinnamon"
+      ]
+    },
+    {
+      "text": "Pour oil mixture over oats and nuts and stir to coat.",
+      "ingredients": []
+    },
+    {
+      "text": "Spread out on a baking sheet lined with parchment paper and bake for 6-8 minutes, stirring halfway through cooking. Watch carefully as the nuts can burn easily.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel the bananas and slice.",
+      "ingredients": [
+        "2 bananas"
+      ]
+    },
+    {
+      "text": "Spoon yogurt into bowls and top with granola and bananas. Enjoy!",
+      "ingredients": [
+        "2 cups plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

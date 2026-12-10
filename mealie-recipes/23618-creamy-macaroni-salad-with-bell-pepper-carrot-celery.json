@@ -59,6 +59,57 @@
       "text": "To serve, divide macaroni salad between plates or bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Fill a medium saucepan halfway with hot water (from the tap), cover, and bring to a boil. Uncover, add salt and pasta, and stir for a few seconds. Cook until desired firmness, 8-10 minutes.",
+      "ingredients": [
+        "½ tsp salt",
+        "6 oz macaroni (elbow) pasta"
+      ]
+    },
+    {
+      "text": "Meanwhile, place yogurt, mayo, vinegar, Dijon, honey, and spices in a medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "½ cup plain Greek yogurt",
+        "¼ cup mayonnaise",
+        "1 tbsp red wine vinegar",
+        "1 tbsp Dijon mustard",
+        "2 tsp honey",
+        "½ tsp garlic powder",
+        "½ tsp onion powder",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 sticks celery",
+        "2 medium carrots",
+        "1 red bell pepper"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel, trim, and small dice carrots. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, seed, and small dice bell pepper. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "When the pasta is done, drain and rinse under cold water to cool; add to the bowl. Stir to combine the macaroni salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide macaroni salad between plates or bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

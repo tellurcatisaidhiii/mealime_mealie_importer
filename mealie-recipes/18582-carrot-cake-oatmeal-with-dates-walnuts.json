@@ -49,6 +49,49 @@
       "text": "Divide oatmeal between bowls; top with walnuts and sprinkle with sugar. Serve with milk and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place water and salt in a medium saucepan, cover, and bring to a boil over high heat.",
+      "ingredients": [
+        "28 fl oz (3 ½ cups) water",
+        "⅛ tsp salt"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash, dry, trim, and peel carrots; coarsely grate.",
+      "ingredients": [
+        "4 medium carrots"
+      ]
+    },
+    {
+      "text": "Roughly chop dates.",
+      "ingredients": [
+        "½ cup medjool dates, pitted"
+      ]
+    },
+    {
+      "text": "Once the water is boiling, stir in carrots, dates, oats, and spices. Reduce heat to low, cover, and let simmer, stirring occasionally, until oatmeal reaches desired consistency, 3-5 minutes.",
+      "ingredients": [
+        "2 cup oats, quick cooking",
+        "1 tsp cinnamon, ground",
+        "¼ tsp cloves, ground",
+        "¼ tsp nutmeg, ground"
+      ]
+    },
+    {
+      "text": "While the oatmeal cooks, roughly chop walnuts.",
+      "ingredients": [
+        "⅔ cup walnuts"
+      ]
+    },
+    {
+      "text": "Divide oatmeal between bowls; top with walnuts and sprinkle with sugar. Serve with milk and enjoy!",
+      "ingredients": [
+        "4 tsp brown sugar",
+        "8 fl oz (1 cup) whole milk"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

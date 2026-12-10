@@ -61,6 +61,64 @@
       "text": "To serve, arrange spinach and chicken on a plate; drizzle with mustard sauce and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Slice chicken in half horizontally to form thin fillets. Season with salt and pepper on both sides.",
+      "ingredients": [
+        "1 ½ lb chicken breasts, boneless skinless",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Add butter to skillet and swirl to coat bottom. Add chicken and cook until browned and cooked through, 2-3 minutes per side. Transfer to a plate.",
+      "ingredients": [
+        "1 tbsp butter, unsalted"
+      ]
+    },
+    {
+      "text": "Peel and mince shallots.",
+      "ingredients": [
+        "2 shallots"
+      ]
+    },
+    {
+      "text": "Once chicken has been transferred, reduce heat to medium. Add more butter and shallots; cook, stirring frequently, until softened, 2-3 minutes.",
+      "ingredients": [
+        "1 tbsp butter, unsalted"
+      ]
+    },
+    {
+      "text": "Add broth and vinegar; scrape skillet to loosen any browned bits. Cook, stirring occasionally, until the liquid is reduced by about half, 4-5 minutes.",
+      "ingredients": [
+        "8 fl oz (1 cup) chicken or vegetable broth",
+        "4 tbsp white wine vinegar"
+      ]
+    },
+    {
+      "text": "Add Dijon and butter; stir until well combined and continue cooking for 1-2 minutes. Remove from heat and season with salt and freshly ground pepper.",
+      "ingredients": [
+        "2 tbsp Dijon mustard",
+        "4 tbsp butter, unsalted",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash and dry spinach.",
+      "ingredients": [
+        "2 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "To serve, arrange spinach and chicken on a plate; drizzle with mustard sauce and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

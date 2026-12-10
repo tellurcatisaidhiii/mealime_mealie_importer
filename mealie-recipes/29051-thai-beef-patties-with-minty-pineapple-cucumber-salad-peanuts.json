@@ -73,6 +73,72 @@
       "text": "To serve, divide patties and salad between plates or bowls. Top salad with peanuts and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)",
+        "1 small pineapple",
+        "2 English cucumbers",
+        "1 small pkg fresh mint"
+      ]
+    },
+    {
+      "text": "Trim and cut green onions crosswise into thin pieces. Divide between two medium bowls, then set one bowl aside for the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and mince garlic. Add to the remaining bowl with the green onions along with beef, bread crumbs, eggs, fish sauce, chili-garlic sauce, and spices. Use your hands to combine the beef mixture. Using a ¼-cup measure, form the mixture into ½-inch thick patties and place on a plate.",
+      "ingredients": [
+        "2 cloves garlic",
+        "1 ½ lb lean ground beef",
+        "½ cup panko bread crumbs",
+        "2 eggs",
+        "2 tbsp fish sauce",
+        "4 tsp chili-garlic sauce",
+        "1 tsp turmeric, ground",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add patties and cook, flipping once, until golden and cooked through, 3-4 minutes per side. Remove to a clean plate.",
+      "ingredients": [
+        "4 tsp neutral vegetable oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, add fish sauce, vinegar, salt, and pepper to the remaining bowl with the green onions. Whisk to combine the dressing.",
+      "ingredients": [
+        "3 tbsp fish sauce",
+        "2 tbsp rice vinegar",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Cut off skin from pineapple; quarter, core, and cut the flesh into bite-sized pieces. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumbers lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Pick mint leaves off the stems; discard stems and roughly chop the leaves. Add to the bowl and stir to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide patties and salad between plates or bowls. Top salad with peanuts and enjoy!",
+      "ingredients": [
+        "½ cup peanuts, roasted unsalted"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -49,6 +49,47 @@
       "text": "Serve salad on a plate and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a large salad bowl, prepare dressing by whisking together lemon juice, olive oil, vinegar, maple syrup, salt, and pepper.",
+      "ingredients": [
+        "juice of 1 lemon",
+        "8 tbsp extra virgin olive oil",
+        "4 tbsp balsamic vinegar",
+        "1 tsp pure maple syrup",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash brussels sprouts and trim rough ends. Shred by slicing thinly or using a mandoline slicer; transfer to salad bowl and toss with dressing.",
+      "ingredients": [
+        "2 lb brussels sprouts"
+      ]
+    },
+    {
+      "text": "Wash grapes and apples. Halve and add grapes to salad bowl. Core, medium dice, and add apples to salad bowl.",
+      "ingredients": [
+        "1 lb red grapes",
+        "2 Gala apples"
+      ]
+    },
+    {
+      "text": "Roughly chop walnuts; add to salad bowl. Grate ½ cup of Parmesan; add to salad bowl.",
+      "ingredients": [
+        "1 cup walnuts",
+        "2 oz Parmesan cheese"
+      ]
+    },
+    {
+      "text": "Toss salad until well combined.",
+      "ingredients": []
+    },
+    {
+      "text": "Serve salad on a plate and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -53,6 +53,53 @@
       "text": "To serve, divide salad and patties between plates. Drizzle patties with ketchup and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place hash browns in a colander; rinse under hot water (from the tap) to thaw. Using your hands, squeeze as much water from the hash browns as you can.",
+      "ingredients": [
+        "2 cups frozen shredded hash brown potatoes"
+      ]
+    },
+    {
+      "text": "Place hash browns in a medium bowl along with beef, cheese, eggs, salt, and pepper. Mix with your hands to combine, then form into 12 equal-sized patties and place on a plate.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "1 cup shredded cheese, Mexican blend",
+        "2 eggs",
+        "1 tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, add patties and cook, undisturbed, until golden underneath, about 5 minutes; flip patties and cook an additional 5-6 minutes, until cooked through. Remove from heat.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash, dry, and halve grape tomatoes. Place in a clean medium bowl.",
+      "ingredients": [
+        "1 pint grape tomatoes"
+      ]
+    },
+    {
+      "text": "Wash and dry the mixed greens (skip this step if they came pre-washed). Add to the bowl with the tomatoes, along with dressing, and toss to combine the salad.",
+      "ingredients": [
+        "1 (5 oz) pkg spring mix (mixed greens)",
+        "¼ cup ranch dressing"
+      ]
+    },
+    {
+      "text": "To serve, divide salad and patties between plates. Drizzle patties with ketchup and enjoy!",
+      "ingredients": [
+        "¼ cup ketchup"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

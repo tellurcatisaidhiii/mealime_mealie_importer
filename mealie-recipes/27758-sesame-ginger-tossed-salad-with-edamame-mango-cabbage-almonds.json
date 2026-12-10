@@ -55,6 +55,53 @@
       "text": "To serve, divide salad between plates or bowls; top with avocado and sesame seeds. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 hearts romaine hearts",
+        "1 English cucumber",
+        "1 mango",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Chop (or tear) lettuce into bite-sized pieces. Place in a large bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and quarter cucumber lengthwise, then cut crosswise into bite-sized pieces. Add to the bowl with the lettuce.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel mango and slice flesh away from the pit, starting with the flat sides; cut into bite-sized pieces. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; add to the bowl.",
+      "ingredients": [
+        "3 cups edamame"
+      ]
+    },
+    {
+      "text": "Add shredded cabbage, almonds, and dressing to the bowl. Toss to combine the salad.",
+      "ingredients": [
+        "1 (14 oz) bag shredded cabbage (coleslaw mix)",
+        "⅔ cup almonds, sliced",
+        "⅔ cup sesame ginger dressing"
+      ]
+    },
+    {
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and slice crosswise into thin half-moons.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls; top with avocado and sesame seeds. Enjoy!",
+      "ingredients": [
+        "4 tsp sesame seeds"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -72,6 +72,72 @@
       "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "2 medium carrots",
+        "1 head romaine lettuce",
+        "2 tomatoes",
+        "1 avocado"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add bacon and cook, turning occasionally, until crispy, 6-8 minutes. Using tongs, transfer bacon to a paper towel-lined plate.",
+      "ingredients": [
+        "8 slices bacon"
+      ]
+    },
+    {
+      "text": "Meanwhile, juice lemon into a medium bowl; add oil, Dijon, honey, salt, and pepper. Whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "2 tsp Dijon mustard",
+        "2 tsp honey",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel, trim, and coarsely grate carrots; add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate lettuce leaves; set aside 1 leaf per sandwich and chop or tear remaining leaves into bite-sized pieces. Add chopped lettuce to the bowl, along with broccoli slaw, and toss to combine the salad; set aside.",
+      "ingredients": [
+        "1 (12 oz) pkg broccoli slaw"
+      ]
+    },
+    {
+      "text": "Slice tomatoes into thin rounds.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocado; cut crosswise while still in the skin, then scoop out with a spoon.",
+      "ingredients": []
+    },
+    {
+      "text": "Toast bread if desired.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Spread mayo over each bread slice; layer half of the slices with lettuce, tomato, avocado, and bacon. Place remaining slices on top to close sandwiches.",
+      "ingredients": [
+        "3 tbsp mayonnaise"
+      ]
+    },
+    {
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

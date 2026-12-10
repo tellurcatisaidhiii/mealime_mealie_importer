@@ -66,6 +66,65 @@
       "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a medium saucepan over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and small dice onion. Peel and mince garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Coat bottom of saucepan with oil. Add ground beef. Breaking apart with a spoon, cook until browned, 2-3 minutes.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil",
+        "1 ½ lb lean ground beef"
+      ]
+    },
+    {
+      "text": "Add onion and garlic to saucepan. Reduce heat to medium. Stirring frequently, cook until onion softens, 3-4 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Drain and rinse beans.",
+      "ingredients": [
+        "1 (15 oz) can black beans"
+      ]
+    },
+    {
+      "text": "In a small bowl, mix together chili powder, cumin, cinnamon, salt, and pepper.",
+      "ingredients": [
+        "1 tbsp chili powder",
+        "2 tsp cumin",
+        "½ tsp cinnamon",
+        "1 tsp salt",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "text": "Add spice mixture, beans, tomatoes, and pumpkin purée to saucepan. Stir to combine and simmer for 10-15 minutes.",
+      "ingredients": [
+        "2 (14.5 oz) cans diced tomatoes",
+        "1 (15 oz) can pure pumpkin purée"
+      ]
+    },
+    {
+      "text": "Wash green onions, trim and discard root ends, and chop. Stir ½ into the chili and save the rest for garnishing.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Serve chili in a bowl, garnish with remaining green onions and spoonfuls of yogurt. Enjoy!",
+      "ingredients": [
+        "½ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

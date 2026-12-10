@@ -56,6 +56,55 @@
       "text": "To serve, divide the oatmeal between bowls and top with soft-boiled eggs, avocado, green onions, and cilantro. Garnish with sesame oil, sesame seeds, salt, and pepper. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place eggs in a small saucepan, cover with water and bring to a boil over high heat. Reduce heat to a simmer and cook for 4 minutes. When eggs are done cooking, drain hot water and add ice or run under cold water to cool.",
+      "ingredients": [
+        "4 eggs"
+      ]
+    },
+    {
+      "text": "Add salt and broth to a medium saucepan, cover, and bring to a boil over high heat. Once boiling, stir in oats and reduce heat to medium-low. Cover and let simmer for 3-5 minutes or until oats reach desired consistency.",
+      "ingredients": [
+        "⅛ tsp salt",
+        "32 fl oz (4 cups) chicken or vegetable broth",
+        "2 cup oats, quick cooking"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash and dry the fresh produce.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)",
+        "½ small bunch cilantro",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Trim off and discard the ends of the green onions; cut the onions crosswise into ¼-inch pieces at an angle.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave the cilantro leaves off the stems; discard the stems and mince the leaves.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit the avocados. Slice thinly while still in skin, then scoop out.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel and halve the eggs.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide the oatmeal between bowls and top with soft-boiled eggs, avocado, green onions, and cilantro. Garnish with sesame oil, sesame seeds, salt, and pepper. Enjoy!",
+      "ingredients": [
+        "4 tsp toasted sesame oil",
+        "4 tsp sesame seeds",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

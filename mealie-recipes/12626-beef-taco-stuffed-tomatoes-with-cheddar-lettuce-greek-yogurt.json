@@ -64,6 +64,65 @@
       "text": "To serve, divide tomatoes between plates. Stuff with beef and top with cheese, lettuce, and yogurt. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Peel and small dice onion. Peel and mince garlic.",
+      "ingredients": [
+        "1 medium yellow onion",
+        "4 cloves garlic"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Add onion and garlic to the skillet; cook, stirring occasionally, until softened, 2-3 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Add ground beef and spices to the skillet; cook, breaking apart with a spoon, until crumbly and cooked through, 6-7 minutes.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "4 tsp chili powder",
+        "1 tsp salt",
+        "1 tsp cumin, ground",
+        "½ tsp garlic powder",
+        "½ tsp onion powder"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash and dry tomatoes. Slicing from the top down, cut tomatoes into wedges, being careful to not cut completely through to the bottom; sprinkle with salt.",
+      "ingredients": [
+        "8 tomatoes",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Coarsely grate cheese.",
+      "ingredients": [
+        "½ (8 oz) block cheddar cheese"
+      ]
+    },
+    {
+      "text": "Wash and dry lettuce. Stack leaves, one on top of the other, halve lengthwise, then chop crosswise into thin (shred-like) strips.",
+      "ingredients": [
+        "1 head butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "To serve, divide tomatoes between plates. Stuff with beef and top with cheese, lettuce, and yogurt. Enjoy!",
+      "ingredients": [
+        "¼ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

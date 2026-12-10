@@ -57,6 +57,55 @@
       "text": "To serve, divide salad between bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place oil, vinegar, and spices in a medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "4 tsp red wine vinegar",
+        "¼ tsp salt",
+        "¼ tsp black pepper",
+        "¼ tsp oregano, dried"
+      ]
+    },
+    {
+      "text": "Peel, halve, and slice shallot crosswise into thin half moons. Add to the bowl with the dressing and stir to coat. Set aside.",
+      "ingredients": [
+        "1 shallot"
+      ]
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 tomatoes",
+        "1 green bell pepper",
+        "1 English cucumber"
+      ]
+    },
+    {
+      "text": "Large dice tomatoes. Add to the bowl with the dressing and shallot.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, seed, and large dice bell pepper. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and large dice cucumber. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve olives lengthwise. Add to the bowl, along with the feta, and stir to combine the salad.",
+      "ingredients": [
+        "½ cup Kalamata olives, pitted",
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

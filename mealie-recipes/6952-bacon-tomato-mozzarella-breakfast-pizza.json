@@ -53,6 +53,53 @@
       "text": "To serve, transfer pizzas to plates and season with salt and pepper. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Preheat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Chop the bacon into bite-sized pieces. Add to the skillet and cook until crispy, 3-4 minutes. When done, use a slotted spoon to transfer bacon to a plate lined with paper towels and pat dry.",
+      "ingredients": [
+        "4 slices bacon"
+      ]
+    },
+    {
+      "text": "Wash, dry, and slice the tomatoes.",
+      "ingredients": [
+        "2 tomatoes"
+      ]
+    },
+    {
+      "text": "Grate cheese.",
+      "ingredients": [
+        "½ (8 oz) block mozzarella cheese"
+      ]
+    },
+    {
+      "text": "Place flatbread on a baking sheet; arrange tomatoes, cheese, and bacon on the flatbread, leaving the center open for the egg.",
+      "ingredients": [
+        "4 flatbreads or naan"
+      ]
+    },
+    {
+      "text": "Gently break an egg into the center of each flatbread. Bake until the eggs are set, about 8 minutes.",
+      "ingredients": [
+        "4 eggs"
+      ]
+    },
+    {
+      "text": "To serve, transfer pizzas to plates and season with salt and pepper. Enjoy!",
+      "ingredients": [
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

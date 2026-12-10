@@ -69,6 +69,72 @@
       "text": "To serve, arrange salad on a plate, top with steak slices, and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Heat a skillet over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, dry, and quarter mushrooms. Peel and mince garlic.",
+      "ingredients": [
+        "½ lb white mushrooms",
+        "2 cloves garlic"
+      ]
+    },
+    {
+      "text": "Coat bottom of skillet with oil. Season steak generously with salt and pepper. Place in skillet and cook until desired doneness, 2-5 minutes per side. Transfer to a plate and loosely cover with foil.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil",
+        "1 ½ lb ribeye steak",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Return skillet to stove and reduce heat to medium. Add more oil, garlic, and mushrooms. Season with salt and pepper. Stirring occasionally, cook until mushrooms are golden, 3-4 minutes. Remove from heat and set aside to cool.",
+      "ingredients": [
+        "1 tbsp virgin coconut oil",
+        "⅛ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "In a small bowl, prepare dressing by whisking together oil, vinegar, Dijon, honey, salt, and pepper.",
+      "ingredients": [
+        "6 tbsp extra virgin olive oil",
+        "2 tbsp red wine vinegar",
+        "2 tsp Dijon mustard",
+        "½ tsp honey",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Remove husks and silks from corn. Hold vertically in the middle of a large bowl and slice kernels off the cob.",
+      "ingredients": [
+        "2 ears corn"
+      ]
+    },
+    {
+      "text": "Wash and dry spinach and tomatoes. Halve the tomatoes. Add both to bowl with corn.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach",
+        "1 small pkg grape tomatoes"
+      ]
+    },
+    {
+      "text": "Add mushrooms and toss salad.",
+      "ingredients": []
+    },
+    {
+      "text": "Slice steak against the grain.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, arrange salad on a plate, top with steak slices, and drizzle with dressing. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -49,6 +49,47 @@
       "text": "To serve, divide soup between bowls and sprinkle with reserved parsley. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat a large pot over medium-high heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the pot heats up, peel, halve, and small dice onion.",
+      "ingredients": [
+        "1 medium yellow onion"
+      ]
+    },
+    {
+      "text": "Once the pot is hot, add onion and beef; cook, breaking the meat apart with a spoon, until browned and crumbly, 4-5 minutes.",
+      "ingredients": [
+        "1 ½ lb lean ground beef"
+      ]
+    },
+    {
+      "text": "Add broth, frozen veggies, tomatoes, Worcestershire, and spices to the pot, then stir to combine the soup. Cover and bring to a boil over high heat. Once boiling, reduce heat to low and simmer until the veggies are soft, about 10 minutes. Remove from heat.",
+      "ingredients": [
+        "64 fl oz (8 cups) chicken or vegetable broth",
+        "5 cups frozen mixed vegetables (carrots, corn, green beans, peas)",
+        "2 (14.5 oz) cans diced tomatoes",
+        "4 tsp Worcestershire sauce",
+        "1 ½ tsp Italian seasoning",
+        "1 tsp garlic powder",
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash, dry, and shave parsley leaves off the stems; discard stems and mince the leaves. Add half to the soup and stir to combine. (Reserve remaining parsley for serving.)",
+      "ingredients": [
+        "1 small bunch Italian (flat-leaf) parsley"
+      ]
+    },
+    {
+      "text": "To serve, divide soup between bowls and sprinkle with reserved parsley. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

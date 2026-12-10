@@ -61,6 +61,59 @@
       "text": "To serve, divide salad between plates or bowls. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce. (Skip the mixed greens if they came pre-washed.)",
+      "ingredients": [
+        "2 (5 oz) pkgs spring mix (mixed greens)",
+        "1 English cucumber",
+        "2 pints grape tomatoes",
+        "2 yellow bell peppers",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Place mixed greens and carrots in a large bowl.",
+      "ingredients": [
+        "1 (10 oz) bag shredded carrots"
+      ]
+    },
+    {
+      "text": "Trim and halve cucumber lengthwise, then cut crosswise into thin half-moons. Add to the bowl with the mixed greens.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve tomatoes lengthwise and add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim, seed, and small dice bell peppers. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocados; using a spoon, scoop out the flesh and medium dice. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Stack turkey slices one on top of another, then medium dice. Add to the bowl.",
+      "ingredients": [
+        "16 oz oven roasted turkey breast, sliced"
+      ]
+    },
+    {
+      "text": "Crumble goat cheese. Add to the bowl along with the almonds, cranberries, and dressing; toss to combine the salad.",
+      "ingredients": [
+        "1 (4 oz) log goat cheese",
+        "½ cup almonds, sliced",
+        "½ cup dried cranberries",
+        "½ cup balsamic vinaigrette"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -43,6 +43,38 @@
       "text": "Pour the smoothie into glasses and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "This recipe will make about 8 cups. Work in batches to best fit your blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel bananas, break into chunks, and add to blender.",
+      "ingredients": [
+        "4 bananas"
+      ]
+    },
+    {
+      "text": "Add blueberries, yogurt, oats (uncooked), almond milk, almond butter, cinnamon, and honey to the blender.",
+      "ingredients": [
+        "4 cup frozen blueberries",
+        "1 cup plain Greek yogurt",
+        "1 cup oats, quick cooking",
+        "16 fl oz (2 cups) almond milk, unsweetened",
+        "¼ cup natural almond butter",
+        "2 tsp cinnamon",
+        "2 tsp honey"
+      ]
+    },
+    {
+      "text": "Blend on high speed for several minutes until smooth.",
+      "ingredients": []
+    },
+    {
+      "text": "Pour the smoothie into glasses and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

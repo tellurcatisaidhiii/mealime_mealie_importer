@@ -56,6 +56,54 @@
       "text": "To serve, divide quesadillas between plates and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 tomatoes",
+        "1 avocado",
+        "1 (3 oz) pkg alfalfa sprouts"
+      ]
+    },
+    {
+      "text": "Halve tomatoes lengthwise, then slice crosswise into thin half-moons. Place on a plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and slice crosswise into thin half-moons. Add to the plate with the tomato, then season both with spices. Set aside.",
+      "ingredients": [
+        "¼ tsp onion powder",
+        "¼ tsp garlic powder",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "While the skillet heats up, arrange tortillas on a flat surface. Divide cheese between tortillas, spreading it out over the entire surface. Layer tomato, avocado, and sprouts over one half of each tortilla.",
+      "ingredients": [
+        "8 small corn tortillas",
+        "1 ⅓ cups shredded cheese, Mexican blend"
+      ]
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Working in batches, carefully add the open quesadillas and cook until tortillas start to soften and become flexible, about 1 minute.",
+      "ingredients": [
+        "1 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Using a spatula, fold the cheese-only side of the tortilla over the veggie-filled side to close. Press down on the quesadillas with the back of the spatula to seal. Continue to cook, flipping once, until cheese is melted and tortillas are golden, about 1 minute per side. Remove to a clean plate.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide quesadillas between plates and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -49,6 +49,47 @@
       "text": "To serve, divide pita pockets between plates and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 sticks celery",
+        "1 avocado",
+        "1 (3 oz) pkg alfalfa sprouts"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery. Place in a medium bowl along with mayo, Dijon, and spices. Stir to combine the dressing.",
+      "ingredients": [
+        "3 tbsp mayonnaise",
+        "2 tsp Dijon mustard",
+        "1 tsp dill, dried",
+        "½ tsp curry powder",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Halve and pit avocado; using a spoon, scoop out the flesh and small dice. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Roughly chop eggs. Add to the bowl and stir to combine the egg salad.",
+      "ingredients": [
+        "6 hard-cooked eggs, peeled"
+      ]
+    },
+    {
+      "text": "Cut pita in half and carefully open the pockets. Divide egg salad and sprouts between pockets.",
+      "ingredients": [
+        "2 whole grain pitas"
+      ]
+    },
+    {
+      "text": "To serve, divide pita pockets between plates and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

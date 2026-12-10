@@ -61,6 +61,61 @@
       "text": "To serve, divide mushrooms, tomatoes, bacon, eggs, and bread between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to broil on high and position rack under the broiler. Line a large baking sheet pan with aluminum foil to make cleanup easier (optional).",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry mushrooms; remove stems and carefully scrape out the gills. Transfer to the baking sheet.",
+      "ingredients": [
+        "4 caps portobello mushrooms"
+      ]
+    },
+    {
+      "text": "Wash, dry, and cut tomatoes in half crosswise; add to the baking sheet with the mushrooms, arranging the veggies on one half in a single layer. Drizzle with oil and season with spices.",
+      "ingredients": [
+        "2 tomatoes",
+        "4 tsp extra virgin olive oil",
+        "½ tsp parsley flakes",
+        "¼ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Arrange bacon on the other half of the baking sheet.",
+      "ingredients": [
+        "8 slices bacon"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven and broil, flipping veggies and bacon halfway through, until veggies are tender and bacon is crisp, 6-8 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Gently crack eggs into the skillet and cook until the tops of the whites are set but yolks are still runny, about 4 minutes. Remove from heat, then season with salt and pepper.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil",
+        "4 eggs",
+        "¼ tsp salt",
+        "⅛ tsp black pepper"
+      ]
+    },
+    {
+      "text": "While the eggs are cooking, toast bread if desired and cut in half.",
+      "ingredients": [
+        "4 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "To serve, divide mushrooms, tomatoes, bacon, eggs, and bread between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

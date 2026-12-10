@@ -60,6 +60,59 @@
       "text": "To serve, divide pitas, strawberries, and dip between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 (16 oz) pkg strawberries",
+        "1 lime",
+        "1 pint grape tomatoes",
+        "2 hearts romaine hearts"
+      ]
+    },
+    {
+      "text": "Trim and halve strawberries; place on a plate and set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Zest and juice lime into a small bowl; add yogurt and honey. Whisk to combine the dip and set aside.",
+      "ingredients": [
+        "⅔ cup plain Greek yogurt",
+        "1 tsp honey"
+      ]
+    },
+    {
+      "text": "Halve tomatoes and place in a medium bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve lettuce lengthwise, then cut crosswise into thin (shred-like) strips. Add to the bowl with the tomatoes.",
+      "ingredients": []
+    },
+    {
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces and add to the bowl.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Add Parmesan and dressing to the bowl. Stir to combine the chicken salad filling.",
+      "ingredients": [
+        "½ cup Parmesan cheese, shredded",
+        "½ cup Caesar dressing"
+      ]
+    },
+    {
+      "text": "Using a clean cutting board, cut pitas in half and carefully open the pockets. Stuff each pocket with the filling.",
+      "ingredients": [
+        "4 whole grain pitas"
+      ]
+    },
+    {
+      "text": "To serve, divide pitas, strawberries, and dip between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

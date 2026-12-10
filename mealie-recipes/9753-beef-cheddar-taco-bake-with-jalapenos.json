@@ -84,6 +84,85 @@
       "text": "To serve, divide taco bake between plates and top with yogurt and cilantro. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 350°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 red bell peppers",
+        "2 jalapeño peppers",
+        "1 small bunch cilantro"
+      ]
+    },
+    {
+      "text": "Peel and small dice onions. Seed and small dice bell peppers.",
+      "ingredients": [
+        "2 medium yellow onions"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Add onions and bell peppers to the skillet; cook, stirring frequently, until veggies begin to soften, 3-4 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Add beef and spices to the skillet and, breaking apart with a spoon, cook until beef is browned and crumbly, 5-6 minutes. Remove from heat and let cool slightly.",
+      "ingredients": [
+        "1 ½ lb lean ground beef",
+        "2 tsp chili powder",
+        "1 ½ tsp salt",
+        "1 tsp cumin, ground",
+        "1 tsp garlic powder",
+        "1 tsp onion powder"
+      ]
+    },
+    {
+      "text": "Meanwhile, grate cheese.",
+      "ingredients": [
+        "⅔ (8 oz) block cheddar cheese"
+      ]
+    },
+    {
+      "text": "Wash and thinly slice jalapeños. (Be careful, with jalapeños, do not touch your eyes and ensure you wash your hands after handling or wear gloves while preparing).",
+      "ingredients": []
+    },
+    {
+      "text": "Whisk eggs in a large bowl.",
+      "ingredients": [
+        "4 eggs"
+      ]
+    },
+    {
+      "text": "Add beef mixture to the bowl with the eggs and stir to combine. Spread mixture into an even layer in the bottom of a medium baking dish. Top with cheese and jalapeño slices.",
+      "ingredients": []
+    },
+    {
+      "text": "Place baking dish in the oven; cook until egg is set and cheese is melted and bubbly, about 22 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, shave cilantro leaves off the stems; discard stems and mince the leaves.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide taco bake between plates and top with yogurt and cilantro. Enjoy!",
+      "ingredients": [
+        "½ cup plain Greek yogurt"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

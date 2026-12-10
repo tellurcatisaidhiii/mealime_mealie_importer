@@ -38,6 +38,35 @@
       "text": "To serve, divide toast between plates and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to broil on high and position rack in the upper third of the oven. (Skip this step if you are using a toaster for the bread.)",
+      "ingredients": []
+    },
+    {
+      "text": "Arrange bread on a baking sheet pan. Place in the oven and broil, flipping halfway through, until toasted, about 2 minutes; remove from oven. (Alternatively, you can use a toaster.)",
+      "ingredients": [
+        "4 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash and dry raspberries.",
+      "ingredients": [
+        "1 (6 oz) pkg raspberries"
+      ]
+    },
+    {
+      "text": "Divide goat cheese between toast slices and spread out in an even layer. Top with raspberries and drizzle with honey.",
+      "ingredients": [
+        "1 (4 oz) log goat cheese",
+        "4 tsp honey"
+      ]
+    },
+    {
+      "text": "To serve, divide toast between plates and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

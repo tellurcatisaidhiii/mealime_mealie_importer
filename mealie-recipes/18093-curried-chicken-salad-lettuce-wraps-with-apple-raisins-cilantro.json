@@ -61,6 +61,60 @@
       "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 sticks celery",
+        "2 Gala apples",
+        "1 small bunch cilantro",
+        "1 head butter (Boston) lettuce"
+      ]
+    },
+    {
+      "text": "Peel and mince shallot; place in a medium bowl.",
+      "ingredients": [
+        "1 shallot"
+      ]
+    },
+    {
+      "text": "Add yogurt, mayo, curry powder, and salt to the bowl with the shallot; whisk to combine the dressing.",
+      "ingredients": [
+        "⅔ cup plain Greek yogurt",
+        "½ cup mayonnaise",
+        "2 tbsp curry powder",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery; add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Quarter, core, and small dice apples; add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and mince the leaves. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Add raisins to the bowl.",
+      "ingredients": [
+        "½ cup raisins"
+      ]
+    },
+    {
+      "text": "Place chicken on a cutting board and, using your hands, remove meat from the skin and bones. Separate the meat into shred-like pieces, add to the bowl, and stir to combine the chicken salad.",
+      "ingredients": [
+        "1 (30 oz) whole chicken rotisserie chicken, white and dark meat"
+      ]
+    },
+    {
+      "text": "Separate the lettuce into leaves. Pile leaves, in stacks of two per wrap, onto plates; fill with chicken salad and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

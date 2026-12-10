@@ -84,6 +84,88 @@
       "text": "To serve, divide chicken and salad between plates. Drizzle chicken with lemon-tahini sauce and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 450°F. Coat a baking sheet pan with a thin layer of oil and set aside.",
+      "ingredients": [
+        "2 tsp extra virgin olive oil"
+      ]
+    },
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 lemons",
+        "2 small bunches Italian (flat-leaf) parsley",
+        "2 pints grape tomatoes",
+        "2 English cucumbers"
+      ]
+    },
+    {
+      "text": "Zest lemons into a small bowl. Add salt and pepper, then stir to combine the lemon seasoning. (Reserve lemons for later use.)",
+      "ingredients": [
+        "1 tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Pat chicken dry with paper towels, transfer to the baking sheet, and sprinkle with lemon seasoning on both sides. (Reserve bowl for later use.)",
+      "ingredients": [
+        "2 lb chicken thighs, boneless skinless"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and roast until chicken is golden and cooked through, 18-20 minutes. Remove from oven.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, juice one lemon into the small reserved bowl. Juice the remaining lemon into a medium bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave parsley leaves off the stems; discard stems and mince the leaves. Divide parsley between the two bowls, then set the medium bowl aside for later use.",
+      "ingredients": []
+    },
+    {
+      "text": "Add tahini, water, vinegar, and spices to the small bowl. Whisk to combine the lemon-tahini sauce and set aside.",
+      "ingredients": [
+        "¼ cup tahini",
+        "¼ cup water",
+        "1 tsp rice vinegar",
+        "½ tsp garlic powder",
+        "½ tsp black pepper",
+        "⅛ tsp salt"
+      ]
+    },
+    {
+      "text": "Add oil, additional vinegar, salt, and pepper to the medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "¼ cup extra virgin olive oil",
+        "2 tsp rice vinegar",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel, halve, and small dice onion. Add to the bowl with the dressing.",
+      "ingredients": [
+        "1 medium red onion"
+      ]
+    },
+    {
+      "text": "Halve tomatoes lengthwise. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and medium dice cucumbers. Add to the bowl, along with the feta, and gently stir to combine the salad.",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, divide chicken and salad between plates. Drizzle chicken with lemon-tahini sauce and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

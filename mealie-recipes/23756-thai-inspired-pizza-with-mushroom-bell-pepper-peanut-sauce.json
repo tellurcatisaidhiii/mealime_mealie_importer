@@ -54,6 +54,52 @@
       "text": "To serve, divide pizzas between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to 425°F.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash, dry, trim, and seed bell peppers; small dice. Place in a medium bowl.",
+      "ingredients": [
+        "2 red bell peppers"
+      ]
+    },
+    {
+      "text": "Wash, dry, trim, and cut green onions crosswise into thin pieces. Add to the bowl with the bell pepper along with the mushrooms.",
+      "ingredients": [
+        "1 small bunch green onions (scallions)",
+        "2 (8 oz) pkgs sliced white mushrooms"
+      ]
+    },
+    {
+      "text": "Preheat a large skillet over medium heat.",
+      "ingredients": []
+    },
+    {
+      "text": "Once the skillet is hot, add oil and swirl to coat the bottom. Add veggies and salt; cook, stirring occasionally, until starting to soften, 4-5 minutes. Remove from heat.",
+      "ingredients": [
+        "4 tsp toasted sesame oil",
+        "½ tsp salt"
+      ]
+    },
+    {
+      "text": "Arrange flatbreads on a large baking sheet pan; evenly spread with peanut sauce, then top with veggies and cheese.",
+      "ingredients": [
+        "4 flatbreads or naan",
+        "½ cup peanut sauce",
+        "1 cup shredded cheese, Italian blend"
+      ]
+    },
+    {
+      "text": "Place baking sheet in the oven (it doesn't have to be fully heated) and bake until pizzas are warmed through and cheese is melted, 6-8 minutes. Remove from oven and cut into wedges.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide pizzas between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

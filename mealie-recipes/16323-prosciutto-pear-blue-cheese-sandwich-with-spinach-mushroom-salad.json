@@ -69,6 +69,68 @@
       "text": "To serve, divide sandwiches and salad between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Preheat oven to broil on high and position rack about 6-inches from the top.",
+      "ingredients": []
+    },
+    {
+      "text": "Wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)",
+      "ingredients": [
+        "½ lb white mushrooms",
+        "2 pears",
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "Place oil, vinegar, Dijon, honey, salt, and pepper in a medium bowl; whisk to combine the dressing.",
+      "ingredients": [
+        "4 tsp extra virgin olive oil",
+        "2 tsp balsamic vinegar",
+        "1 tsp Dijon mustard",
+        "1 tsp honey",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Thinly slice mushrooms and add to the bowl with the dressing; set aside.",
+      "ingredients": []
+    },
+    {
+      "text": "Arrange bread slices on a large baking sheet pan, place in the oven, and broil until toasted, 1-2 minutes. Remove from oven.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Meanwhile, peel and thinly slice shallots.",
+      "ingredients": [
+        "2 shallots"
+      ]
+    },
+    {
+      "text": "Quarter, core, and thinly slice pears.",
+      "ingredients": []
+    },
+    {
+      "text": "Spread mayo and Dijon over half of the toasted bread slices. Layer a small handful of spinach, shallot, pear, prosciutto, and blue cheese over top (reserving remaining spinach for the salad). Close with remaining toast slices.",
+      "ingredients": [
+        "3 tbsp mayonnaise",
+        "2 tsp Dijon mustard",
+        "16 slices prosciutto",
+        "1 (4 oz) pkg crumbled blue cheese"
+      ]
+    },
+    {
+      "text": "Add remaining spinach to the bowl with the dressing and mushrooms; toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide sandwiches and salad between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

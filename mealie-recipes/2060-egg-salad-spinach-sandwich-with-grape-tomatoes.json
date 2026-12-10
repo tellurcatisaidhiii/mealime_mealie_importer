@@ -64,6 +64,63 @@
       "text": "Serve sandwiches with tomatoes on the side and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Place eggs in a small saucepan, cover with water, and bring to a boil. Reduce heat to a simmer and cook for 8 minutes. Drain hot water and add ice or run under cold water to cool.",
+      "ingredients": [
+        "8 eggs"
+      ]
+    },
+    {
+      "text": "Peel and mince garlic. In a large bowl, prepared dressing by mixing together garlic, mayo, Dijon, dill, paprika, salt, and pepper.",
+      "ingredients": [
+        "2 cloves garlic",
+        "6 tbsp mayonnaise",
+        "2 tsp Dijon mustard",
+        "½ tsp dill",
+        "¼ tsp paprika",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Wash celery and green onions. Small dice celery and add to bowl with dressing. Trim and discard green onion roots ends, chop, and add to bowl.",
+      "ingredients": [
+        "4 sticks celery",
+        "1 small bunch green onions (scallions)"
+      ]
+    },
+    {
+      "text": "Wash and dry spinach.",
+      "ingredients": [
+        "1 (5 oz) pkg baby spinach"
+      ]
+    },
+    {
+      "text": "Wash tomatoes.",
+      "ingredients": [
+        "2 pints grape tomatoes"
+      ]
+    },
+    {
+      "text": "Toast bread.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "Peel, medium dice, and add eggs to bowl with other ingredients. Stir to combine.",
+      "ingredients": []
+    },
+    {
+      "text": "Place bread in pairs on a flat surface. Arrange spinach leaves over one slice of bread in each pair, then top with egg salad and a second slice of bread.",
+      "ingredients": []
+    },
+    {
+      "text": "Serve sandwiches with tomatoes on the side and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

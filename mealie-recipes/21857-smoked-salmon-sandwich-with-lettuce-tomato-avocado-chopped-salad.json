@@ -72,6 +72,71 @@
       "text": "To serve, divide salad and sandwiches between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "2 sticks celery",
+        "1 English cucumber",
+        "1 head butter (Boston) lettuce",
+        "2 tomatoes",
+        "2 avocados"
+      ]
+    },
+    {
+      "text": "Place mayo, vinegar, and spices in a medium bowl. Whisk to combine the dressing.",
+      "ingredients": [
+        "¼ cup mayonnaise",
+        "4 tsp apple cider vinegar",
+        "1 tsp dill, dried",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Trim and small dice celery. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Trim and medium dice cucumber. Add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Separate lettuce leaves; set aside one leaf per sandwich. Chop or tear remaining leaves into bite-sized pieces and add to the bowl.",
+      "ingredients": []
+    },
+    {
+      "text": "Add broccoli slaw to the bowl, toss to combine the salad, and set aside.",
+      "ingredients": [
+        "1 (12 oz) pkg broccoli slaw"
+      ]
+    },
+    {
+      "text": "Thinly slice tomatoes and place on a plate.",
+      "ingredients": []
+    },
+    {
+      "text": "Halve and pit avocados; cut crosswise while still in the skin, then scoop out with a spoon. Add to the plate with the tomato.",
+      "ingredients": []
+    },
+    {
+      "text": "Toast bread if desired.",
+      "ingredients": [
+        "8 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "To assemble the sandwiches, spread each bread slice with additional mayo. Layer half of the slices with the reserved lettuce, tomato, avocado, and smoked salmon; close with remaining slices.",
+      "ingredients": [
+        "3 tbsp mayonnaise",
+        "2 (4 oz) pkgs smoked salmon"
+      ]
+    },
+    {
+      "text": "To serve, divide salad and sandwiches between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

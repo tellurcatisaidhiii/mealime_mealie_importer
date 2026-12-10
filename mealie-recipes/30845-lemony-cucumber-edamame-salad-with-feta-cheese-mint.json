@@ -51,6 +51,49 @@
       "text": "To serve, divide salad between plates or bowls and enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "1 English cucumber",
+        "½ small pkg fresh mint"
+      ]
+    },
+    {
+      "text": "Place edamame in the colander and rinse under hot, running water (from the tap) to defrost; set aside to drain.",
+      "ingredients": [
+        "2 ½ cups edamame"
+      ]
+    },
+    {
+      "text": "Zest and juice lemon into a medium bowl. Add oil, honey, Dijon, and spices, then whisk to combine the dressing.",
+      "ingredients": [
+        "2 tbsp extra virgin olive oil",
+        "1 tsp honey",
+        "1 tsp Dijon mustard",
+        "½ tsp salt",
+        "½ tsp black pepper",
+        "¼ tsp onion powder",
+        "¼ tsp garlic powder",
+        "¼ tsp oregano, dried"
+      ]
+    },
+    {
+      "text": "Trim and small dice cucumber. Add to the bowl with the dressing.",
+      "ingredients": []
+    },
+    {
+      "text": "Pick mint leaves off the stems; discard stems and mince the leaves. Add to the bowl along with edamame and feta. Stir to combine the salad.",
+      "ingredients": [
+        "1 (4 oz) pkg crumbled feta cheese"
+      ]
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls and enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

@@ -38,6 +38,34 @@
       "text": "To serve, spread the ricotta onto the bread, drizzle with honey, and top with pear, pecans, and a sprinkle of cinnamon."
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash, dry, and thinly slice the pears.",
+      "ingredients": [
+        "2 pears"
+      ]
+    },
+    {
+      "text": "Toast bread.",
+      "ingredients": [
+        "4 slices whole grain bread"
+      ]
+    },
+    {
+      "text": "While the bread toasts, roughly chop the pecans.",
+      "ingredients": [
+        "¼ cup pecans, dry roasted"
+      ]
+    },
+    {
+      "text": "To serve, spread the ricotta onto the bread, drizzle with honey, and top with pear, pecans, and a sprinkle of cinnamon.",
+      "ingredients": [
+        "½ (15 oz) pkg ricotta cheese",
+        "4 tsp honey",
+        "⅛ tsp cinnamon"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

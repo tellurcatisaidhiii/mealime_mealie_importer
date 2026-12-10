@@ -54,6 +54,50 @@
       "text": "To serve, divide carrots and dip between plates. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "Wash and dry the fresh produce.",
+      "ingredients": [
+        "1 lemon",
+        "½ small pkg chives",
+        "½ small bunch cilantro",
+        "6 medium carrots"
+      ]
+    },
+    {
+      "text": "Juice lemon into a blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Roughly chop chives. Add to the blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Shave cilantro leaves off the stems; discard stems and add leaves to the blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Add yogurt, oil, capers, and spices to the blender. Blend on high until smooth, adding water, 1 teaspoon at a time, if needed, to reach a drizzling consistency. Set aside.",
+      "ingredients": [
+        "1 cup plain Greek yogurt",
+        "3 tbsp extra virgin olive oil",
+        "1 tbsp capers",
+        "1 ½ tsp parsley flakes",
+        "1 ½ tsp dill, dried",
+        "1 tsp garlic powder",
+        "½ tsp salt",
+        "½ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Peel, trim, and quarter carrots lengthwise, then cut crosswise into 3-inch long sticks.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide carrots and dip between plates. Enjoy!",
+      "ingredients": []
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",

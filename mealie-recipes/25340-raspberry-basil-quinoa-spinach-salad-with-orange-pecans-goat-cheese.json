@@ -70,6 +70,70 @@
       "text": "To serve, divide salad between plates or bowls. Crumble goat cheese over top and drizzle with dressing. Enjoy!"
     }
   ],
+  "x-mealime-steps": [
+    {
+      "text": "In a medium saucepan, combine quinoa and broth; bring to a boil. Reduce heat to a simmer, cover, and cook for 15 minutes. Remove from heat and let stand, covered, for 5 minutes.",
+      "ingredients": [
+        "1 cup quinoa",
+        "16 fl oz (2 cups) chicken or vegetable broth"
+      ]
+    },
+    {
+      "text": "Meanwhile, wash and dry the fresh produce. (Skip the spinach if it came pre-washed.)",
+      "ingredients": [
+        "2 oranges",
+        "2 (5 oz) pkgs baby spinach",
+        "1 small pkg fresh basil",
+        "2 (6 oz) pkgs raspberries"
+      ]
+    },
+    {
+      "text": "Peel oranges, separate into segments, and roughly chop the flesh. Place in a large bowl along with the spinach.",
+      "ingredients": []
+    },
+    {
+      "text": "Peel, halve, and slice shallots crosswise into thin half-moons. Add to the bowl with the orange and spinach.",
+      "ingredients": [
+        "2 shallots"
+      ]
+    },
+    {
+      "text": "Pick basil leaves off the stems. Roll half of the basil leaves up crosswise, thinly slice into ribbons, and add to the bowl. Place remaining (whole) basil leaves in a blender.",
+      "ingredients": []
+    },
+    {
+      "text": "Add half of the raspberries to the bowl and set aside. Add remaining raspberries to the blender with the basil along with oil, vinegar, water, Dijon, honey, salt, and pepper. Blend on high until smooth, then set dressing aside.",
+      "ingredients": [
+        "¼ cup extra virgin olive oil",
+        "3 tbsp red wine vinegar",
+        "2 tbsp water",
+        "2 tsp Dijon mustard",
+        "2 tsp honey",
+        "½ tsp salt",
+        "¼ tsp black pepper"
+      ]
+    },
+    {
+      "text": "Transfer the cooked quinoa to a large baking sheet pan. Spread out in an even layer and let cool for 5 minutes.",
+      "ingredients": []
+    },
+    {
+      "text": "Meanwhile, roughly chop pecans.",
+      "ingredients": [
+        "⅔ cup pecan halves"
+      ]
+    },
+    {
+      "text": "Once the quinoa is cool, add to the bowl, along with the pecans, and toss to combine the salad.",
+      "ingredients": []
+    },
+    {
+      "text": "To serve, divide salad between plates or bowls. Crumble goat cheese over top and drizzle with dressing. Enjoy!",
+      "ingredients": [
+        "1 (4 oz) log goat cheese"
+      ]
+    }
+  ],
   "tool": [
     {
       "@type": "HowToTool",
